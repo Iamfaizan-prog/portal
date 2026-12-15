@@ -1,0 +1,42 @@
+[DUHS_1306] (Biology -> Cell Structure & Function: Cell wall)
+Q: Cell wall is not found in:
+Options: Plant cell | Animal Cell | Bacterial Cell | Fungal Cell
+Answer: Animal Cell
+Explanation: Animal cells lack a cell wall, whereas plant, fungal, and bacterial cells have cell walls.
+----------------------------------------
+[DUHS_1307] (Biology -> Cell Structure & Function: Cell wall)
+Q: Secondary wall is present on the inner side of:
+Options: Primary wall | Middle lamella | Cell Membrane | Nucleus
+Answer: Primary wall
+Explanation: The secondary cell wall is laid down on the inner side of the primary cell wall in plant cells.
+----------------------------------------
+[DUHS_1318] (Biology -> Cell Structure & Function: Cell wall)
+Q: The layer of cell wall present between two cells is called:
+Options: Primary wall | Secondary wall | Middle lamella | None of them
+Answer: Middle lamella
+Explanation: The middle lamella is a pectin-rich layer that cements the cell walls of adjacent plant cells together.
+----------------------------------------
+[DUHS_1458] (Biology -> Cell Structure & Function: Cell wall)
+Q: Which of the following statements is NOT true regarding cell wall?
+Options: Plant cell wall is made up of cellulose | Cell wall provides mechanical support | Plant cell wall is a non-living structure | Cell wall is semi-permeable
+Answer: Cell wall is semi-permeable
+Explanation: Plant cell walls are generally freely permeable to water and small molecules, unlike semipermeable plasma membranes.
+----------------------------------------
+[DUHS_1460] (Biology -> Cell Structure & Function: Cell wall)
+Q: Plant cell wall is primarily made up of:
+Options: Cellulose, hemicelluloses, and pectin | Cellulose, hemicelluloses, and chitin | Cellulose and starch | Not
+Answer: Cellulose, hemicelluloses, and pectin
+Explanation: Plant cell walls consist of a complex matrix of cellulose microfibrils embedded in hemicellulose and pectin.
+----------------------------------------
+[DUHS_1461] (Biology -> Cell Structure & Function: Cell wall)
+Q: Fine cytoplasmic connections between neighboring cells through the cell wall for communication are called:
+Options: Plasmodesmata | Desmosomes | Centrosome | Not
+Answer: Plasmodesmata
+Explanation: Plasmodesmata enable transport and communication between plant cells.
+----------------------------------------
+[DUHS_1462] (Biology -> Cell Structure & Function: Cell wall)
+Q: Secondary cell wall of plants is:
+Options: Located outside the primary wall | Located inside the primary wall | Located inside the plasma membrane | Not
+Answer: Located inside the primary wall
+Explanation: The secondary wall is synthesized between the primary wall and plasma membrane.
+----------------------------------------

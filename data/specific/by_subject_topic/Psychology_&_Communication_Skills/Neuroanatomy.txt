@@ -1,0 +1,276 @@
+[DUHS_0707] (Psychology & Communication Skills -> Neuroanatomy)
+Q: What has direct control over the function of the pituitary gland?
+Options: A. pons | B. cerebral cortex | C. hypothalamus | D. midbrain
+Answer: C. hypothalamus
+Explanation: The hypothalamus links the nervous system to the endocrine system via its control over the pituitary gland.
+----------------------------------------
+[DUHS_0712] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The capacity of the brain area to take over the function of another damaged brain area is known as brain
+Options: A. regeneration | B. accommodation | C. aphasia | D. plasticity
+Answer: D. plasticity
+Explanation: Neuroplasticity refers to the brain's ability to reorganize itself by forming new neural connections, especially after injury.
+----------------------------------------
+[DUHS_0715] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The thyroid gland control
+Options: A. glucose absorption | B. emotions | C. metabolism | D. sexuality
+Answer: C. metabolism
+Explanation: The thyroid gland secretes hormones (like thyroxine) that regulate the body's metabolic rate.
+----------------------------------------
+[DUHS_0716] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The [thalamus] acts as a relay station for information coming from the mid and hindbrains and going to the cortex?
+Options: A. partial lobe | B. cerebellum | C. pons | D. thalamus
+Answer: D. thalamus
+Explanation: The thalamus serves as the primary sensory and motor relay station directing signals to the cerebral cortex.
+----------------------------------------
+[DUHS_0720] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which of the following is not a classic neurotransmitter?
+Options: A. acetylcholine | B. serotonin | C. dopamine | D. opioid peptides
+Answer: D. opioid peptides
+Explanation: Opioid peptides function primarily as neuropeptides or neuromodulators rather than small-molecule classic neurotransmitters.
+----------------------------------------
+[DUHS_0724] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The portion of your nervous system which controls breathing and digestion is
+Options: A. Axon | B. Autonomic | C. Linear circuit | D. None of these
+Answer: B. Autonomic
+Explanation: The autonomic nervous system regulates involuntary bodily functions, including respiration and digestion.
+----------------------------------------
+[DUHS_0729] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The vast majority of cells in the body's information-processing systems are
+Options: A. interneurons | B. motor neurons | C. sensory neurons | D. neurotransmitters
+Answer: A. interneurons
+Explanation: Interneurons make up the vast majority of neurons in the central nervous system, handling internal communication.
+----------------------------------------
+[DUHS_0733] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The part of the autonomic nervous system that triggers physiological arousal is
+Options: A. somatic nervous system | B. central nervous system | C. sympathetic nervous system | D. parasympathetic nervous system
+Answer: C. sympathetic nervous system
+Explanation: The sympathetic nervous system mediates the fight-or-flight response, triggering physiological arousal.
+----------------------------------------
+[DUHS_0740] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The main function of the vestibular organs is to
+Options: A. provide a sense of balance | B. provide the ability to taste | C. provide a sense of touch | D. provide an ability to feel an emotion
+Answer: A. provide a sense of balance
+Explanation: The vestibular system in the inner ear contributes significantly to balance and spatial orientation.
+----------------------------------------
+[DUHS_0741] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The junction where the axon of a sending neuron communicates with a receiving neuron is called
+Options: A. Reuptake site | B. Receptor site | C. Synapse | D. Axon terminal | E. None of these
+Answer: C. Synapse
+Explanation: A synapse is the specialized junction through which neurons signal to other cells.
+----------------------------------------
+[DUHS_0748] (Psychology & Communication Skills -> Neuroanatomy)
+Q: What effect does adrenaline have on the human body?
+Options: A. constriction of the pupils | B. increased rate of digestion | C. accelerated heart beat | D. increased hormone production
+Answer: C. accelerated heart beat
+Explanation: Adrenaline (epinephrine) stimulates sympathetic activity, leading to an accelerated heart rate and increased energy output.
+----------------------------------------
+[DUHS_0752] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The peripheral nervous system is made up of extensions from the central nervous system known as
+Options: A. nerves | B. ganglia | C. tract | D. dendrites
+Answer: A. nerves
+Explanation: The peripheral nervous system consists of bundles of nerve fibers (nerves) connecting the CNS to the rest of the body.
+----------------------------------------
+[DUHS_1587] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The basic unit of nervous system is:
+Options: Brain | Neuron | Synapse | Nerve
+Answer: Neuron
+Explanation: Neurons are the fundamental structural and functional units of the nervous system.
+----------------------------------------
+[DUHS_1589] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The fight-or-flight response is controlled by:
+Options: Parasympathetic NS | Central NS | Sympathetic NS | Somatic NS
+Answer: Sympathetic NS
+Explanation: The sympathetic nervous system mobilizes the body's resources during stress or emergency (fight-or-flight).
+----------------------------------------
+[DUHS_1590] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which gland secretes growth hormone?
+Options: Thyroid | Pituitary | Adrenal | Pancreas
+Answer: Pituitary
+Explanation: The anterior pituitary gland produces and secretes growth hormone (somatotropin).
+----------------------------------------
+[DUHS_1598] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The frontal lobe controls:
+Options: Vision | Hearing | Reasoning | Balance
+Answer: Reasoning
+Explanation: The frontal lobe is responsible for higher executive functions, including reasoning, planning, judgment, and problem-solving.
+----------------------------------------
+[DUHS_1605] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which hormone regulates metabolism?
+Options: Insulin | Thyroxine | Adrenaline | Melatonin
+Answer: Thyroxine
+Explanation: Thyroxine (produced by the thyroid gland) is the principal hormone regulating basal metabolic rate.
+----------------------------------------
+[DUHS_1610] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which part of eye controls light entry?
+Options: Retina | Lens | Iris | Cornea
+Answer: Iris
+Explanation: The iris adjusts the size of the pupil to regulate the amount of light entering the eye.
+----------------------------------------
+[DUHS_1616] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which lobe controls hearing?
+Options: Frontal | Parietal | Temporal | Occipital
+Answer: Temporal
+Explanation: The temporal lobe houses the primary auditory cortex responsible for processing auditory signals and hearing.
+----------------------------------------
+[DUHS_1623] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which part controls heartbeat?
+Options: Cerebrum | Cerebellum | Medulla | Pons
+Answer: Medulla
+Explanation: The medulla oblongata regulates autonomic vital functions such as heartbeat, breathing, and blood pressure.
+----------------------------------------
+[DUHS_1699] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The part of brain controlling voluntary movement is:
+Options: Cerebellum | Medulla | Cerebrum | Pons
+Answer: Cerebrum
+Explanation: The motor cortex located within the cerebrum (frontal lobe) initiates and controls voluntary skeletal muscle movements.
+----------------------------------------
+[DUHS_1704] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The autonomic nervous system has how many divisions?
+Options: One | Two | Three | Four
+Answer: Two
+Explanation: The autonomic nervous system is divided into two primary branches: the sympathetic and parasympathetic nervous systems.
+----------------------------------------
+[DUHS_1705] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which hormone prepares body for emergency?
+Options: Insulin | Adrenaline | Thyroxine | Estrogen
+Answer: Adrenaline
+Explanation: Adrenaline (epinephrine) is secreted by the adrenal glands to mediate the fight-or-flight response during emergencies.
+----------------------------------------
+[DUHS_1711] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which lobes control vision?
+Options: Frontal | Parietal | Occipital | Temporal
+Answer: Occipital
+Explanation: The occipital lobes located at the back of the brain house the primary visual cortex.
+----------------------------------------
+[DUHS_1717] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which sense provides balance?
+Options: Vision | Hearing | Vestibular | Touch
+Answer: Vestibular
+Explanation: The vestibular system in the inner ear detects motion, head position, and spatial orientation to maintain balance.
+----------------------------------------
+[DUHS_1720] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which part of neuron transmits impulse away from cell body?
+Options: Dendrite | Axon | Synapse | Myelin
+Answer: Axon
+Explanation: The axon is the long nerve fiber that conducts electrical impulses away from the neuron's cell body.
+----------------------------------------
+[DUHS_1787] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The brain structure responsible for memory formation is:
+Options: Amygdala | Hippocampus | Thalamus | Pons
+Answer: Hippocampus
+Explanation: The hippocampus plays a central role in the consolidation of information from short-term memory to long-term memory.
+----------------------------------------
+[DUHS_1794] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which neuron connects sensory and motor neurons?
+Options: Motor | Sensory | Relay | Autonomic
+Answer: Relay
+Explanation: Relay neurons (or interneurons) transmit impulses between sensory and motor neurons within the central nervous system.
+----------------------------------------
+[DUHS_1796] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The hypothalamus regulates:
+Options: Vision | Balance | Homeostasis | Language
+Answer: Homeostasis
+Explanation: The hypothalamus maintains homeostasis by regulating vital bodily functions such as temperature, hunger, thirst, and endocrine activity.
+----------------------------------------
+[DUHS_1802] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The fight-or-flight response is controlled by:
+Options: Parasympathetic system | Central nervous system | Sympathetic system | Somatic system
+Answer: Sympathetic system
+Explanation: The sympathetic nervous system activates physiological changes needed to confront or flee from perceived danger.
+----------------------------------------
+[DUHS_1804] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which hormone is associated with bonding?
+Options: Cortisol | Oxytocin | Insulin | Testosterone
+Answer: Oxytocin
+Explanation: Oxytocin is frequently called the 'love hormone' because of its role in social bonding, attachment, and maternal behavior.
+----------------------------------------
+[DUHS_1810] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The corpus callosum connects:
+Options: Brain to spinal cord | Two hemispheres | Cerebrum to cerebellum | Neurons to muscles
+Answer: Two hemispheres
+Explanation: The corpus callosum is a thick band of nerve fibers facilitating communication between the left and right cerebral hemispheres.
+----------------------------------------
+[DUHS_1815] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which part of neuron receives impulses?
+Options: Axon | Myelin sheath | Dendrite | Node of Ranvier
+Answer: Dendrite
+Explanation: Dendrites are branching extensions of a neuron specialized for receiving electrochemical signals from other neurons.
+----------------------------------------
+[DUHS_1818] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which lobe processes hearing?
+Options: Frontal | Occipital | Temporal | Parietal
+Answer: Temporal
+Explanation: The temporal lobe houses the primary auditory cortex responsible for processing auditory information and language comprehension.
+----------------------------------------
+[DUHS_1886] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The EEG records:
+Options: Blood pressure | Muscle movement | Brain waves | Hormones
+Answer: Brain waves
+Explanation: EEG stands for electroencephalogram, which records electrical brain wave activity.
+----------------------------------------
+[DUHS_1887] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which lobe controls decision making?
+Options: Occipital | Parietal | Temporal | Frontal
+Answer: Frontal
+Explanation: The frontal lobe is responsible for executive functions such as decision making.
+----------------------------------------
+[DUHS_1893] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The autonomic nervous system controls:
+Options: Voluntary actions | Skeletal muscles | Involuntary actions | Conscious thought
+Answer: Involuntary actions
+Explanation: The autonomic nervous system regulates involuntary body functions.
+----------------------------------------
+[DUHS_1900] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The smallest functional unit of nervous system is:
+Options: Brain | Neuron | Axon | Dendrite
+Answer: Neuron
+Explanation: The neuron is the basic functional unit of the nervous system.
+----------------------------------------
+[DUHS_1903] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The neurotransmitter linked with pleasure is:
+Options: Dopamine | Serotonin | Acetylcholine | Norepinephrine
+Answer: Dopamine
+Explanation: Dopamine is strongly associated with reward and pleasure pathways.
+----------------------------------------
+[DUHS_1905] (Psychology & Communication Skills -> Neuroanatomy)
+Q: A split-brain patient has damage to:
+Options: Cerebellum | Brain stem | Corpus callosum | Medulla
+Answer: Corpus callosum
+Explanation: Split-brain patients have had the corpus callosum severed.
+----------------------------------------
+[DUHS_1911] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which gland is called the master gland?
+Options: Thyroid | Adrenal | Pituitary | Pineal
+Answer: Pituitary
+Explanation: The pituitary gland is called the master gland because it controls many other endocrine glands.
+----------------------------------------
+[DUHS_1979] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which hormone is linked with stress?
+Options: Insulin | Adrenaline | Thyroxine | Melatonin
+Answer: Adrenaline
+Explanation: Adrenaline (along with cortisol) is secreted by the adrenal glands during acute stress "fight or flight" responses.
+----------------------------------------
+[DUHS_1983] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which part of the brain controls balance?
+Options: Cerebrum | Medulla | Cerebellum | Thalamus
+Answer: Cerebellum
+Explanation: The cerebellum coordinates voluntary movements, posture, balance, and equilibrium.
+----------------------------------------
+[DUHS_1987] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Emotions are primarily regulated by:
+Options: Frontal lobe | Limbic system | Parietal lobe | Brain stem
+Answer: Limbic system
+Explanation: The limbic system (including the amygdala and hippocampus) is the neural system central to emotion and motivation.
+----------------------------------------
+[DUHS_1992] (Psychology & Communication Skills -> Neuroanatomy)
+Q: The pleasure center of brain is:
+Options: Hypothalamus | Amygdala | Hippocampus | Thalamus
+Answer: Hypothalamus
+Explanation: The hypothalamus contains neural circuitry involved in reward, reinforcement, and pleasure regulation.
+----------------------------------------
+[DUHS_2003] (Psychology & Communication Skills -> Neuroanatomy)
+Q: Which neuron carries impulses to muscles?
+Options: Sensory | Interneuron | Motor | Relay
+Answer: Motor
+Explanation: Motor neurons transmit electrical signals from the central nervous system to muscles and glands.
+----------------------------------------

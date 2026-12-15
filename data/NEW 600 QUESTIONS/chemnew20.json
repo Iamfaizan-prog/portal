@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "chem_001",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which quantum number determines the shape of an atomic orbital?",
+    "options": [
+      "A. Principal quantum number",
+      "B. Azimuthal quantum number",
+      "C. Magnetic quantum number",
+      "D. Spin quantum number"
+    ],
+    "correct_answer": "B. Azimuthal quantum number",
+    "explanation": "The azimuthal quantum number defines the subshell and hence the shape of an orbital.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_002",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "How many orbitals are present in a p-subshell?",
+    "options": [
+      "A. 1",
+      "B. 3",
+      "C. 5",
+      "D. 7"
+    ],
+    "correct_answer": "B. 3",
+    "explanation": "A p-subshell has three orbitals: px, py and pz.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_003",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "What is the maximum number of electrons in the third shell?",
+    "options": [
+      "A. 8",
+      "B. 18",
+      "C. 32",
+      "D. 2"
+    ],
+    "correct_answer": "B. 18",
+    "explanation": "The third shell can hold up to 2n^2 = 18 electrons.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_004",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which principle states that electrons occupy degenerate orbitals singly before pairing?",
+    "options": [
+      "A. Aufbau principle",
+      "B. Pauli exclusion principle",
+      "C. Hund's rule",
+      "D. Heisenberg principle"
+    ],
+    "correct_answer": "C. Hund's rule",
+    "explanation": "Hund's rule requires single occupancy of degenerate orbitals before pairing.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_005",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The energy of an electron in a hydrogen atom is primarily determined by:",
+    "options": [
+      "A. Azimuthal quantum number",
+      "B. Principal quantum number",
+      "C. Magnetic quantum number",
+      "D. Spin quantum number"
+    ],
+    "correct_answer": "B. Principal quantum number",
+    "explanation": "In hydrogen, electron energy depends mainly on the principal quantum number n.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_006",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which element has the greatest first ionization energy among these?",
+    "options": [
+      "A. Li",
+      "B. Be",
+      "C. B",
+      "D. C"
+    ],
+    "correct_answer": "D. C",
+    "explanation": "Carbon has the highest first ionization energy among Li, Be, B and C in this comparison.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_007",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Across a period, atomic radius generally:",
+    "options": [
+      "A. Increases",
+      "B. Decreases",
+      "C. Remains constant",
+      "D. Changes randomly"
+    ],
+    "correct_answer": "B. Decreases",
+    "explanation": "Increasing effective nuclear charge pulls electrons closer, decreasing atomic radius across a period.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_008",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which species has the largest radius?",
+    "options": [
+      "A. O2−",
+      "B. F−",
+      "C. Na+",
+      "D. Mg2+"
+    ],
+    "correct_answer": "A. O2−",
+    "explanation": "O2− has the greatest electron count and least nuclear pull among the isoelectronic species listed.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_009",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which element is the most electronegative?",
+    "options": [
+      "A. Oxygen",
+      "B. Nitrogen",
+      "C. Fluorine",
+      "D. Chlorine"
+    ],
+    "correct_answer": "C. Fluorine",
+    "explanation": "Fluorine is the most electronegative element.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_010",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which pair has the most similar chemical properties?",
+    "options": [
+      "A. Li and Na",
+      "B. Na and Mg",
+      "C. C and N",
+      "D. O and Ne"
+    ],
+    "correct_answer": "A. Li and Na",
+    "explanation": "Li and Na are both alkali metals in Group 1 and have similar chemical properties.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_011",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which type of bond is formed by equal sharing of an electron pair?",
+    "options": [
+      "A. Ionic",
+      "B. Nonpolar covalent",
+      "C. Coordinate covalent",
+      "D. Metallic"
+    ],
+    "correct_answer": "B. Nonpolar covalent",
+    "explanation": "Equal sharing of electrons between identical or similar atoms forms a nonpolar covalent bond.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_012",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which molecule contains a coordinate covalent bond?",
+    "options": [
+      "A. H2",
+      "B. Cl2",
+      "C. NH4+",
+      "D. CH4"
+    ],
+    "correct_answer": "C. NH4+",
+    "explanation": "In ammonium ion, one N-H bond forms by donation of a lone pair from ammonia to H+.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_013",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "What is the molecular geometry of BF3?",
+    "options": [
+      "A. Tetrahedral",
+      "B. Trigonal planar",
+      "C. Trigonal pyramidal",
+      "D. Bent"
+    ],
+    "correct_answer": "B. Trigonal planar",
+    "explanation": "BF3 has three bonding pairs and no lone pair on boron, giving trigonal planar geometry.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_014",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "What is the shape of NH3 according to VSEPR theory?",
+    "options": [
+      "A. Linear",
+      "B. Trigonal planar",
+      "C. Trigonal pyramidal",
+      "D. Tetrahedral"
+    ],
+    "correct_answer": "C. Trigonal pyramidal",
+    "explanation": "NH3 has three bond pairs and one lone pair, giving a trigonal pyramidal shape.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_015",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which molecule has a linear geometry?",
+    "options": [
+      "A. H2O",
+      "B. NH3",
+      "C. CO2",
+      "D. SO2"
+    ],
+    "correct_answer": "C. CO2",
+    "explanation": "CO2 is linear because carbon has two double bonds and no lone pair.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_016",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The bond angle in a tetrahedral molecule is approximately:",
+    "options": [
+      "A. 90°",
+      "B. 104.5°",
+      "C. 109.5°",
+      "D. 120°"
+    ],
+    "correct_answer": "C. 109.5°",
+    "explanation": "A regular tetrahedral arrangement has bond angles of about 109.5°.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_017",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which molecule has the strongest hydrogen bonding between its molecules?",
+    "options": [
+      "A. H2S",
+      "B. HCl",
+      "C. HF",
+      "D. PH3"
+    ],
+    "correct_answer": "C. HF",
+    "explanation": "HF forms strong hydrogen bonds due to the highly electronegative fluorine atom.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_018",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which intermolecular force is present in all molecules?",
+    "options": [
+      "A. Hydrogen bonding",
+      "B. Dipole-dipole force",
+      "C. London dispersion force",
+      "D. Ion-dipole force"
+    ],
+    "correct_answer": "C. London dispersion force",
+    "explanation": "London dispersion forces arise from temporary dipoles and are present in all molecules.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_019",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which substance is expected to have the highest boiling point?",
+    "options": [
+      "A. CH4",
+      "B. SiH4",
+      "C. GeH4",
+      "D. SnH4"
+    ],
+    "correct_answer": "D. SnH4",
+    "explanation": "SnH4 has the largest electron cloud and strongest London dispersion forces among the listed hydrides.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_020",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which hybridization is associated with a linear arrangement?",
+    "options": [
+      "A. sp",
+      "B. sp2",
+      "C. sp3",
+      "D. dsp2"
+    ],
+    "correct_answer": "A. sp",
+    "explanation": "sp hybridization gives a linear arrangement with 180° bond angle.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_021",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "What is the hybridization of carbon in ethene?",
+    "options": [
+      "A. sp",
+      "B. sp2",
+      "C. sp3",
+      "D. sp3d"
+    ],
+    "correct_answer": "B. sp2",
+    "explanation": "Ethene carbon is sp2 hybridized and forms a planar double bond.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_022",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which orbital overlap forms a sigma bond?",
+    "options": [
+      "A. Sideways overlap",
+      "B. Head-on overlap",
+      "C. No overlap",
+      "D. Only d-d overlap"
+    ],
+    "correct_answer": "B. Head-on overlap",
+    "explanation": "Sigma bonds form by head-on or end-to-end overlap of atomic orbitals.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_023",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "How many sigma and pi bonds are present in ethyne (C2H2)?",
+    "options": [
+      "A. 2 sigma, 1 pi",
+      "B. 3 sigma, 2 pi",
+      "C. 1 sigma, 2 pi",
+      "D. 4 sigma, 1 pi"
+    ],
+    "correct_answer": "B. 3 sigma, 2 pi",
+    "explanation": "Ethyne has one C-C sigma, two C-H sigma and two pi bonds.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_024",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which statement about pi bonds is correct?",
+    "options": [
+      "A. They are formed by head-on overlap",
+      "B. They are generally weaker than sigma bonds",
+      "C. They allow free rotation",
+      "D. They contain no electron density above the bond axis"
+    ],
+    "correct_answer": "B. They are generally weaker than sigma bonds",
+    "explanation": "Pi bonds have sideways overlap and are generally weaker than sigma bonds.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_025",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which gas law states that volume is directly proportional to absolute temperature at constant pressure?",
+    "options": [
+      "A. Boyle's law",
+      "B. Charles's law",
+      "C. Dalton's law",
+      "D. Graham's law"
+    ],
+    "correct_answer": "B. Charles's law",
+    "explanation": "Charles's law states V ∝ T at constant pressure.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_026",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "At constant temperature, if the pressure of a gas is doubled, its volume becomes:",
+    "options": [
+      "A. Double",
+      "B. Half",
+      "C. Four times",
+      "D. Unchanged"
+    ],
+    "correct_answer": "B. Half",
+    "explanation": "By Boyle's law, volume is inversely proportional to pressure at constant temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_027",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The SI unit of pressure is:",
+    "options": [
+      "A. Atmosphere",
+      "B. Torr",
+      "C. Pascal",
+      "D. Bar"
+    ],
+    "correct_answer": "C. Pascal",
+    "explanation": "The SI unit of pressure is the pascal (Pa).",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_028",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "At STP (273.15 K and 1 atm), one mole of an ideal gas occupies approximately:",
+    "options": [
+      "A. 11.2 L",
+      "B. 22.4 L",
+      "C. 24.0 L",
+      "D. 44.8 L"
+    ],
+    "correct_answer": "B. 22.4 L",
+    "explanation": "One mole of an ideal gas occupies about 22.4 L at STP.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_029",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which gas diffuses fastest at the same temperature?",
+    "options": [
+      "A. O2",
+      "B. N2",
+      "C. CO2",
+      "D. H2"
+    ],
+    "correct_answer": "D. H2",
+    "explanation": "H2 has the lowest molar mass, so it diffuses fastest according to Graham's law.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_030",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "According to Graham's law, the rate of diffusion is inversely proportional to the square root of:",
+    "options": [
+      "A. Pressure",
+      "B. Temperature",
+      "C. Molar mass",
+      "D. Volume"
+    ],
+    "correct_answer": "C. Molar mass",
+    "explanation": "Graham's law states diffusion rate is inversely proportional to the square root of molar mass.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_031",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Real gases deviate most from ideal behavior at:",
+    "options": [
+      "A. Low pressure and high temperature",
+      "B. High pressure and low temperature",
+      "C. Low pressure and low temperature",
+      "D. High temperature and low density"
+    ],
+    "correct_answer": "B. High pressure and low temperature",
+    "explanation": "At high pressure and low temperature, molecular volume and intermolecular forces become significant.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_032",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which assumption is made in the kinetic molecular theory for an ideal gas?",
+    "options": [
+      "A. Molecules have significant volume",
+      "B. Intermolecular forces are negligible",
+      "C. Collisions lose kinetic energy",
+      "D. Molecules remain stationary"
+    ],
+    "correct_answer": "B. Intermolecular forces are negligible",
+    "explanation": "Ideal gas theory assumes negligible intermolecular forces and negligible molecular volume.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_033",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The average kinetic energy of gas molecules depends on:",
+    "options": [
+      "A. Pressure only",
+      "B. Volume only",
+      "C. Absolute temperature",
+      "D. Molar mass only"
+    ],
+    "correct_answer": "C. Absolute temperature",
+    "explanation": "Average kinetic energy of gas molecules is directly proportional to absolute temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_034",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which condition favors liquefaction of a gas?",
+    "options": [
+      "A. High temperature and low pressure",
+      "B. Low temperature and high pressure",
+      "C. High temperature and high pressure",
+      "D. Low temperature and low pressure"
+    ],
+    "correct_answer": "B. Low temperature and high pressure",
+    "explanation": "Low temperature and high pressure favor condensation or liquefaction of gases.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_035",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The critical temperature is the temperature above which a gas:",
+    "options": [
+      "A. Cannot be compressed",
+      "B. Cannot be liquefied by pressure alone",
+      "C. Becomes an ideal gas",
+      "D. Has zero volume"
+    ],
+    "correct_answer": "B. Cannot be liquefied by pressure alone",
+    "explanation": "Above the critical temperature, a gas cannot be liquefied by pressure alone.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_036",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which concentration unit is independent of temperature?",
+    "options": [
+      "A. Molarity",
+      "B. Normality",
+      "C. Molality",
+      "D. Volume percent"
+    ],
+    "correct_answer": "C. Molality",
+    "explanation": "Molality is based on mass of solvent and does not change with temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_037",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of moles in 18 g of water is:",
+    "options": [
+      "A. 0.5",
+      "B. 1.0",
+      "C. 2.0",
+      "D. 18"
+    ],
+    "correct_answer": "B. 1.0",
+    "explanation": "Moles = mass / molar mass = 18 g / 18 g mol−1 = 1.0 mol.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_038",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "What is the molarity of a solution containing 0.5 mol solute in 2.0 L solution?",
+    "options": [
+      "A. 0.10 M",
+      "B. 0.25 M",
+      "C. 1.0 M",
+      "D. 2.5 M"
+    ],
+    "correct_answer": "B. 0.25 M",
+    "explanation": "Molarity = moles / volume in L = 0.5 / 2.0 = 0.25 M.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_039",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which method is most suitable for separating a mixture of miscible liquids with close boiling points?",
+    "options": [
+      "A. Simple filtration",
+      "B. Fractional distillation",
+      "C. Sublimation",
+      "D. Decantation"
+    ],
+    "correct_answer": "B. Fractional distillation",
+    "explanation": "Fractional distillation separates miscible liquids with close boiling points.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_040",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which technique is based on different adsorption or partition behavior of components?",
+    "options": [
+      "A. Crystallization",
+      "B. Chromatography",
+      "C. Filtration",
+      "D. Evaporation"
+    ],
+    "correct_answer": "B. Chromatography",
+    "explanation": "Chromatography separates components based on differential adsorption or partition.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_041",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The empirical formula represents the:",
+    "options": [
+      "A. Actual number of atoms in a molecule",
+      "B. Simplest whole-number ratio of atoms",
+      "C. Molecular mass",
+      "D. Arrangement of atoms"
+    ],
+    "correct_answer": "B. Simplest whole-number ratio of atoms",
+    "explanation": "An empirical formula gives the simplest whole-number ratio of atoms in a compound.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_042",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "A compound has empirical formula CH2 and molar mass 56 g mol−1. Its molecular formula is:",
+    "options": [
+      "A. CH2",
+      "B. C2H4",
+      "C. C3H6",
+      "D. C4H8"
+    ],
+    "correct_answer": "D. C4H8",
+    "explanation": "Empirical formula mass is 14; 56/14 = 4, so molecular formula is (CH2)4 = C4H8.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_043",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The limiting reactant is the reactant that:",
+    "options": [
+      "A. Has the greatest mass",
+      "B. Is left over after reaction",
+      "C. Is consumed first and limits product formation",
+      "D. Has the highest molar mass"
+    ],
+    "correct_answer": "C. Is consumed first and limits product formation",
+    "explanation": "The limiting reactant is completely consumed and determines the maximum product amount.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_044",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "How many moles of oxygen are required for complete combustion of 1 mol of methane?",
+    "options": [
+      "A. 0.5",
+      "B. 1",
+      "C. 2",
+      "D. 4"
+    ],
+    "correct_answer": "C. 2",
+    "explanation": "CH4 + 2O2 → CO2 + 2H2O requires 2 moles of oxygen per mole of methane.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_045",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "What is the oxidation number of sulfur in H2SO4?",
+    "options": [
+      "A. +2",
+      "B. +4",
+      "C. +6",
+      "D. -2"
+    ],
+    "correct_answer": "C. +6",
+    "explanation": "In H2SO4, 2(+1) + S + 4(−2) = 0, so S = +6.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_046",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "In a redox reaction, oxidation involves:",
+    "options": [
+      "A. Gain of electrons",
+      "B. Loss of electrons",
+      "C. Gain of protons only",
+      "D. Decrease in oxidation number"
+    ],
+    "correct_answer": "B. Loss of electrons",
+    "explanation": "Oxidation is loss of electrons and an increase in oxidation number.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_047",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which species acts as the oxidizing agent?",
+    "options": [
+      "A. The species that is oxidized",
+      "B. The species that donates electrons",
+      "C. The species that accepts electrons",
+      "D. The species that loses oxygen"
+    ],
+    "correct_answer": "C. The species that accepts electrons",
+    "explanation": "The oxidizing agent accepts electrons and is itself reduced.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_048",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "What is the oxidation number of chromium in K2Cr2O7?",
+    "options": [
+      "A. +3",
+      "B. +4",
+      "C. +6",
+      "D. +7"
+    ],
+    "correct_answer": "C. +6",
+    "explanation": "In K2Cr2O7, 2(+1) + 2Cr + 7(−2) = 0, giving Cr = +6.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_049",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is a strong electrolyte in aqueous solution?",
+    "options": [
+      "A. Glucose",
+      "B. Ethanol",
+      "C. Sodium chloride",
+      "D. Urea"
+    ],
+    "correct_answer": "C. Sodium chloride",
+    "explanation": "NaCl dissociates completely into ions in water and is a strong electrolyte.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_050",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is an example of a weak electrolyte?",
+    "options": [
+      "A. HCl",
+      "B. NaOH",
+      "C. CH3COOH",
+      "D. KNO3"
+    ],
+    "correct_answer": "C. CH3COOH",
+    "explanation": "Acetic acid partially ionizes in water and is a weak electrolyte.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_051",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which statement describes an exothermic reaction?",
+    "options": [
+      "A. It absorbs heat from surroundings",
+      "B. It releases heat to surroundings",
+      "C. Its enthalpy change is positive",
+      "D. It always occurs rapidly"
+    ],
+    "correct_answer": "B. It releases heat to surroundings",
+    "explanation": "Exothermic reactions release heat and have a negative enthalpy change.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_052",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "For an exothermic reaction, the enthalpy change ΔH is:",
+    "options": [
+      "A. Positive",
+      "B. Negative",
+      "C. Zero",
+      "D. Always equal to activation energy"
+    ],
+    "correct_answer": "B. Negative",
+    "explanation": "Exothermic reactions have ΔH < 0 because heat is released.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_053",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which law states that the total enthalpy change is independent of the route taken?",
+    "options": [
+      "A. Boyle's law",
+      "B. Hess's law",
+      "C. Raoult's law",
+      "D. Le Chatelier's principle"
+    ],
+    "correct_answer": "B. Hess's law",
+    "explanation": "Hess's law states that enthalpy change is path-independent.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_054",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The standard enthalpy of formation of an element in its standard state is:",
+    "options": [
+      "A. 1 kJ mol−1",
+      "B. -1 kJ mol−1",
+      "C. Zero",
+      "D. Dependent on pressure"
+    ],
+    "correct_answer": "C. Zero",
+    "explanation": "By convention, the standard enthalpy of formation of an element in its standard state is zero.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_055",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which factor does not change the equilibrium constant for a given reaction?",
+    "options": [
+      "A. Temperature",
+      "B. Catalyst",
+      "C. Nature of reaction",
+      "D. Standard-state convention"
+    ],
+    "correct_answer": "B. Catalyst",
+    "explanation": "A catalyst speeds up equilibrium attainment but does not change the equilibrium constant.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_056",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "For an exothermic equilibrium, increasing temperature shifts equilibrium toward:",
+    "options": [
+      "A. Products",
+      "B. Reactants",
+      "C. No change",
+      "D. The side with fewer moles only"
+    ],
+    "correct_answer": "B. Reactants",
+    "explanation": "Increasing temperature favors the endothermic direction, which is toward reactants for an exothermic reaction.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_057",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "A catalyst increases reaction rate by:",
+    "options": [
+      "A. Increasing ΔH",
+      "B. Lowering activation energy",
+      "C. Changing equilibrium constant",
+      "D. Increasing product energy"
+    ],
+    "correct_answer": "B. Lowering activation energy",
+    "explanation": "Catalysts provide an alternative pathway with lower activation energy.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_058",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The rate of a chemical reaction is generally increased by:",
+    "options": [
+      "A. Lowering temperature",
+      "B. Decreasing concentration",
+      "C. Increasing temperature",
+      "D. Removing catalyst"
+    ],
+    "correct_answer": "C. Increasing temperature",
+    "explanation": "Higher temperature increases collision frequency and energy, increasing reaction rate.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_059",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which order of reaction has a rate independent of reactant concentration?",
+    "options": [
+      "A. Zero order",
+      "B. First order",
+      "C. Second order",
+      "D. Third order"
+    ],
+    "correct_answer": "A. Zero order",
+    "explanation": "For a zero-order reaction, rate = k and is independent of reactant concentration.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_060",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The half-life of a first-order reaction is:",
+    "options": [
+      "A. Directly proportional to initial concentration",
+      "B. Independent of initial concentration",
+      "C. Inversely proportional to temperature only",
+      "D. Always zero"
+    ],
+    "correct_answer": "B. Independent of initial concentration",
+    "explanation": "For a first-order reaction, t1/2 = 0.693/k, independent of initial concentration.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_061",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which factor generally increases the rate of a heterogeneous reaction?",
+    "options": [
+      "A. Decreasing surface area",
+      "B. Increasing surface area",
+      "C. Removing reactants",
+      "D. Lowering collision frequency"
+    ],
+    "correct_answer": "B. Increasing surface area",
+    "explanation": "Greater surface area exposes more reactant particles and increases reaction rate.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_062",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which acid is diprotic?",
+    "options": [
+      "A. HCl",
+      "B. HNO3",
+      "C. H2SO4",
+      "D. HClO4"
+    ],
+    "correct_answer": "C. H2SO4",
+    "explanation": "Sulfuric acid can donate two protons and is diprotic.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_063",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "At 25°C, the pH of pure water is approximately:",
+    "options": [
+      "A. 0",
+      "B. 5",
+      "C. 7",
+      "D. 14"
+    ],
+    "correct_answer": "C. 7",
+    "explanation": "Pure water at 25°C is neutral with pH about 7.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_064",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "A solution with pH 3 has hydrogen-ion concentration:",
+    "options": [
+      "A. 10−3 mol L−1",
+      "B. 10−7 mol L−1",
+      "C. 10−11 mol L−1",
+      "D. 3 mol L−1"
+    ],
+    "correct_answer": "A. 10−3 mol L−1",
+    "explanation": "pH = −log[H+], so [H+] = 10−pH = 10−3 M.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_065",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which pair can form an acidic buffer?",
+    "options": [
+      "A. HCl and NaCl",
+      "B. CH3COOH and CH3COONa",
+      "C. NaOH and NaCl",
+      "D. HNO3 and KNO3"
+    ],
+    "correct_answer": "B. CH3COOH and CH3COONa",
+    "explanation": "A weak acid with its conjugate base salt forms an acidic buffer.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_066",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The conjugate base of H2CO3 after loss of one proton is:",
+    "options": [
+      "A. CO3^2−",
+      "B. HCO3−",
+      "C. H3CO3+",
+      "D. OH−"
+    ],
+    "correct_answer": "B. HCO3−",
+    "explanation": "H2CO3 loses one proton to form HCO3−.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_067",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which salt produces an acidic solution in water?",
+    "options": [
+      "A. NaCl",
+      "B. KNO3",
+      "C. NH4Cl",
+      "D. CH3COONa"
+    ],
+    "correct_answer": "C. NH4Cl",
+    "explanation": "NH4Cl is a salt of a weak base and strong acid; its aqueous solution is acidic.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_068",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which indicator is commonly suitable for a strong acid-strong base titration?",
+    "options": [
+      "A. Phenolphthalein only",
+      "B. Methyl orange only",
+      "C. Either methyl orange or phenolphthalein",
+      "D. Starch"
+    ],
+    "correct_answer": "C. Either methyl orange or phenolphthalein",
+    "explanation": "Strong acid-strong base titrations have a sharp pH change, so either indicator can be used.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_069",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Solubility of most solid solutes in water generally increases with:",
+    "options": [
+      "A. Decrease in temperature",
+      "B. Increase in temperature",
+      "C. Increase in pressure only",
+      "D. Decrease in solvent volume"
+    ],
+    "correct_answer": "B. Increase in temperature",
+    "explanation": "Most solid solutes dissolve more readily at higher temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_070",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which colligative property is used to determine molar mass of polymers?",
+    "options": [
+      "A. Elevation in boiling point",
+      "B. Depression in freezing point",
+      "C. Osmotic pressure",
+      "D. Vapor pressure lowering"
+    ],
+    "correct_answer": "C. Osmotic pressure",
+    "explanation": "Osmotic pressure is suitable for determining high molar masses such as polymers.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_071",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Osmosis is the movement of solvent through a semipermeable membrane from:",
+    "options": [
+      "A. Higher solute concentration to lower solute concentration",
+      "B. Lower solvent potential to higher solvent potential",
+      "C. Dilute solution to concentrated solution",
+      "D. Concentrated solution to more concentrated solution"
+    ],
+    "correct_answer": "C. Dilute solution to concentrated solution",
+    "explanation": "Osmosis moves solvent from lower solute concentration to higher solute concentration.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_072",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which element has the highest electrical conductivity among common metals?",
+    "options": [
+      "A. Copper",
+      "B. Aluminium",
+      "C. Silver",
+      "D. Iron"
+    ],
+    "correct_answer": "C. Silver",
+    "explanation": "Silver has the highest electrical conductivity among common metals.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_073",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which property is characteristic of ionic solids?",
+    "options": [
+      "A. Low melting point",
+      "B. Conduct electricity in solid state",
+      "C. High melting point and conduct electricity when molten",
+      "D. Malleability and ductility"
+    ],
+    "correct_answer": "C. High melting point and conduct electricity when molten",
+    "explanation": "Ionic solids have high melting points and conduct electricity when melted or dissolved.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_074",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following is a characteristic property of covalent solids?",
+    "options": [
+      "A. High electrical conductivity in molten state",
+      "B. Low melting points and softness",
+      "C. Very high melting points and hardness",
+      "D. Malleability and ductility"
+    ],
+    "correct_answer": "C. Very high melting points and hardness",
+    "explanation": "Network covalent solids are hard and have very high melting points.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_075",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The number of atoms per unit cell in a face-centered cubic (FCC) lattice is:",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 4",
+      "D. 6"
+    ],
+    "correct_answer": "C. 4",
+    "explanation": "FCC unit cell contains 8 corner atoms and 6 face atoms, giving 4 atoms per unit cell.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_076",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following is an example of an amorphous solid?",
+    "options": [
+      "A. Sodium chloride",
+      "B. Quartz",
+      "C. Glass",
+      "D. Diamond"
+    ],
+    "correct_answer": "C. Glass",
+    "explanation": "Glass is amorphous because it lacks long-range ordered crystal structure.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_077",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The process of a solid changing directly into a gas is called:",
+    "options": [
+      "A. Melting",
+      "B. Evaporation",
+      "C. Sublimation",
+      "D. Condensation"
+    ],
+    "correct_answer": "C. Sublimation",
+    "explanation": "Sublimation is direct conversion of a solid to a gas without passing through liquid.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_078",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following liquids has the highest surface tension?",
+    "options": [
+      "A. Water",
+      "B. Ethanol",
+      "C. Benzene",
+      "D. Acetone"
+    ],
+    "correct_answer": "A. Water",
+    "explanation": "Water has strong hydrogen bonding, giving it high surface tension.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_079",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "According to the kinetic molecular theory, the pressure exerted by a gas is due to:",
+    "options": [
+      "A. Intermolecular attractions",
+      "B. The volume of gas molecules",
+      "C. Collisions of gas molecules with the container walls",
+      "D. The mass of the gas molecules"
+    ],
+    "correct_answer": "C. Collisions of gas molecules with the container walls",
+    "explanation": "Gas pressure results from molecular collisions with container walls.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_080",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which of the following is a state function?",
+    "options": [
+      "A. Work",
+      "B. Heat",
+      "C. Enthalpy",
+      "D. Path length"
+    ],
+    "correct_answer": "C. Enthalpy",
+    "explanation": "Enthalpy depends only on state, not path; work and heat are path functions.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_081",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The first law of thermodynamics is a statement of the conservation of:",
+    "options": [
+      "A. Mass",
+      "B. Momentum",
+      "C. Energy",
+      "D. Charge"
+    ],
+    "correct_answer": "C. Energy",
+    "explanation": "The first law of thermodynamics states that energy is conserved.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_082",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which of the following processes has a positive entropy change (ΔS > 0)?",
+    "options": [
+      "A. Freezing of water",
+      "B. Condensation of steam",
+      "C. Melting of ice",
+      "D. Dissolving gas in liquid"
+    ],
+    "correct_answer": "C. Melting of ice",
+    "explanation": "Melting increases disorder, so entropy increases.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_083",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "A reaction is spontaneous if the change in Gibbs free energy (ΔG) is:",
+    "options": [
+      "A. Positive",
+      "B. Negative",
+      "C. Zero",
+      "D. Infinite"
+    ],
+    "correct_answer": "B. Negative",
+    "explanation": "A negative ΔG indicates a spontaneous process at constant temperature and pressure.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_084",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Oxidation is defined as:",
+    "options": [
+      "A. Gain of electrons",
+      "B. Loss of electrons",
+      "C. Gain of protons",
+      "D. Loss of oxygen"
+    ],
+    "correct_answer": "B. Loss of electrons",
+    "explanation": "Oxidation is loss of electrons.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_085",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "In a galvanic cell, the anode is the electrode where:",
+    "options": [
+      "A. Reduction occurs",
+      "B. Oxidation occurs",
+      "C. Electrons are consumed",
+      "D. The positive terminal is located"
+    ],
+    "correct_answer": "B. Oxidation occurs",
+    "explanation": "In a galvanic cell, oxidation occurs at the anode.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_086",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The standard reduction potential of the Standard Hydrogen Electrode (SHE) is:",
+    "options": [
+      "A. +1.00 V",
+      "B. 0.00 V",
+      "C. -1.00 V",
+      "D. +0.76 V"
+    ],
+    "correct_answer": "B. 0.00 V",
+    "explanation": "The SHE is assigned a standard reduction potential of 0.00 V by convention.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_087",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is a strong electrolyte?",
+    "options": [
+      "A. Acetic acid",
+      "B. Ammonia",
+      "C. Sodium chloride",
+      "D. Carbonic acid"
+    ],
+    "correct_answer": "C. Sodium chloride",
+    "explanation": "Sodium chloride fully dissociates in water and is a strong electrolyte.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_088",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The general outermost electronic configuration of alkali metals is:",
+    "options": [
+      "A. ns^1",
+      "B. ns^2",
+      "C. ns^2 np^6",
+      "D. ns^2 np^5"
+    ],
+    "correct_answer": "A. ns^1",
+    "explanation": "Alkali metals are Group 1 elements with one valence electron in an ns orbital.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_089",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following alkali metals is the most reactive?",
+    "options": [
+      "A. Li",
+      "B. Na",
+      "C. K",
+      "D. Cs"
+    ],
+    "correct_answer": "D. Cs",
+    "explanation": "Reactivity of alkali metals increases down the group; Cs is the most reactive listed.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_090",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Alkaline earth metals belong to which group of the periodic table?",
+    "options": [
+      "A. Group 1",
+      "B. Group 2",
+      "C. Group 17",
+      "D. Group 18"
+    ],
+    "correct_answer": "B. Group 2",
+    "explanation": "Alkaline earth metals are Group 2 elements.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_091",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is an amphoteric oxide?",
+    "options": [
+      "A. Na2O",
+      "B. MgO",
+      "C. Al2O3",
+      "D. SO2"
+    ],
+    "correct_answer": "C. Al2O3",
+    "explanation": "Al2O3 is amphoteric and reacts with both acids and bases.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_092",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The most electronegative element in the periodic table is:",
+    "options": [
+      "A. Chlorine",
+      "B. Oxygen",
+      "C. Fluorine",
+      "D. Nitrogen"
+    ],
+    "correct_answer": "C. Fluorine",
+    "explanation": "Fluorine has the highest electronegativity of all elements.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_093",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which halogen is a liquid at room temperature?",
+    "options": [
+      "A. F2",
+      "B. Cl2",
+      "C. Br2",
+      "D. I2"
+    ],
+    "correct_answer": "C. Br2",
+    "explanation": "Bromine is a liquid halogen at room temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_094",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The noble gases are characterized by their:",
+    "options": [
+      "A. High reactivity",
+      "B. Low ionization energy",
+      "C. Complete valence shells and chemical inertness",
+      "D. Ability to form strong ionic bonds"
+    ],
+    "correct_answer": "C. Complete valence shells and chemical inertness",
+    "explanation": "Noble gases have complete valence shells, making them chemically inert.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_095",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The transition elements are characterized by:",
+    "options": [
+      "A. Completely filled d-orbitals",
+      "B. Partially filled d-orbitals",
+      "C. Empty d-orbitals",
+      "D. Only s-electrons"
+    ],
+    "correct_answer": "B. Partially filled d-orbitals",
+    "explanation": "Transition elements have partially filled d-orbitals in at least one common oxidation state.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_096",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which transition metal is a liquid at room temperature?",
+    "options": [
+      "A. Iron",
+      "B. Copper",
+      "C. Mercury",
+      "D. Zinc"
+    ],
+    "correct_answer": "C. Mercury",
+    "explanation": "Mercury is the only common metal that is liquid at room temperature.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_097",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The color of transition metal complexes is primarily due to:",
+    "options": [
+      "A. s-p transitions",
+      "B. d-d electronic transitions",
+      "C. Nuclear transitions",
+      "D. Vibrational transitions"
+    ],
+    "correct_answer": "B. d-d electronic transitions",
+    "explanation": "d-d transitions in partially filled d-orbitals produce color in transition metal complexes.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_098",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is an example of an addition reaction?",
+    "options": [
+      "A. Chlorination of methane",
+      "B. Bromination of ethene",
+      "C. Nitration of benzene",
+      "D. Esterification"
+    ],
+    "correct_answer": "B. Bromination of ethene",
+    "explanation": "Bromine adds across the ethene double bond in an addition reaction.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_099",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The hybridization of carbon atoms in benzene is:",
+    "options": [
+      "A. sp3",
+      "B. sp2",
+      "C. sp",
+      "D. dsp2"
+    ],
+    "correct_answer": "B. sp2",
+    "explanation": "Each benzene carbon is sp2 hybridized with a delocalized pi system.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_100",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of CH3-CH(CH3)-CH3 is:",
+    "options": [
+      "A. Butane",
+      "B. 2-Methylpropane",
+      "C. Propane",
+      "D. 2-Methylbutane"
+    ],
+    "correct_answer": "B. 2-Methylpropane",
+    "explanation": "The three-carbon chain with a methyl branch at carbon 2 is 2-methylpropane.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_101",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Markovnikov's rule states that when HX adds to an unsymmetrical alkene, the hydrogen atom attaches to the carbon with:",
+    "options": [
+      "A. More hydrogen atoms",
+      "B. Fewer hydrogen atoms",
+      "C. The double bond",
+      "D. The functional group"
+    ],
+    "correct_answer": "A. More hydrogen atoms",
+    "explanation": "Markovnikov's rule places H on the carbon with more hydrogens and X on the more substituted carbon.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_102",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is a nucleophile?",
+    "options": [
+      "A. H+",
+      "B. BF3",
+      "C. NH3",
+      "D. AlCl3"
+    ],
+    "correct_answer": "C. NH3",
+    "explanation": "NH3 has a lone pair and can donate electrons as a nucleophile.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_103",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkyl halide with aqueous KOH produces:",
+    "options": [
+      "A. An alkene",
+      "B. An alcohol",
+      "C. An ether",
+      "D. An amine"
+    ],
+    "correct_answer": "B. An alcohol",
+    "explanation": "Aqueous KOH favors substitution to form an alcohol.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_104",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkyl halide with alcoholic KOH produces:",
+    "options": [
+      "A. An alkene",
+      "B. An alcohol",
+      "C. An ether",
+      "D. An amine"
+    ],
+    "correct_answer": "A. An alkene",
+    "explanation": "Alcoholic KOH favors elimination to form an alkene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_105",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is a tertiary alcohol?",
+    "options": [
+      "A. CH3OH",
+      "B. CH3CH2OH",
+      "C. (CH3)2CHOH",
+      "D. (CH3)3COH"
+    ],
+    "correct_answer": "D. (CH3)3COH",
+    "explanation": "tert-Butanol has the OH carbon attached to three alkyl groups.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_106",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Oxidation of a secondary alcohol yields a:",
+    "options": [
+      "A. Primary alcohol",
+      "B. Aldehyde",
+      "C. Ketone",
+      "D. Carboxylic acid"
+    ],
+    "correct_answer": "C. Ketone",
+    "explanation": "Secondary alcohols oxidize to ketones.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_107",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Phenol is more acidic than ethanol because:",
+    "options": [
+      "A. It has a higher molecular weight",
+      "B. Its conjugate base is stabilized by resonance",
+      "C. It is less soluble in water",
+      "D. It contains a benzene ring"
+    ],
+    "correct_answer": "B. Its conjugate base is stabilized by resonance",
+    "explanation": "The phenoxide ion is resonance stabilized, making phenol more acidic than ethanol.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_108",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an aldehyde with Fehling's solution gives a:",
+    "options": [
+      "A. Silver mirror",
+      "B. Red precipitate",
+      "C. Yellow precipitate",
+      "D. Blue solution"
+    ],
+    "correct_answer": "B. Red precipitate",
+    "explanation": "Aldehydes reduce Fehling's solution to a red precipitate of copper(I) oxide.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_109",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Tollen's reagent is used to distinguish between:",
+    "options": [
+      "A. Aldehydes and ketones",
+      "B. Alcohols and ethers",
+      "C. Alkanes and alkenes",
+      "D. Acids and bases"
+    ],
+    "correct_answer": "A. Aldehydes and ketones",
+    "explanation": "Tollen's reagent gives a silver mirror with aldehydes but not with ketones.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_110",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The Cannizzaro reaction is given by aldehydes that lack:",
+    "options": [
+      "A. A carbonyl group",
+      "B. An alkyl group",
+      "C. An alpha-hydrogen atom",
+      "D. A hydroxyl group"
+    ],
+    "correct_answer": "C. An alpha-hydrogen atom",
+    "explanation": "Cannizzaro reaction occurs with aldehydes lacking alpha-hydrogens.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_111",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Aldol condensation involves the reaction of two molecules of an aldehyde or ketone in the presence of:",
+    "options": [
+      "A. A strong acid",
+      "B. A dilute base",
+      "C. An oxidizing agent",
+      "D. A reducing agent"
+    ],
+    "correct_answer": "B. A dilute base",
+    "explanation": "Aldol condensation is typically catalyzed by dilute base.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_112",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The general formula of a carboxylic acid is:",
+    "options": [
+      "A. R-OH",
+      "B. R-CHO",
+      "C. R-COOH",
+      "D. R-CO-R"
+    ],
+    "correct_answer": "C. R-COOH",
+    "explanation": "Carboxylic acids contain the -COOH functional group.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_113",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Carboxylic acids react with alcohols in the presence of an acid catalyst to form:",
+    "options": [
+      "A. Ethers",
+      "B. Esters",
+      "C. Aldehydes",
+      "D. Ketones"
+    ],
+    "correct_answer": "B. Esters",
+    "explanation": "Carboxylic acid plus alcohol gives an ester in Fischer esterification.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_114",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of a carboxylic acid with SOCl2 produces:",
+    "options": [
+      "A. An alcohol",
+      "B. An acid chloride (acyl chloride)",
+      "C. An aldehyde",
+      "D. An ester"
+    ],
+    "correct_answer": "B. An acid chloride (acyl chloride)",
+    "explanation": "SOCl2 converts carboxylic acids to acyl chlorides.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_115",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The hydrolysis of an ester in the presence of a base is called:",
+    "options": [
+      "A. Esterification",
+      "B. Saponification",
+      "C. Neutralization",
+      "D. Condensation"
+    ],
+    "correct_answer": "B. Saponification",
+    "explanation": "Base-catalyzed hydrolysis of an ester is saponification.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_116",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is a strong acid?",
+    "options": [
+      "A. Acetic acid (CH3COOH)",
+      "B. Carbonic acid (H2CO3)",
+      "C. Hydrochloric acid (HCl)",
+      "D. Formic acid (HCOOH)"
+    ],
+    "correct_answer": "C. Hydrochloric acid (HCl)",
+    "explanation": "HCl is a strong acid that ionizes completely in water.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_117",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The pH of a 0.01 M HCl solution is:",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 7",
+      "D. 12"
+    ],
+    "correct_answer": "B. 2",
+    "explanation": "HCl is strong, so [H+] = 0.01 M and pH = −log(0.01) = 2.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_118",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The simplest aldehyde is:",
+    "options": [
+      "A. Acetaldehyde",
+      "B. Formaldehyde",
+      "C. Propionaldehyde",
+      "D. Butyraldehyde"
+    ],
+    "correct_answer": "B. Formaldehyde",
+    "explanation": "Formaldehyde (HCHO) is the simplest aldehyde.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_119",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is a ketone?",
+    "options": [
+      "A. CH3CHO",
+      "B. CH3COOH",
+      "C. CH3COCH3",
+      "D. CH3OH"
+    ],
+    "correct_answer": "C. CH3COCH3",
+    "explanation": "CH3COCH3 is acetone, a ketone.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_120",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reduction of a ketone with LiAlH4 produces a:",
+    "options": [
+      "A. Primary alcohol",
+      "B. Secondary alcohol",
+      "C. Tertiary alcohol",
+      "D. Carboxylic acid"
+    ],
+    "correct_answer": "B. Secondary alcohol",
+    "explanation": "LiAlH4 reduces ketones to secondary alcohols.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_121",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which reagent is used to test for unsaturation in an alkene?",
+    "options": [
+      "A. Fehling's solution",
+      "B. Tollen's reagent",
+      "C. Bromine water",
+      "D. Litmus paper"
+    ],
+    "correct_answer": "C. Bromine water",
+    "explanation": "Bromine water is decolorized by alkenes, indicating unsaturation.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_122",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of ethene with hydrogen in the presence of a nickel catalyst is an example of:",
+    "options": [
+      "A. Substitution",
+      "B. Addition (hydrogenation)",
+      "C. Elimination",
+      "D. Oxidation"
+    ],
+    "correct_answer": "B. Addition (hydrogenation)",
+    "explanation": "Hydrogen adds across the double bond in catalytic hydrogenation.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_123",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The functional group of an amine is:",
+    "options": [
+      "A. -OH",
+      "B. -NH2",
+      "C. -CHO",
+      "D. -COOH"
+    ],
+    "correct_answer": "B. -NH2",
+    "explanation": "Amines contain the amino functional group -NH2.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_124",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of CH3CH2CH2OH is:",
+    "options": [
+      "A. Methanol",
+      "B. Ethanol",
+      "C. Propan-1-ol",
+      "D. Propan-2-ol"
+    ],
+    "correct_answer": "C. Propan-1-ol",
+    "explanation": "A three-carbon chain with OH on carbon 1 is propan-1-ol.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_125",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "Which of the following is a disaccharide?",
+    "options": [
+      "A. Glucose",
+      "B. Fructose",
+      "C. Sucrose",
+      "D. Starch"
+    ],
+    "correct_answer": "C. Sucrose",
+    "explanation": "Sucrose is a disaccharide made of glucose and fructose.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_126",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "The building blocks of proteins are:",
+    "options": [
+      "A. Nucleotides",
+      "B. Amino acids",
+      "C. Fatty acids",
+      "D. Monosaccharides"
+    ],
+    "correct_answer": "B. Amino acids",
+    "explanation": "Proteins are polymers of amino acids.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_127",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "A peptide bond is formed between:",
+    "options": [
+      "A. Two carboxyl groups",
+      "B. Two amino groups",
+      "C. The amino group of one amino acid and the carboxyl group of another",
+      "D. Two R-groups"
+    ],
+    "correct_answer": "C. The amino group of one amino acid and the carboxyl group of another",
+    "explanation": "Peptide bonds form between the amino group of one amino acid and the carboxyl group of another.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_128",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The general formula of an alkane is:",
+    "options": [
+      "A. CnH2n",
+      "B. CnH2n+2",
+      "C. CnH2n-2",
+      "D. CnHn"
+    ],
+    "correct_answer": "B. CnH2n+2",
+    "explanation": "Alkanes are saturated hydrocarbons with formula CnH2n+2.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_129",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of an alkene with four carbon atoms and a double bond starting at carbon 1 is:",
+    "options": [
+      "A. Butane",
+      "B. But-1-ene",
+      "C. But-2-ene",
+      "D. Butyne"
+    ],
+    "correct_answer": "B. But-1-ene",
+    "explanation": "A four-carbon alkene with the double bond at carbon 1 is but-1-ene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_130",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The general formula of an alkyne is:",
+    "options": [
+      "A. CnH2n",
+      "B. CnH2n+2",
+      "C. CnH2n-2",
+      "D. CnH2n-1"
+    ],
+    "correct_answer": "C. CnH2n-2",
+    "explanation": "Alkynes have one triple bond and formula CnH2n−2.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_131",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The simplest alkyne is:",
+    "options": [
+      "A. Methane",
+      "B. Ethene",
+      "C. Ethyne",
+      "D. Propyne"
+    ],
+    "correct_answer": "C. Ethyne",
+    "explanation": "Ethyne (acetylene) is the simplest alkyne.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_132",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkane with a halogen in the presence of UV light is a:",
+    "options": [
+      "A. Nucleophilic substitution",
+      "B. Electrophilic addition",
+      "C. Free radical substitution",
+      "D. Elimination"
+    ],
+    "correct_answer": "C. Free radical substitution",
+    "explanation": "Halogenation of alkanes under UV light proceeds by free radical substitution.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_133",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "In a free radical substitution reaction, which step involves the formation of new free radicals?",
+    "options": [
+      "A. Initiation",
+      "B. Propagation",
+      "C. Termination",
+      "D. Inhibition"
+    ],
+    "correct_answer": "B. Propagation",
+    "explanation": "Propagation steps form new radicals while continuing the chain.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_134",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The electrophile in the nitration of benzene is:",
+    "options": [
+      "A. NO2",
+      "B. NO2+",
+      "C. NO3−",
+      "D. HNO3"
+    ],
+    "correct_answer": "B. NO2+",
+    "explanation": "The nitronium ion NO2+ is the electrophile in nitration.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_135",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following groups is an ortho/para director in electrophilic aromatic substitution?",
+    "options": [
+      "A. -NO2",
+      "B. -COOH",
+      "C. -OH",
+      "D. -SO3H"
+    ],
+    "correct_answer": "C. -OH",
+    "explanation": "The -OH group is an activating ortho/para director.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_136",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following groups is a meta director in electrophilic aromatic substitution?",
+    "options": [
+      "A. -CH3",
+      "B. -OH",
+      "C. -NH2",
+      "D. -NO2"
+    ],
+    "correct_answer": "D. -NO2",
+    "explanation": "The nitro group is a deactivating meta director.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_137",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The major product of the reaction between benzene and Cl2 in the presence of FeCl3 is:",
+    "options": [
+      "A. Benzyl chloride",
+      "B. Chlorobenzene",
+      "C. Hexachlorocyclohexane",
+      "D. Benzoic acid"
+    ],
+    "correct_answer": "B. Chlorobenzene",
+    "explanation": "Electrophilic chlorination of benzene gives chlorobenzene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_138",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The periodic table is arranged in order of increasing:",
+    "options": [
+      "A. Atomic mass",
+      "B. Atomic number",
+      "C. Valence electrons",
+      "D. Neutrons"
+    ],
+    "correct_answer": "B. Atomic number",
+    "explanation": "Modern periodic table is arranged by increasing atomic number.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_139",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Down a group in the periodic table, the ionization energy generally:",
+    "options": [
+      "A. Increases",
+      "B. Decreases",
+      "C. Remains constant",
+      "D. Varies randomly"
+    ],
+    "correct_answer": "B. Decreases",
+    "explanation": "Ionization energy decreases down a group as atomic size increases.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_140",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The most abundant element in the Earth's crust is:",
+    "options": [
+      "A. Silicon",
+      "B. Aluminum",
+      "C. Oxygen",
+      "D. Iron"
+    ],
+    "correct_answer": "C. Oxygen",
+    "explanation": "Oxygen is the most abundant element in the Earth's crust.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_141",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which group of elements is known as the halogens?",
+    "options": [
+      "A. Group 1",
+      "B. Group 2",
+      "C. Group 17",
+      "D. Group 18"
+    ],
+    "correct_answer": "C. Group 17",
+    "explanation": "Group 17 elements are the halogens.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_142",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is a characteristic property of transition metals?",
+    "options": [
+      "A. Low melting points",
+      "B. Variable oxidation states",
+      "C. Poor electrical conductivity",
+      "D. Complete d-orbitals"
+    ],
+    "correct_answer": "B. Variable oxidation states",
+    "explanation": "Transition metals commonly show variable oxidation states.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_143",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The oxidation state of Mn in KMnO4 is:",
+    "options": [
+      "A. +2",
+      "B. +4",
+      "C. +6",
+      "D. +7"
+    ],
+    "correct_answer": "D. +7",
+    "explanation": "In KMnO4, +1 + Mn + 4(−2) = 0, so Mn = +7.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_144",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which transition metal is used in the Haber process as a catalyst?",
+    "options": [
+      "A. Platinum",
+      "B. Iron",
+      "C. Nickel",
+      "D. Vanadium"
+    ],
+    "correct_answer": "B. Iron",
+    "explanation": "Iron is the catalyst used in the Haber process for ammonia synthesis.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_145",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following is an example of a coordination compound?",
+    "options": [
+      "A. NaCl",
+      "B. [Cu(NH3)4]SO4",
+      "C. CH4",
+      "D. CO2"
+    ],
+    "correct_answer": "B. [Cu(NH3)4]SO4",
+    "explanation": "The complex ion [Cu(NH3)4]2+ makes this a coordination compound.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_146",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The coordination number of the central metal ion in [Co(NH3)6]3+ is:",
+    "options": [
+      "A. 3",
+      "B. 4",
+      "C. 6",
+      "D. 2"
+    ],
+    "correct_answer": "C. 6",
+    "explanation": "Six NH3 ligands coordinate to cobalt, giving coordination number 6.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_147",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following is a bidentate ligand?",
+    "options": [
+      "A. H2O",
+      "B. NH3",
+      "C. Ethylenediamine (en)",
+      "D. Cl−"
+    ],
+    "correct_answer": "C. Ethylenediamine (en)",
+    "explanation": "Ethylenediamine binds through two nitrogen donor atoms and is bidentate.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_148",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The process of converting an ore to its oxide by heating strongly in the presence of air is called:",
+    "options": [
+      "A. Calcination",
+      "B. Roasting",
+      "C. Smelting",
+      "D. Refining"
+    ],
+    "correct_answer": "B. Roasting",
+    "explanation": "Roasting heats an ore strongly in air to form oxides.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_149",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The process of heating an ore in the absence or limited supply of air to remove volatile impurities is:",
+    "options": [
+      "A. Calcination",
+      "B. Roasting",
+      "C. Smelting",
+      "D. Refining"
+    ],
+    "correct_answer": "A. Calcination",
+    "explanation": "Calcination heats ore with limited or no air to remove volatile impurities.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_150",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The reducing agent commonly used in the extraction of iron from its oxide in a blast furnace is:",
+    "options": [
+      "A. Hydrogen gas",
+      "B. Carbon monoxide",
+      "C. Aluminum",
+      "D. Sodium"
+    ],
+    "correct_answer": "B. Carbon monoxide",
+    "explanation": "Carbon monoxide reduces iron oxide to iron in the blast furnace.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_151",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is a transition metal that is essential in the human diet for oxygen transport?",
+    "options": [
+      "A. Zinc",
+      "B. Copper",
+      "C. Iron",
+      "D. Magnesium"
+    ],
+    "correct_answer": "C. Iron",
+    "explanation": "Iron is essential in hemoglobin for oxygen transport.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_152",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which of the following is not a state function?",
+    "options": [
+      "A. Enthalpy",
+      "B. Entropy",
+      "C. Work",
+      "D. Internal energy"
+    ],
+    "correct_answer": "C. Work",
+    "explanation": "Work is a path function, not a state function.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_153",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The standard enthalpy of combustion of a compound is always:",
+    "options": [
+      "A. Positive",
+      "B. Negative",
+      "C. Zero",
+      "D. Dependent on temperature"
+    ],
+    "correct_answer": "B. Negative",
+    "explanation": "Combustion releases heat, so standard enthalpy of combustion is negative.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_154",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which of the following is an intensive property?",
+    "options": [
+      "A. Mass",
+      "B. Volume",
+      "C. Density",
+      "D. Internal energy"
+    ],
+    "correct_answer": "C. Density",
+    "explanation": "Density does not depend on amount of substance and is intensive.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_155",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The SI unit of electric current is:",
+    "options": [
+      "A. Volt",
+      "B. Ohm",
+      "C. Ampere",
+      "D. Coulomb"
+    ],
+    "correct_answer": "C. Ampere",
+    "explanation": "The SI unit of electric current is the ampere.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_156",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "In an electrolytic cell, oxidation occurs at the:",
+    "options": [
+      "A. Cathode",
+      "B. Anode",
+      "C. Salt bridge",
+      "D. Electrolyte"
+    ],
+    "correct_answer": "B. Anode",
+    "explanation": "Oxidation always occurs at the anode in an electrolytic cell.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_157",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is a primary standard substance used in acid-base titrations?",
+    "options": [
+      "A. NaOH",
+      "B. KOH",
+      "C. Oxalic acid",
+      "D. HCl"
+    ],
+    "correct_answer": "C. Oxalic acid",
+    "explanation": "Oxalic acid is a stable, pure solid suitable as a primary standard.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_158",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The equivalent mass of an acid is its molar mass divided by its:",
+    "options": [
+      "A. Number of oxygen atoms",
+      "B. Basicity",
+      "C. Acidity",
+      "D. Number of carbon atoms"
+    ],
+    "correct_answer": "B. Basicity",
+    "explanation": "Equivalent mass of an acid = molar mass / basicity.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_159",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The degree of dissociation of a weak electrolyte increases with:",
+    "options": [
+      "A. Increase in concentration",
+      "B. Decrease in concentration (dilution)",
+      "C. Decrease in temperature",
+      "D. Addition of a common ion"
+    ],
+    "correct_answer": "B. Decrease in concentration (dilution)",
+    "explanation": "Dilution increases the degree of dissociation of a weak electrolyte.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_160",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The pH of a buffer solution depends on the:",
+    "options": [
+      "A. Concentration of the strong acid",
+      "B. Ratio of the concentrations of the weak acid and its salt",
+      "C. Volume of the solution",
+      "D. Temperature only"
+    ],
+    "correct_answer": "B. Ratio of the concentrations of the weak acid and its salt",
+    "explanation": "Buffer pH depends on the ratio of conjugate base to weak acid via the Henderson-Hasselbalch equation.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_161",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is the correct order of increasing acidity for the given compounds?",
+    "options": [
+      "A. HCl < HBr < HI",
+      "B. HF < HCl < HBr < HI",
+      "C. HI < HBr < HCl < HF",
+      "D. HBr < HCl < HI < HF"
+    ],
+    "correct_answer": "B. HF < HCl < HBr < HI",
+    "explanation": "Acid strength increases down the halogen group: HF < HCl < HBr < HI.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_162",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkene with ozone followed by hydrolysis is used to locate:",
+    "options": [
+      "A. The double bond",
+      "B. The molecular weight",
+      "C. The boiling point",
+      "D. The density"
+    ],
+    "correct_answer": "A. The double bond",
+    "explanation": "Ozonolysis cleaves the double bond and helps locate its position.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_163",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name for a compound with the formula CH3-CO-CH2-CH3 is:",
+    "options": [
+      "A. Butanal",
+      "B. Butan-2-one",
+      "C. Butan-1-ol",
+      "D. Butanoic acid"
+    ],
+    "correct_answer": "B. Butan-2-one",
+    "explanation": "A four-carbon ketone with carbonyl at carbon 2 is butan-2-one.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_164",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of a ketone with a Grignard reagent followed by acidic hydrolysis produces a:",
+    "options": [
+      "A. Primary alcohol",
+      "B. Secondary alcohol",
+      "C. Tertiary alcohol",
+      "D. Carboxylic acid"
+    ],
+    "correct_answer": "C. Tertiary alcohol",
+    "explanation": "Ketones react with Grignard reagents to give tertiary alcohols after hydrolysis.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_165",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "Which of the following is a reducing sugar?",
+    "options": [
+      "A. Sucrose",
+      "B. Glucose",
+      "C. Starch",
+      "D. Cellulose"
+    ],
+    "correct_answer": "B. Glucose",
+    "explanation": "Glucose has a free aldehyde group and is a reducing sugar.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_166",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "Proteins are hydrolyzed to:",
+    "options": [
+      "A. Amino acids",
+      "B. Fatty acids",
+      "C. Monosaccharides",
+      "D. Nucleotides"
+    ],
+    "correct_answer": "A. Amino acids",
+    "explanation": "Protein hydrolysis yields amino acids.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_167",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an aldehyde with hydrogen cyanide yields a:",
+    "options": [
+      "A. Cyanohydrin",
+      "B. Carboxylic acid",
+      "C. Alcohol",
+      "D. Amide"
+    ],
+    "correct_answer": "A. Cyanohydrin",
+    "explanation": "Aldehydes add HCN to form cyanohydrins.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_168",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "The enzyme responsible for the conversion of starch to maltose is:",
+    "options": [
+      "A. Lipase",
+      "B. Pepsin",
+      "C. Amylase",
+      "D. Trypsin"
+    ],
+    "correct_answer": "C. Amylase",
+    "explanation": "Amylase hydrolyzes starch to maltose.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_169",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The oxidation of toluene with hot acidic KMnO4 yields:",
+    "options": [
+      "A. Benzaldehyde",
+      "B. Benzoic acid",
+      "C. Phenol",
+      "D. Benzyl alcohol"
+    ],
+    "correct_answer": "B. Benzoic acid",
+    "explanation": "Hot acidic KMnO4 oxidizes the methyl group of toluene to a carboxyl group, giving benzoic acid.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_170",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The main product of the reaction between ethyl bromide and alcoholic KOH is:",
+    "options": [
+      "A. Ethane",
+      "B. Ethene",
+      "C. Ethanol",
+      "D. Ethyne"
+    ],
+    "correct_answer": "B. Ethene",
+    "explanation": "Alcoholic KOH promotes elimination of HBr from ethyl bromide to give ethene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_171",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is an addition polymer?",
+    "options": [
+      "A. Nylon",
+      "B. Polyester",
+      "C. Polythene",
+      "D. Bakelite"
+    ],
+    "correct_answer": "C. Polythene",
+    "explanation": "Polythene is formed by addition polymerization of ethene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_172",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The functional group present in carboxylic acids is:",
+    "options": [
+      "A. -CHO",
+      "B. -COOH",
+      "C. -OH",
+      "D. -CO-"
+    ],
+    "correct_answer": "B. -COOH",
+    "explanation": "Carboxylic acids contain the carboxyl group -COOH.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_173",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of a carboxylic acid with an alcohol produces an ester and water. The catalyst used is usually:",
+    "options": [
+      "A. NaOH",
+      "B. Conc. H2SO4",
+      "C. KMnO4",
+      "D. Ni"
+    ],
+    "correct_answer": "B. Conc. H2SO4",
+    "explanation": "Concentrated sulfuric acid catalyzes Fischer esterification.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_174",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The ester formed from methanol and ethanoic acid is:",
+    "options": [
+      "A. Methyl ethanoate",
+      "B. Ethyl methanoate",
+      "C. Methyl methanoate",
+      "D. Ethyl ethanoate"
+    ],
+    "correct_answer": "A. Methyl ethanoate",
+    "explanation": "Methanol plus ethanoic acid forms methyl ethanoate.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_175",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The compound with the formula CH3CH2COOH is called:",
+    "options": [
+      "A. Ethanoic acid",
+      "B. Propanoic acid",
+      "C. Butanoic acid",
+      "D. Methanoic acid"
+    ],
+    "correct_answer": "B. Propanoic acid",
+    "explanation": "A three-carbon carboxylic acid is propanoic acid.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_176",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The gas evolved when sodium carbonate reacts with dilute HCl is:",
+    "options": [
+      "A. Oxygen",
+      "B. Hydrogen",
+      "C. Carbon dioxide",
+      "D. Chlorine"
+    ],
+    "correct_answer": "C. Carbon dioxide",
+    "explanation": "Carbonate plus dilute acid releases carbon dioxide gas.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_177",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The process of converting a solid directly into vapor is called:",
+    "options": [
+      "A. Sublimation",
+      "B. Evaporation",
+      "C. Distillation",
+      "D. Filtration"
+    ],
+    "correct_answer": "A. Sublimation",
+    "explanation": "Sublimation is direct solid-to-vapor conversion.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_178",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The oxidation state of chlorine in NaClO is:",
+    "options": [
+      "A. -1",
+      "B. +1",
+      "C. +3",
+      "D. +5"
+    ],
+    "correct_answer": "B. +1",
+    "explanation": "In NaClO, Na is +1 and O is −2, so Cl is +1.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_179",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The structure of a molecule with sp3d hybridization is:",
+    "options": [
+      "A. Square planar",
+      "B. Trigonal bipyramidal",
+      "C. Octahedral",
+      "D. Linear"
+    ],
+    "correct_answer": "B. Trigonal bipyramidal",
+    "explanation": "sp3d hybridization gives trigonal bipyramidal geometry.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_180",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The rate of a reaction is usually expressed in units of:",
+    "options": [
+      "A. mol L-1 s-1",
+      "B. J mol-1 K-1",
+      "C. g cm-3",
+      "D. N m-1"
+    ],
+    "correct_answer": "A. mol L-1 s-1",
+    "explanation": "Reaction rate is change in concentration per unit time, commonly mol L−1 s−1.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_181",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "According to collision theory, a reaction occurs when molecules collide with:",
+    "options": [
+      "A. Low energy and random orientation",
+      "B. Sufficient energy and proper orientation",
+      "C. High pressure",
+      "D. Low temperature"
+    ],
+    "correct_answer": "B. Sufficient energy and proper orientation",
+    "explanation": "Effective collisions require sufficient energy and proper orientation.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_182",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Which of the following factors does not affect the rate of a chemical reaction?",
+    "options": [
+      "A. Concentration of reactants",
+      "B. Temperature",
+      "C. Catalyst",
+      "D. The size of the container"
+    ],
+    "correct_answer": "D. The size of the container",
+    "explanation": "Container size generally does not affect reaction rate unless it changes concentration or pressure.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_183",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "The equilibrium constant (Kp) is used for reactions involving:",
+    "options": [
+      "A. Only gases",
+      "B. Only solids",
+      "C. Only liquids",
+      "D. Mixtures of solids and liquids"
+    ],
+    "correct_answer": "A. Only gases",
+    "explanation": "Kp applies to gas-phase equilibria and uses partial pressures.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_184",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "For the reaction A + B ⇌ C + D, if the equilibrium constant is 1.0, this means:",
+    "options": [
+      "A. The reaction is at equilibrium with equal concentrations of reactants and products",
+      "B. The reaction is exothermic",
+      "C. The reaction is endothermic",
+      "D. The reaction is complete"
+    ],
+    "correct_answer": "A. The reaction is at equilibrium with equal concentrations of reactants and products",
+    "explanation": "K = 1 implies the equilibrium ratio of products to reactants is unity for this stoichiometry.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_185",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous & Unclassified",
+    "question": "Adding a catalyst to a reaction at equilibrium will:",
+    "options": [
+      "A. Shift the equilibrium to the right",
+      "B. Shift the equilibrium to the left",
+      "C. Not change the equilibrium position",
+      "D. Change the equilibrium constant"
+    ],
+    "correct_answer": "C. Not change the equilibrium position",
+    "explanation": "A catalyst speeds attainment of equilibrium but does not shift its position.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_186",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The pH of a solution with a hydrogen ion concentration of 1 × 10-5 M is:",
+    "options": [
+      "A. 1",
+      "B. 5",
+      "C. 9",
+      "D. 14"
+    ],
+    "correct_answer": "B. 5",
+    "explanation": "pH = −log(1 × 10−5) = 5.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_187",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkene with hydrogen halide follows:",
+    "options": [
+      "A. Markovnikov's rule",
+      "B. Zaitsev's rule",
+      "C. Hund's rule",
+      "D. Le Chatelier's principle"
+    ],
+    "correct_answer": "A. Markovnikov's rule",
+    "explanation": "HX addition to unsymmetrical alkenes follows Markovnikov's rule.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_188",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds has a carbonyl group?",
+    "options": [
+      "A. Ethanol",
+      "B. Acetaldehyde",
+      "C. Ethyl ether",
+      "D. Ethane"
+    ],
+    "correct_answer": "B. Acetaldehyde",
+    "explanation": "Acetaldehyde contains a C=O carbonyl group.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_189",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an aldehyde with Tollen's reagent produces:",
+    "options": [
+      "A. A silver mirror",
+      "B. A red precipitate",
+      "C. A yellow solution",
+      "D. A blue solution"
+    ],
+    "correct_answer": "A. A silver mirror",
+    "explanation": "Aldehydes reduce Tollen's reagent to metallic silver, forming a silver mirror.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_190",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reduction of a carboxylic acid with LiAlH4 yields:",
+    "options": [
+      "A. An aldehyde",
+      "B. A primary alcohol",
+      "C. A ketone",
+      "D. An alkane"
+    ],
+    "correct_answer": "B. A primary alcohol",
+    "explanation": "LiAlH4 reduces carboxylic acids to primary alcohols.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_191",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The compound CH3-O-CH3 is an example of:",
+    "options": [
+      "A. An alcohol",
+      "B. A ketone",
+      "C. An ether",
+      "D. An ester"
+    ],
+    "correct_answer": "C. An ether",
+    "explanation": "CH3-O-CH3 is dimethyl ether.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_192",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The preparation of an ether by the reaction of an alkyl halide with a sodium alkoxide is known as:",
+    "options": [
+      "A. Williamson synthesis",
+      "B. Wurtz reaction",
+      "C. Grignard reaction",
+      "D. Clemmensen reduction"
+    ],
+    "correct_answer": "A. Williamson synthesis",
+    "explanation": "Williamson synthesis prepares ethers from alkyl halides and sodium alkoxides.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_193",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of phenol with bromine water gives a:",
+    "options": [
+      "A. White precipitate",
+      "B. Red precipitate",
+      "C. Yellow solution",
+      "D. Blue solution"
+    ],
+    "correct_answer": "A. White precipitate",
+    "explanation": "Phenol reacts with bromine water to give a white precipitate of 2,4,6-tribromophenol.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_194",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The compound that undergoes electrophilic substitution more readily than benzene is:",
+    "options": [
+      "A. Nitrobenzene",
+      "B. Phenol",
+      "C. Benzoic acid",
+      "D. Benzaldehyde"
+    ],
+    "correct_answer": "B. Phenol",
+    "explanation": "Phenol is activated by the -OH group and undergoes electrophilic substitution more readily than benzene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_195",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The major product of the reaction of ethanol with hot concentrated sulfuric acid is:",
+    "options": [
+      "A. Ethene",
+      "B. Ethane",
+      "C. Diethyl ether",
+      "D. Ethyl hydrogen sulfate"
+    ],
+    "correct_answer": "A. Ethene",
+    "explanation": "Hot concentrated sulfuric acid dehydrates ethanol to ethene.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_196",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is an example of a tertiary amine?",
+    "options": [
+      "A. CH3NH2",
+      "B. (CH3)2NH",
+      "C. (CH3)3N",
+      "D. C6H5NH2"
+    ],
+    "correct_answer": "C. (CH3)3N",
+    "explanation": "Trimethylamine has three alkyl groups attached to nitrogen and is tertiary.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_197",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The amine that is least basic in aqueous solution is:",
+    "options": [
+      "A. Methylamine",
+      "B. Dimethylamine",
+      "C. Trimethylamine",
+      "D. Aniline"
+    ],
+    "correct_answer": "D. Aniline",
+    "explanation": "Aniline is least basic because its lone pair is delocalized into the benzene ring.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_198",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an amine with nitrous acid (HNO2) at low temperatures produces:",
+    "options": [
+      "A. A diazonium salt",
+      "B. An amide",
+      "C. An alcohol",
+      "D. An alkene"
+    ],
+    "correct_answer": "A. A diazonium salt",
+    "explanation": "Primary aromatic amines react with nitrous acid at low temperature to form diazonium salts.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_199",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "The base found in RNA but not in DNA is:",
+    "options": [
+      "A. Thymine",
+      "B. Uracil",
+      "C. Adenine",
+      "D. Guanine"
+    ],
+    "correct_answer": "B. Uracil",
+    "explanation": "Uracil occurs in RNA in place of thymine.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  },
+  {
+    "id": "chem_200",
+    "subject": "Chemistry",
+    "topic": "Biomolecules: Carbohydrates, Proteins, Lipids",
+    "question": "The structural unit of a nucleic acid is a:",
+    "options": [
+      "A. Nucleotide",
+      "B. Nucleoside",
+      "C. Amino acid",
+      "D. Fatty acid"
+    ],
+    "correct_answer": "A. Nucleotide",
+    "explanation": "Nucleic acids are polymers of nucleotides.",
+    "source_pdf": "DUHS & JSMU BS Programs Chemistry MCQs.txt"
+  }
+]

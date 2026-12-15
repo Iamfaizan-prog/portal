@@ -1,0 +1,702 @@
+[DUHS_0025] (Biology -> Cell Structure & Function)
+Q: In a cell diagram, which organelle is known as the powerhouse of the cell?
+Options: Mitochondria | Golgi apparatus | Nucleolus | Lysosome
+Answer: Mitochondria
+Explanation: Mitochondria produce ATP through oxidative phosphorylation.
+----------------------------------------
+[DUHS_0053] (Biology -> Cell Structure & Function)
+Q: The basic unit of living organisms is:
+Options: Cell | Tissue | Organ | Organelle
+Answer: Cell
+Explanation: The cell is the fundamental structural and functional unit of life.
+----------------------------------------
+[DUHS_0054] (Biology -> Cell Structure & Function)
+Q: The powerhouse of the cell is:
+Options: Mitochondria | Nucleus | Golgi apparatus | Ribosome
+Answer: Mitochondria
+Explanation: Mitochondria produce most cellular ATP.
+----------------------------------------
+[DUHS_0057] (Biology -> Cell Structure & Function)
+Q: Upon deposition of which material does the plant cell wall become dead?
+Options: Lignin | Cellulose | Pectin | Chitin
+Answer: Lignin
+Explanation: Lignin deposition makes cell walls rigid and dead in many supporting tissues.
+----------------------------------------
+[DUHS_0058] (Biology -> Cell Structure & Function)
+Q: The plant cell wall is mainly made up of:
+Options: Cellulose | Lignin | Chitin | Protein
+Answer: Cellulose
+Explanation: Cellulose is the principal structural polysaccharide of plant cell walls.
+----------------------------------------
+[DUHS_0065] (Biology -> Cell Structure & Function)
+Q: Lipids in the cell membrane are mainly:
+Options: Phospholipids | Triglycerides | Steroids only | Waxes
+Answer: Phospholipids
+Explanation: Phospholipids form the bilayer of cell membranes.
+----------------------------------------
+[DUHS_0117] (Biology -> Cell Structure & Function)
+Q: Movement of salt against a concentration gradient is known as:
+Options: Active transport | Diffusion | Osmosis | Filtration
+Answer: Active transport
+Explanation: Active transport uses energy to move substances against their gradient.
+----------------------------------------
+[DUHS_0153] (Biology -> Cell Structure & Function)
+Q: Hydrolytic enzymes are present in:
+Options: Lysosome | Mitochondria | Nucleus | Golgi apparatus
+Answer: Lysosome
+Explanation: Lysosomes contain hydrolytic enzymes for intracellular digestion.
+----------------------------------------
+[DUHS_0197] (Biology -> Cell Structure & Function)
+Q: When a plant cell is placed in pure water then _____ takes place.
+Options: Endosmosis | Exosmosis | Diffusion | Plasmolysis
+Answer: Endosmosis
+Explanation: Pure water is hypotonic compared to the plant cell cytoplasm; water enters the cell by endosmosis, causing the cell to become turgid.
+----------------------------------------
+[DUHS_0299] (Biology -> Cell Structure & Function)
+Q: The color of plant flowers is controlled by specialized organelle called:
+Options: Chloroplast | Dermoplast | Chromoplast | Leucoplast
+Answer: Chromoplast
+Explanation: Chromoplasts contain pigments that give colors to flowers and fruits.
+----------------------------------------
+[DUHS_0304] (Biology -> Cell Structure & Function)
+Q: The shrinkage of cytoplasm is known as:
+Options: Cytolysis | Plasmodia | Plasmodium | Plasmolysis
+Answer: Plasmolysis
+Explanation: Plasmolysis is the shrinkage of cytoplasm away from the cell wall due to water loss.
+----------------------------------------
+[DUHS_0317] (Biology -> Cell Structure & Function)
+Q: In the lipid bilayer of plasma membrane, ______ are also present beside lipids.
+Options: Starch | Carbohydrates | Fat | Protein
+Answer: Protein
+Explanation: The plasma membrane is a lipid bilayer with embedded and peripheral proteins.
+----------------------------------------
+[DUHS_0321] (Biology -> Cell Structure & Function)
+Q: The group of ribosomes attached to a single mRNA is known as ______.
+Options: Cyclosis | Cisternae | Disomes | Polysome
+Answer: Polysome
+Explanation: A polysome is a cluster of ribosomes translating a single mRNA molecule.
+----------------------------------------
+[DUHS_0322] (Biology -> Cell Structure & Function)
+Q: The isolation of cellular components to determine their structure and chemical composition is called cell ______.
+Options: Fractionation | Microscopy | Tissue culture | Chromatography
+Answer: Fractionation
+Explanation: Cell fractionation separates cellular components for structural and chemical analysis.
+----------------------------------------
+[DUHS_0358] (Biology -> Cell Structure & Function)
+Q: Power house of the cell is?
+Options: Mitochondria | Chloroplast | Ribosomes | Lysosome
+Answer: Mitochondria
+Explanation: Mitochondria are the main site of ATP production and are called the powerhouse of the cell.
+----------------------------------------
+[DUHS_0359] (Biology -> Cell Structure & Function)
+Q: How many types of plastids are there?
+Options: One | Two | Three | Four
+Answer: Three
+Explanation: The three main plastid types are chloroplasts, chromoplasts, and leucoplasts.
+----------------------------------------
+[DUHS_0370] (Biology -> Cell Structure & Function)
+Q: Non-living part of animal cell is?
+Options: Cell wall | Mesosomes | Ribosomes | None of them
+Answer: None of them
+Explanation: Animal cells lack a cell wall; mesosomes are bacterial, and ribosomes are living organelles.
+----------------------------------------
+[DUHS_0378] (Biology -> Cell Structure & Function)
+Q: Percentage of protein in bacteria is?
+Options: 15% | 16% | 17% | 18%
+Answer: 15%
+Explanation: Bacterial cells contain approximately 15% protein by composition.
+----------------------------------------
+[DUHS_0383] (Biology -> Cell Structure & Function)
+Q: Most important component of a cell is?
+Options: Cell membrane | Nucleus | Cytoplasm | All of them
+Answer: Nucleus
+Explanation: The nucleus controls cell activities and contains genetic material, making it the most important regulatory component.
+----------------------------------------
+[DUHS_0384] (Biology -> Cell Structure & Function)
+Q: Most important component of a cell is?
+Options: Cell membrane | Nucleus | Cytoplasm | All of them
+Answer: Nucleus
+Explanation: Duplicate OCR entry of Q26; the nucleus is the control center of the cell.
+----------------------------------------
+[DUHS_0386] (Biology -> Cell Structure & Function)
+Q: Main function of lysosome is that it helps in?
+Options: Intracellular digestion | Extracellular digestion | Both a and b | None
+Answer: Intracellular digestion
+Explanation: Lysosomes are the cell's digestive organelles and primarily perform intracellular digestion.
+----------------------------------------
+[DUHS_0455] (Biology -> Cell Structure & Function)
+Q: Which cell wall component is pectin?
+Options: Cellulose | Hemicellulose | Pectin | Lignin
+Answer: Pectin
+Explanation: Pectin is a cell wall polysaccharide component, especially in plant middle lamella.
+----------------------------------------
+[DUHS_0461] (Biology -> Cell Structure & Function)
+Q: What is the main difference between animal and plant cells?
+Options: Cell wall | Chloroplasts | Lysosomes | Centrioles
+Answer: Cell wall
+Explanation: Plant cells have a rigid cell wall; animal cells lack a cell wall.
+----------------------------------------
+[DUHS_0463] (Biology -> Cell Structure & Function)
+Q: What is incorrect about ribosomes?
+Options: They are found in all cells | They synthesize proteins | They are composed of DNA | They are membrane-bound
+Answer: They are composed of DNA
+Explanation: Ribosomes are composed of rRNA and proteins, not DNA; they are also non-membranous (making D false as written, but C is the standard intended error).
+----------------------------------------
+[DUHS_0474] (Biology -> Cell Structure & Function)
+Q: Which one of the following is also called as power house of the cell?
+Options: Cell wall | Peroxisome | Mitochondria | Golgi Apparatus
+Answer: Mitochondria
+Explanation: Mitochondria are called the powerhouse of the cell because they produce most ATP.
+----------------------------------------
+[DUHS_0483] (Biology -> Cell Structure & Function)
+Q: Which of the following is the building block of tissues?
+Options: Proteins | Carbohydrates | Lipids | none of them
+Answer: none of them
+Explanation: Cells are the structural and functional building blocks of tissues; none of the listed options is the direct building block.
+----------------------------------------
+[DUHS_0489] (Biology -> Cell Structure & Function)
+Q: Which one of the following organelles is not a membrane-bound?
+Options: Ribosomes | Nucleus | Vacuole | Lysosomes
+Answer: Ribosomes
+Explanation: Ribosomes are non-membranous organelles composed of rRNA and proteins.
+----------------------------------------
+[DUHS_0494] (Biology -> Cell Structure & Function)
+Q: Which one of the following is the protein factory of the cell?
+Options: Ribosomes | Lysosomes | Nucleus | Nucleolus
+Answer: Ribosomes
+Explanation: Ribosomes are the site of protein synthesis.
+----------------------------------------
+[DUHS_0495] (Biology -> Cell Structure & Function)
+Q: Ribosomes are formed in?
+Options: Nucleolus | Nucleus | Golgi apparatus | Vacuole
+Answer: Nucleolus
+Explanation: Ribosomal subunits are assembled in the nucleolus.
+----------------------------------------
+[DUHS_0496] (Biology -> Cell Structure & Function)
+Q: The main function of Golgi apparatus is?
+Options: Collecting | Packing | Distribution | All of them
+Answer: All of them
+Explanation: The Golgi apparatus collects, modifies, packages, and distributes cellular materials.
+----------------------------------------
+[DUHS_0580] (Biology -> Cell Structure & Function)
+Q: You can find ______ and ______ only in a plant cell.
+Options: Cytoplasm and Lysosomes | Mitochondria and Ribosomes | Cell wall and Chloroplast | Vacuoles and Nucleus
+Answer: Cell wall and Chloroplast
+Explanation: Cell walls and chloroplasts are characteristic plant cell structures.
+----------------------------------------
+[DUHS_0642] (Biology -> Cell Structure & Function)
+Q: Which of the following is a component of plant cell walls?
+Options: A) Cellulose | B) Hemicellulose | C) Pectin | D) All of the above
+Answer: C) Pectin
+Explanation: Pectin is a structural polysaccharide found in the primary cell wall of plants (especially in the middle lamella).
+----------------------------------------
+[DUHS_0646] (Biology -> Cell Structure & Function)
+Q: Which structure is present in plant cells but absent in animal cells?
+Options: A) Cell wall | B) Ribosome | C) Mitochondria | D) Cell membrane
+Answer: A) Cell wall
+Explanation: Plant cells have a rigid outer cell wall composed mainly of cellulose, which is absent in animal cells.
+----------------------------------------
+[DUHS_0648] (Biology -> Cell Structure & Function)
+Q: What is a main structural difference between animal and plant cells?
+Options: A) Cell wall | B) Chloroplasts | C) Lysosomes | D) Centrioles
+Answer: B) Chloroplasts
+Explanation: Chloroplasts are photosynthetic organelles found in plant cells and algae, but not in typical animal cells.
+----------------------------------------
+[DUHS_0650] (Biology -> Cell Structure & Function)
+Q: Which of the following statements about ribosomes is incorrect?
+Options: A) They are found in all cells | B) They synthesize proteins | C) They are composed of RNA and proteins | D) They are membrane-bound organelles
+Answer: D) They are membrane-bound
+Explanation: Ribosomes are non-membrane-bound organelles found in both prokaryotic and eukaryotic cells.
+----------------------------------------
+[DUHS_0661] (Biology -> Cell Structure & Function)
+Q: Which organelle is called the powerhouse of the cell?
+Options: A) Cell wall | B) Peroxisome | C) Mitochondria | D) Golgi Apparatus
+Answer: C) Mitochondria
+Explanation: Mitochondria generate most of the chemical energy (ATP) needed to power the cell's biochemical reactions.
+----------------------------------------
+[DUHS_0783] (Biology -> Cell Structure & Function)
+Q: What is the basic structural and functional unit of all living organisms?
+Options: Atom | Molecule | Cell | Tissue
+Answer: Cell
+Explanation: The cell is the smallest unit that can carry out all life processes.
+----------------------------------------
+[DUHS_0784] (Biology -> Cell Structure & Function)
+Q: The powerhouse of the cell is the:
+Options: Nucleus | Ribosome | Mitochondrion | Golgi apparatus
+Answer: Mitochondrion
+Explanation: Mitochondria produce most ATP through cellular respiration.
+----------------------------------------
+[DUHS_0786] (Biology -> Cell Structure & Function)
+Q: Which of the following is a function of the nucleus?
+Options: Protein synthesis | Storage of genetic material (DNA) | Energy production | Lipid synthesis
+Answer: Storage of genetic material (DNA)
+Explanation: The nucleus contains DNA and directs cell activities.
+----------------------------------------
+[DUHS_0788] (Biology -> Cell Structure & Function)
+Q: The diffusion of water across a semi-permeable membrane is called:
+Options: Osmosis | Active transport | Filtration | Dialysis
+Answer: Osmosis
+Explanation: Osmosis is water movement down its concentration gradient across a semipermeable membrane.
+----------------------------------------
+[DUHS_0789] (Biology -> Cell Structure & Function)
+Q: Which organelle is responsible for protein synthesis?
+Options: Mitochondrion | Lysosome | Ribosome | Endoplasmic Reticulum
+Answer: Ribosome
+Explanation: Ribosomes translate mRNA into proteins.
+----------------------------------------
+[DUHS_0790] (Biology -> Cell Structure & Function)
+Q: The plasma membrane is primarily composed of:
+Options: Carbohydrates and proteins | Nucleic acids and lipids | A phospholipid bilayer | Cholesterol and pigments
+Answer: A phospholipid bilayer
+Explanation: The plasma membrane is mainly a phospholipid bilayer with embedded proteins.
+----------------------------------------
+[DUHS_0891] (Biology -> Cell Structure & Function)
+Q: Which organelle contains digestive enzymes to break down waste?
+Options: Ribosome | Lysosome | Mitochondrion | Golgi Apparatus
+Answer: Lysosome
+Explanation: Lysosomes contain hydrolytic enzymes for digestion.
+----------------------------------------
+[DUHS_0892] (Biology -> Cell Structure & Function)
+Q: The packaging and shipping center of the cell is the:
+Options: Rough Endoplasmic Reticulum | Smooth Endoplasmic Reticulum | Golgi Apparatus | Nucleolus
+Answer: Golgi Apparatus
+Explanation: The Golgi modifies, packages, and ships proteins.
+----------------------------------------
+[DUHS_0893] (Biology -> Cell Structure & Function)
+Q: The movement of substances from an area of high concentration to low concentration is:
+Options: Osmosis | Diffusion | Active Transport | Filtration
+Answer: Diffusion
+Explanation: Diffusion is passive movement down a concentration gradient.
+----------------------------------------
+[DUHS_0894] (Biology -> Cell Structure & Function)
+Q: The organelle responsible for detoxifying drugs and alcohol is the:
+Options: Golgi Apparatus | Peroxisome | Smooth Endoplasmic Reticulum | Lysosome
+Answer: Smooth Endoplasmic Reticulum
+Explanation: Smooth ER detoxifies drugs and lipids.
+----------------------------------------
+[DUHS_0895] (Biology -> Cell Structure & Function)
+Q: The clear, jelly-like substance inside the cell is the:
+Options: Cytosol | Cytoplasm | Nucleoplasm | Matrix
+Answer: Cytosol
+Explanation: Cytosol is the fluid portion of cytoplasm.
+----------------------------------------
+[DUHS_0896] (Biology -> Cell Structure & Function)
+Q: Which of the following is NOT found in a prokaryotic cell?
+Options: Cell Membrane | Ribosome | Mitochondrion | DNA
+Answer: Mitochondrion
+Explanation: Prokaryotes lack membrane-bound organelles such as mitochondria.
+----------------------------------------
+[DUHS_0897] (Biology -> Cell Structure & Function)
+Q: The process by which a cell engulfs a solid particle is called:
+Options: Pinocytosis | Phagocytosis | Exocytosis | Osmosis
+Answer: Phagocytosis
+Explanation: Phagocytosis is cellular engulfment of solid particles.
+----------------------------------------
+[DUHS_0898] (Biology -> Cell Structure & Function)
+Q: Proteins are synthesized on:
+Options: The Golgi Apparatus | Lysosomes | Ribosomes | The Nuclear Envelope
+Answer: Ribosomes
+Explanation: Ribosomes are the sites of protein synthesis.
+----------------------------------------
+[DUHS_1083] (Biology -> Cell Structure & Function)
+Q: A solution that has a higher solute concentration than the cell is:
+Options: Hypotonic | Hypertonic | Isotonic | Osmotic
+Answer: Hypertonic
+Explanation: Hypertonic solutions have higher solute concentration.
+----------------------------------------
+[DUHS_1084] (Biology -> Cell Structure & Function)
+Q: A red blood cell placed in a hypertonic solution will:
+Options: Swell and burst | Shrink (crenate) | Remain the same | Divide
+Answer: Shrink (crenate)
+Explanation: Water leaves the cell in hypertonic solution, causing shrinkage.
+----------------------------------------
+[DUHS_1085] (Biology -> Cell Structure & Function)
+Q: The movement of molecules against their concentration gradient, requiring energy, is:
+Options: Diffusion | Osmosis | Facilitated diffusion | Active Transport
+Answer: Active Transport
+Explanation: Active transport uses energy to move solutes against gradients.
+----------------------------------------
+[DUHS_1086] (Biology -> Cell Structure & Function)
+Q: The process by which cells take in liquids or small particles is called:
+Options: Phagocytosis | Pinocytosis | Exocytosis | Receptor-mediated endocytosis
+Answer: Pinocytosis
+Explanation: Pinocytosis is cell drinking of fluids and small particles.
+----------------------------------------
+[DUHS_1087] (Biology -> Cell Structure & Function)
+Q: Ribosomes are manufactured by the:
+Options: Nucleolus | Nucleus | Golgi Apparatus | Rough ER
+Answer: Nucleolus
+Explanation: The nucleolus assembles ribosomal subunits.
+----------------------------------------
+[DUHS_1088] (Biology -> Cell Structure & Function)
+Q: The internal framework of the cell, made of microtubules and microfilaments, is the:
+Options: Cytoskeleton | Cytoplasm | Matrix | Cristae
+Answer: Cytoskeleton
+Explanation: The cytoskeleton provides shape and internal organization.
+----------------------------------------
+[DUHS_1089] (Biology -> Cell Structure & Function)
+Q: Organelles that contain oxidative enzymes for detoxification are:
+Options: Lysosomes | Peroxisomes | Ribosomes | Centrioles
+Answer: Peroxisomes
+Explanation: Peroxisomes contain oxidative enzymes for detoxification.
+----------------------------------------
+[DUHS_1090] (Biology -> Cell Structure & Function)
+Q: The folds of the inner mitochondrial membrane are called:
+Options: Thylakoids | Cristae | Cisternae | Grana
+Answer: Cristae
+Explanation: Cristae are folds of the inner mitochondrial membrane.
+----------------------------------------
+[DUHS_1233] (Biology -> Cell Structure & Function)
+Q: The organelle responsible for ATP production is:
+Options: Ribosome | Mitochondria | Golgi apparatus | Lysosome
+Answer: Mitochondria
+Explanation: Mitochondria produce most cellular ATP through oxidative phosphorylation.
+----------------------------------------
+[DUHS_1635] (Biology -> Cell Structure & Function)
+Q: The basic unit of life is:
+Options: Tissue | Organ | Cell | System
+Answer: Cell
+Explanation: The cell is the basic structural, functional, and biological unit of all known living organisms.
+----------------------------------------
+[DUHS_1637] (Biology -> Cell Structure & Function)
+Q: The powerhouse of cell is:
+Options: Ribosome | Nucleus | Mitochondria | Golgi body
+Answer: Mitochondria
+Explanation: Mitochondria generate most of the chemical energy (ATP) needed to power cellular biochemical reactions.
+----------------------------------------
+[DUHS_1739] (Biology -> Cell Structure & Function)
+Q: Blood is classified as:
+Options: Epithelial tissue | Connective tissue | Muscular tissue | Nervous tissue
+Answer: Connective tissue
+Explanation: Blood is considered a specialized fluid connective tissue because it originates from mesoderm and consists of cells suspended in an extracellular matrix (plasma).
+----------------------------------------
+[DUHS_2015] (Biology -> Cell Structure & Function)
+Q: The powerhouse of the cell is:
+Options: Ribosome | Mitochondria | Nucleus | Golgi body
+Answer: Mitochondria
+Explanation: Mitochondria generate most of the chemical energy (ATP) needed to power cellular biochemical reactions.
+----------------------------------------
+[DUHS_2017] (Biology -> Cell Structure & Function)
+Q: The basic unit of life is:
+Options: Tissue | Organ | Cell | System
+Answer: Cell
+Explanation: The cell is recognized as the structural, functional, and biological unit of all living organisms.
+----------------------------------------
+[DUHS_2361] (Biology -> Cell Structure & Function)
+Q: Enzymes are synthesized inside the cell in the:
+Options: A. Nucleus | B. Protoplasm | C. Cell wall | D. A & B
+Answer: B. Protoplasm
+Explanation: Enzymes (proteins) are synthesized in the cellular protoplasm (cytoplasm/ribosomes).
+----------------------------------------
+[DUHS_2730] (Biology -> Cell Structure & Function)
+Q: Some enzymes involved in protein synthesis are integral parts of which structure?
+Options: Ribosomes | Lysosomes | Centrioles | Cristae
+Answer: Ribosomes
+Explanation: Some protein-synthesis enzymes are integral parts of ribosomes.
+----------------------------------------
+[DUHS_2745] (Biology -> Cell Structure & Function)
+Q: The cell membrane is chemically composed of lipids and proteins plus a small quantity of:
+Options: Carbohydrates | Nucleic acids | Chlorophyll | Peptidoglycan
+Answer: Carbohydrates
+Explanation: Cell membrane contains lipids, proteins and a small quantity of carbohydrates.
+----------------------------------------
+[DUHS_2746] (Biology -> Cell Structure & Function)
+Q: Which substances can cross the cell membrane more easily?
+Options: Lipid-soluble substances | Large proteins | Ions only | DNA molecules
+Answer: Lipid-soluble substances
+Explanation: Lipid-soluble substances cross the membrane more easily.
+----------------------------------------
+[DUHS_2747] (Biology -> Cell Structure & Function)
+Q: Which neutral substances can easily cross the cell membrane?
+Options: Water and glucose | Only sodium ions | Only proteins | Only starch
+Answer: Water and glucose
+Explanation: Water and glucose, being neutral, can easily cross.
+----------------------------------------
+[DUHS_2748] (Biology -> Cell Structure & Function)
+Q: Which substances have some difficulty crossing the cell membrane?
+Options: Ions | Lipids | Water | Glucose
+Answer: Ions
+Explanation: Ions have some difficulty crossing the membrane.
+----------------------------------------
+[DUHS_2749] (Biology -> Cell Structure & Function)
+Q: Phagocytosis is the process used to engulf:
+Options: Solid particles | Liquid material | Gases | Light rays
+Answer: Solid particles
+Explanation: Phagocytosis engulfs solid particles.
+----------------------------------------
+[DUHS_2750] (Biology -> Cell Structure & Function)
+Q: Pinocytosis is the process used to take in:
+Options: Liquid material | Solid particles | Whole nuclei | Bacteria only
+Answer: Liquid material
+Explanation: Pinocytosis takes in liquid material.
+----------------------------------------
+[DUHS_2751] (Biology -> Cell Structure & Function)
+Q: Cisternae are present in which organelle?
+Options: Endoplasmic reticulum | Mitochondria | Ribosome | Centriole
+Answer: Endoplasmic reticulum
+Explanation: Cisternae are present in endoplasmic reticulum.
+----------------------------------------
+[DUHS_2752] (Biology -> Cell Structure & Function)
+Q: Smooth endoplasmic reticulum is involved in:
+Options: Lipid metabolism | Protein synthesis | DNA replication | Photosynthesis
+Answer: Lipid metabolism
+Explanation: SER is involved in lipid metabolism.
+----------------------------------------
+[DUHS_2753] (Biology -> Cell Structure & Function)
+Q: Rough endoplasmic reticulum is involved in:
+Options: Synthesis of proteins | Lipid metabolism | Waste storage | Spore formation
+Answer: Synthesis of proteins
+Explanation: RER is involved in protein synthesis.
+----------------------------------------
+[DUHS_2754] (Biology -> Cell Structure & Function)
+Q: All eukaryotic cells consist of stacks of flattened, membrane-bound sacs called:
+Options: Cisternae | Cristae | Plasmids | Pili
+Answer: Cisternae
+Explanation: Eukaryotic cells have stacks of flattened membrane-bound sacs called cisternae.
+----------------------------------------
+[DUHS_2755] (Biology -> Cell Structure & Function)
+Q: The outer convex face of the Golgi apparatus is called the:
+Options: Forming face | Maturing face | Central fibril area | Peripheral granular area
+Answer: Forming face
+Explanation: Outer convex face is the forming face.
+----------------------------------------
+[DUHS_2756] (Biology -> Cell Structure & Function)
+Q: The inner concave face of the Golgi apparatus is called the:
+Options: Maturing face | Forming face | Cristae | Nucleolus
+Answer: Maturing face
+Explanation: Inner concave face is the maturing face.
+----------------------------------------
+[DUHS_2757] (Biology -> Cell Structure & Function)
+Q: Blebs from the tips of SER fuse with Golgi apparatus cisternae at the:
+Options: Forming face | Maturing face | Nuclear pore | Basal body
+Answer: Forming face
+Explanation: SER blebs fuse at the forming face of Golgi.
+----------------------------------------
+[DUHS_2758] (Biology -> Cell Structure & Function)
+Q: Secretory granules are pinched off at which face of the Golgi apparatus?
+Options: Maturing face | Forming face | Convex face | Outer face
+Answer: Maturing face
+Explanation: Secretory granules pinch off at the maturing face.
+----------------------------------------
+[DUHS_2759] (Biology -> Cell Structure & Function)
+Q: The Golgi complex is concerned with:
+Options: Cell secretions | DNA replication | Photosynthesis | Osmosis only
+Answer: Cell secretions
+Explanation: Golgi complex is concerned with cell secretions.
+----------------------------------------
+[DUHS_2760] (Biology -> Cell Structure & Function)
+Q: A non-dividing cell has one centrosome made of how many centrioles?
+Options: 2 | 1 | 4 | 8
+Answer: 2
+Explanation: A non-dividing cell has 1 centrosome with 2 centrioles.
+----------------------------------------
+[DUHS_2761] (Biology -> Cell Structure & Function)
+Q: Centrioles are absent in which group of plants?
+Options: Higher plants | Lower plants | Algae | Mosses
+Answer: Higher plants
+Explanation: Centrioles are absent in higher plants.
+----------------------------------------
+[DUHS_2762] (Biology -> Cell Structure & Function)
+Q: Centrioles are made up of nine:
+Options: Microtubule triplets | Microtubule doublets | Actin filaments | Ribosomes
+Answer: Microtubule triplets
+Explanation: Centrioles consist of nine microtubule triplets.
+----------------------------------------
+[DUHS_2763] (Biology -> Cell Structure & Function)
+Q: Cristae are present in which organelle?
+Options: Mitochondria | Golgi apparatus | Nucleolus | SER
+Answer: Mitochondria
+Explanation: Cristae are present in mitochondria.
+----------------------------------------
+[DUHS_2764] (Biology -> Cell Structure & Function)
+Q: Which organelle is self-replicating?
+Options: Mitochondria | Golgi apparatus | Lysosome | SER
+Answer: Mitochondria
+Explanation: Mitochondria are self-replicating organelles.
+----------------------------------------
+[DUHS_2765] (Biology -> Cell Structure & Function)
+Q: Small knob-like structures on the inner surface of cristae are called:
+Options: F1 particles | Ribosomes | Cisternae | Plasmids
+Answer: F1 particles
+Explanation: F1 particles are knobs on cristae.
+----------------------------------------
+[DUHS_2766] (Biology -> Cell Structure & Function)
+Q: Mitochondrial matrix contains enzymes and coenzymes that help in:
+Options: Krebs cycle | Photosynthesis | Transcription only | Lysogeny
+Answer: Krebs cycle
+Explanation: Mitochondrial matrix enzymes help in Krebs cycle and related processes.
+----------------------------------------
+[DUHS_2767] (Biology -> Cell Structure & Function)
+Q: The size and number of mitochondria depend on the cell's:
+Options: Physiological activity | Cell wall thickness | Number of nuclei | Colour
+Answer: Physiological activity
+Explanation: Mitochondrial size and number depend on physiological activity.
+----------------------------------------
+[DUHS_2768] (Biology -> Cell Structure & Function)
+Q: Which structure controls the life and activities of the cell?
+Options: Nucleus | Golgi apparatus | Centriole | Cell membrane
+Answer: Nucleus
+Explanation: Nucleus controls cell life and activities.
+----------------------------------------
+[DUHS_2769] (Biology -> Cell Structure & Function)
+Q: The shape of the nucleus may be:
+Options: Irregular or spherical | Only cuboidal | Only star-shaped | Always rectangular
+Answer: Irregular or spherical
+Explanation: Nucleus may be irregular or spherical.
+----------------------------------------
+[DUHS_2770] (Biology -> Cell Structure & Function)
+Q: The nucleus is visible during which stage?
+Options: Non-dividing stage | Dividing stage | Anaphase only | Telophase only
+Answer: Non-dividing stage
+Explanation: Nucleus is visible in non-dividing stage.
+----------------------------------------
+[DUHS_2771] (Biology -> Cell Structure & Function)
+Q: The nucleolus disappears in which cells?
+Options: Dividing cells | Non-dividing cells | Mature erythrocytes | Dead cells
+Answer: Dividing cells
+Explanation: The notes state the nucleolus disappears in dividing cells.
+----------------------------------------
+[DUHS_2772] (Biology -> Cell Structure & Function)
+Q: rRNA is synthesized and stored in the:
+Options: Nucleolus | Mitochondria | Golgi apparatus | Centriole
+Answer: Nucleolus
+Explanation: rRNA is synthesized and stored in the nucleolus.
+----------------------------------------
+[DUHS_2773] (Biology -> Cell Structure & Function)
+Q: In non-dividing stage, the nucleus contains:
+Options: Chromatin material | Chromosomes only | Spores | Plasmids
+Answer: Chromatin material
+Explanation: Chromatin material is present in non-dividing stage.
+----------------------------------------
+[DUHS_2774] (Biology -> Cell Structure & Function)
+Q: In dividing stage, chromatin material is replaced by:
+Options: Chromosomes | Nucleolus | Cisternae | Cristae
+Answer: Chromosomes
+Explanation: Chromatin is replaced by chromosomes in dividing stage.
+----------------------------------------
+[DUHS_2775] (Biology -> Cell Structure & Function)
+Q: The peripheral granular area of the nucleolus is composed of:
+Options: Precursors of ribosomal subunits | DNA only | Lipids only | Spindle fibres
+Answer: Precursors of ribosomal subunits
+Explanation: Peripheral granular area contains ribosomal subunit precursors.
+----------------------------------------
+[DUHS_2776] (Biology -> Cell Structure & Function)
+Q: The central fibril area of the nucleolus consists of:
+Options: Large molecular weight RNA and rDNA | Only proteins | Only lipids | Cellulose
+Answer: Large molecular weight RNA and rDNA
+Explanation: Central fibril area has large RNA and rDNA.
+----------------------------------------
+[DUHS_2777] (Biology -> Cell Structure & Function)
+Q: DNA, RNA and proteins including enzymes form the chemical composition of the:
+Options: Nucleus | Cell wall | Capsule | Flagellum
+Answer: Nucleus
+Explanation: These molecules form the chemical composition of the nucleus.
+----------------------------------------
+[DUHS_2787] (Biology -> Cell Structure & Function)
+Q: Eggs have approximately how many pores per nucleus?
+Options: 30,000 | 3 or 4 | 300 | 46
+Answer: 30,000
+Explanation: Eggs have about 30,000 pores per nucleus.
+----------------------------------------
+[DUHS_2788] (Biology -> Cell Structure & Function)
+Q: Erythrocytes have how many pores per nucleus?
+Options: 3 or 4 | 30,000 | 16 | 48
+Answer: 3 or 4
+Explanation: Erythrocytes have only 3 or 4 pores per nucleus.
+----------------------------------------
+[DUHS_2790] (Biology -> Cell Structure & Function)
+Q: Endoplasmic reticulum is not a property of:
+Options: Prokaryotes | Eukaryotes | Plant cells | Animal cells
+Answer: Prokaryotes
+Explanation: ER is absent in prokaryotes.
+----------------------------------------
+[DUHS_2791] (Biology -> Cell Structure & Function)
+Q: The plant cell wall is made up of:
+Options: Cellulose | Peptidoglycan | Chitin | Lipid
+Answer: Cellulose
+Explanation: Plant cell walls are made of cellulose.
+----------------------------------------
+[DUHS_2793] (Biology -> Cell Structure & Function)
+Q: Which organelle is absent in prokaryotic cells?
+Options: Mitochondria | Ribosome | Plasma membrane | Chromosome
+Answer: Mitochondria
+Explanation: Mitochondria are absent in prokaryotes.
+----------------------------------------
+[DUHS_2794] (Biology -> Cell Structure & Function)
+Q: Which structure is absent in prokaryotic cells?
+Options: Endoplasmic reticulum | Ribosome | Plasma membrane | DNA
+Answer: Endoplasmic reticulum
+Explanation: ER is absent in prokaryotes.
+----------------------------------------
+[DUHS_2795] (Biology -> Cell Structure & Function)
+Q: Which organelle is absent in prokaryotic cells?
+Options: Chloroplast | Ribosome | Plasma membrane | Nucleoid
+Answer: Chloroplast
+Explanation: Chloroplasts are absent in prokaryotes.
+----------------------------------------
+[DUHS_2796] (Biology -> Cell Structure & Function)
+Q: Which organelle is absent in prokaryotic cells?
+Options: Golgi apparatus | Ribosome | Plasma membrane | DNA
+Answer: Golgi apparatus
+Explanation: Golgi apparatus is absent in prokaryotes.
+----------------------------------------
+[DUHS_2798] (Biology -> Cell Structure & Function)
+Q: Prokaryotes have which type of ribosomes?
+Options: 70S | 80S | 60S | 40S
+Answer: 70S
+Explanation: Prokaryotes have 70S ribosomes.
+----------------------------------------
+[DUHS_2799] (Biology -> Cell Structure & Function)
+Q: Eukaryotes have which type of ribosomes?
+Options: 80S | 70S | 50S | 30S
+Answer: 80S
+Explanation: Eukaryotes have 80S ribosomes.
+----------------------------------------
+[DUHS_2831] (Biology -> Cell Structure & Function)
+Q: Flagella originate from which structure?
+Options: Basal body | Nucleolus | Capsule | Plasmid
+Answer: Basal body
+Explanation: Flagella originate from the basal body.
+----------------------------------------
+[DUHS_2834] (Biology -> Cell Structure & Function)
+Q: Pili are smaller than flagella and are not involved in:
+Options: Motility | Attachment | Genetic exchange | Surface adhesion
+Answer: Motility
+Explanation: Pili are not involved in motility.
+----------------------------------------
+[DUHS_2835] (Biology -> Cell Structure & Function)
+Q: The cell envelope includes capsule, slime and:
+Options: Cell wall | Nucleus | Mitochondria | Ribosome
+Answer: Cell wall
+Explanation: Cell envelope includes capsule, slime and cell wall.
+----------------------------------------
+[DUHS_2841] (Biology -> Cell Structure & Function)
+Q: Bacterial membranes differ from eukaryotic membranes in lacking:
+Options: Sterols such as cholesterol | Proteins | Phospholipids | Ribosomes
+Answer: Sterols such as cholesterol
+Explanation: Bacterial membranes lack sterols like cholesterol.
+----------------------------------------
+[DUHS_2842] (Biology -> Cell Structure & Function)
+Q: The major part of the protoplast is the:
+Options: Cytoplasmic matrix | Capsule | Cell wall | Flagellum
+Answer: Cytoplasmic matrix
+Explanation: Cytoplasmic matrix is the major part of protoplast.
+----------------------------------------
+[DUHS_2844] (Biology -> Cell Structure & Function)
+Q: The plasma membrane and everything present within it is called the:
+Options: Protoplast | Capsule | Cell wall | Slime layer
+Answer: Protoplast
+Explanation: Protoplast includes plasma membrane and contents.
+----------------------------------------
+[DUHS_2848] (Biology -> Cell Structure & Function)
+Q: Ribosomes are composed of:
+Options: RNA and proteins | DNA and lipids | Only proteins | Only RNA
+Answer: RNA and proteins
+Explanation: Ribosomes are made of RNA and proteins.
+----------------------------------------
+[DUHS_2849] (Biology -> Cell Structure & Function)
+Q: Bacterial ribosomes compared with eukaryotic ribosomes are:
+Options: Smaller | Larger | Same size | Absent
+Answer: Smaller
+Explanation: Bacterial ribosomes are smaller than eukaryotic ribosomes.
+----------------------------------------

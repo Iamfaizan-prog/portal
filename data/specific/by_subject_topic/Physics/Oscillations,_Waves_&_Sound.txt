@@ -1,0 +1,102 @@
+[DUHS_0021] (Physics -> Oscillations, Waves & Sound)
+Q: Beats are produced due to:
+Options: Interference of two waves of slightly different frequencies | Reflection of one wave | Diffraction through a grating | Polarization of light
+Answer: Interference of two waves of slightly different frequencies
+Explanation: Alternating constructive and destructive interference produces beats.
+----------------------------------------
+[DUHS_0023] (Physics -> Oscillations, Waves & Sound)
+Q: Loudness is directly proportional to:
+Options: Intensity of sound | Frequency only | Wavelength only | Speed of light
+Answer: Intensity of sound
+Explanation: Loudness relates to sound intensity; intensity depends on amplitude squared.
+----------------------------------------
+[DUHS_0072] (Physics -> Oscillations, Waves & Sound)
+Q: In warm temperature, what happens to the speed of sound?
+Options: Speed increases and wavelength increases while frequency stays constant | Speed decreases | Frequency increases only | Wavelength decreases
+Answer: Speed increases and wavelength increases while frequency stays constant
+Explanation: For a given source, frequency is constant; speed and wavelength increase with temperature.
+----------------------------------------
+[DUHS_0073] (Physics -> Oscillations, Waves & Sound)
+Q: If gravity becomes four times greater, what happens to the frequency of a simple pendulum?
+Options: Increases 2 times | Decreases 2 times | Increases 4 times | Remains same
+Answer: Increases 2 times
+Explanation: f ∝ √g, so 4g gives 2f.
+----------------------------------------
+[DUHS_0080] (Physics -> Oscillations, Waves & Sound)
+Q: A simple pendulum works correctly at which angle approximation?
+Options: Small angle where sin θ ≈ θ | Large angle 90° | Exactly 180° | Any angle without error
+Answer: Small angle where sin θ ≈ θ
+Explanation: Simple pendulum SHM approximation is valid for small angular displacements.
+----------------------------------------
+[DUHS_0124] (Physics -> Oscillations, Waves & Sound)
+Q: Which wave has the highest wavelength?
+Options: Sound | Ultraviolet | Infrared | Cosmic
+Answer: Sound
+Explanation: Among the listed, sound has much larger wavelength than UV, IR, and cosmic rays.
+----------------------------------------
+[DUHS_0134] (Physics -> Oscillations, Waves & Sound)
+Q: What is the approximate speed of sound at 100°C in air?
+Options: About 386 m/s | About 332 m/s | About 1500 m/s | About 3×10^8 m/s
+Answer: About 386 m/s
+Explanation: Speed of sound in air increases with temperature; at 100°C it is roughly 386 m/s.
+----------------------------------------
+[DUHS_0185] (Physics -> Oscillations, Waves & Sound)
+Q: Which wave has the highest wavelength among the following?
+Options: Sound | Ultraviolet | Infrared | Cosmic
+Answer: Sound
+Explanation: Sound wavelength is much larger than UV, IR, and cosmic ray wavelengths.
+----------------------------------------
+[DUHS_0274] (Physics -> Oscillations, Waves & Sound)
+Q: The speed of sound is maximum in:
+Options: Air | Water | Steel | Vacuum
+Answer: Steel
+Explanation: Sound travels fastest in dense solids with high elasticity (Young's modulus), such as steel (~5900 m/s), compared to liquids and gases.
+----------------------------------------
+[DUHS_0407] (Physics -> Oscillations, Waves & Sound)
+Q: Longitudinal waves consist of?
+Options: Compression and rarefaction | Trough and crest | Both a and b | None
+Answer: Compression and rarefaction
+Explanation: Longitudinal waves have compressions and rarefactions.
+----------------------------------------
+[DUHS_0408] (Physics -> Oscillations, Waves & Sound)
+Q: The speed of sound waves in vacuum is?
+Options: 332 m/sec | Maximum | Minimum | Zero
+Answer: Zero
+Explanation: Sound requires a medium and cannot travel through vacuum.
+----------------------------------------
+[DUHS_0409] (Physics -> Oscillations, Waves & Sound)
+Q: Distance between node and node is?
+Options: Lambda / 2 | Lambda / 4 | Lambda | None
+Answer: Lambda / 2
+Explanation: The distance between two consecutive nodes is half a wavelength.
+----------------------------------------
+[DUHS_0410] (Physics -> Oscillations, Waves & Sound)
+Q: All of the following waves require a medium except?
+Options: Ultraviolet wave | Sound waves | Infrasonic waves | Microwaves
+Answer: Ultraviolet wave
+Explanation: Ultraviolet and microwaves are electromagnetic waves and do not require a medium; UV is the intended single best answer here.
+----------------------------------------
+[DUHS_0616] (Physics -> Oscillations, Waves & Sound)
+Q: The time period of second pendulum is ______ seconds.
+Options: 1 sec | 2 secs | 3 secs | 4 secs
+Answer: 2 secs
+Explanation: A seconds pendulum has a time period of 2 seconds.
+----------------------------------------
+[DUHS_0619] (Physics -> Oscillations, Waves & Sound)
+Q: The unit used to measure noise is:
+Options: Ohm | Coulomb | Decibel | Hertz
+Answer: Decibel
+Explanation: Noise level is measured in decibels.
+----------------------------------------
+[DUHS_1255] (Physics -> Oscillations, Waves & Sound)
+Q: The frequency of radio waves is ______ than visible light.
+Options: Higher | Lower | Equal | Unrelated
+Answer: Lower
+Explanation: Radio waves have lower frequencies than visible light.
+----------------------------------------
+[DUHS_1535] (Physics -> Oscillations, Waves & Sound)
+Q: The time required for one complete revolution or cycle of motion is called:
+Options: Density | Period | Mass | N.O.T
+Answer: Period
+Explanation: Time period is the duration of one complete cycle in periodic motion.
+----------------------------------------

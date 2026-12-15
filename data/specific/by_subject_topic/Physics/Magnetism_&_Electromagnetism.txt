@@ -1,0 +1,198 @@
+[DUHS_0019] (Physics -> Magnetism & Electromagnetism)
+Q: Electromagnetic waves are produced by:
+Options: Oscillating charges/oscillator | A steady DC source | A simple vibrator only | An amplifier only
+Answer: Oscillating charges/oscillator
+Explanation: Accelerating or oscillating electric charges produce electromagnetic waves.
+----------------------------------------
+[DUHS_0066] (Physics -> Magnetism & Electromagnetism)
+Q: Which type of rays are most penetrating?
+Options: Gamma rays | Alpha rays | Beta rays | X-rays
+Answer: Gamma rays
+Explanation: Gamma rays have high energy and no charge, giving greatest penetration among the listed.
+----------------------------------------
+[DUHS_0069] (Physics -> Magnetism & Electromagnetism)
+Q: Gamma rays are:
+Options: Not deflected by a magnetic field and have no charge | Positively charged | Negatively charged | Always deflected toward the north pole
+Answer: Not deflected by a magnetic field and have no charge
+Explanation: Gamma rays are electromagnetic radiation with no electric charge.
+----------------------------------------
+[DUHS_0100] (Physics -> Magnetism & Electromagnetism)
+Q: Which radiation emission decreases atomic number by 2 and mass number by 4?
+Options: Alpha | Beta | Gamma | X-ray
+Answer: Alpha
+Explanation: Alpha emission removes a helium nucleus: mass -4, atomic number -2.
+----------------------------------------
+[DUHS_0111] (Physics -> Magnetism & Electromagnetism)
+Q: The SI unit of magnetic field is:
+Options: Tesla | Weber | Henry | Farad
+Answer: Tesla
+Explanation: Magnetic flux density (B) is measured in tesla (T).
+----------------------------------------
+[DUHS_0123] (Physics -> Magnetism & Electromagnetism)
+Q: Magnetic field can be found by electromagnetic induction using:
+Options: Faraday law | Ampere law | Newton law | Ohm law
+Answer: Faraday law
+Explanation: Faraday's law relates changing magnetic flux to induced emf.
+----------------------------------------
+[DUHS_0146] (Physics -> Magnetism & Electromagnetism)
+Q: Compared with X-rays, gamma rays have:
+Options: Greater penetration power | Lower penetration power | No penetration | Same penetration always
+Answer: Greater penetration power
+Explanation: Gamma rays generally have higher energy and penetration than X-rays.
+----------------------------------------
+[DUHS_0184] (Physics -> Magnetism & Electromagnetism)
+Q: Magnetic field can be found by electromagnetic induction using:
+Options: Faraday law | Ampere law | Newton law | Ohm law
+Answer: Faraday law
+Explanation: Faraday's law describes induced emf from changing magnetic flux.
+----------------------------------------
+[DUHS_0255] (Physics -> Magnetism & Electromagnetism)
+Q: Which of the following cannot be emitted by radioactive substances during their decay?
+Options: Protons | Neutrons | Helium nuclei | Electron
+Answer: Protons
+Explanation: Natural radioactive decay processes emit alpha particles (helium nuclei), beta particles (electrons or positrons), and gamma rays, but do not emit single isolated protons.
+----------------------------------------
+[DUHS_0256] (Physics -> Magnetism & Electromagnetism)
+Q: Radioactivity can be affected by:
+Options: Temperature | Pressure | Radiation | All of these
+Answer: All of these
+Explanation: Radioactivity is a spontaneous nuclear phenomenon that cannot be altered by normal chemical or physical conditions such as temperature, pressure, or electric/magnetic fields.
+----------------------------------------
+[DUHS_0262] (Physics -> Magnetism & Electromagnetism)
+Q: A circuit in which there is a current of 5amp is changed so that the current falls to zero in 0.1 sec. If an average EMF of 200 volt is induced, what is the self inductance of circuit?
+Options: 1H | 2H | 4H | 6H
+Answer: 4H
+Explanation: Induced EMF e = L(ΔI / Δt) => 200 = L(5 / 0.1) => 200 = 50L => L = 4 H.
+----------------------------------------
+[DUHS_0267] (Physics -> Magnetism & Electromagnetism)
+Q: In treating a localized cancerous tumor a narrow beam of γ-rays used from.
+Options: Strotinum-90 | Cobalt-90 | u-235 | Pu-239
+Answer: Cobalt-90
+Explanation: Cobalt-60 (often listed as Cobalt in radiation therapy options) is the clinical radioisotope commonly used to produce penetrating gamma-ray beams for tumor radiotherapy.
+----------------------------------------
+[DUHS_0268] (Physics -> Magnetism & Electromagnetism)
+Q: Which of the following device used to measured ionization charge and mass of nuclear radiation?
+Options: Wilson cloud chamber | Geiger tube | Solid state detector | All of these
+Answer: All of these
+Explanation: Radiation detectors including the Wilson cloud chamber, Geiger-Müller counter, and solid-state detectors detect and characterize ionizing nuclear radiation.
+----------------------------------------
+[DUHS_0272] (Physics -> Magnetism & Electromagnetism)
+Q: The unit of magnetic flux is:
+Options: Tesla | Weber | Henry | Farad
+Answer: Weber
+Explanation: The SI derived unit of magnetic flux is the Weber (Wb), equal to one Tesla-square meter (T·m^2).
+----------------------------------------
+[DUHS_0273] (Physics -> Magnetism & Electromagnetism)
+Q: The device which converts electrical energy into mechanical energy is:
+Options: Generator | Motor | Transformer | Rectifier
+Answer: Motor
+Explanation: An electric motor uses magnetic forces to convert electrical energy into mechanical rotational kinetic energy.
+----------------------------------------
+[DUHS_0284] (Physics -> Magnetism & Electromagnetism)
+Q: The magnetic field inside a solenoid is:
+Options: Zero | Non-uniform | Uniform | Always changing
+Answer: Uniform
+Explanation: Inside a long, tightly wound current-carrying solenoid, magnetic field lines are straight, parallel, and uniform throughout the core.
+----------------------------------------
+[DUHS_0286] (Physics -> Magnetism & Electromagnetism)
+Q: The half-life of a radioactive substance is the time required for:
+Options: All atoms to decay | Half of the atoms to decay | One-fourth of the atoms to decay | None of these
+Answer: Half of the atoms to decay
+Explanation: Half-life (t1/2) is defined as the time needed for half of the radioactive parent nuclei in a sample to disintegrate.
+----------------------------------------
+[DUHS_0333] (Physics -> Magnetism & Electromagnetism)
+Q: If we double the angular speed of coil then induced emf in coil of generator will be:
+Options: Four times | Half | One fourth | Double
+Answer: Double
+Explanation: Induced emf is proportional to angular speed, so doubling ω doubles emf.
+----------------------------------------
+[DUHS_0347] (Physics -> Magnetism & Electromagnetism)
+Q: If a charge particle is moving parallel to the magnetic field then path made by the charge particle will be:
+Options: Circular | Helical | Straight | Spiral
+Answer: Straight
+Explanation: Magnetic force is zero when velocity is parallel to the magnetic field, so the path remains straight.
+----------------------------------------
+[DUHS_0350] (Physics -> Magnetism & Electromagnetism)
+Q: The electromagnetic waves are produced by ______.
+Options: Accelerating charges | Uniformly moving charges | Charges at rest | Moving neutrons
+Answer: Accelerating charges
+Explanation: Accelerating electric charges produce electromagnetic waves.
+----------------------------------------
+[DUHS_0412] (Physics -> Magnetism & Electromagnetism)
+Q: Unit of magnetic induction is?
+Options: Tesla | Weber | Henry | None
+Answer: Tesla
+Explanation: Magnetic induction (magnetic flux density) is measured in tesla.
+----------------------------------------
+[DUHS_0413] (Physics -> Magnetism & Electromagnetism)
+Q: Transformer works on?
+Options: Self-induction | Mutual induction | Both a and b | None
+Answer: Mutual induction
+Explanation: A transformer works on the principle of mutual induction.
+----------------------------------------
+[DUHS_0420] (Physics -> Magnetism & Electromagnetism)
+Q: Most powerful penetrating ray is?
+Options: Alpha ray | Beta ray | Gamma ray | Both b and c
+Answer: Gamma ray
+Explanation: Gamma rays are electromagnetic and have the greatest penetrating power among alpha, beta, and gamma.
+----------------------------------------
+[DUHS_0535] (Physics -> Magnetism & Electromagnetism)
+Q: One tesla is equal to how many gauss?
+Options: 10^4 | 10^3 | 10^2 | none of them
+Answer: 10^4
+Explanation: 1 tesla = 10^4 gauss.
+----------------------------------------
+[DUHS_0536] (Physics -> Magnetism & Electromagnetism)
+Q: Tesla is equal to?
+Options: N·A/m | N/(A·m) | N·m/A | The above statement is wrong
+Answer: N/(A·m)
+Explanation: The tesla can be expressed as newton per ampere-meter (N/(A·m)).
+----------------------------------------
+[DUHS_0537] (Physics -> Magnetism & Electromagnetism)
+Q: Magnetic flux is maximum at an angle?
+Options: 90° | 45° | 30° | 0°
+Answer: 0°
+Explanation: Magnetic flux Φ = BA cosθ is maximum when θ = 0°.
+----------------------------------------
+[DUHS_0538] (Physics -> Magnetism & Electromagnetism)
+Q: Lenz's law is used to calculate the?
+Options: Induced current | Induced voltage | Induced resistance | All of them
+Answer: Induced current
+Explanation: Lenz's law gives the direction of induced current/emf opposing the change in flux.
+----------------------------------------
+[DUHS_0539] (Physics -> Magnetism & Electromagnetism)
+Q: Lenz's law works on?
+Options: Law of conservation of energy | Law of conservation of mass | Law of conservation of momentum | none of them
+Answer: Law of conservation of energy
+Explanation: Lenz's law is a consequence of conservation of energy.
+----------------------------------------
+[DUHS_0540] (Physics -> Magnetism & Electromagnetism)
+Q: Henry is the unit of?
+Options: Self-induction | Mutual induction | Both a and b | none of them
+Answer: Both a and b
+Explanation: Henry is the SI unit of inductance, including self- and mutual inductance.
+----------------------------------------
+[DUHS_0541] (Physics -> Magnetism & Electromagnetism)
+Q: One henry is equal to?
+Options: Volt/sec·A | Volt·sec/A | A·sec/volt | none of them
+Answer: Volt·sec/A
+Explanation: 1 H = 1 V·s/A.
+----------------------------------------
+[DUHS_0542] (Physics -> Magnetism & Electromagnetism)
+Q: Transformer steps up and steps down the?
+Options: Alternating current | Alternating voltage | Both a and b | none of them
+Answer: Alternating voltage
+Explanation: A transformer primarily steps up or steps down alternating voltage; current changes inversely.
+----------------------------------------
+[DUHS_1212] (Physics -> Magnetism & Electromagnetism)
+Q: The energy stored in an inductor is given by:
+Options: U = 1/2 LI^2 | U = 1/2 CV^2 | U = QV | U = 1/2 QV
+Answer: U = 1/2 LI^2
+Explanation: The magnetic energy stored in an inductor is U = 1/2 LI^2.
+----------------------------------------
+[DUHS_1219] (Physics -> Magnetism & Electromagnetism)
+Q: The SI unit of inductance is:
+Options: Henry | Weber | Tesla | Farad
+Answer: Henry
+Explanation: Inductance is measured in henries.
+----------------------------------------

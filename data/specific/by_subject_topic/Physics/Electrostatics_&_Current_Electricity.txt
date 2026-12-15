@@ -1,0 +1,216 @@
+[DUHS_0020] (Physics -> Electrostatics & Current Electricity)
+Q: In a series circuit, if resistance is high, what happens to the current?
+Options: Current is same throughout the series | Current becomes zero | Current increases in high resistance | Current is different in each resistor
+Answer: Current is same throughout the series
+Explanation: Series current is common; a higher resistance has a larger voltage drop.
+----------------------------------------
+[DUHS_0034] (Physics -> Electrostatics & Current Electricity)
+Q: A photodiode is mainly used as a:
+Options: Light detector | Half-wave rectifier | Full-wave rectifier | Oscillator
+Answer: Light detector
+Explanation: Photodiodes convert light into current/voltage and are used as sensors.
+----------------------------------------
+[DUHS_0077] (Physics -> Electrostatics & Current Electricity)
+Q: Two charges of 1 C each experience force 9×10^9 N. What is the distance between them?
+Options: 1 m | 2 m | 3 m | 9 m
+Answer: 1 m
+Explanation: F = kq1q2/r2; 9×10^9 = 9×10^9 × 1 × 1 / r2, so r = 1 m.
+----------------------------------------
+[DUHS_0086] (Physics -> Electrostatics & Current Electricity)
+Q: Which law states that force is proportional to product of charges and inversely proportional to square of distance?
+Options: Coulomb's law | Ohm's law | Faraday's law | Newton's law
+Answer: Coulomb's law
+Explanation: Coulomb's law: F = kq1q2/r2.
+----------------------------------------
+[DUHS_0120] (Physics -> Electrostatics & Current Electricity)
+Q: Ohm's law is not applicable to:
+Options: Semiconductors | Metallic resistors at constant temperature | DC circuits | Ohmic conductors
+Answer: Semiconductors
+Explanation: Semiconductors are non-ohmic; V-I relation is not linear.
+----------------------------------------
+[DUHS_0144] (Physics -> Electrostatics & Current Electricity)
+Q: Cathode is:
+Options: Negatively charged | Positively charged | Neutral | Always grounded
+Answer: Negatively charged
+Explanation: In an electrolytic cell, cathode is the negative electrode.
+----------------------------------------
+[DUHS_0181] (Physics -> Electrostatics & Current Electricity)
+Q: Ohm's law is not applicable to:
+Options: Semiconductors | Ohmic resistors | DC circuits | Metallic conductors at constant temperature
+Answer: Semiconductors
+Explanation: Semiconductor devices are non-ohmic.
+----------------------------------------
+[DUHS_0253] (Physics -> Electrostatics & Current Electricity)
+Q: Cathode rays are made to pass between the plates of charged capacitor. It attracts:
+Options: Towards +ve plate | Towards -ve plate | A and B are correct | A and B are wrong
+Answer: Towards +ve plate
+Explanation: Cathode rays consist of negatively charged electrons and are deflected toward the positively charged plate of a capacitor.
+----------------------------------------
+[DUHS_0257] (Physics -> Electrostatics & Current Electricity)
+Q: A 60µF capacitor has charge on each plate 3x10^-6 c, and then energy stored is.
+Options: 1.2x10^-4 J | 7.5x10^-8 J | 15x10^-6 J | 2.4x10^-4 J
+Answer: 7.5x10^-8 J
+Explanation: Energy U = Q^2 / (2C) = (3 × 10^-6)^2 / (2 × 60 × 10^-6) = (9 × 10^-12) / (120 × 10^-6) = 7.5 × 10^-8 J.
+----------------------------------------
+[DUHS_0258] (Physics -> Electrostatics & Current Electricity)
+Q: Coulomb's law applicable to.
+Options: Point charge | Spherical charge | Like charge | All of these
+Answer: Point charge
+Explanation: Coulomb's law is strictly defined and mathematically applicable for stationary point charges.
+----------------------------------------
+[DUHS_0260] (Physics -> Electrostatics & Current Electricity)
+Q: In electro statics, the gausis law is true, when the charges enclosed in the Gaussian surface are.
+Options: Moving only | Stationary only | Moving or stationary | None of these
+Answer: Stationary only
+Explanation: In classical electrostatics, Gauss's law is formulated specifically for static (stationary) electric charges.
+----------------------------------------
+[DUHS_0261] (Physics -> Electrostatics & Current Electricity)
+Q: A galvanometer gives full scale deflection with 0.2 A in its coil the resistance of its coil is 10Ω. How much shunt resistance is required to convert it into an Ammeter to read current up to 1.8A?.
+Options: 5.0 Ω | 2.5 Ω | 1.25 Ω | 10.0 Ω
+Answer: 1.25 Ω
+Explanation: Shunt resistance Rs = (Ig × Rg) / (I - Ig) = (0.2 × 10) / (1.8 - 0.2) = 2 / 1.6 = 1.25 Ω.
+----------------------------------------
+[DUHS_0266] (Physics -> Electrostatics & Current Electricity)
+Q: Transistor is a operated when.
+Options: Emitter is heated | Base is heated | Collector is heated | All of these
+Answer: All of these
+Explanation: Unlike vacuum tubes that rely on thermionic emission, semiconductor transistors are cold-cathode solid-state devices operating without filament heating.
+----------------------------------------
+[DUHS_0271] (Physics -> Electrostatics & Current Electricity)
+Q: The parallel plates of an air filled capacitor are the capacitance is 1 farad? [Plate area for d = 1 mm]:
+Options: 1.1x10^8 m^2 | 2.1x10^7 m^2 | 3.5x10^8 m^2 | 4.5x10^8 m^2
+Answer: 1.1x10^8 m^2
+Explanation: From C = (ε0 × A) / d, for a standard plate separation of 1 mm (10^-3 m), A = (1 × 10^-3) / (8.85 × 10^-12) ≈ 1.13 × 10^8 m^2.
+----------------------------------------
+[DUHS_0282] (Physics -> Electrostatics & Current Electricity)
+Q: The unit of electric charge is:
+Options: Ampere | Coulomb | Volt | Ohm
+Answer: Coulomb
+Explanation: The SI derived unit of electrical charge is the Coulomb (C), where 1 C = 1 Ampere-second.
+----------------------------------------
+[DUHS_0283] (Physics -> Electrostatics & Current Electricity)
+Q: The resistance of a conductor is inversely proportional to its:
+Options: Length | Area of cross-section | Temperature | Resistivity
+Answer: Area of cross-section
+Explanation: Electrical resistance R = ρ(L / A); therefore, resistance is inversely proportional to cross-sectional area A.
+----------------------------------------
+[DUHS_0326] (Physics -> Electrostatics & Current Electricity)
+Q: If we double the length and half the area of wire, then new resistance of wire will become:
+Options: Double | Half | Four times | One fourth
+Answer: Four times
+Explanation: R = ρL/A. Doubling L and halving A gives R' = ρ(2L)/(A/2) = 4R.
+----------------------------------------
+[DUHS_0330] (Physics -> Electrostatics & Current Electricity)
+Q: Wheatstone bridge circuit is used to measure ______.
+Options: Voltage | Current | Resistance | Temperature
+Answer: Resistance
+Explanation: A Wheatstone bridge is used to measure unknown resistance.
+----------------------------------------
+[DUHS_0342] (Physics -> Electrostatics & Current Electricity)
+Q: The slope of ohm's law graph is equal to:
+Options: Resistance | Conductance | Resistivity | Conductivity
+Answer: Resistance
+Explanation: For a V-I graph, slope = V/I = resistance.
+----------------------------------------
+[DUHS_0344] (Physics -> Electrostatics & Current Electricity)
+Q: Potential gradient is a:
+Options: Vector quantity | Scalar quantity | Number | Phasor
+Answer: Vector quantity
+Explanation: Electric potential gradient has both magnitude and direction, so it is a vector.
+----------------------------------------
+[DUHS_0349] (Physics -> Electrostatics & Current Electricity)
+Q: On what factors, the resistivity of material depends?
+Options: Nature of material | Temperature | Both A and B | None of these
+Answer: Both A and B
+Explanation: Resistivity depends on the material's nature and its temperature.
+----------------------------------------
+[DUHS_0352] (Physics -> Electrostatics & Current Electricity)
+Q: When three capacitors are connected in series then which quantity in all capacitors remain same?
+Options: Charge | Voltage | Both A and B | None of these
+Answer: Charge
+Explanation: In series, each capacitor stores the same charge, while voltages add.
+----------------------------------------
+[DUHS_0395] (Physics -> Electrostatics & Current Electricity)
+Q: It is defined as work done per unit charge?
+Options: Energy | Electric potential | Volt | Both b and c
+Answer: Both b and c
+Explanation: Electric potential is work per unit charge, and its unit is the volt.
+----------------------------------------
+[DUHS_0396] (Physics -> Electrostatics & Current Electricity)
+Q: Rate of flow of charge is called?
+Options: Current | Flux | Magnetic flux | Power
+Answer: Current
+Explanation: Electric current is the rate of flow of electric charge.
+----------------------------------------
+[DUHS_0397] (Physics -> Electrostatics & Current Electricity)
+Q: Unit of current is?
+Options: Ampere | Coulomb per second | Coulomb into second | Both a and b
+Answer: Both a and b
+Explanation: Current is measured in amperes, which equals coulombs per second.
+----------------------------------------
+[DUHS_0529] (Physics -> Electrostatics & Current Electricity)
+Q: ______ is defined as the force experienced by a unit positive charge.
+Options: Electric field | Intensity of electric field | Electric flux | All can be possible
+Answer: Intensity of electric field
+Explanation: Electric field intensity is the force per unit positive charge.
+----------------------------------------
+[DUHS_0530] (Physics -> Electrostatics & Current Electricity)
+Q: What is the unit of capacitance?
+Options: Farad | Coulomb/volt | Both a and b | The above statement is wrong
+Answer: Both a and b
+Explanation: Capacitance is measured in farads; 1 farad equals 1 coulomb per volt.
+----------------------------------------
+[DUHS_0531] (Physics -> Electrostatics & Current Electricity)
+Q: The magnitude of drift velocity has the order of?
+Options: 0.1 m/sec | 0.01 m/sec | 0.001 m/sec | none of them
+Answer: none of them
+Explanation: Electron drift velocity in typical conductors is much smaller, around 10^-4 m/s.
+----------------------------------------
+[DUHS_0532] (Physics -> Electrostatics & Current Electricity)
+Q: Resistivity or specific resistance is dependent on?
+Options: Temperature | Pressure | Length and area | Both a and c
+Answer: Temperature
+Explanation: Resistivity depends on material and temperature, not directly on length or cross-sectional area.
+----------------------------------------
+[DUHS_0533] (Physics -> Electrostatics & Current Electricity)
+Q: A 1000 W bulb is operated by 280 V. What is the current through the bulb?
+Options: 28000 A | 2800000 A | 280000 A | none of them
+Answer: none of them
+Explanation: I = P/V = 1000/280 ≈ 3.57 A, which is not listed.
+----------------------------------------
+[DUHS_0534] (Physics -> Electrostatics & Current Electricity)
+Q: An electric kettle of 500 W rating boils a certain quantity of water in 10 minutes. How much heat has been generated?
+Options: 300000 J | 3000000 J | 30000 J | 3000 J
+Answer: 300000 J
+Explanation: Energy = power × time = 500 W × 600 s = 300000 J.
+----------------------------------------
+[DUHS_0617] (Physics -> Electrostatics & Current Electricity)
+Q: The instrument used to measure the potential difference is called:
+Options: Voltmeter | Ammeter | Galvanometer | Manometer
+Answer: Voltmeter
+Explanation: A voltmeter measures potential difference.
+----------------------------------------
+[DUHS_0620] (Physics -> Electrostatics & Current Electricity)
+Q: The commercial unit of electrical energy is:
+Options: Joule | Newton | Kilowatt-Hour | Volt
+Answer: Kilowatt-Hour
+Explanation: The kilowatt-hour is the commercial unit of electrical energy.
+----------------------------------------
+[DUHS_0622] (Physics -> Electrostatics & Current Electricity)
+Q: The current obtained from a battery is always:
+Options: A.C. | D.C. | Both A.C. and D.C. | None of the above
+Answer: D.C.
+Explanation: Batteries supply direct current; the source duplicate option was cleaned.
+----------------------------------------
+[DUHS_1215] (Physics -> Electrostatics & Current Electricity)
+Q: The resistance of a conductor is directly proportional to its:
+Options: Length | Area | Temperature | Resistivity
+Answer: Length
+Explanation: Resistance is directly proportional to conductor length.
+----------------------------------------
+[DUHS_1231] (Physics -> Electrostatics & Current Electricity)
+Q: The resistance of a conductor is inversely proportional to its:
+Options: Length | Temperature | Cross-sectional area | Resistivity
+Answer: Cross-sectional area
+Explanation: Resistance is inversely proportional to cross-sectional area.
+----------------------------------------

@@ -1,0 +1,1158 @@
+[DUHS_0008] (Physics -> Mechanics)
+Q: What are the dimensions of volume and acceleration respectively?
+Options: [L3] and [LT-2] | [L2] and [LT-1] | [L3] and [LT-1] | [L] and [LT-2]
+Answer: [L3] and [LT-2]
+Explanation: Volume is L3; acceleration is velocity/time = LT-2.
+----------------------------------------
+[DUHS_0017] (Physics -> Mechanics)
+Q: Using the right-hand rule for angular velocity, the thumb points:
+Options: Along the axis of rotation | Toward the center of circular motion | Opposite to angular acceleration always | Along the tangent
+Answer: Along the axis of rotation
+Explanation: Angular velocity is an axial vector; right-hand rule gives direction along the rotation axis.
+----------------------------------------
+[DUHS_0018] (Physics -> Mechanics)
+Q: Torque will be greater when:
+Options: Force is applied perpendicular to the moment arm at greater distance | Force is parallel to the moment arm | Distance is zero | Force acts at the axis
+Answer: Force is applied perpendicular to the moment arm at greater distance
+Explanation: τ = rF sinθ; torque is maximum when θ = 90° and r is large.
+----------------------------------------
+[DUHS_0067] (Physics -> Mechanics)
+Q: Rate of change of momentum per unit time is called:
+Options: Force | Work | Power | Impulse
+Answer: Force
+Explanation: Newton's second law: F = dp/dt.
+----------------------------------------
+[DUHS_0068] (Physics -> Mechanics)
+Q: Product of force and velocity is:
+Options: Power | Work | Momentum | Energy
+Answer: Power
+Explanation: P = F·v for force and velocity in the same direction.
+----------------------------------------
+[DUHS_0070] (Physics -> Mechanics)
+Q: What work is done if 6 W power is generated for 2 hours?
+Options: 43200 J | 12 J | 7200 J | 21600 J
+Answer: 43200 J
+Explanation: W = P × t = 6 × 7200 s = 43200 J.
+----------------------------------------
+[DUHS_0071] (Physics -> Mechanics)
+Q: If velocity is doubled, what happens to momentum and kinetic energy?
+Options: Momentum doubles and KE becomes 4 times | Momentum halves and KE doubles | Both double | Both remain same
+Answer: Momentum doubles and KE becomes 4 times
+Explanation: p = mv; KE = 1/2 mv2. Doubling v doubles p and quadruples KE.
+----------------------------------------
+[DUHS_0074] (Physics -> Mechanics)
+Q: What is the linear velocity of a body in circular motion if radius is 0.6 m, time is 2 s, and it completes five rotations?
+Options: 3π m/s (about 9.42 m/s) | 0.6π m/s | 6π m/s | 2π m/s
+Answer: 3π m/s (about 9.42 m/s)
+Explanation: Distance = 5 × 2πr = 6π m; v = 6π/2 = 3π m/s.
+----------------------------------------
+[DUHS_0075] (Physics -> Mechanics)
+Q: What is the distance of a body starting from rest after time t under gravity?
+Options: 0.5gt2 | gt | gt2 | 0.5g/t
+Answer: 0.5gt2
+Explanation: Using s = ut + 1/2 at2 with u = 0 and a = g gives s = 0.5gt2.
+----------------------------------------
+[DUHS_0079] (Physics -> Mechanics)
+Q: Newton is not a unit of which quantity?
+Options: Momentum | Force | Weight | Thrust
+Answer: Momentum
+Explanation: Momentum unit is kg m/s; newton is force unit.
+----------------------------------------
+[DUHS_0081] (Physics -> Mechanics)
+Q: A body is travelling along the x-axis with 10 N force. What is the force on the y-axis?
+Options: 0 N | 10 N | 5 N | 20 N
+Answer: 0 N
+Explanation: No y-component is given, so y-axis force is zero.
+----------------------------------------
+[DUHS_0083] (Physics -> Mechanics)
+Q: At which angle is maximum range equal to maximum height in projectile motion?
+Options: tan-1(4) | 45° | tan-1(2) | 60°
+Answer: tan-1(4)
+Explanation: Equating range and max height gives tan θ = 4.
+----------------------------------------
+[DUHS_0084] (Physics -> Mechanics)
+Q: What is the vertical acceleration in projectile motion near Earth's surface?
+Options: 9.8 m/s2 downward | 9.8 m/s upward | Zero | Constant horizontal
+Answer: 9.8 m/s2 downward
+Explanation: Projectile motion has constant downward acceleration due to gravity.
+----------------------------------------
+[DUHS_0115] (Physics -> Mechanics)
+Q: A car has velocity 15 m/s and deceleration 2 m/s2 for 2 s. What distance does it travel?
+Options: 26 m | 30 m | 34 m | 22 m
+Answer: 26 m
+Explanation: s = ut + 1/2 at2 = 15×2 + 0.5×(-2)×4 = 30 - 4 = 26 m.
+----------------------------------------
+[DUHS_0122] (Physics -> Mechanics)
+Q: According to Newton's second law, force applied on a body is equal to:
+Options: Mass × acceleration | Mass ÷ acceleration | Mass + acceleration | Mass - acceleration
+Answer: Mass × acceleration
+Explanation: F = ma.
+----------------------------------------
+[DUHS_0147] (Physics -> Mechanics)
+Q: Laws of motion were given by:
+Options: Newton | Einstein | Galileo | Faraday
+Answer: Newton
+Explanation: Newton formulated the three laws of motion.
+----------------------------------------
+[DUHS_0148] (Physics -> Mechanics)
+Q: If power is 1 kW and time is 1 hour, what work is performed?
+Options: 3.6×10^6 J | 1000 J | 3600 J | 1 J
+Answer: 3.6×10^6 J
+Explanation: W = 1000 W × 3600 s = 3.6×10^6 J.
+----------------------------------------
+[DUHS_0167] (Physics -> Mechanics)
+Q: I^.J^ is equal to:
+Options: 0 | 1 | -1 | i+j
+Answer: 0
+Explanation: Dot product of perpendicular unit vectors is zero.
+----------------------------------------
+[DUHS_0183] (Physics -> Mechanics)
+Q: According to Newton's second law, force applied on a body is equal to:
+Options: Mass × acceleration | Mass ÷ acceleration | Mass + acceleration | Mass - acceleration
+Answer: Mass × acceleration
+Explanation: F = ma.
+----------------------------------------
+[DUHS_0259] (Physics -> Mechanics)
+Q: If the velocity of light is taken as the unit of velocity and the year as the unit of time, then the unit of length.
+Options: 9.45x10^10m | 9.456x10^12m | 9.45x10^15m | 9.45x10^-15m
+Answer: 9.45x10^15m
+Explanation: One light-year = speed of light × 1 year = (3 × 10^8 m/s) × (3.15 × 10^7 s) ≈ 9.46 × 10^15 m.
+----------------------------------------
+[DUHS_0263] (Physics -> Mechanics)
+Q: Which of the following measurement is most accurate?
+Options: 20.0 gm | 0.0002 gm | 2.0 gm | 20 gm
+Answer: 0.0002 gm
+Explanation: A measurement with the lowest absolute uncertainty (smallest least count of 0.0001 gm) is considered the most precise/accurate.
+----------------------------------------
+[DUHS_0264] (Physics -> Mechanics)
+Q: A body goes 20Km north and their 10Km due to east. The displacement of body from its starting point is.
+Options: 30Km | 25.2Km | 22.36Km | 10Km
+Answer: 22.36Km
+Explanation: Displacement is the resultant vector: d = √(20^2 + 10^2) = √(400 + 100) = √500 ≈ 22.36 km.
+----------------------------------------
+[DUHS_0270] (Physics -> Mechanics)
+Q: A electron acquires a speed of 10^6 m/s. find its energy is electron volt.
+Options: 1.84 ev | 2.84 ev | 6.5 ev | 4.5 ev
+Answer: 2.84 ev
+Explanation: K.E. = 1/2 mv^2 = 0.5 × (9.11 × 10^-31 kg) × (10^6 m/s)^2 = 4.55 × 10^-19 J. In eV: (4.55 × 10^-19) / (1.6 × 10^-19) = 2.84 eV.
+----------------------------------------
+[DUHS_0276] (Physics -> Mechanics)
+Q: The SI unit of power is:
+Options: Joule | Watt | Newton | Pascal
+Answer: Watt
+Explanation: Power is defined as the rate of doing work; its SI unit is the Watt (1 W = 1 Joule/second).
+----------------------------------------
+[DUHS_0277] (Physics -> Mechanics)
+Q: Which of the following is a scalar quantity?
+Options: Force | Velocity | Speed | Acceleration
+Answer: Speed
+Explanation: Speed possesses only magnitude without directional dependence, making it a scalar quantity.
+----------------------------------------
+[DUHS_0278] (Physics -> Mechanics)
+Q: The law of inertia was given by:
+Options: Newton | Galileo | Einstein | Faraday
+Answer: Galileo
+Explanation: The fundamental concept of inertia was first conceived and experimentally stated by Galileo Galilei, and later incorporated by Newton into his first law of motion.
+----------------------------------------
+[DUHS_0280] (Physics -> Mechanics)
+Q: The energy possessed by a body due to its motion is called:
+Options: Potential energy | Kinetic energy | Chemical energy | Nuclear energy
+Answer: Kinetic energy
+Explanation: Kinetic energy (K.E. = 1/2 mv^2) is the energy an object possesses by virtue of its state of motion.
+----------------------------------------
+[DUHS_0327] (Physics -> Mechanics)
+Q: Inertia is a measure of:
+Options: Mass | Weight | Force | Velocity
+Answer: Mass
+Explanation: Mass is the measure of inertia of a body.
+----------------------------------------
+[DUHS_0328] (Physics -> Mechanics)
+Q: Earth is ______ frame of reference.
+Options: Inertial | Non-inertial | Both A and B | None of these
+Answer: Non-inertial
+Explanation: Earth rotates and revolves, so it is an accelerating, non-inertial frame of reference.
+----------------------------------------
+[DUHS_0329] (Physics -> Mechanics)
+Q: If momentum of a body becomes double then Kinetic energy will become:
+Options: Double | Four times | Eight times | Remain same
+Answer: Four times
+Explanation: KE = p²/2m, so doubling p makes KE four times.
+----------------------------------------
+[DUHS_0335] (Physics -> Mechanics)
+Q: System errors can be:
+Options: Either positive or negative | Positive only | Negative only | None of these
+Answer: Either positive or negative
+Explanation: Systematic errors may shift measurements in either a positive or negative direction depending on the bias.
+----------------------------------------
+[DUHS_0338] (Physics -> Mechanics)
+Q: Which of the following is conservative force?
+Options: Frictional force | Gravitational force | Tension in a string | Normal reaction
+Answer: Gravitational force
+Explanation: Gravitational force is conservative because work done depends only on initial and final positions.
+----------------------------------------
+[DUHS_0339] (Physics -> Mechanics)
+Q: At what angle, range of projectile becomes equal to height of projectile?
+Options: 30° | 45° | 76° | 60°
+Answer: 76°
+Explanation: Setting R = H gives tan θ = 4, so θ ≈ 76°.
+----------------------------------------
+[DUHS_0345] (Physics -> Mechanics)
+Q: At what angle between force and displacement, work done is half of maximum work?
+Options: 60° | 30° | 45° | 75°
+Answer: 60°
+Explanation: W = Fd cos θ; half of maximum means cos θ = 0.5, so θ = 60°.
+----------------------------------------
+[DUHS_0351] (Physics -> Mechanics)
+Q: If we double the mass and velocity of object, then centripetal force will become:
+Options: Four times | Two times | Eight times | Half
+Answer: Eight times
+Explanation: F = mv²/r; doubling both m and v gives 2 × 4 = 8 times the force.
+----------------------------------------
+[DUHS_0353] (Physics -> Mechanics)
+Q: If the percentage error in mass is 2% and velocity is 3% then percentage in momentum will be:
+Options: 2% | 1% | 3% | 5%
+Answer: 5%
+Explanation: For p = mv, percentage errors add: 2% + 3% = 5%.
+----------------------------------------
+[DUHS_0394] (Physics -> Mechanics)
+Q: Unit of mass is ______ according to the FPS system?
+Options: Slug | Pound | Mile | Gram
+Answer: Slug
+Explanation: In the FPS system, the unit of mass is the slug.
+----------------------------------------
+[DUHS_0398] (Physics -> Mechanics)
+Q: A body is moving in a circular path with a velocity of 50 m/sec and completes one complete revolution. The force acting on the body is 5 N and it covers 50 m in its whole revolution. Calculate work done by it.
+Options: 250 J | 2.5 J | 0 | None
+Answer: 0
+Explanation: Centripetal force is perpendicular to displacement at each instant; over a full revolution, net work is zero.
+----------------------------------------
+[DUHS_0399] (Physics -> Mechanics)
+Q: A body is moving in upward direction and it reaches its highest point in 2 sec. Calculate the height covered by it. Take g = 10 m/s².
+Options: 10 m | 20 m | 30 m | 40 m
+Answer: 20 m
+Explanation: At highest point v=0, so u=gt=20 m/s; h = u²/2g = 400/20 = 20 m.
+----------------------------------------
+[DUHS_0400] (Physics -> Mechanics)
+Q: At what angle are the range and height of a projectile the same or equal?
+Options: 45° | 90° | 76° | 66°
+Answer: 76°
+Explanation: Equating range and height gives tan θ = 4, so θ ≈ 76°.
+----------------------------------------
+[DUHS_0401] (Physics -> Mechanics)
+Q: The velocity of a projectile is maximum at?
+Options: Highest point | Landing | Launching | Both b and c
+Answer: Both b and c
+Explanation: The projectile has maximum speed at launch and landing due to symmetry.
+----------------------------------------
+[DUHS_0402] (Physics -> Mechanics)
+Q: Newton's which law of motion is also known as law of inertia?
+Options: First law | Second law | Third law | None
+Answer: First law
+Explanation: Newton's first law is the law of inertia.
+----------------------------------------
+[DUHS_0403] (Physics -> Mechanics)
+Q: Rate of change of angular momentum is called?
+Options: Force | Torque | Momentum | None
+Answer: Torque
+Explanation: Torque is the rate of change of angular momentum.
+----------------------------------------
+[DUHS_0404] (Physics -> Mechanics)
+Q: Rate of change of energy is called?
+Options: Kinetic energy | Work | Power | Torque
+Answer: Power
+Explanation: Power is the rate of doing work or transferring energy.
+----------------------------------------
+[DUHS_0405] (Physics -> Mechanics)
+Q: A 50 N force is acting on a body and it moves with velocity of 500 m/sec. Calculate power of body.
+Options: 25 kilowatt | 2500 watt | 10 watt | None
+Answer: 25 kilowatt
+Explanation: P = Fv = 50 × 500 = 25000 W = 25 kW.
+----------------------------------------
+[DUHS_0411] (Physics -> Mechanics)
+Q: If mass of the body increases two times and velocity of body increases two times, then kinetic energy of body will?
+Options: Increase four times | Increase eight times | Decrease four times | Decrease eight times
+Answer: Increase eight times
+Explanation: KE ∝ mv²; doubling both mass and velocity gives 2 × 2² = 8 times.
+----------------------------------------
+[DUHS_0589] (Physics -> Mechanics)
+Q: The S.I unit of length is:
+Options: Millimeter | Centimeter | Meter | Kilometer
+Answer: Meter
+Explanation: The SI base unit of length is the meter.
+----------------------------------------
+[DUHS_0605] (Physics -> Mechanics)
+Q: Equivalent weight of 10 kg is:
+Options: 98 N | 980 N | 100 N | 196 N
+Answer: 98 N
+Explanation: Weight = mass × g = 10 kg × 9.8 m/s² = 98 N.
+----------------------------------------
+[DUHS_0608] (Physics -> Mechanics)
+Q: The quantity of matter in a body is called:
+Options: Force | Weight | Mass | Power
+Answer: Mass
+Explanation: Mass is the quantity of matter in a body.
+----------------------------------------
+[DUHS_0609] (Physics -> Mechanics)
+Q: Which one is a vector quantity?
+Options: Mass | Weight | Time | Distance
+Answer: Weight
+Explanation: Weight is a vector because it has magnitude and direction.
+----------------------------------------
+[DUHS_0613] (Physics -> Mechanics)
+Q: In MKS system the unit of force is:
+Options: Dyne | Newton | Joule | Watt
+Answer: Newton
+Explanation: The MKS unit of force is the newton.
+----------------------------------------
+[DUHS_0614] (Physics -> Mechanics)
+Q: Work is the product of force and:
+Options: Distance | Displacement | Velocity | Acceleration
+Answer: Displacement
+Explanation: Work is force multiplied by displacement in the direction of force.
+----------------------------------------
+[DUHS_0615] (Physics -> Mechanics)
+Q: If the mass of a body is 1 Kg, its weight will be:
+Options: 8.9 N | 9.8 N | 16.9 N | 18 N
+Answer: 9.8 N
+Explanation: Weight = mg = 1 kg × 9.8 m/s² = 9.8 N.
+----------------------------------------
+[DUHS_0618] (Physics -> Mechanics)
+Q: One microsecond =
+Options: $10^{-3}$ | $10^{-6}$ | $10^{-9}$ | $10^3$
+Answer: $10^{-6}$
+Explanation: One microsecond is one millionth of a second, 10^-6 s.
+----------------------------------------
+[DUHS_0621] (Physics -> Mechanics)
+Q: The formula for centripetal force is:
+Options: $mv^2/r$ | $rv^2/m$ | $mr/v^2$ | $mvr^2$
+Answer: $mv^2/r$
+Explanation: Centripetal force is Fc = mv²/r.
+----------------------------------------
+[DUHS_1188] (Physics -> Mechanics)
+Q: The SI unit of mass is:
+Options: Gram | Kilogram | Pound | Ton
+Answer: Kilogram
+Explanation: The SI base unit of mass is the kilogram.
+----------------------------------------
+[DUHS_1201] (Physics -> Mechanics)
+Q: The unit of power is:
+Options: Joule | Watt | Newton | Ampere
+Answer: Watt
+Explanation: Power is measured in watts, where 1 W = 1 J/s.
+----------------------------------------
+[DUHS_1240] (Physics -> Mechanics)
+Q: The SI unit of work is:
+Options: Newton | Joule | Watt | Pascal
+Answer: Joule
+Explanation: Work is measured in joules.
+----------------------------------------
+[DUHS_1289] (Physics -> Mechanics)
+Q: All are scalar quantities except:
+Options: Temperature | Volume | Mass | Velocity
+Answer: Velocity
+Explanation: Velocity is a vector quantity because it has both magnitude and direction, whereas temperature, volume, and mass are scalars.
+----------------------------------------
+[DUHS_1290] (Physics -> Mechanics)
+Q: All are vector quantities except:
+Options: Force | Electrical field | Acceleration | Time
+Answer: Time
+Explanation: Time is a scalar quantity, while force, electrical field, and acceleration are vector quantities.
+----------------------------------------
+[DUHS_1291] (Physics -> Mechanics)
+Q: A vector in any direction and whose magnitude is unity is called:
+Options: Null vector | Unit vector | Free vector | Position vector
+Answer: Unit vector
+Explanation: A unit vector has a magnitude of exactly 1 and is used to specify direction.
+----------------------------------------
+[DUHS_1292] (Physics -> Mechanics)
+Q: What are vector quantities among the following pairs?
+Options: Weight and Mass | Velocity and speed | Force and Acceleration | Velocity and Energy
+Answer: Force and Acceleration
+Explanation: Both force and acceleration possess magnitude and direction, making them vector quantities.
+----------------------------------------
+[DUHS_1293] (Physics -> Mechanics)
+Q: The quantities which can be added, subtracted, and multiplied by simple algebraic rules are:
+Options: Scalars | Vectors | Physical quantities | Positive quantities
+Answer: Scalars
+Explanation: Scalar quantities follow ordinary rules of algebra, unlike vectors which follow geometric/vector addition laws.
+----------------------------------------
+[DUHS_1294] (Physics -> Mechanics)
+Q: If the magnitude and direction of two vectors are same, then these vectors are:
+Options: Equal | Same | Equivalent | Opposite
+Answer: Equal
+Explanation: Vectors having the same magnitude and direction are equal vectors.
+----------------------------------------
+[DUHS_1295] (Physics -> Mechanics)
+Q: The vector in 3D space has how many rectangular components?
+Options: Two components | Four components | One component | Three components
+Answer: Three components
+Explanation: A vector in three-dimensional space can be resolved into three mutually perpendicular rectangular components (x, y, z).
+----------------------------------------
+[DUHS_1296] (Physics -> Mechanics)
+Q: Which of the following is a scalar quantity?
+Options: Torque | Distance | Momentum | Acceleration
+Answer: Distance
+Explanation: Distance is scalar, whereas torque, momentum, and acceleration are vectors.
+----------------------------------------
+[DUHS_1297] (Physics -> Mechanics)
+Q: Which of the following is a vector quantity?
+Options: Work | Density | Velocity | Temperature
+Answer: Velocity
+Explanation: Velocity is a vector quantity, while work, density, and temperature are scalars.
+----------------------------------------
+[DUHS_1298] (Physics -> Mechanics)
+Q: The splitting of a vector into its components is called:
+Options: Resultant vector | Resolution of a vector | Negative Vector | Addition of a vector
+Answer: Resolution of a vector
+Explanation: Resolution of a vector is the process of splitting a vector into its component parts.
+----------------------------------------
+[DUHS_1299] (Physics -> Mechanics)
+Q: A vector whose magnitude is the same, but direction is opposite is called:
+Options: Resultant vector | Negative vector | Addition of vector | Resolution of vector
+Answer: Negative vector
+Explanation: A negative vector has the same magnitude as the original vector but acts in the opposite direction.
+----------------------------------------
+[DUHS_1332] (Physics -> Mechanics)
+Q: Change of position of a body in a particular direction is called:
+Options: Distance | Velocity | Displacement | Not
+Answer: Displacement
+Explanation: Displacement is the vector change in position of an object.
+----------------------------------------
+[DUHS_1333] (Physics -> Mechanics)
+Q: The rate of change of position in a particular direction is known as:
+Options: Velocity | Acceleration | Displacement | Time
+Answer: Velocity
+Explanation: Velocity is defined as the rate of change of displacement.
+----------------------------------------
+[DUHS_1334] (Physics -> Mechanics)
+Q: Velocity =
+Options: s/t | v/t | t/s | Not
+Answer: s/t
+Explanation: Velocity equals displacement divided by time (s/t).
+----------------------------------------
+[DUHS_1335] (Physics -> Mechanics)
+Q: Unit of velocity is:
+Options: m/s | ms | m/s2 | m/s3
+Answer: m/s
+Explanation: The SI unit of velocity is meters per second (m/s).
+----------------------------------------
+[DUHS_1336] (Physics -> Mechanics)
+Q: Acceleration =
+Options: v/t | v^2 | m/l | Not
+Answer: v/t
+Explanation: Acceleration is the rate of change of velocity over time (v/t).
+----------------------------------------
+[DUHS_1337] (Physics -> Mechanics)
+Q: If the velocity of a body is decreasing, the acceleration is negative. Negative acceleration is known as:
+Options: Retardation | Deceleration | Both | Not
+Answer: Both
+Explanation: Negative acceleration is commonly termed retardation or deceleration.
+----------------------------------------
+[DUHS_1339] (Physics -> Mechanics)
+Q: The momentum of the system as well as the K.E of the system before and after collision is conserved in:
+Options: Elastic collision | Inelastic collision | Both | Not
+Answer: Elastic collision
+Explanation: In an elastic collision, both momentum and kinetic energy are conserved.
+----------------------------------------
+[DUHS_1340] (Physics -> Mechanics)
+Q: "To every action there is always an equal and opposite reaction" statement refers to:
+Options: Newton's first law | Newton's second law | Newton's third law | Not
+Answer: Newton's third law
+Explanation: This is Newton's third law of motion.
+----------------------------------------
+[DUHS_1341] (Physics -> Mechanics)
+Q: Swimming is possible on account of:
+Options: First law of motion | Second law of motion | Third law of motion | Newton's law of gravitation
+Answer: Third law of motion
+Explanation: Pushing water backward (action) propels the swimmer forward (reaction) per Newton's third law.
+----------------------------------------
+[DUHS_1342] (Physics -> Mechanics)
+Q: F = ma is the mathematical expression of:
+Options: Newton's first law of motion | Newton's second law of motion | Newton's third law of motion | Newton's law of gravitation
+Answer: Newton's second law of motion
+Explanation: F = ma represents Newton's second law, relating force, mass, and acceleration.
+----------------------------------------
+[DUHS_1343] (Physics -> Mechanics)
+Q: Newton's first law of motion gives the definition of:
+Options: Force | Inertia | Both a and b | Not
+Answer: Both a and b
+Explanation: Newton's first law defines inertia and the qualitative concept of force.
+----------------------------------------
+[DUHS_1345] (Physics -> Mechanics)
+Q: Weight is a:
+Options: Scalar Quantity | Negative Vector | Vector quantity | Addition of vector
+Answer: Vector quantity
+Explanation: Weight is gravitational force acting downward, making it a vector quantity.
+----------------------------------------
+[DUHS_1347] (Physics -> Mechanics)
+Q: Torque is a:
+Options: Vector Quantity | Negative Vector | Scalar Quantity | Addition of vector
+Answer: Vector Quantity
+Explanation: Torque is the rotational equivalent of force and has both magnitude and direction.
+----------------------------------------
+[DUHS_1348] (Physics -> Mechanics)
+Q: The method of adding vectors is known as:
+Options: Law of Triangle | Head-To-Tail | Arrowhead | Arithmetic rules
+Answer: Head-To-Tail
+Explanation: The head-to-tail rule is a graphical method used to add vectors.
+----------------------------------------
+[DUHS_1536] (Physics -> Mechanics)
+Q: 1 kg is equal to how many grams?
+Options: 10g | 100g | 1000g | 10000g
+Answer: 1000g
+Explanation: 1 kilogram equals 1000 grams.
+----------------------------------------
+[DUHS_1538] (Physics -> Mechanics)
+Q: The fundamental unit of length in S.I. is:
+Options: Meter | Yard | Foot | Pound
+Answer: Meter
+Explanation: The meter is the SI base unit of length.
+----------------------------------------
+[DUHS_2306] (Physics -> Mechanics)
+Q: Which of the following statements regarding scalar and vector quantities is CORRECT?
+Options: A vector quantity is described only by its magnitude. | A scalar quantity must have a specific direction in space. | A vector quantity requires both magnitude and direction to be fully described. | Mass and temperature are examples of vector quantities.
+Answer: A vector quantity requires both magnitude and direction to be fully described.
+Explanation: Vectors have magnitude and direction.
+----------------------------------------
+[DUHS_2307] (Physics -> Mechanics)
+Q: Identify the CORRECT statement about a negative vector:
+Options: It has the same direction but a different magnitude. | It has the same magnitude but is directed at 180° to the original vector. | It has both a different magnitude and a different direction. | It is represented by multiplying the original vector by a positive scalar.
+Answer: It has the same magnitude but is directed at 180° to the original vector.
+Explanation: A negative vector reverses direction but keeps magnitude.
+----------------------------------------
+[DUHS_2308] (Physics -> Mechanics)
+Q: Which of the following is NOT a vector quantity?
+Options: Displacement | Velocity | Electric charge | Acceleration
+Answer: Electric charge
+Explanation: Electric charge is a scalar.
+----------------------------------------
+[DUHS_2309] (Physics -> Mechanics)
+Q: A unit vector is a vector that has a magnitude of exactly:
+Options: Zero | One | Ten | Infinite
+Answer: One
+Explanation: Unit vectors have magnitude 1.
+----------------------------------------
+[DUHS_2310] (Physics -> Mechanics)
+Q: Which statement correctly describes the head-to-tail rule?
+Options: It is used only for multiplying vectors. | The tail of the first vector is joined to the tail of the second vector. | The resultant is drawn from the tail of the first vector to the head of the last vector. | It can only be used for two vectors at a 90° angle.
+Answer: The resultant is drawn from the tail of the first vector to the head of the last vector.
+Explanation: Head-to-tail addition uses the resultant from first tail to last head.
+----------------------------------------
+[DUHS_2311] (Physics -> Mechanics)
+Q: If two vectors of magnitudes 5 units and 10 units are added, the minimum possible magnitude of their resultant is:
+Options: 0 units | 5 units | 10 units | 15 units
+Answer: 5 units
+Explanation: Minimum resultant = |10 − 5| = 5 units.
+----------------------------------------
+[DUHS_2312] (Physics -> Mechanics)
+Q: When two vectors are added at an angle of 0° (parallel), the magnitude of the resultant is:
+Options: The difference of their magnitudes | The sum of their magnitudes | The square root of the sum of their squares | Always zero
+Answer: The sum of their magnitudes
+Explanation: Parallel vectors add directly.
+----------------------------------------
+[DUHS_2313] (Physics -> Mechanics)
+Q: Which of the following cannot be the resultant of two vectors of magnitudes 2 units and 6 units?
+Options: 4 units | 6 units | 8 units | 10 units
+Answer: 10 units
+Explanation: Resultant must be between 4 and 8 units; 10 is impossible.
+----------------------------------------
+[DUHS_2314] (Physics -> Mechanics)
+Q: If the resultant of two equal vectors is also equal to the magnitude of either vector, the angle between them is:
+Options: 0° | 60° | 90° | 120°
+Answer: 120°
+Explanation: For equal vectors, resultant equals one vector at 120°.
+----------------------------------------
+[DUHS_2315] (Physics -> Mechanics)
+Q: A vector A makes an angle θ with the x-axis. The horizontal (x) component is given by:
+Options: A sin θ | A cos θ | A tan θ | A/cos θ
+Answer: A cos θ
+Explanation: x-component = A cos θ.
+----------------------------------------
+[DUHS_2316] (Physics -> Mechanics)
+Q: A force of 20 N acts at an angle of 30° with the x-axis. Its vertical (y) component is:
+Options: 10 N | 17.32 N | 20 N | 0 N
+Answer: 10 N
+Explanation: y-component = 20 sin 30° = 10 N.
+----------------------------------------
+[DUHS_2317] (Physics -> Mechanics)
+Q: If a vector lies exactly on the negative y-axis, its x-component is:
+Options: Positive | Negative | Zero | Equal to its y-component
+Answer: Zero
+Explanation: A vector on the y-axis has no x-component.
+----------------------------------------
+[DUHS_2318] (Physics -> Mechanics)
+Q: Which statement is CORRECT regarding rectangular components?
+Options: They are always parallel to each other. | They are always perpendicular to each other. | They must always be equal in magnitude. | A vector can only have one rectangular component.
+Answer: They are always perpendicular to each other.
+Explanation: Rectangular components are perpendicular.
+----------------------------------------
+[DUHS_2319] (Physics -> Mechanics)
+Q: If the x-component and y-component of a force are both 10 N, the total magnitude of the force is approximately:
+Options: 10N | 14.14N | 20N | 100N
+Answer: 14.14N
+Explanation: Magnitude = √(10² + 10²) ≈ 14.14 N.
+----------------------------------------
+[DUHS_2320] (Physics -> Mechanics)
+Q: The scalar (dot) product of two perpendicular vectors is always:
+Options: One | Maximum | Zero | Negative
+Answer: Zero
+Explanation: Dot product is zero for perpendicular vectors.
+----------------------------------------
+[DUHS_2321] (Physics -> Mechanics)
+Q: Calculate the dot product of A = 2i + 3j and B = 4i + 1j
+Options: 5 | 11 | 14 | 24
+Answer: 11
+Explanation: (2×4)+(3×1)=11.
+----------------------------------------
+[DUHS_2322] (Physics -> Mechanics)
+Q: Work is defined as the dot product of force and displacement. If a force of 10 N moves a block 5 m in the same direction, the work done is:
+Options: 0J | 2J | 15J | 50J
+Answer: 50J
+Explanation: Work = 10×5 = 50 J.
+----------------------------------------
+[DUHS_2323] (Physics -> Mechanics)
+Q: Which of the following statements is CORRECT?
+Options: i·i = 0 | i·j = 1 | i·i = 1 | k·j = 1
+Answer: i·i = 1
+Explanation: A unit vector dotted with itself equals 1.
+----------------------------------------
+[DUHS_2324] (Physics -> Mechanics)
+Q: If the dot product of two vectors is negative, the angle between them is:
+Options: 0° | Exactly 90° | Between 90° and 180° (obtuse) | Exactly 45°
+Answer: Between 90° and 180° (obtuse)
+Explanation: Negative dot product means obtuse angle.
+----------------------------------------
+[DUHS_2325] (Physics -> Mechanics)
+Q: A student walks 3 km north and then 4 km east. The magnitude of the displacement is:
+Options: 1 km | 5 km | 7 km | 12 km
+Answer: 5 km
+Explanation: Displacement = √(3²+4²) = 5 km.
+----------------------------------------
+[DUHS_2326] (Physics -> Mechanics)
+Q: If a particle is in equilibrium under the action of three concurrent forces, their vector sum must be:
+Options: Maximum | Equal to the largest force | Zero | Constant
+Answer: Zero
+Explanation: Equilibrium requires zero net force.
+----------------------------------------
+[DUHS_2327] (Physics -> Mechanics)
+Q: A position vector r starts from:
+Options: The head of another vector | The origin (0,0) | Any random point in space | The x-axis only
+Answer: The origin (0,0)
+Explanation: Position vectors originate at the origin.
+----------------------------------------
+[DUHS_2328] (Physics -> Mechanics)
+Q: If a vector V is multiplied by a scalar k = 2 the new vector has:
+Options: Half the magnitude | Twice the magnitude and the same direction | Twice the magnitude and the opposite direction | The same magnitude but a different direction
+Answer: Twice the magnitude and the same direction
+Explanation: Positive scalar multiplication preserves direction and doubles magnitude.
+----------------------------------------
+[DUHS_2329] (Physics -> Mechanics)
+Q: A vector has a magnitude of 10. If it is rotated by 360°, the resulting vector is:
+Options: A null vector | Opposite to the original vector | Identical to the original vector | Double the original magnitude
+Answer: Identical to the original vector
+Explanation: A full 360° rotation returns the vector to itself.
+----------------------------------------
+[DUHS_2330] (Physics -> Mechanics)
+Q: Which of the following sets of forces can NEVER produce a zero resultant?
+Options: 3N,4N,5N | 10N,10N,10N | 2N,6N,10N | 5N,5N,2N
+Answer: 2N,6N,10N
+Explanation: 2+6 < 10, so they cannot form a closed triangle.
+----------------------------------------
+[DUHS_2331] (Physics -> Mechanics)
+Q: The magnitude of a unit vector along the y-axis (j) is:
+Options: 0 | 1 | -1 | √2
+Answer: 1
+Explanation: Unit vector j has magnitude 1.
+----------------------------------------
+[DUHS_2332] (Physics -> Mechanics)
+Q: If the components of a vector are (3, 4), in which quadrant does the vector lie?
+Options: First quadrant | Second quadrant | Third quadrant | Fourth quadrant
+Answer: First quadrant
+Explanation: Both components positive means first quadrant.
+----------------------------------------
+[DUHS_2333] (Physics -> Mechanics)
+Q: Dividing a vector by its own magnitude results in:
+Options: A null vector | A unit vector in the same direction | A scalar quantity | The number zero
+Answer: A unit vector in the same direction
+Explanation: V/|V| is the unit vector along V.
+----------------------------------------
+[DUHS_2334] (Physics -> Mechanics)
+Q: If |A + B| = |A - B|, the angle between A and B must be:
+Options: 0° | 45° | 90° | 180°
+Answer: 90°
+Explanation: Equality holds when vectors are perpendicular.
+----------------------------------------
+[DUHS_2335] (Physics -> Mechanics)
+Q: The distributive property of the dot product over addition states:
+Options: A·(B + C) = (A·B)(A·C) | A + (B·C) | A·(B + C) = A·B + A·C | (A·B) + C
+Answer: A·(B + C) = A·B + A·C
+Explanation: Dot product distributes over addition.
+----------------------------------------
+[DUHS_2336] (Physics -> Mechanics)
+Q: The cross product of any vector with itself, such as A×A, is always:
+Options: A2 | 1 | A null or zero vector | A unit vector
+Answer: A null or zero vector
+Explanation: A vector crossed with itself is zero.
+----------------------------------------
+[DUHS_2337] (Physics -> Mechanics)
+Q: The magnitude of the cross product |A×B| physically represents the:
+Options: Area of the parallelogram formed by the two vectors | Volume of a cube | Shortest distance between two points | Total work done
+Answer: Area of the parallelogram formed by the two vectors
+Explanation: |A×B| equals parallelogram area.
+----------------------------------------
+[DUHS_2338] (Physics -> Mechanics)
+Q: Two vectors have magnitudes 4 and 5. If their dot product is 10, the angle between them is:
+Options: 30° | 45° | 60° | 90°
+Answer: 60°
+Explanation: cosθ = 10/(4×5)=0.5, θ=60°.
+----------------------------------------
+[DUHS_2339] (Physics -> Mechanics)
+Q: The angle θ between two vectors A and B can be found using:
+Options: cos θ = (A·B)/(|A||B|) | sin θ = (A·B)/(|A||B|) | tan θ = (A·B)/(|A||B|) | cos θ = (|A||B|)/(A·B)
+Answer: cos θ = (A·B)/(|A||B|)
+Explanation: Dot product formula gives cosθ.
+----------------------------------------
+[DUHS_2340] (Physics -> Mechanics)
+Q: Which of the following statements about the cross product is CORRECT?
+Options: It follows the commutative law: A×B = B×A | It is anti-commutative: A×B = -(B×A). | The result of a cross product is a scalar quantity. | The cross product of two vectors is always zero if they are perpendicular.
+Answer: It is anti-commutative: A×B = -(B×A).
+Explanation: Cross product reverses sign when order is reversed.
+----------------------------------------
+[DUHS_2341] (Physics -> Mechanics)
+Q: A force vector F1 of magnitude 10 N acts along the positive x-axis. Another force vector F2 of magnitude 8 N acts at an angle of 120° measured counterclockwise from the positive x-axis. What is the magnitude of their resultant vector?
+Options: 2N | 9.17N | 12.17N | 18N
+Answer: 9.17N
+Explanation: Components give resultant magnitude √84 ≈ 9.17 N.
+----------------------------------------
+[DUHS_2486] (Physics -> Mechanics)
+Q: An object is projected with an initial kinetic energy of 100 J at an angle of 60° to the horizontal. What will be its potential energy at the highest point?
+Options: A. 25 J | B. 50 J | C. 75 J | D. 100 J
+Answer: C
+Explanation: At maximum height, vertical velocity is zero. KE_top = KE_i * cos^2(theta) = 100 * cos^2(60°) = 100 * (1/2)^2 = 25 J. PE = Initial KE - KE_top = 100 - 25 = 75 J.
+----------------------------------------
+[DUHS_2487] (Physics -> Mechanics)
+Q: If the kinetic energy of a moving body increases by 21%, what is the approximate percentage increase in its linear momentum?
+Options: A. 5% | B. 10% | C. 21% | D. 42%
+Answer: B
+Explanation: Momentum p = sqrt(2mKE). If KE increases by 21%, new KE = 1.21 KE_0. p_new = sqrt(1.21) p_0 = 1.1 p_0, representing a 10% increase.
+----------------------------------------
+[DUHS_2488] (Physics -> Mechanics)
+Q: At what approximate angle of projection does the horizontal range of a projectile become equal to its maximum height?
+Options: A. 30° | B. 45° | C. 65° | D. 76°
+Answer: D
+Explanation: Range R = (v^2 sin 2theta)/g, Max height H = (v^2 sin^2 theta)/(2g). Setting R = H gives tan theta = 4, so theta = arctan(4) ≈ 76°.
+----------------------------------------
+[DUHS_2489] (Physics -> Mechanics)
+Q: If the velocity of a moving object is doubled, what will be the percentage increase in its momentum and kinetic energy, respectively?
+Options: A. 100% and 200% | B. 100% and 300% | C. 200% and 300% | D. 200% and 400%
+Answer: B
+Explanation: Momentum increases by 100% (doubled), kinetic energy increases by 300% (quadrupled to 4 times).
+----------------------------------------
+[DUHS_2490] (Physics -> Mechanics)
+Q: Two cars A and B have displacement-time graphs making angles of 45° and 60° with the time axis. Since velocity equals the slope of the graph, v = tan theta, the ratio vA:vB is:
+Options: A. 1:2 | B. 1:3 | C. 1:sqrt(3) | D. sqrt(3):1
+Answer: C
+Explanation: vA = tan(45°) = 1; vB = tan(60°) = sqrt(3). Ratio = 1:sqrt(3).
+----------------------------------------
+[DUHS_2491] (Physics -> Mechanics)
+Q: Two identical glass spheres are dropped from the same height. Sphere A lands on a hard floor and stops in 0.1 s. Sphere B lands on a thick cushion and stops in 0.5 s. What is the ratio of the average force experienced by A to that experienced by B?
+Options: A. 1:5 | B. 5:1 | C. 1:25 | D. 25:1
+Answer: B
+Explanation: Impulse F*t = Delta p is constant. Force is inversely proportional to time: F_A / F_B = t_B / t_A = 0.5 / 0.1 = 5:1.
+----------------------------------------
+[DUHS_2492] (Physics -> Mechanics)
+Q: Two unequal masses m1 and m2, where m1 < m2, are pressed against a compressed spring and released. They move with equal and opposite momenta. Which mass acquires greater kinetic energy?
+Options: A. m1, the lighter body | B. m2, the heavier body | C. Both acquire equal kinetic energy | D. It depends on the stiffness of the spring
+Answer: A
+Explanation: Kinetic energy KE = p^2 / (2m). Since momentum is equal, the lighter mass (m1) acquires greater kinetic energy.
+----------------------------------------
+[DUHS_2493] (Physics -> Mechanics)
+Q: If multiple bodies move with the same momentum, a graph of velocity v on the y-axis against mass m on the x-axis, where v = p/m represents:
+Options: A. A directly proportional straight line | B. An inversely proportional curve or hyperbola | C. A constant horizontal line | D. An exponentially growing curve
+Answer: B
+Explanation: v = p / m with constant p represents a rectangular hyperbola (inverse proportionality).
+----------------------------------------
+[DUHS_2494] (Physics -> Mechanics)
+Q: For a projectile fired from the ground at an angle, where is the angle between its velocity vector and downward gravitational acceleration minimum?
+Options: A. At the point of projection | B. At maximum height | C. Halfway to maximum height | D. Just before it hits the ground
+Answer: B
+Explanation: At maximum height, vertical velocity is zero, so velocity is purely horizontal, making it perpendicular (90°) to vertical gravity, which represents the minimum angle between velocity and vertical g during flight ascent/descent.
+----------------------------------------
+[DUHS_2495] (Physics -> Mechanics)
+Q: A body starts from rest and moves with uniform acceleration. According to Galilean ratios, the distances covered during the first, second and third seconds are in the ratio:
+Options: A. 1:2:3 | B. 1:4:9 | C. 1:3:5 | D. 2:4:6
+Answer: C
+Explanation: Distances in successive seconds for bodies starting from rest follow the odd-number ratio 1:3:5.
+----------------------------------------
+[DUHS_2496] (Physics -> Mechanics)
+Q: Consider the following statements regarding impulse. I. A body moving with constant velocity experiences zero impulse. II. A body moving with changing velocity experiences an impulse. III. Impulse is equal to the change in momentum.
+Options: A. I and II only | B. II and III only | C. I and III only | D. I, II and III
+Answer: D
+Explanation: All statements are true regarding impulse and momentum change.
+----------------------------------------
+[DUHS_2497] (Physics -> Mechanics)
+Q: If two projectiles are fired at the same angle but with initial speeds v1 and v2, what is the ratio of their maximum heights H1/H2?
+Options: A. v1/v2 | B. (v1^2)/(v2^2) | C. (v2^2)/(v1^2) | D. (v1^3)/(v2^3)
+Answer: B
+Explanation: Max height H = (v^2 sin^2 theta)/(2g), so H is proportional to v^2.
+----------------------------------------
+[DUHS_2498] (Physics -> Mechanics)
+Q: Two objects are projected with the same initial speed at angles of 30° and 45°. Since maximum height is proportional to sin^2(theta) what is the ratio of their maximum heights?
+Options: A. 1:1 | B. 1:2 | C. 2:1 | D. 1:4
+Answer: B
+Explanation: sin^2(30°) / sin^2(45°) = (1/2)^2 / (1/sqrt(2))^2 = (1/4) / (1/2) = 1:2.
+----------------------------------------
+[DUHS_2499] (Physics -> Mechanics)
+Q: Calculate the maximum height reached by a projectile fired at an angle of 30° with an initial velocity of 40 m/s.
+Options: A. 10 m | B. 20 m | C. 40 m | D. 80 m
+Answer: B
+Explanation: H = (v^2 sin^2(30°)) / (2g) = (40^2 * (1/4)) / (2 * 10) = 400 / 20 = 20 m.
+----------------------------------------
+[DUHS_2500] (Physics -> Mechanics)
+Q: A stationary bomb of mass 5 kg explodes into two pieces of masses 2 kg and 3 kg. According to conservation of momentum, what is the ratio of the magnitudes of their momenta p1:p2?
+Options: A. 2:3 | B. 3:2 | C. 1:1 | D. 4:9
+Answer: C
+Explanation: Since total initial momentum is zero, the two pieces fly off with equal and opposite momenta (ratio 1:1).
+----------------------------------------
+[DUHS_2501] (Physics -> Mechanics)
+Q: On a displacement-time graph, how can the average velocity between two specific times be determined?
+Options: A. By finding the area under the curve between the times | B. By finding the slope of the straight line connecting the two points | C. By drawing a tangent midway and calculating its slope | D. By adding the displacements
+Answer: B
+Explanation: Average velocity is the slope of the secant line connecting the two points on a displacement-time graph.
+----------------------------------------
+[DUHS_2502] (Physics -> Mechanics)
+Q: When projectiles are fired with the same initial speed at different angles, which angle keeps the projectile in the air for the longest time?
+Options: A. 30° | B. 45° | C. 60° | D. 90°
+Answer: D
+Explanation: Time of flight T = (2v sin theta) / g is maximum when theta = 90°.
+----------------------------------------
+[DUHS_2503] (Physics -> Mechanics)
+Q: A coin dropped vertically from a balcony and another coin projected horizontally from the same height hit the ground simultaneously. This demonstrates that:
+Options: A. Both coins have the same initial total velocity | B. Horizontal and vertical motions are independent | C. Gravity acts more strongly on the heavier object | D. Horizontal velocity decreases to zero before impact
+Answer: B
+Explanation: Vertical free-fall time depends only on height and gravity, independent of horizontal motion.
+----------------------------------------
+[DUHS_2504] (Physics -> Mechanics)
+Q: A skydiver remains in free fall for four seconds before opening the parachute. Ignoring air resistance, what vertical distance has the skydiver fallen?
+Options: A. 40 m | B. 80 m | C. 100 m | D. 160 m
+Answer: B
+Explanation: S = (1/2) g t^2 = 0.5 * 10 * 4^2 = 5 * 16 = 80 m.
+----------------------------------------
+[DUHS_2505] (Physics -> Mechanics)
+Q: A stone is dropped from a cliff and hits the water four seconds later. What is its velocity immediately before hitting the water?
+Options: A. 10 m/s | B. 20 m/s | C. 40 m/s | D. 80 m/s
+Answer: C
+Explanation: v = g * t = 10 * 4 = 40 m/s.
+----------------------------------------
+[DUHS_2506] (Physics -> Mechanics)
+Q: A car accelerates uniformly from rest to 20 m/s in four seconds. What distance does it cover during this period?
+Options: A. 20 m | B. 40 m | C. 80 m | D. 100 m
+Answer: B
+Explanation: Distance S = v_avg * t = (0 + 20)/2 * 4 = 10 * 4 = 40 m.
+----------------------------------------
+[DUHS_2507] (Physics -> Mechanics)
+Q: Two trains move towards each other with speeds of 30 m/s and 50 m/s. What is their relative velocity as observed by a passenger on either train?
+Options: A. 20 m/s | B. 40 m/s | C. 80 m/s | D. 1500 m/s
+Answer: C
+Explanation: For objects moving in opposite directions, relative velocity is the sum of their speeds: 30 + 50 = 80 m/s.
+----------------------------------------
+[DUHS_2508] (Physics -> Mechanics)
+Q: A person walks along a semicircular path of radius 14 m and reaches the other end in 11 seconds. What is the person's average speed?
+Options: A. 2 m/s | B. 4 m/s | C. 7 m/s | D. 14 m/s
+Answer: B
+Explanation: Distance = pi * r = (22/7) * 14 = 44 m. Average speed = Distance / Time = 44 / 11 = 4 m/s.
+----------------------------------------
+[DUHS_2509] (Physics -> Mechanics)
+Q: A runner covers a displacement of 150 m in five seconds and then another 50 m in the same direction in five seconds. What is the average velocity for the whole trip?
+Options: A. 10 m/s | B. 15 m/s | C. 20 m/s | D. 40 m/s
+Answer: C
+Explanation: Total displacement = 150 + 50 = 200 m. Total time = 5 + 5 = 10 s. Average velocity = 200 / 10 = 20 m/s.
+----------------------------------------
+[DUHS_2510] (Physics -> Mechanics)
+Q: A car travelling at 30 m/s applies its brakes and decelerates at 6 m/s^2. How long will it take to stop?
+Options: A. 3 s | B. 5 s | C. 6 s | D. 12 s
+Answer: B
+Explanation: t = v / a = 30 / 6 = 5 seconds.
+----------------------------------------
+[DUHS_2511] (Physics -> Mechanics)
+Q: An aeroplane lands at 80 m/s and comes to rest in 10 seconds. What is its acceleration?
+Options: A. -4 m/s^2 | B. -8 m/s^2 | C. -10 m/s^2 | D. -80 m/s^2
+Answer: B
+Explanation: a = Delta v / t = (0 - 80) / 10 = -8 m/s^2.
+----------------------------------------
+[DUHS_2512] (Physics -> Mechanics)
+Q: An object moves from point P(1,2) to point Q(4,6). What is its displacement vector Q - P?
+Options: A. 5i + 8j | B. 3i + 4j | C. -3i - 4j | D. 4i + 6j
+Answer: B
+Explanation: Displacement = (4 - 1)i + (6 - 2)j = 3i + 4j.
+----------------------------------------
+[DUHS_2513] (Physics -> Mechanics)
+Q: The magnitude of displacement of any moving body is always:
+Options: A. Greater than the total distance covered | B. Less than or equal to the total distance covered | C. Strictly equal to the distance covered | D. Unrelated to distance
+Answer: B
+Explanation: Displacement magnitude is shortest straight-line distance, hence always <= total distance.
+----------------------------------------
+[DUHS_2514] (Physics -> Mechanics)
+Q: Under what condition is the magnitude of displacement exactly equal to the total distance covered?
+Options: A. When the body moves in a circular path | B. When the body moves continuously in a straight line without turning back | C. When the body returns to its starting point | D. When the body moves in a zigzag pattern
+Answer: B
+Explanation: Motion in a straight line without reversal makes distance equal to displacement magnitude.
+----------------------------------------
+[DUHS_2515] (Physics -> Mechanics)
+Q: Because distance can be longer but never shorter than the straight-line path, the ratio of distance to the magnitude of displacement is:
+Options: A. Always less than one | B. Always equal to one | C. Always greater than or equal to one | D. Always less than or equal to one
+Answer: C
+Explanation: Distance >= Displacement magnitude, so the ratio (Distance / Displacement) is always >= 1.
+----------------------------------------
+[DUHS_2516] (Physics -> Mechanics)
+Q: A net force of 100 N acts on a mass of 20 kg. What acceleration is produced?
+Options: A. 2 m/s^2 | B. 5 m/s^2 | C. 20 m/s^2 | D. 2000 m/s^2
+Answer: B
+Explanation: a = F / m = 100 / 20 = 5 m/s^2.
+----------------------------------------
+[DUHS_2517] (Physics -> Mechanics)
+Q: An object undergoes a displacement of 100 m east in 20 seconds. What is the magnitude of its average velocity?
+Options: A. 2 m/s | B. 5 m/s | C. 10 m/s | D. 2000 m/s
+Answer: B
+Explanation: v_avg = 100 / 20 = 5 m/s.
+----------------------------------------
+[DUHS_2518] (Physics -> Mechanics)
+Q: A person is standing inside an elevator accelerating upwards. According to Newton's laws, the normal force exerted by the floor on the person is:
+Options: A. Equal to the person's actual weight | B. Less than the person's actual weight | C. Greater than the person's actual weight | D. Zero because the person is in an accelerating frame
+Answer: C
+Explanation: N = m(g + a), which is greater than true weight mg when accelerating upward.
+----------------------------------------
+[DUHS_2519] (Physics -> Mechanics)
+Q: If a massive truck and a small car are pushed by equal net forces, which statement is true?
+Options: A. Both have the same acceleration | B. The truck has greater acceleration | C. The car has greater acceleration | D. The truck does not move because of its large mass
+Answer: C
+Explanation: By Newton's second law (a = F/m), the smaller mass (car) experiences greater acceleration.
+----------------------------------------
+[DUHS_2520] (Physics -> Mechanics)
+Q: An object is projected with a horizontal velocity of 30 m/s and a vertical velocity of 40 m/s. What is the magnitude of its total initial velocity?
+Options: A. 10 m/s | B. 50 m/s | C. 70 m/s | D. 1200 m/s
+Answer: B
+Explanation: v = sqrt(30^2 + 40^2) = sqrt(900 + 1600) = sqrt(2500) = 50 m/s.
+----------------------------------------
+[DUHS_2521] (Physics -> Mechanics)
+Q: In the FPS system, the unit of force is:
+Options: A. Pound-mass | B. Pound-force | C. Newton | D. Dyne
+Answer: B
+Explanation: In the Foot-Pound-Second system, force is measured in pound-force (lbf).
+----------------------------------------
+[DUHS_2621] (Physics -> Mechanics)
+Q: The angular speed of a particle increases from 2 rad/s to 4 rad/s across any two diametrically opposite positions. Its angular acceleration will be:
+Options: A. 5 rad/s^2 | B. 60 rad/s^2 | C. 6/pi rad/s^2 | D. 12/pi rad/s^2
+Answer: C. 6/pi rad/s^2
+Explanation: Using kinematic equations for angular motion across half a revolution (angular displacement theta = pi radians).
+----------------------------------------
+[DUHS_2622] (Physics -> Mechanics)
+Q: Radian is a unit of angular displacement. How many radians are in one degree?
+Options: A. 180/pi | B. 2pi/180 | C. pi/180 | D. 180pi
+Answer: C. pi/180
+Explanation: 1 degree = pi / 180 radians.
+----------------------------------------
+[DUHS_2623] (Physics -> Mechanics)
+Q: If a rotating body moves counter-clockwise, angular velocity is:
+Options: A. Along linear velocity | B. Towards the centre | C. Along the axis of rotation | D. Away from the centre
+Answer: C. Along the axis of rotation
+Explanation: By the right-hand rule, angular velocity vector points along the axis of rotation.
+----------------------------------------
+[DUHS_2624] (Physics -> Mechanics)
+Q: The ratio of angular frequency to linear frequency is:
+Options: A. 2pi | B. pi | C. 1/2pi | D. 2
+Answer: A. 2pi
+Explanation: Angular frequency omega = 2pi f, so omega / f = 2pi.
+----------------------------------------
+[DUHS_2625] (Physics -> Mechanics)
+Q: What is the angular speed of a flywheel rotating at 120 rpm?
+Options: A. 2pi rad/s | B. 4pi rad/s | C. 8pi rad/s | D. pi rad/s
+Answer: B. 4pi rad/s
+Explanation: omega = 2 * pi * (120 / 60) = 4pi rad/s.
+----------------------------------------
+[DUHS_2626] (Physics -> Mechanics)
+Q: Positive angular displacement corresponds to:
+Options: A. Clockwise motion | B. Anti-clockwise motion | C. The x-axis | D. Tangential motion
+Answer: B. Anti-clockwise motion
+Explanation: Counter-clockwise rotation is conventionally taken as positive angular displacement.
+----------------------------------------
+[DUHS_2627] (Physics -> Mechanics)
+Q: What is the angular acceleration of a fan that reaches 300 rpm in 10 seconds?
+Options: A. 30 | B. 10 | C. 3.14 rad/s^2 | D. 6.28
+Answer: C. 3.14 rad/s^2
+Explanation: omega = 300 * 2pi / 60 = 10pi rad/s. alpha = omega / t = 10pi / 10 = pi = 3.14 rad/s^2.
+----------------------------------------
+[DUHS_2628] (Physics -> Mechanics)
+Q: What is the angular speed of Earth in radians per hour?
+Options: A. pi/6 | B. 2pi | C. pi/24 | D. pi/12
+Answer: D. pi/12
+Explanation: Earth completes 2pi radians in 24 hours, so omega = 2pi / 24 = pi/12 rad/hour.
+----------------------------------------
+[DUHS_2629] (Physics -> Mechanics)
+Q: What is the angular speed of a motor rotating at 360 rpm?
+Options: A. pi | B. 6 | C. 3 | D. 12pi rad/s
+Answer: D. 12pi rad/s
+Explanation: omega = 360 * 2pi / 60 = 12pi rad/s.
+----------------------------------------
+[DUHS_2630] (Physics -> Mechanics)
+Q: What is the angular velocity of the minute hand of a clock?
+Options: A. 2pi/60 | B. pi/24 | C. 2pi/3600 rad/s | D. pi/60
+Answer: C. 2pi/3600 rad/s
+Explanation: Minute hand completes 2pi radians in 3600 seconds.
+----------------------------------------
+[DUHS_2631] (Physics -> Mechanics)
+Q: What is the distance moved on the rim when theta = 30 degrees?
+Options: A. pi/3 | B. pi R/6 | C. pi R/3 | D. 2pi R
+Answer: B. pi R/6
+Explanation: s = R * theta = R * (30 * pi / 180) = pi R / 6.
+----------------------------------------
+[DUHS_2632] (Physics -> Mechanics)
+Q: What is the angular displacement in two revolutions?
+Options: A. pi | B. 2pi | C. 0 | D. 4pi
+Answer: D. 4pi
+Explanation: Two complete revolutions equal 2 * 2pi = 4pi radians.
+----------------------------------------
+[DUHS_2633] (Physics -> Mechanics)
+Q: What is the angle between linear velocity and angular velocity?
+Options: A. 0 degrees | B. 180 degrees | C. 360 degrees | D. 90 degrees
+Answer: D. 90 degrees
+Explanation: v = omega x r, so linear velocity is perpendicular (90 degrees) to angular velocity.
+----------------------------------------
+[DUHS_2634] (Physics -> Mechanics)
+Q: What is the angular displacement for a distance of 14 m on a radius of 4 m?
+Options: A. 5.5 | B. 5.0 | C. 3.5 rad | D. 2.5
+Answer: C. 3.5 rad
+Explanation: theta = s / r = 14 / 4 = 3.5 rad.
+----------------------------------------
+[DUHS_2635] (Physics -> Mechanics)
+Q: Which is the correct relation between linear and angular velocity?
+Options: A. v = r omega | B. v = omega / r | C. r = v omega | D. omega = v^2 / r
+Answer: A. v = r omega
+Explanation: Linear speed is the product of radius and angular speed (v = r omega).
+----------------------------------------
+[DUHS_2636] (Physics -> Mechanics)
+Q: What is the radius when v = 81 cm/s and omega = 27 rad/s?
+Options: A. 6 cm | B. 9 cm | C. 3 cm | D. 12 cm
+Answer: C. 3 cm
+Explanation: r = v / omega = 81 / 27 = 3 cm.
+----------------------------------------
+[DUHS_2637] (Physics -> Mechanics)
+Q: What is the linear displacement for 180 degrees when R = 1 m?
+Options: A. 3.14 m | B. 1.57 m | C. 6.28 m | D. 1 m
+Answer: A. 3.14 m
+Explanation: s = R * theta = 1 * pi = 3.14 m.
+----------------------------------------
+[DUHS_2638] (Physics -> Mechanics)
+Q: What is the linear velocity when r = 2 m and omega = 8 rad/s?
+Options: A. 16 m/s | B. 4 m/s | C. 8 m/s | D. 32 m/s
+Answer: A. 16 m/s
+Explanation: v = r * omega = 2 * 8 = 16 m/s.
+----------------------------------------
+[DUHS_2639] (Physics -> Mechanics)
+Q: Which is the correct vector relation?
+Options: A. v = omega x r | B. v = r x omega | C. omega = v x r | D. r = omega x v
+Answer: A. v = omega x r
+Explanation: Vector cross product relating linear velocity, angular velocity, and position vector is v = omega x r.
+----------------------------------------
+[DUHS_2640] (Physics -> Mechanics)
+Q: What is the angular speed when v = 2 m/s and r = 0.4 m?
+Options: A. 2 rad/s | B. 4 rad/s | C. 5 rad/s | D. 8 rad/s
+Answer: C. 5 rad/s
+Explanation: omega = v / r = 2 / 0.4 = 5 rad/s.
+----------------------------------------
+[DUHS_2641] (Physics -> Mechanics)
+Q: What is the linear speed at r/2?
+Options: A. 1 m/s | B. 4 m/s | C. 2 m/s | D. 10 m/s
+Answer: C. 2 m/s
+Explanation: Linear speed is proportional to radius; at half the radius, linear speed is halved.
+----------------------------------------
+[DUHS_2642] (Physics -> Mechanics)
+Q: What is the velocity of the tip of a second hand?
+Options: A. 60 | B. 2pi/60 | C. pi/30 | D. 2pi
+Answer: C. pi/30
+Explanation: Angular speed of second hand is 2pi / 60 = pi/30 rad/s.
+----------------------------------------
+[DUHS_2643] (Physics -> Mechanics)
+Q: Tangential acceleration is directed:
+Options: A. Centripetally | B. Tangentially | C. Angularly | D. Radially
+Answer: B. Tangentially
+Explanation: Tangential acceleration acts along the tangent to the circular path.
+----------------------------------------
+[DUHS_2644] (Physics -> Mechanics)
+Q: What is the angular velocity when the diameter is 4 m and v = 1600 cm/s?
+Options: A. 2 rad/s | B. 4 rad/s | C. 6 rad/s | D. 8 rad/s
+Answer: D. 8 rad/s
+Explanation: Radius r = 2 m, v = 16 m/s. omega = v / r = 16 / 2 = 8 rad/s.
+----------------------------------------
+[DUHS_2645] (Physics -> Mechanics)
+Q: What is the angular acceleration when a = 8 m/s^2 and r = 1 m?
+Options: A. 8 rad/s^2 | B. 4 rad/s^2 | C. 2 rad/s^2 | D. 16 rad/s^2
+Answer: A. 8 rad/s^2
+Explanation: alpha = a_t / r = 8 / 1 = 8 rad/s^2.
+----------------------------------------
+[DUHS_2646] (Physics -> Mechanics)
+Q: What is the linear speed when the rotation is 30 rpm and the diameter is 1 m?
+Options: A. 2pi m/s | B. pi/2 m/s | C. pi m/s | D. 30pi m/s
+Answer: B. pi/2 m/s
+Explanation: omega = 30 * 2pi / 60 = pi rad/s. r = 0.5 m. v = r omega = 0.5 * pi = pi/2 m/s.
+----------------------------------------
+[DUHS_2647] (Physics -> Mechanics)
+Q: A car is moving at a speed of 50 m/s on a circular track of radius 500 m. Its speed is increasing at the rate of 12 m/s^2. The magnitude of its acceleration is:
+Options: A. 10 m/s^2 | B. 12 m/s^2 | C. 13 m/s^2 | D. 17 m/s^2
+Answer: C. 13 m/s^2
+Explanation: a_c = v^2 / r = 50^2 / 500 = 2500 / 500 = 5 m/s^2. a_t = 12 m/s^2. Total a = sqrt(5^2 + 12^2) = sqrt(25 + 144) = sqrt(169) = 13 m/s^2.
+----------------------------------------
+[DUHS_2648] (Physics -> Mechanics)
+Q: A particle is moving in a circular orbit with constant speed. Which of the following statements is/are correct?
+Options: A. Its velocity is variable. | B. Its acceleration is variable. | C. Its angular momentum is constant. | D. All of the above.
+Answer: D. All of the above.
+Explanation: In uniform circular motion, direction of velocity and acceleration change continuously, while angular momentum remains constant.
+----------------------------------------
+[DUHS_2649] (Physics -> Mechanics)
+Q: What is the number of revolutions in 720 degrees?
+Options: A. 4 | B. 1 | C. 2 | D. 3
+Answer: C. 2
+Explanation: 720 / 360 = 2 revolutions.
+----------------------------------------
+[DUHS_2650] (Physics -> Mechanics)
+Q: A particle moves in a circle of radius 2 m with a constant angular acceleration of 3 rad/s^2. If it starts from rest, the angular displacement after 2 seconds is:
+Options: A. 4 rad | B. 6 rad | C. 8 rad | D. 12 rad
+Answer: B. 6 rad
+Explanation: theta = omega_0 t + 0.5 alpha t^2 = 0 + 0.5 * 3 * (2)^2 = 6 rad.
+----------------------------------------
+[DUHS_2651] (Physics -> Mechanics)
+Q: What is the degree rotation in two hours?
+Options: A. 15 degrees | B. 30 degrees | C. 45 degrees | D. 60 degrees
+Answer: B. 30 degrees
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2652] (Physics -> Mechanics)
+Q: How many revolutions are present in 3pi radians?
+Options: A. 1/60 | B. 3/2 | C. 2/3 | D. 3
+Answer: B. 3/2
+Explanation: 3pi / 2pi = 1.5 = 3/2 revolutions.
+----------------------------------------
+[DUHS_2653] (Physics -> Mechanics)
+Q: What is the time for one revolution when omega = 3 rad/s?
+Options: A. 0.67 s | B. 1.3 s | C. 1 s | D. 2.1 s
+Answer: D. 2.1 s
+Explanation: T = 2pi / omega = 2 * 3.1416 / 3 = 2.09 s ~ 2.1 s.
+----------------------------------------
+[DUHS_2654] (Physics -> Mechanics)
+Q: One radian is equal to:
+Options: A. 180 degrees | B. 57.1 degrees | C. 57.3 degrees | D. 90 degrees
+Answer: C. 57.3 degrees
+Explanation: 1 radian = 180 / pi ~ 57.3 degrees.
+----------------------------------------
+[DUHS_2655] (Physics -> Mechanics)
+Q: What is the angular velocity at 400 rpm?
+Options: A. 51.2 rad/s | B. 41.9 rad/s | C. 45.2 rad/s | D. 38.5 rad/s
+Answer: B. 41.9 rad/s
+Explanation: omega = 400 * 2 * 3.1416 / 60 = 41.88 rad/s ~ 41.9 rad/s.
+----------------------------------------
+[DUHS_2656] (Physics -> Mechanics)
+Q: Centripetal force in angular terms is:
+Options: A. m r omega | B. m r omega^2 | C. m r^2 omega | D. m^2 r omega
+Answer: B. m r omega^2
+Explanation: Centripetal force F_c = m v^2 / r = m r omega^2.
+----------------------------------------

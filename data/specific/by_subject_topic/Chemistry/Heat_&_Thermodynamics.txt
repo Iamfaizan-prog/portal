@@ -1,0 +1,24 @@
+[DUHS_0091] (Chemistry -> Heat & Thermodynamics)
+Q: Which process is endothermic?
+Options: Evaporation | Respiration | Combustion | Condensation
+Answer: Evaporation
+Explanation: Evaporation absorbs heat; boiling and sublimation are also endothermic, but among the single-best listed options evaporation is endothermic.
+----------------------------------------
+[DUHS_1433] (Chemistry -> Heat & Thermodynamics)
+Q: Chemical reactions accompanied by the absorption of energy are called:
+Options: Exothermic reaction | Endothermic reaction | Both | All
+Answer: Endothermic reaction
+Explanation: Endothermic reactions absorb heat energy from their surroundings.
+----------------------------------------
+[DUHS_1435] (Chemistry -> Heat & Thermodynamics)
+Q: "Energy can neither be created nor destroyed, although it may change from one form to another" refers to:
+Options: 1st law of thermodynamics | Law of conservation of energy | 2nd law of thermodynamics | Both a & b
+Answer: Both a & b
+Explanation: This statement defines both the law of conservation of energy and the first law of thermodynamics.
+----------------------------------------
+[DUHS_1436] (Chemistry -> Heat & Thermodynamics)
+Q: 1 calorie is equal to:
+Options: 2.134 J | 4.184 J | 3.4578 J | 7.467 J
+Answer: 4.184 J
+Explanation: 1 calorie is approximately equal to 4.184 joules.
+----------------------------------------

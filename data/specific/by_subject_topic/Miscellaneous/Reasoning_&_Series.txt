@@ -1,0 +1,54 @@
+[DUHS_2531] (Miscellaneous -> Reasoning & Series)
+Q: Find the next term in the series: B, E, H, K, N, ?
+Options: A. O | B. P | C. Q | D. R
+Answer: C. Q
+Explanation: Alphabet letters advance by +3: B(+3)=E, E(+3)=H, H(+3)=K, K(+3)=N, N(+3)=Q.
+----------------------------------------
+[DUHS_2532] (Miscellaneous -> Reasoning & Series)
+Q: Find the missing term in the series: Z, X, V, T, R, ?
+Options: A. O | B. P | C. Q | D. N
+Answer: B. P
+Explanation: Alphabet letters decrease backwards by 2: Z, X, V, T, R, P.
+----------------------------------------
+[DUHS_2533] (Miscellaneous -> Reasoning & Series)
+Q: What comes next in the series: A, C, F, J, O, ?
+Options: A. S | B. T | C. U | D. V
+Answer: B. T
+Explanation: Increments increase by 1 each step: +2 (C), +3 (F), +4 (J), +5 (O), +6 (T).
+----------------------------------------
+[DUHS_2534] (Miscellaneous -> Reasoning & Series)
+Q: Find the missing term: BD, GI, LN, QS, ?
+Options: A. UX | B. VW | C. VX | D. WY
+Answer: C. VX
+Explanation: Letter pairs advance by +5 positions each time: B(+5)=G(+5)=L(+5)=Q(+5)=V; D(+5)=I(+5)=N(+5)=S(+5)=X.
+----------------------------------------
+[DUHS_2535] (Miscellaneous -> Reasoning & Series)
+Q: Find the next term in the series: AZ, CX, EV, GT, ?
+Options: A. HS | B. IR | C. JQ | D. KP
+Answer: B. IR
+Explanation: First letters increase by +2 (A, C, E, G, I); second letters decrease by -2 (Z, X, V, T, R).
+----------------------------------------
+[DUHS_2536] (Miscellaneous -> Reasoning & Series)
+Q: What term comes next: 2A, 4C, 8E, 16G, ?
+Options: A. 24H | B. 32I | C. 32J | D. 64I
+Answer: B. 32I
+Explanation: Numbers double (2, 4, 8, 16, 32); letters advance by +2 (A, C, E, G, I).
+----------------------------------------
+[DUHS_2537] (Miscellaneous -> Reasoning & Series)
+Q: Find the next term: Z1A, X2D, V6G, T24J, ?
+Options: A. R120M | B. S120M | C. R96M | D. Q120N
+Answer: A. R120M
+Explanation: Letters step back by 2 (Z, X, V, T, R); numbers multiply sequentially (1*2=2, 2*3=6, 6*4=24, 24*5=120); letters step forward by 3 (A, D, G, J, M).
+----------------------------------------
+[DUHS_2538] (Miscellaneous -> Reasoning & Series)
+Q: Identify the next term: ABC, EFG, IJK, MNO, ?
+Options: A. PQR | B. QRS | C. STU | D. RST
+Answer: B. QRS
+Explanation: Sequence blocks advance by 4 starting letters: ABC, EFG (skip D), IJK (skip H), MNO (skip L), QRS (skip P).
+----------------------------------------
+[DUHS_2539] (Miscellaneous -> Reasoning & Series)
+Q: Find the term that does not fit into the following sequence: B2Y, D3W, F5U, H9S, J11Q
+Options: A. D3W | B. F5U | C. H9S | D. J11Q
+Answer: C. H9S
+Explanation: Numbers are prime numbers (2, 3, 5, 7, 11). H should be paired with 7 (H7S), making H9S the anomaly.
+----------------------------------------

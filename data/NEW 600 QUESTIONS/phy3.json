@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "PHY_401",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The rate of change of linear momentum of a body is equal to its:",
+    "options": ["Kinetic energy", "Power", "Net external force", "Angular momentum"],
+    "correct_answer": "Net external force",
+    "explanation": "Newton's second law states that the net external force acting on a body equals dp/dt.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_402",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The magnitude of the electric dipole moment of two charges +q and −q separated by distance d is:",
+    "options": ["qd", "q/d", "qd²", "d/q"],
+    "correct_answer": "qd",
+    "explanation": "The electric dipole moment magnitude is defined as charge magnitude multiplied by separation distance: p = qd.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_403",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The displacement of a particle executing SHM is given by x = A sin ωt. Its initial velocity is:",
+    "options": ["Zero", "−Aω", "Aω²", "Aω"],
+    "correct_answer": "Aω",
+    "explanation": "v(t) = dx/dt = Aω cos(ωt); at t = 0, v(0) = Aω cos(0) = Aω.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_404",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "According to Charles's law, the volume of a fixed mass of an ideal gas at constant pressure is directly proportional to its:",
+    "options": ["Celsius temperature", "Absolute temperature", "Density", "Molecular mass"],
+    "correct_answer": "Absolute temperature",
+    "explanation": "Charles's law states that at constant pressure, V ∝ T (where T is absolute temperature in kelvins).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_405",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A magnetic field can change which property of a moving charged particle without changing its kinetic energy?",
+    "options": ["Mass", "Charge", "Direction of momentum", "Speed"],
+    "correct_answer": "Direction of momentum",
+    "explanation": "Magnetic force is always perpendicular to velocity, doing zero work and changing direction without altering speed or kinetic energy.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_406",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A projectile is launched horizontally at 10 m/s and remains in the air for 3 seconds. Its horizontal displacement is:",
+    "options": ["13 m", "30 m", "3.33 m", "60 m"],
+    "correct_answer": "30 m",
+    "explanation": "x = vx × t = 10 m/s × 3 s = 30 m.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_407",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Two identical cells, each having an emf of 1.5 V, are connected in series in the same direction. Their total emf is:",
+    "options": ["3 V", "0.75 V", "1.5 V", "4.5 V"],
+    "correct_answer": "3 V",
+    "explanation": "For series aiding cells, total emf is Etotal = E1 + E2 = 1.5 V + 1.5 V = 3 V.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_408",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electrostatic force between two stationary point charges is an example of a:",
+    "options": ["Contact force", "Nuclear force", "Viscous force", "Non-contact force"],
+    "correct_answer": "Non-contact force",
+    "explanation": "Electrostatic interaction is mediated by the electric field across space without physical contact.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_409",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "Which of the following particles has no electric charge and is present in the atomic nucleus?",
+    "options": ["Electron", "Proton", "Neutron", "Positron"],
+    "correct_answer": "Neutron",
+    "explanation": "Neutrons are electrically neutral nucleons residing within the atomic nucleus.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_410",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "One henry is equivalent to:",
+    "options": ["A/Wb", "Wb/A", "Wb A", "V/A"],
+    "correct_answer": "Wb/A",
+    "explanation": "From flux linkage NΦ = LI, self-inductance L = NΦ/I, so 1 H = 1 Wb/A.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_411",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The work done by gravity on a body moving vertically upward is:",
+    "options": ["Negative", "Positive", "Always zero", "Infinite"],
+    "correct_answer": "Negative",
+    "explanation": "Gravitational force acts downward while displacement is upward (θ = 180°), so W = mg·d cos(180°) < 0.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_412",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A simple pendulum taken from Earth to the Moon will have a time period that is:",
+    "options": ["Smaller", "Unchanged", "Greater", "Zero"],
+    "correct_answer": "Greater",
+    "explanation": "Since T = 2π√(l/g) and lunar gravitational acceleration is roughly g/6, the time period increases.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_413",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Electronics & Semiconductors",
+    "question": "The resistance of a semiconductor generally changes with increasing temperature by:",
+    "options": ["Increasing continuously", "Remaining constant", "Becoming infinite", "Decreasing"],
+    "correct_answer": "Decreasing",
+    "explanation": "Semiconductors possess a negative temperature coefficient of resistance; heat breaks covalent bonds to release charge carriers.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_414",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The pressure of a fixed quantity of an ideal gas at constant volume is directly proportional to its:",
+    "options": ["Absolute temperature", "Molecular mass", "Volume", "Reciprocal temperature"],
+    "correct_answer": "Absolute temperature",
+    "explanation": "Gay-Lussac's law states that at constant volume, P ∝ T (absolute temperature).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_415",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic force per unit length between two long parallel current-carrying conductors is directly proportional to:",
+    "options": ["The distance between them", "The product of their currents", "The square of their separation", "The sum of their resistances"],
+    "correct_answer": "The product of their currents",
+    "explanation": "F/L = (μ0 I1 I2) / (2πd), which is directly proportional to the product I1 I2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_416",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "Which of the following is a nonconservative force?",
+    "options": ["Gravitational force", "Electrostatic force", "Frictional force", "Ideal spring force"],
+    "correct_answer": "Frictional force",
+    "explanation": "Friction dissipates mechanical energy into heat and the work done depends on the path taken.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_417",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A transformer core is generally made of soft iron because it has:",
+    "options": ["High electrical resistance only", "Low magnetic permeability", "High retentivity", "High magnetic permeability and low hysteresis loss"],
+    "correct_answer": "High magnetic permeability and low hysteresis loss",
+    "explanation": "Soft iron easily magnetizes and demagnetizes with narrow hysteresis loops, minimizing energy loss.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_418",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The emission of electrons from a heated metal surface is called:",
+    "options": ["Thermionic emission", "Photoelectric emission", "Nuclear emission", "Pair production"],
+    "correct_answer": "Thermionic emission",
+    "explanation": "Thermal excitation imparting sufficient energy for electrons to overcome the surface work function is thermionic emission.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_419",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body moving in a straight line with uniform acceleration has an acceleration-time graph that is:",
+    "options": ["Parabolic", "Vertical", "Horizontal", "Circular"],
+    "correct_answer": "Horizontal",
+    "explanation": "Uniform acceleration is constant over time, yielding a flat horizontal line parallel to the time axis.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_420",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The magnitude of the electric field in a uniform field between parallel plates separated by distance d and having potential difference V is:",
+    "options": ["Vd", "V/d", "d/V", "V²/d"],
+    "correct_answer": "V/d",
+    "explanation": "In a uniform electric field, the potential gradient magnitude is E = V/d.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_421",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "One joule is equal to:",
+    "options": ["One newton per metre", "One watt per second", "One kilogram per second", "One newton-metre"],
+    "correct_answer": "One newton-metre",
+    "explanation": "Work W = F · d; 1 joule is defined as 1 newton acting through a displacement of 1 metre (1 N·m).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_422",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "If the frequency of an oscillator is doubled, its time period becomes:",
+    "options": ["Half", "Double", "Four times", "Unchanged"],
+    "correct_answer": "Half",
+    "explanation": "Time period T = 1/f; doubling frequency reduces the period to half.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_423",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The balanced condition of a Wheatstone bridge with arms P, Q, R and S is:",
+    "options": ["P + Q = R + S", "PQ = RS", "P/Q = R/S", "P/R = S/Q"],
+    "correct_answer": "P/Q = R/S",
+    "explanation": "A Wheatstone bridge has zero galvanometer current when the arm resistance ratios balance: P/Q = R/S.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_424",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The SI unit of the Boltzmann constant is:",
+    "options": ["J/mol", "J/K", "J kg⁻¹ K⁻¹", "N/K"],
+    "correct_answer": "J/K",
+    "explanation": "From E = (3/2)kT, k = E/T, giving SI units of joules per kelvin (J/K).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_425",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The nucleus of ordinary hydrogen contains:",
+    "options": ["One proton and one neutron", "Two protons", "One neutron only", "One proton only"],
+    "correct_answer": "One proton only",
+    "explanation": "Protium (¹H) contains 1 proton and 0 neutrons in its nucleus.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_426",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The emf induced in a coil is greatest when the magnetic flux linkage changes:",
+    "options": ["Most rapidly", "Most slowly", "At zero rate", "Only when the circuit resistance is infinite"],
+    "correct_answer": "Most rapidly",
+    "explanation": "Induced emf magnitude |ε| = N|dΦ/dt| is directly proportional to the rate of flux change.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_427",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A person walks 5 m east and then 5 m west. The magnitude of the resultant displacement is:",
+    "options": ["10 m", "5 m", "Zero", "25 m"],
+    "correct_answer": "Zero",
+    "explanation": "Returning to the starting point results in zero net vector displacement.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_428",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "When a dielectric is inserted into an isolated charged capacitor, its potential difference:",
+    "options": ["Increases", "Remains constant", "Becomes infinite", "Decreases"],
+    "correct_answer": "Decreases",
+    "explanation": "Because charge Q is fixed and capacitance increases (C = K C0), V = Q/C decreases to V0/K.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_429",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The superposition of two coherent waves produces the phenomenon of:",
+    "options": ["Refraction", "Interference", "Dispersion", "Polarization only"],
+    "correct_answer": "Interference",
+    "explanation": "Interference results from the linear superposition of two coherent waves with constant phase relationship.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_430",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The SI unit of current density is:",
+    "options": ["A/m²", "A m²", "C/m", "A/m"],
+    "correct_answer": "A/m²",
+    "explanation": "Current density J = I/A is measured in amperes per square metre (A/m²).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_431",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A projectile is launched with speed u at an angle of 90° to the horizontal. Its horizontal range on returning to its initial level is:",
+    "options": ["u²/g", "2u/g", "Zero", "u/g"],
+    "correct_answer": "Zero",
+    "explanation": "Launched straight up, the motion is purely vertical with no horizontal velocity component, so range is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_432",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The heat required to raise the temperature of a mass m by ΔT is given by:",
+    "options": ["Q = mc/ΔT", "Q = mcΔT", "Q = mΔT/c", "Q = cΔT/m"],
+    "correct_answer": "Q = mcΔT",
+    "explanation": "Sensible heat transfer is given by Q = mcΔT, where c is specific heat capacity.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_433",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic flux through a plane surface of area A in a uniform magnetic field B is given by:",
+    "options": ["BA sin θ, where θ is the angle with the normal", "B/A", "A/B", "BA cos θ, where θ is the angle with the normal"],
+    "correct_answer": "BA cos θ, where θ is the angle with the normal",
+    "explanation": "Φ = B · A = BA cos θ, where θ is the angle between B and the normal area vector.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_434",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "A radioactive sample undergoes decay for one half-life. The percentage of original nuclei that have decayed is:",
+    "options": ["50%", "25%", "75%", "100%"],
+    "correct_answer": "50%",
+    "explanation": "After one half-life, exactly 50% of parent nuclei remain and 50% have decayed.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_435",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body falls freely from rest. In the absence of air resistance, its mechanical energy:",
+    "options": ["Continuously increases", "Continuously decreases", "Remains constant", "Becomes zero"],
+    "correct_answer": "Remains constant",
+    "explanation": "Under conservative gravitational force, the sum of kinetic and potential energy is conserved.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_436",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "If the current in an ideal inductor is doubled, the energy stored in its magnetic field becomes:",
+    "options": ["Double", "Four times", "Half", "Unchanged"],
+    "correct_answer": "Four times",
+    "explanation": "Stored magnetic energy U = ½LI²; doubling current quadruples energy by (2)² = 4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_437",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electric field lines of an electrostatic field:",
+    "options": ["Always form closed loops", "Intersect at right angles", "Exist only inside conductors", "Never intersect one another"],
+    "correct_answer": "Never intersect one another",
+    "explanation": "If field lines intersected, electric field intensity would have two distinct directions at a single point, which is physically impossible.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_438",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The displacement amplitude of a particle executing SHM represents its:",
+    "options": ["Maximum displacement from the mean position", "Total distance travelled in one cycle", "Minimum displacement", "Average velocity"],
+    "correct_answer": "Maximum displacement from the mean position",
+    "explanation": "Amplitude A is the peak magnitude of displacement measured from the central equilibrium point.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_439",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A wire is stretched to twice its original length without changing its volume or resistivity. Its resistance becomes:",
+    "options": ["Twice", "Half", "Four times", "Unchanged"],
+    "correct_answer": "Four times",
+    "explanation": "Doubling length at constant volume halves cross-sectional area (A' = A/2), so R' = ρ(2L)/(A/2) = 4R.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_440",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The approximate value of Planck's constant is:",
+    "options": ["1.6 × 10⁻¹⁹ J s", "6.63 × 10⁻³⁴ J s", "9.1 × 10⁻³¹ J s", "6.67 × 10⁻¹¹ J s"],
+    "correct_answer": "6.63 × 10⁻³⁴ J s",
+    "explanation": "Planck's constant h ≈ 6.626 × 10⁻³⁴ J·s.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_441",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body moving with uniform speed around a circular path has a continuously changing:",
+    "options": ["Velocity", "Mass", "Kinetic energy", "Speed"],
+    "correct_answer": "Velocity",
+    "explanation": "Even at constant scalar speed, the tangential direction of motion continuously rotates, changing velocity vector.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_442",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "During the adiabatic expansion of an ideal gas against external pressure, its temperature generally:",
+    "options": ["Increases", "Remains constant", "Becomes infinite", "Decreases"],
+    "correct_answer": "Decreases",
+    "explanation": "The gas performs work at the expense of its own internal energy (ΔU = -W), causing a temperature drop.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_443",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The SI unit of magnetic dipole moment is:",
+    "options": ["T/m", "Wb/m", "A m²", "A/m²"],
+    "correct_answer": "A m²",
+    "explanation": "Magnetic dipole moment m = IA has units of ampere-square metre (A·m² or J/T).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_444",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A capacitor of capacitance 5 μF is connected across a potential difference of 10 V. The charge stored is:",
+    "options": ["0.5 μC", "50 μC", "15 μC", "5 μC"],
+    "correct_answer": "50 μC",
+    "explanation": "Q = CV = 5 μF × 10 V = 50 μC.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_445",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "If the same net force acts separately on two bodies of different masses, the lighter body experiences:",
+    "options": ["Smaller acceleration", "Equal acceleration", "Zero acceleration", "Greater acceleration"],
+    "correct_answer": "Greater acceleration",
+    "explanation": "From a = F/m, acceleration is inversely proportional to mass under identical applied force.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_446",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The energy released in nuclear reactions is primarily due to:",
+    "options": ["Conversion of mass difference into energy", "Formation of chemical bonds only", "Conversion of charge into mass", "Gravitational attraction between atoms"],
+    "correct_answer": "Conversion of mass difference into energy",
+    "explanation": "Nuclear energy originates from mass defect converted via E = Δmc².",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_447",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The primary and secondary coils of an ordinary transformer are coupled through:",
+    "options": ["Electrostatic attraction", "A direct electrical connection", "A common magnetic flux", "Gravitational interaction"],
+    "correct_answer": "A common magnetic flux",
+    "explanation": "Transformers transfer electrical energy purely through alternating mutual magnetic flux linking both windings.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_448",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The acceleration of a particle executing SHM is related to displacement x by:",
+    "options": ["a = ωx", "a = −ω²x", "a = ω²/x", "a = −ω/x"],
+    "correct_answer": "a = −ω²x",
+    "explanation": "Linear SHM is defined by the acceleration differential equation a = -ω²x.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_449",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A 60 W electric bulb is connected to a 12 V supply. The current drawn by the bulb is:",
+    "options": ["720 A", "0.2 A", "12 A", "5 A"],
+    "correct_answer": "5 A",
+    "explanation": "I = P/V = 60 W / 12 V = 5 A.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_450",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "According to de Broglie's hypothesis, wave properties are associated with:",
+    "options": ["Moving material particles", "Photons only", "Stationary electric fields only", "Sound waves only"],
+    "correct_answer": "Moving material particles",
+    "explanation": "De Broglie proposed wave-particle duality, attributing matter waves (λ = h/p) to moving material particles.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_451",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body is projected horizontally from a height h. Neglecting air resistance, its time of flight is:",
+    "options": ["√(h/2g)", "h/g", "√(2h/g)", "2gh"],
+    "correct_answer": "√(2h/g)",
+    "explanation": "Initial vertical velocity is zero; from h = ½gt², time of flight is t = √(2h/g).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_452",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The area enclosed by a complete cycle on a pressure-volume diagram represents the:",
+    "options": ["Change in temperature", "Magnitude of net work done during the cycle", "Change in mass", "Total internal energy"],
+    "correct_answer": "Magnitude of net work done during the cycle",
+    "explanation": "Work is ∮ P dV, geometrically equivalent to the enclosed cyclic area on a P-V indicator diagram.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_453",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A charged particle enters a uniform magnetic field at an oblique angle to the field. Its path is generally:",
+    "options": ["Straight", "Parabolic", "Elliptical", "Helical"],
+    "correct_answer": "Helical",
+    "explanation": "Parallel velocity produces uniform linear translation while perpendicular velocity causes circular motion, yielding a helix.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_454",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The equivalent capacitance of capacitors connected in series is smaller than:",
+    "options": ["The smallest individual capacitance", "The largest capacitance only", "Their average capacitance only", "Their difference in every case"],
+    "correct_answer": "The smallest individual capacitance",
+    "explanation": "Reciprocal summation (1/Ceq = Σ 1/Ci) makes the equivalent series capacitance smaller than the least component.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_455",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The speed of a transverse wave on a stretched string is given by:",
+    "options": ["v = T/μ", "v = √(μ/T)", "v = √(T/μ)", "v = Tμ"],
+    "correct_answer": "v = √(T/μ)",
+    "explanation": "Wave velocity on a string depends on tension T and linear mass density μ as v = √(T/μ).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_456",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "Which of the following radiations consists of electromagnetic waves?",
+    "options": ["Alpha particles", "Gamma rays", "Beta-minus particles", "Beta-plus particles"],
+    "correct_answer": "Gamma rays",
+    "explanation": "Gamma rays are high-frequency electromagnetic radiation; alpha and beta emissions consist of charged particles.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_457",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A transformer is used to transmit electrical power at high voltage mainly to:",
+    "options": ["Increase the frequency", "Increase the resistance of transmission wires", "Increase the transmission current", "Reduce current and power losses"],
+    "correct_answer": "Reduce current and power losses",
+    "explanation": "Stepping up voltage reduces line current, significantly minimizing Joule heating losses (I²R) in grid transmission lines.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_458",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "At the mean position of an ideal spring oscillator, its restoring force is:",
+    "options": ["Zero", "Maximum", "Equal to its weight in every case", "Infinite"],
+    "correct_answer": "Zero",
+    "explanation": "At equilibrium (x = 0), spring extension is zero, so Hooke's restoring force F = -kx is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_459",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "Which of the following pairs contains quantities having identical dimensions?",
+    "options": ["Force and energy", "Power and pressure", "Work and torque", "Velocity and acceleration"],
+    "correct_answer": "Work and torque",
+    "explanation": "Both work and torque share the dimensional formula [ML²T⁻²].",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_460",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The net electric flux through a closed surface containing no net electric charge is:",
+    "options": ["Infinite", "Zero", "Always positive", "Always negative"],
+    "correct_answer": "Zero",
+    "explanation": "By Gauss's law, ∮ E · dA = Qenclosed/ε0; when Qenclosed = 0, net flux is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_461",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "When a body is at rest on a horizontal surface with no horizontal applied force, its static frictional force is:",
+    "options": ["Equal to its weight", "Maximum", "Equal to the normal reaction", "Zero"],
+    "correct_answer": "Zero",
+    "explanation": "Static friction is a self-adjusting reaction force; with no impending horizontal motion, it is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_462",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The value of gravitational acceleration at the centre of an ideal spherically symmetric Earth is:",
+    "options": ["Zero", "9.8 m/s²", "Infinite", "19.6 m/s²"],
+    "correct_answer": "Zero",
+    "explanation": "Gravitational attractions from all surrounding spherical shell segments symmetrically cancel to zero at the core.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_463",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "For an ideal diatomic gas at ordinary temperatures, the ratio of molar heat capacities is approximately:",
+    "options": ["5/3", "3/2", "7/5", "2"],
+    "correct_answer": "7/5",
+    "explanation": "With 3 translational and 2 rotational degrees of freedom (f = 5), γ = (f + 2)/f = 7/5 = 1.4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_464",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The frequency of revolution of a nonrelativistic charged particle moving perpendicular to a uniform magnetic field is:",
+    "options": ["2πm/ q B", "qB/2πm", "q m/2πB", "Bm/2π q"],
+    "correct_answer": "qB/2πm",
+    "explanation": "Cyclotron frequency is fc = ω/(2π) = qB / (2πm).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_465",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body initially possesses kinetic energy of 20 J. If a net positive work of 30 J is done on it, its final kinetic energy is:",
+    "options": ["50 J", "10 J", "30 J", "600 J"],
+    "correct_answer": "50 J",
+    "explanation": "By work-energy theorem: KEf = KEi + Wnet = 20 J + 30 J = 50 J.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_466",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Electronics & Semiconductors",
+    "question": "A trivalent impurity added to pure silicon produces a:",
+    "options": ["Metallic conductor", "Superconductor", "n-type semiconductor", "p-type semiconductor"],
+    "correct_answer": "p-type semiconductor",
+    "explanation": "Trivalent acceptor atoms (e.g., boron, aluminum) create valence electron deficiencies (holes), creating p-type material.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_467",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The RMS value of a sinusoidal alternating current having peak value I₀ is:",
+    "options": ["2I₀", "I₀/2", "I₀/√2", "√2I₀"],
+    "correct_answer": "I₀/√2",
+    "explanation": "For sinusoidal waveforms, root-mean-square current is Irms = I0 / √2 ≈ 0.707 I0.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_468",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A moving body collides with an identical stationary body in a perfectly elastic head-on collision. After the collision, the first body:",
+    "options": ["Doubles its velocity", "Comes to rest", "Continues with its original velocity", "Moves backward with twice its initial speed"],
+    "correct_answer": "Comes to rest",
+    "explanation": "In an elastic collision between equal masses, the moving body transfers its entire momentum and stops.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_469",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "After one time constant, a capacitor charging from zero through a resistor reaches approximately what percentage of its final charge?",
+    "options": ["37%", "50%", "100%", "63%"],
+    "correct_answer": "63%",
+    "explanation": "q(τ) = Qmax(1 - e⁻¹) = Qmax(1 - 0.368) ≈ 0.632 Qmax (63%).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_470",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The half-life of a radioactive isotope is generally unaffected by ordinary changes in:",
+    "options": ["Temperature and pressure", "Nuclear structure", "Decay constant", "Nuclear composition"],
+    "correct_answer": "Temperature and pressure",
+    "explanation": "Radioactive decay is an intrinsic spontaneous nuclear process unaffected by external chemical or physical parameters.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_471",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The centripetal acceleration of a body moving with speed v in a circle of radius r is:",
+    "options": ["vr²", "v/r²", "v²/r", "r/v²"],
+    "correct_answer": "v²/r",
+    "explanation": "Centripetal acceleration is directed toward the center of the path with magnitude ac = v²/r.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_472",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The value of the universal gas constant is approximately:",
+    "options": ["1.38 J mol⁻¹ K⁻¹", "8.31 J mol⁻¹ K⁻¹", "9.81 J mol⁻¹ K⁻¹", "6.63 J mol⁻¹ K⁻¹"],
+    "correct_answer": "8.31 J mol⁻¹ K⁻¹",
+    "explanation": "The universal molar gas constant R ≈ 8.314 J·mol⁻¹·K⁻¹.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_473",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic field at the centre of a circular coil increases when the number of turns is:",
+    "options": ["Decreased", "Reduced to zero", "Unchanged while current decreases", "Increased, keeping other quantities constant"],
+    "correct_answer": "Increased, keeping other quantities constant",
+    "explanation": "B = μ0NI/(2R); field strength is directly proportional to number of turns N.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_474",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "Which electromagnetic radiation is commonly used for thermal imaging?",
+    "options": ["Infrared radiation", "Gamma radiation", "Ultraviolet radiation", "X-rays"],
+    "correct_answer": "Infrared radiation",
+    "explanation": "Warm bodies radiate thermal blackbody energy predominantly in the infrared spectrum.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_475",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The power required to lift a body of weight W vertically upward with constant speed v is:",
+    "options": ["W/v", "v/W", "Wv", "Wv²"],
+    "correct_answer": "Wv",
+    "explanation": "P = F · v = Wv for uniform upward motion against gravity.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_476",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The phenomenon responsible for electromagnetic braking in many devices is:",
+    "options": ["Photoelectric emission", "Eddy currents", "Electrostatic induction", "Nuclear fission"],
+    "correct_answer": "Eddy currents",
+    "explanation": "Induced eddy currents in rotating conductors generate opposing magnetic fields that exert smooth braking torque.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_477",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The energy of an electron in the second Bohr orbit of hydrogen is:",
+    "options": ["−13.6 eV", "+3.4 eV", "−1.51 eV", "−3.4 eV"],
+    "correct_answer": "−3.4 eV",
+    "explanation": "E2 = -13.6 eV / 2² = -13.6 / 4 = -3.4 eV.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_478",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A simple pendulum suspended inside a freely falling lift will have an effective gravitational acceleration of:",
+    "options": ["Zero", "g", "2g", "g/2"],
+    "correct_answer": "Zero",
+    "explanation": "In free fall, downward acceleration equals g, making geff = g - g = 0 (infinite period / no oscillation).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_479",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "Which of the following is a derived SI unit?",
+    "options": ["Kilogram", "Kelvin", "Newton", "Ampere"],
+    "correct_answer": "Newton",
+    "explanation": "Newton (N = kg·m/s²) is derived from the fundamental base units kg, m, and s.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_480",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The pressure due to a liquid of density ρ at depth h below its free surface is:",
+    "options": ["ρg/h", "ρgh", "gh/ρ", "ρh/g"],
+    "correct_answer": "ρgh",
+    "explanation": "Hydrostatic gauge pressure exerted by a fluid column of depth h is P = ρgh.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_481",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The impedance of a series RLC circuit is given by:",
+    "options": ["R + Xₗ + X꜀", "R² + Xₗ²", "√(R² + Xₗ² + X꜀²)", "√[R² + (Xₗ − X꜀)²]"],
+    "correct_answer": "√[R² + (Xₗ − X꜀)²]",
+    "explanation": "Total impedance combines resistive and net reactive components: Z = √[R² + (XL - XC)²].",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_482",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A car moving at 20 m/s travels at constant speed for 5 seconds. The distance covered is:",
+    "options": ["100 m", "25 m", "4 m", "50 m"],
+    "correct_answer": "100 m",
+    "explanation": "d = v × t = 20 m/s × 5 s = 100 m.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_483",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The torque produced by a force F acting at perpendicular distance d from a pivot is:",
+    "options": ["F/d", "d/F", "Fd", "Fd²"],
+    "correct_answer": "Fd",
+    "explanation": "Torque is force times perpendicular distance: τ = Fd.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_484",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electrical power consumed by a resistance R connected across a constant potential difference V is:",
+    "options": ["VR²", "V²/R", "V/R²", "R/V²"],
+    "correct_answer": "V²/R",
+    "explanation": "P = VI = V(V/R) = V²/R.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_485",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The property of a fluid that opposes relative motion between its adjacent layers is called:",
+    "options": ["Density", "Surface tension", "Compressibility", "Viscosity"],
+    "correct_answer": "Viscosity",
+    "explanation": "Viscosity represents internal fluid friction opposing shearing and layer-on-layer flow.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_486",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Two point charges of the same sign placed near each other exert:",
+    "options": ["Repulsive forces on each other", "Attractive forces on each other", "No forces on each other", "Gravitational forces only"],
+    "correct_answer": "Repulsive forces on each other",
+    "explanation": "Fundamental law of electrostatics: like charges repel each other.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_487",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "Which of the following is a commonly used detector of ionizing radiation?",
+    "options": ["Potentiometer", "Wheatstone bridge", "Geiger-Müller counter", "Transformer"],
+    "correct_answer": "Geiger-Müller counter",
+    "explanation": "A GM counter registers electrical pulses produced by the ionization of gas by incident nuclear radiation.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_488",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A coil of 10 turns experiences a change in magnetic flux of 2 Wb per turn in 5 seconds. The magnitude of average induced emf is:",
+    "options": ["20 V", "4 V", "10 V", "2 V"],
+    "correct_answer": "4 V",
+    "explanation": "|ε| = N(ΔΦ/Δt) = 10 × (2 Wb / 5 s) = 4 V.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_489",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The resultant of two vectors of equal magnitude acting in opposite directions is:",
+    "options": ["Twice either vector", "Equal to either vector", "Perpendicular to both vectors", "Zero"],
+    "correct_answer": "Zero",
+    "explanation": "R = A - A = 0; collinear opposing vectors of equal magnitude cancel.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_490",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "Constructive interference occurs when the path difference between two coherent waves initially in phase is:",
+    "options": ["An integral multiple of wavelength", "Always half a wavelength", "Always one-quarter wavelength", "Always three-quarters of a wavelength"],
+    "correct_answer": "An integral multiple of wavelength",
+    "explanation": "Constructive wave addition requires path difference Δx = nλ (where n = 0, 1, 2...).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_491",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electrostatic potential energy of two opposite point charges, taking zero potential energy at infinity, is:",
+    "options": ["Positive", "Zero", "Negative", "Infinite"],
+    "correct_answer": "Negative",
+    "explanation": "U = k(+q)(-q)/r = -kq²/r; opposite charges form an attractive bound system with negative potential energy.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_492",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A fuse is connected in series with an electrical appliance primarily to protect it against:",
+    "options": ["Low voltage only", "Excessive current", "Low temperature", "Low resistance of the appliance casing"],
+    "correct_answer": "Excessive current",
+    "explanation": "A fuse wire melts via Joule heating when current exceeds its safety rating, breaking the circuit.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_493",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A freely oscillating system in the absence of damping vibrates at its:",
+    "options": ["Threshold frequency", "Forced frequency only", "Critical velocity", "Natural frequency"],
+    "correct_answer": "Natural frequency",
+    "explanation": "An undisturbed, undamped oscillating system vibrates spontaneously at its characteristic natural frequency.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_494",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The approximate mass of an electron is:",
+    "options": ["9.11 × 10⁻³¹ kg", "1.67 × 10⁻²⁷ kg", "1.6 × 10⁻¹⁹ kg", "6.63 × 10⁻³⁴ kg"],
+    "correct_answer": "9.11 × 10⁻³¹ kg",
+    "explanation": "The rest mass of an electron is me ≈ 9.109 × 10⁻³¹ kg.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_495",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic flux through a closed surface is always:",
+    "options": ["Positive", "Negative", "Zero", "Infinite"],
+    "correct_answer": "Zero",
+    "explanation": "Gauss's law for magnetism (∮ B · dA = 0) confirms that isolated magnetic monopoles do not exist.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_496",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "A body of mass 2 kg has a specific heat capacity of 500 J kg⁻¹ K⁻¹. The heat required to increase its temperature by 2 K is:",
+    "options": ["500 J", "2000 J", "1000 J", "250 J"],
+    "correct_answer": "2000 J",
+    "explanation": "Q = mcΔT = 2 kg × 500 J/(kg·K) × 2 K = 2000 J.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_497",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Electronics & Semiconductors",
+    "question": "The output of an AND logic gate is high only when:",
+    "options": ["Both inputs are low", "Either input is high", "Both inputs are different", "Both inputs are high"],
+    "correct_answer": "Both inputs are high",
+    "explanation": "The Boolean AND operation Y = A · B produces a 1 output strictly when both inputs A = 1 and B = 1.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_498",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The SI unit of moment of inertia is:",
+    "options": ["kg m²", "kg m/s", "N m", "kg/m²"],
+    "correct_answer": "kg m²",
+    "explanation": "I = Σ mr² has the SI unit of kilogram-square metre (kg·m²).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_499",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The minimum energy required to ionize a hydrogen atom from its ground state is:",
+    "options": ["3.4 eV", "10.2 eV", "13.6 eV", "1.51 eV"],
+    "correct_answer": "13.6 eV",
+    "explanation": "Ground state energy is -13.6 eV; removing the electron to infinity requires +13.6 eV.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_500",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The energy source of the Sun is primarily:",
+    "options": ["Nuclear fission", "Nuclear fusion", "Chemical combustion", "Radioactive alpha decay"],
+    "correct_answer": "Nuclear fusion",
+    "explanation": "Solar energy is generated by proton-proton chain nuclear fusion of hydrogen into helium in its core.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_501",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body moving with uniform acceleration has initial velocity u and final velocity v. Its average velocity during this interval is:",
+    "options": ["u − v", "(u + v)/2", "uv", "(u − v)/2"],
+    "correct_answer": "(u + v)/2",
+    "explanation": "For uniformly accelerated linear motion, average velocity is the arithmetic mean of initial and final velocities: (u + v)/2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_502",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The torque acting on an electric dipole of moment p placed in a uniform electric field E is:",
+    "options": ["pE cos θ", "p/E", "E/p", "pE sin θ"],
+    "correct_answer": "pE sin θ",
+    "explanation": "Torque is τ = p × E, having magnitude τ = pE sin θ.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_503",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "If the spring constant of an ideal mass-spring oscillator is increased four times while its mass remains unchanged, its frequency becomes:",
+    "options": ["Twice", "Four times", "Half", "Unchanged"],
+    "correct_answer": "Twice",
+    "explanation": "Frequency f = (1/2π)√(k/m); quadrupling k scales frequency by √4 = 2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_504",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "Which of the following quantities is a thermodynamic state function?",
+    "options": ["Heat transferred", "Work done", "Internal energy", "Mechanical work during expansion"],
+    "correct_answer": "Internal energy",
+    "explanation": "Internal energy U depends strictly on the thermodynamic equilibrium state, unlike path-dependent heat and work.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_505",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A charged particle moves undeflected through mutually perpendicular electric and magnetic fields when its speed is:",
+    "options": ["EB", "E/B", "B/E", "E²/B"],
+    "correct_answer": "E/B",
+    "explanation": "Equating electric force qE and magnetic force qvB yields velocity selector speed v = E/B.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_506",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "If the initial speed of a projectile is doubled while its angle of projection remains unchanged, its horizontal range on level ground becomes:",
+    "options": ["Twice", "Half", "Four times", "Unchanged"],
+    "correct_answer": "Four times",
+    "explanation": "Range R = (u² sin 2θ)/g is proportional to u²; doubling initial speed quadruples the range.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_507",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Two identical cells connected in parallel with the same polarity have a combined emf equal to:",
+    "options": ["The emf of one cell", "Twice the emf of one cell", "Half the emf of one cell", "Zero"],
+    "correct_answer": "The emf of one cell",
+    "explanation": "Parallel connection of identical voltage sources maintains the same terminal potential difference E.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_508",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electrostatic potential of an isolated positive point charge, taking zero potential at infinity, is:",
+    "options": ["Always negative", "Always zero", "Independent of distance", "Positive"],
+    "correct_answer": "Positive",
+    "explanation": "V = +kq/r; work must be done against repulsive forces to bring a positive test charge from infinity.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_509",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The total number of protons and neutrons in a nucleus is called its:",
+    "options": ["Atomic number", "Mass number", "Charge number", "Electron number"],
+    "correct_answer": "Mass number",
+    "explanation": "Mass number A = Z + N represents the total nucleon count in the nucleus.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_510",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "If the speed of a conductor moving perpendicularly through a magnetic field is doubled, the motional emf becomes:",
+    "options": ["Twice", "Four times", "Half", "Unchanged"],
+    "correct_answer": "Twice",
+    "explanation": "Motional emf ε = Blv is directly proportional to speed v.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_511",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "Which of the following is a renewable source of energy?",
+    "options": ["Coal", "Petroleum", "Natural gas", "Solar energy"],
+    "correct_answer": "Solar energy",
+    "explanation": "Solar radiation is naturally replenishable on a human timescale, unlike depletable fossil fuels.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_512",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A simple pendulum has a time period of 2 seconds. Its frequency is:",
+    "options": ["2 Hz", "4 Hz", "0.5 Hz", "1 Hz"],
+    "correct_answer": "0.5 Hz",
+    "explanation": "f = 1/T = 1/2 s = 0.5 Hz.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_513",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The colour code of a resistor having bands brown, black and red represents a resistance of:",
+    "options": ["100 Ω", "1000 Ω", "10 Ω", "10,000 Ω"],
+    "correct_answer": "1000 Ω",
+    "explanation": "Brown = 1, Black = 0, Red = 10² multiplier: 10 × 10² = 1000 Ω (1 kΩ).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_514",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "Heat transfer through a vacuum occurs by:",
+    "options": ["Conduction", "Convection", "Molecular diffusion", "Radiation"],
+    "correct_answer": "Radiation",
+    "explanation": "Thermal radiation propagates via electromagnetic waves without requiring any physical matter medium.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_515",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic force between two long parallel conductors becomes half when their separation is:",
+    "options": ["Doubled", "Halved", "Reduced to one-fourth", "Kept unchanged"],
+    "correct_answer": "Doubled",
+    "explanation": "F/L ∝ 1/d; doubling the separation d reduces the force to half.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_516",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The gravitational potential energy of a body of mass m at distance r from the centre of a planet of mass M, taking zero at infinity, is:",
+    "options": ["GMm/r", "GMm/r²", "−GMm/r", "−GMr/m"],
+    "correct_answer": "−GMm/r",
+    "explanation": "Gravitational field is attractive; setting zero reference at infinity yields U(r) = -GMm/r.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_517",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "Hysteresis loss in a transformer core occurs due to:",
+    "options": ["Electrostatic attraction", "Repeated magnetization and demagnetization", "Nuclear disintegration", "Constant electric charge"],
+    "correct_answer": "Repeated magnetization and demagnetization",
+    "explanation": "Cyclic alternating magnetic fields repeatedly reverse magnetic domain alignments, dissipating energy as heat.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_518",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "One electron volt is approximately equal to:",
+    "options": ["9.11 × 10⁻³¹ J", "6.63 × 10⁻³⁴ J", "1.67 × 10⁻²⁷ J", "1.6 × 10⁻¹⁹ J"],
+    "correct_answer": "1.6 × 10⁻¹⁹ J",
+    "explanation": "1 eV = qe × 1 V = 1.6 × 10⁻¹⁹ C × 1 V = 1.6 × 10⁻¹⁹ J.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_519",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body has zero displacement after completing a journey. Its average velocity for the entire journey is:",
+    "options": ["Zero", "Equal to its average speed", "Maximum", "Infinite"],
+    "correct_answer": "Zero",
+    "explanation": "Average velocity = total displacement / total time; with zero displacement, average velocity is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_520",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Electrostatic shielding is based on the fact that a closed conducting enclosure in electrostatic equilibrium can protect its empty interior from:",
+    "options": ["Gravitational fields", "All electromagnetic radiation", "External static electric fields", "Nuclear radiation"],
+    "correct_answer": "External static electric fields",
+    "explanation": "Induced surface charges completely cancel external static electric fields within the interior cavity of a Faraday cage.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_521",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A machine performs the same amount of work in half the original time. Its average power becomes:",
+    "options": ["Half", "Four times", "Twice", "Unchanged"],
+    "correct_answer": "Twice",
+    "explanation": "Power P = W/t; halving the time t doubles the average power output.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_522",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The time period of a simple pendulum at a location where gravitational acceleration is four times its original value becomes:",
+    "options": ["Half", "Double", "Four times", "Unchanged"],
+    "correct_answer": "Half",
+    "explanation": "T ∝ 1/√g; multiplying g by 4 scales the time period by 1/√4 = 1/2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_523",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A cell has an emf of 12 V and internal resistance of 1 Ω. It supplies a current of 2 A. Its terminal voltage is:",
+    "options": ["14 V", "12 V", "6 V", "10 V"],
+    "correct_answer": "10 V",
+    "explanation": "V = E - Ir = 12 V - (2 A × 1 Ω) = 10 V.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_524",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The approximate value of the Boltzmann constant is:",
+    "options": ["6.02 × 10²³ J/K", "1.38 × 10⁻²³ J/K", "6.63 × 10⁻³⁴ J/K", "9.11 × 10⁻³¹ J/K"],
+    "correct_answer": "1.38 × 10⁻²³ J/K",
+    "explanation": "Boltzmann constant kB = R/NA ≈ 1.38 × 10⁻²³ J/K.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_525",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "Which of the following is a radioactive isotope commonly used for dating ancient organic materials?",
+    "options": ["Carbon-12", "Oxygen-16", "Carbon-14", "Nitrogen-14"],
+    "correct_answer": "Carbon-14",
+    "explanation": "Radiocarbon dating measures the decay of cosmogenically formed Carbon-14 (t1/2 ≈ 5730 years).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_526",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "When a bar magnet is moved towards a conducting coil, the induced current produces a magnetic field that:",
+    "options": ["Opposes the approach of the magnet", "Always attracts the approaching magnet", "Has no effect on the magnet", "Eliminates the resistance of the coil"],
+    "correct_answer": "Opposes the approach of the magnet",
+    "explanation": "Lenz's law requires the induced magnetic field to exert a repulsive opposing magnetic force on the approaching pole.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_527",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The magnitude of displacement of a body can never exceed its:",
+    "options": ["Average velocity", "Acceleration", "Momentum", "Total distance travelled"],
+    "correct_answer": "Total distance travelled",
+    "explanation": "Displacement is the straight-line shortest distance between endpoints, so |displacement| ≤ distance.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_528",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A charged capacitor remains connected to a battery while a dielectric is inserted between its plates. The charge stored on the capacitor:",
+    "options": ["Decreases", "Increases", "Remains constant", "Becomes zero"],
+    "correct_answer": "Increases",
+    "explanation": "With voltage V held constant by the battery, increasing capacitance (C = K C0) increases charge via Q = CV.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_529",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "Polarization of light demonstrates its:",
+    "options": ["Longitudinal nature", "Nuclear nature", "Transverse wave nature", "Electrostatic nature only"],
+    "correct_answer": "Transverse wave nature",
+    "explanation": "Only transverse waves (where vibrations are perpendicular to propagation) can be polarized.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_530",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The magnitude of current in a metallic conductor is related to the electron drift speed vᵈ by:",
+    "options": ["I = neAvᵈ", "I = ne/Avᵈ", "I = nAvᵈ/e", "I = eA/nvᵈ"],
+    "correct_answer": "I = neAvᵈ",
+    "explanation": "Microscopic current relation is I = n·e·A·vd.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_531",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A projectile is launched at 30° with an initial speed of 20 m/s. Its initial vertical velocity is:",
+    "options": ["20 m/s", "5 m/s", "40 m/s", "10 m/s"],
+    "correct_answer": "10 m/s",
+    "explanation": "uy = u sin θ = 20 m/s × sin(30°) = 20 × 0.5 = 10 m/s.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_532",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The transfer of heat through the bulk movement of a fluid is called:",
+    "options": ["Conduction", "Convection", "Radiation", "Reflection"],
+    "correct_answer": "Convection",
+    "explanation": "Convection involves macroscopic fluid motion carrying thermal energy.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_533",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic field inside a long solenoid can be increased by inserting a:",
+    "options": ["Soft iron core", "Wooden rod", "Glass rod", "Plastic rod"],
+    "correct_answer": "Soft iron core",
+    "explanation": "Ferromagnetic soft iron has high relative magnetic permeability (μr >> 1), greatly intensifying the internal magnetic field.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_534",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "A radioactive substance has a half-life of 10 hours. Its initial activity is 800 Bq. Its activity after 20 hours is:",
+    "options": ["400 Bq", "100 Bq", "200 Bq", "50 Bq"],
+    "correct_answer": "200 Bq",
+    "explanation": "20 hours corresponds to 2 half-lives: 800 -> 400 -> 200 Bq.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_535",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "If the speed of a nonrelativistic body is reduced to half, its kinetic energy becomes:",
+    "options": ["Half", "Double", "Four times", "One-fourth"],
+    "correct_answer": "One-fourth",
+    "explanation": "KE ∝ v²; halving speed scales kinetic energy by (1/2)² = 1/4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_536",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The emf induced in the secondary coil due to a changing primary current is given by:",
+    "options": ["ε = MΔt/ΔI", "ε = −MΔI/Δt", "ε = M/I", "ε = MI²"],
+    "correct_answer": "ε = −MΔI/Δt",
+    "explanation": "By mutual induction, induced secondary emf is ε = -M(dI1/dt).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_537",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electric field lines between two large oppositely charged parallel plates are approximately:",
+    "options": ["Straight, parallel and equally spaced", "Circular and concentric", "Randomly distributed", "Radially outward from the centre"],
+    "correct_answer": "Straight, parallel and equally spaced",
+    "explanation": "A uniform electrostatic field is graphically depicted by straight, parallel, equally spaced lines.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_538",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The total energy of an ideal simple harmonic oscillator of mass m, angular frequency ω and amplitude A is:",
+    "options": ["mωA", "½mωA²", "½mω²A²", "mω²/A"],
+    "correct_answer": "½mω²A²",
+    "explanation": "Total energy E = ½kA²; substituting k = mω² yields E = ½mω²A².",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_539",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "If the diameter of a uniform conducting wire is doubled while its length and resistivity remain unchanged, its resistance becomes:",
+    "options": ["Double", "Half", "Four times", "One-fourth"],
+    "correct_answer": "One-fourth",
+    "explanation": "Area A ∝ d²; doubling diameter quadruples cross-sectional area, reducing resistance R = ρL/A to 1/4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_540",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The wavelength of a photon is inversely proportional to its:",
+    "options": ["Speed in vacuum", "Energy", "Planck constant", "Rest mass"],
+    "correct_answer": "Energy",
+    "explanation": "From E = hc/λ, photon wavelength is inversely proportional to photon energy (λ = hc/E).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_541",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body moves in a circular path of constant radius. If its speed is doubled, the required centripetal force becomes:",
+    "options": ["Four times", "Twice", "Half", "Unchanged"],
+    "correct_answer": "Four times",
+    "explanation": "Centripetal force Fc = mv²/r; doubling speed v increases the required force by 2² = 4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_542",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "According to the first law of thermodynamics, if no work is done by or on a system, the heat supplied equals its change in:",
+    "options": ["Volume", "Pressure", "Internal energy", "Entropy"],
+    "correct_answer": "Internal energy",
+    "explanation": "From ΔU = Q - W, when work W = 0, Q = ΔU.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_543",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The torque acting on a magnetic dipole placed parallel to a uniform magnetic field is:",
+    "options": ["Maximum", "Equal to its magnetic moment", "Infinite", "Zero"],
+    "correct_answer": "Zero",
+    "explanation": "τ = m × B; when m is parallel to B (θ = 0°), sin 0° = 0, so torque is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_544",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A capacitor of capacitance 2 F is charged to a potential difference of 4 V. The energy stored in it is:",
+    "options": ["8 J", "16 J", "32 J", "4 J"],
+    "correct_answer": "16 J",
+    "explanation": "U = ½CV² = ½ × 2 F × (4 V)² = 16 J.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_545",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body of mass 5 kg experiences an acceleration of 2 m/s² towards the east. The direction of its net force is:",
+    "options": ["East", "West", "North", "South"],
+    "correct_answer": "East",
+    "explanation": "By Newton's second law (F = ma), the net force vector points in the exact direction of acceleration.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_546",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "Which radioactive emission decreases the atomic number of a nucleus by two?",
+    "options": ["Beta-minus emission", "Gamma emission", "Alpha emission", "Beta-plus emission"],
+    "correct_answer": "Alpha emission",
+    "explanation": "An alpha particle carries 2 protons (Z = 2), decreasing the parent nucleus atomic number by 2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_547",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "In an ideal transformer, the relationship between primary and secondary currents is:",
+    "options": ["Iₛ/Iₚ = Nₛ/Nₚ", "IₛIₚ = Nₛ/Nₚ", "Iₛ/Iₚ = NₛNₚ", "Iₛ/Iₚ = Nₚ/Nₛ"],
+    "correct_answer": "Iₛ/Iₚ = Nₚ/Nₛ",
+    "explanation": "Because power is conserved (VpIp = VsIs) and Vs/Vp = Ns/Np, current ratio is inversely proportional: Is/Ip = Np/Ns.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_548",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A particle executing SHM has maximum speed of 8 m/s and angular frequency of 4 rad/s. Its amplitude is:",
+    "options": ["32 m", "2 m", "4 m", "0.5 m"],
+    "correct_answer": "2 m",
+    "explanation": "vmax = ωA; therefore A = vmax/ω = 8 / 4 = 2 m.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_549",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The equivalent internal resistance of two identical cells, each having internal resistance r, connected in parallel is:",
+    "options": ["r/2", "2r", "r", "r²"],
+    "correct_answer": "r/2",
+    "explanation": "In parallel, 1/req = 1/r + 1/r = 2/r, so req = r/2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_550",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "Electron diffraction provides experimental evidence for the:",
+    "options": ["Particle nature of sound", "Nuclear nature of light", "Wave nature of electrons", "Absence of electron momentum"],
+    "correct_answer": "Wave nature of electrons",
+    "explanation": "Davisson-Germer electron diffraction experiments confirmed de Broglie's hypothesis that electrons exhibit wave behavior.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_551",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "Two bodies are dropped simultaneously from the same height in a vacuum. If their masses are different, they will reach the ground:",
+    "options": ["With the heavier body arriving first", "With the lighter body arriving first", "At different times depending on density", "At the same time"],
+    "correct_answer": "At the same time",
+    "explanation": "In vacuum, all bodies accelerate at g regardless of mass, covering height h = ½gt² in identical time.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_552",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "A heat engine absorbs heat Qₕ from a hot reservoir and rejects heat Q꜀ to a cold reservoir. Its net work output per cycle is:",
+    "options": ["Qₕ + Q꜀", "Qₕ − Q꜀", "Q꜀ − Qₕ", "QₕQ꜀"],
+    "correct_answer": "Qₕ − Q꜀",
+    "explanation": "By energy conservation over a cyclic process (ΔU = 0), net work is W = Qh - Qc.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_553",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "Which of the following devices uses the magnetic effect of electric current to produce mechanical rotation?",
+    "options": ["Electric motor", "Capacitor", "Rectifier", "Photodiode"],
+    "correct_answer": "Electric motor",
+    "explanation": "An electric motor uses magnetic torque on current-carrying coils to generate continuous mechanical rotation.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_554",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A resistor of 2 Ω and a resistor of 8 Ω are connected in series across a 20 V supply. The potential difference across the 8 Ω resistor is:",
+    "options": ["4 V", "10 V", "16 V", "20 V"],
+    "correct_answer": "16 V",
+    "explanation": "Total resistance is 10 Ω, circuit current is I = 20 V / 10 Ω = 2 A. Voltage across 8 Ω resistor is V = 2 A × 8 Ω = 16 V.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_555",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "The fundamental frequency of a stretched string fixed at both ends and having length L is:",
+    "options": ["v/L", "2v/L", "v/4L", "v/2L"],
+    "correct_answer": "v/2L",
+    "explanation": "For a string fixed at both ends, the fundamental mode has λ = 2L, so f1 = v/λ = v/(2L).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_556",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The SI unit of absorbed radiation dose is:",
+    "options": ["Becquerel", "Gray", "Tesla", "Weber"],
+    "correct_answer": "Gray",
+    "explanation": "Absorbed radiation dose is measured in grays (Gy), where 1 Gy = 1 J/kg.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_557",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A coil has maximum magnetic flux linkage when its plane is perpendicular to a uniform magnetic field. At this instant, if it is rotating uniformly in a generator, the induced emf is:",
+    "options": ["Zero", "Maximum", "Infinite", "Equal to the magnetic flux"],
+    "correct_answer": "Zero",
+    "explanation": "When flux is at maximum amplitude, its instantaneous time derivative dΦ/dt is zero, so induced emf is zero.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_558",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A pendulum completes one oscillation in 4 seconds. The time required to move from one extreme position to the opposite extreme position is:",
+    "options": ["1 second", "4 seconds", "2 seconds", "8 seconds"],
+    "correct_answer": "2 seconds",
+    "explanation": "Moving from one extreme to the opposite extreme constitutes half a cycle: t = T/2 = 4/2 = 2 seconds.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_559",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "Which of the following quantities has no physical dimensions?",
+    "options": ["Pressure", "Momentum", "Energy", "Refractive index"],
+    "correct_answer": "Refractive index",
+    "explanation": "Refractive index n = c/v is a dimensionless ratio of wave speeds.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_560",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electrostatic force between two point charges is F. If both charges are doubled while their separation remains unchanged, the new force is:",
+    "options": ["2F", "4F", "F/2", "F/4"],
+    "correct_answer": "4F",
+    "explanation": "F ∝ q1q2; doubling both charges scales force by 2 × 2 = 4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_561",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The coefficient of kinetic friction is generally:",
+    "options": ["Less than the coefficient of limiting static friction", "Greater than the coefficient of limiting static friction", "Always equal to one", "Always equal to zero"],
+    "correct_answer": "Less than the coefficient of limiting static friction",
+    "explanation": "Once relative sliding begins, surface microscopic interlocking reduces slightly, so μk < μs.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_562",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "A geostationary satellite has an orbital period of approximately:",
+    "options": ["12 hours", "48 hours", "24 hours", "6 hours"],
+    "correct_answer": "24 hours",
+    "explanation": "Geostationary satellites match Earth's sidereal rotation period (~24 hours) to hover above a fixed equatorial coordinate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_563",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "According to the law of equipartition of energy, each independent quadratic degree of freedom contributes an average energy of:",
+    "options": ["kT", "2kT", "3kT/2", "kT/2"],
+    "correct_answer": "kT/2",
+    "explanation": "The classical equipartition theorem assigns an average thermal energy of ½kT per quadratic degree of freedom in thermal equilibrium.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_564",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The magnetic field at a point near a long straight current-carrying wire becomes twice when:",
+    "options": ["Its distance from the wire is doubled at constant current", "The current is doubled at constant distance", "The current is halved at constant distance", "Both current and distance are doubled"],
+    "correct_answer": "The current is doubled at constant distance",
+    "explanation": "B = μ0I/(2πr); field strength is directly proportional to current I.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_565",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body of mass 10 kg falls through a vertical distance of 2 m. Taking g = 10 m/s², the work done by gravity is:",
+    "options": ["200 J", "20 J", "100 J", "50 J"],
+    "correct_answer": "200 J",
+    "explanation": "W = mgh = 10 kg × 10 m/s² × 2 m = 200 J.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_566",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Electronics & Semiconductors",
+    "question": "The process of adding a controlled amount of impurity to a pure semiconductor is called:",
+    "options": ["Rectification", "Polarization", "Doping", "Ionization"],
+    "correct_answer": "Doping",
+    "explanation": "Doping deliberately introduces impurity atoms into an intrinsic semiconductor crystal lattice to modify electrical conductivity.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_567",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The average power consumed by an ideal purely inductive AC circuit over a complete cycle is:",
+    "options": ["Maximum", "Equal to VI", "Infinite", "Zero"],
+    "correct_answer": "Zero",
+    "explanation": "With a 90° phase difference between voltage and current, the power factor cos(90°) = 0, so average power P = Vrms Irms cos φ = 0.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_568",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body of mass 2 kg moving at 4 m/s collides with an identical stationary body. They stick together after collision. Their common velocity is:",
+    "options": ["4 m/s", "2 m/s", "8 m/s", "1 m/s"],
+    "correct_answer": "2 m/s",
+    "explanation": "m1v1 = (m1 + m2)vf => 2(4) = (2 + 2)vf => 8 = 4vf => vf = 2 m/s.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_569",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "During the discharge of a capacitor through a resistor, the magnitude of the discharge current:",
+    "options": ["Decreases exponentially", "Increases linearly", "Remains constant", "Alternates periodically"],
+    "correct_answer": "Decreases exponentially",
+    "explanation": "Discharge current decays exponentially over time according to I(t) = I0 e^(-t/RC).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_570",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "The mean lifetime of a radioactive nucleus is related to its decay constant λ by:",
+    "options": ["τ = λ", "τ = 0.693λ", "τ = 1/λ", "τ = λ²"],
+    "correct_answer": "τ = 1/λ",
+    "explanation": "Mean lifetime τ is mathematically defined as the reciprocal of the decay constant: τ = 1/λ.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_571",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The centripetal force required to maintain circular motion of a body of mass m at angular speed ω and radius r is:",
+    "options": ["mω/r", "mr/ω²", "mω²/r", "mrω²"],
+    "correct_answer": "mrω²",
+    "explanation": "Fc = m ac = m(rω²) = mrω².",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_572",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "The ratio of pressure to absolute temperature for a fixed quantity of ideal gas at constant volume is:",
+    "options": ["Continuously increasing", "Constant", "Zero", "Infinite"],
+    "correct_answer": "Constant",
+    "explanation": "From the ideal gas law PV = nRT, at constant volume V, P/T = nR/V = constant.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_573",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A galvanometer with a radial magnetic field has a deflecting torque that is directly proportional to the:",
+    "options": ["Current passing through its coil", "Square of its resistance", "Mass of its pointer", "Reciprocal of its current"],
+    "correct_answer": "Current passing through its coil",
+    "explanation": "In a radial magnetic field, sin θ = 1 always, so deflecting torque τ = NIAB is directly proportional to current I.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_574",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "Which electromagnetic radiation is commonly used to examine bone fractures?",
+    "options": ["Radio waves", "Infrared rays", "X-rays", "Microwaves"],
+    "correct_answer": "X-rays",
+    "explanation": "X-rays pass easily through soft flesh but are absorbed by calcium-dense bone, producing shadow diagnostic radiographs.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_575",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The kinetic energy of a nonrelativistic body is doubled while its mass remains constant. Its speed becomes:",
+    "options": ["Twice", "Four times", "Half", "√2 times"],
+    "correct_answer": "√2 times",
+    "explanation": "v = √(2KE/m); doubling KE scales speed by √2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_576",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "In an ideal LC oscillating circuit, energy is periodically exchanged between:",
+    "options": ["Electrical and chemical forms", "Electric and magnetic fields", "Thermal and gravitational forms", "Nuclear and chemical forms"],
+    "correct_answer": "Electric and magnetic fields",
+    "explanation": "Energy oscillates harmonically between electric field energy stored in the capacitor (½q²/C) and magnetic field energy in the inductor (½Li²).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_577",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "An electron in a hydrogen atom absorbs energy when it moves from:",
+    "options": ["A lower energy level to a higher energy level", "A higher energy level to a lower energy level", "One point to another within the same stationary state", "The ionized state to the ground state"],
+    "correct_answer": "A lower energy level to a higher energy level",
+    "explanation": "Excitation to higher Bohr orbits requires the absorption of a photon with energy equal to ΔE = Efinal - Einitial.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_578",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "When the amplitude of a lightly damped oscillator decreases with time, its mechanical energy:",
+    "options": ["Increases", "Remains constant", "Decreases", "Becomes infinite"],
+    "correct_answer": "Decreases",
+    "explanation": "Total energy E = ½kA²; as amplitude decays due to damping friction, mechanical energy steadily decreases.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_579",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The dimensional formula of Planck's constant is:",
+    "options": ["MLT⁻²", "ML²T⁻²", "MLT⁻¹", "ML²T⁻¹"],
+    "correct_answer": "ML²T⁻¹",
+    "explanation": "h = Energy / frequency = [ML²T⁻²] / [T⁻¹] = [ML²T⁻¹] (same as angular momentum).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_580",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The working principle of a hydraulic press is based on:",
+    "options": ["Bernoulli's principle", "Pascal's law", "Hooke's law", "Newton's law of cooling"],
+    "correct_answer": "Pascal's law",
+    "explanation": "Pascal's principle states that pressure applied to an enclosed static fluid is transmitted undiminished throughout.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_581",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The power factor of a series RLC circuit at resonance is:",
+    "options": ["One", "Zero", "Half", "Infinite"],
+    "correct_answer": "One",
+    "explanation": "At resonance, XL = XC and phase angle φ = 0°, so power factor cos φ = cos(0°) = 1.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_582",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A body starts from rest and moves with uniform acceleration of 4 m/s². Its displacement after 3 seconds is:",
+    "options": ["12 m", "36 m", "18 m", "6 m"],
+    "correct_answer": "18 m",
+    "explanation": "s = ut + ½at² = 0 + ½(4)(3)² = 2 × 9 = 18 m.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_583",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "If the net external torque acting on a system is zero, which quantity remains conserved?",
+    "options": ["Angular acceleration", "Moment of inertia", "Angular velocity in every case", "Angular momentum"],
+    "correct_answer": "Angular momentum",
+    "explanation": "Since τnet = dL/dt, zero external torque implies total angular momentum L is conserved.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_584",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "Two electric bulbs rated 100 W and 60 W operate at the same rated voltage. Which bulb has the greater operating resistance?",
+    "options": ["The 100 W bulb", "The 60 W bulb", "Both have equal resistance", "Neither has electrical resistance"],
+    "correct_answer": "The 60 W bulb",
+    "explanation": "From R = V²/P, at identical rated voltage, lower power rating corresponds to higher filament resistance.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_585",
+    "subject": "Physics",
+    "topic": "Gravitation & Fluids",
+    "question": "The Reynolds number is used to predict the nature of:",
+    "options": ["Fluid flow", "Radioactive decay", "Electromagnetic induction", "Simple harmonic motion"],
+    "correct_answer": "Fluid flow",
+    "explanation": "Reynolds number determines whether fluid flow is smooth laminar or chaotic turbulent.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_586",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "The electric field intensity due to a point charge becomes one-fourth when the distance from the charge is:",
+    "options": ["Halved", "Increased four times", "Doubled", "Reduced to one-fourth"],
+    "correct_answer": "Doubled",
+    "explanation": "E ∝ 1/r²; doubling distance r scales field intensity by (1/2)² = 1/4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_587",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Nuclear Physics",
+    "question": "Which radioactive isotope is commonly used in the diagnosis and treatment of thyroid disorders?",
+    "options": ["Carbon-14", "Uranium-238", "Radium-226", "Iodine-131"],
+    "correct_answer": "Iodine-131",
+    "explanation": "Iodine-131 concentrates physiologically in the thyroid gland and is widely used for diagnostic scanning and radiotherapy.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_588",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "A coil of inductance 2 H experiences a change in current of 4 A in 2 seconds. The magnitude of the induced emf is:",
+    "options": ["2 V", "4 V", "8 V", "16 V"],
+    "correct_answer": "4 V",
+    "explanation": "|ε| = L(ΔI/Δt) = 2 H × (4 A / 2 s) = 4 V.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_589",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The dot product of two parallel vectors acting in the same direction is equal to:",
+    "options": ["The product of their magnitudes", "Zero", "The sum of their magnitudes", "The difference of their magnitudes"],
+    "correct_answer": "The product of their magnitudes",
+    "explanation": "A · B = AB cos(0°) = AB.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_590",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "Destructive interference between two coherent waves initially in phase occurs when their path difference is:",
+    "options": ["λ", "2λ", "λ/2", "Zero"],
+    "correct_answer": "λ/2",
+    "explanation": "Destructive interference occurs when path difference Δx = (n + ½)λ; for n = 0, Δx = λ/2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_591",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "The energy stored per unit volume in a magnetic field of magnitude B in vacuum is:",
+    "options": ["μ₀B²/2", "B/μ₀", "2μ₀B²", "B²/2μ₀"],
+    "correct_answer": "B²/2μ₀",
+    "explanation": "Magnetic field energy density is uB = B² / (2μ0).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_592",
+    "subject": "Physics",
+    "topic": "Electrostatics & Current Electricity",
+    "question": "A household electrical appliance having a metallic body is earthed mainly to:",
+    "options": ["Increase its power consumption", "Reduce the risk of electric shock", "Increase the supply voltage", "Decrease its operating frequency"],
+    "correct_answer": "Reduce the risk of electric shock",
+    "explanation": "Earthing provides a low-resistance path to ground for fault current, tripping protection and preventing electric shocks.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_593",
+    "subject": "Physics",
+    "topic": "Oscillations, Waves & Sound",
+    "question": "A simple harmonic oscillator completes 60 oscillations in one minute. Its time period is:",
+    "options": ["1 second", "60 seconds", "0.5 seconds", "2 seconds"],
+    "correct_answer": "1 second",
+    "explanation": "T = time / oscillations = 60 s / 60 = 1 second.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_594",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "According to special relativity, the time interval measured by an observer for a moving clock is generally:",
+    "options": ["Shorter than its proper time interval", "Always equal to its proper time interval", "Longer than its proper time interval", "Independent of relative velocity"],
+    "correct_answer": "Longer than its proper time interval",
+    "explanation": "Time dilation formula Δt = γΔt0 (where γ > 1 for moving frames) causes moving clocks to run slow, measuring a dilated (longer) time interval.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_595",
+    "subject": "Physics",
+    "topic": "Magnetism & Electromagnetism",
+    "question": "Ampere's circuital law relates the circulation of a magnetic field around a closed path in magnetostatics to the:",
+    "options": ["Electric potential", "Magnetic flux through any open surface", "Electric resistance", "Net electric current enclosed by the path"],
+    "correct_answer": "Net electric current enclosed by the path",
+    "explanation": "∮ B · dl = μ0 Ienclosed; circulation of B equals μ0 times the net electric current passing through the loop.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_596",
+    "subject": "Physics",
+    "topic": "Heat & Thermodynamics",
+    "question": "A refrigerator removes 600 J of heat from its cold reservoir using 200 J of work. Its coefficient of performance is:",
+    "options": ["0.33", "3", "4", "2"],
+    "correct_answer": "3",
+    "explanation": "COP = Qc / W = 600 J / 200 J = 3.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_597",
+    "subject": "Miscellaneous & Unclassified",
+    "topic": "Electronics & Semiconductors",
+    "question": "The output of a NOT logic gate is:",
+    "options": ["The inverse of its input", "Always high", "Always low", "Equal to its input"],
+    "correct_answer": "The inverse of its input",
+    "explanation": "A NOT gate is an electronic inverter that outputs the Boolean complement of its single input (Y = Ā).",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_598",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "A rotating skater pulls their arms closer to their body. In the absence of significant external torque, their angular speed:",
+    "options": ["Decreases", "Remains constant", "Increases", "Becomes zero"],
+    "correct_answer": "Increases",
+    "explanation": "Pulling arms inward reduces moment of inertia I; by conservation of angular momentum (L = Iω = constant), angular speed ω increases.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_599",
+    "subject": "Physics",
+    "topic": "Light & Optics",
+    "question": "The energy of an emitted photon during an atomic transition is equal to the:",
+    "options": ["Sum of the two energy levels", "Product of the two energy levels", "Average energy of the two levels", "Difference between the initial and final energy levels"],
+    "correct_answer": "Difference between the initial and final energy levels",
+    "explanation": "Bohr's frequency condition states Eemission = hf = Einitial - Efinal.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  },
+  {
+    "id": "PHY_600",
+    "subject": "Physics",
+    "topic": "Mechanics",
+    "question": "The principle that energy can neither be created nor destroyed but can be transformed from one form into another is called the:",
+    "options": ["Law of conservation of charge", "Law of conservation of energy", "Law of conservation of angular momentum", "Law of conservation of linear momentum"],
+    "correct_answer": "Law of conservation of energy",
+    "explanation": "The law of conservation of energy establishes that total energy in an isolated system remains constant over time.",
+    "source_pdf": "600 HIGH-YIELD SOLVED PHYSICS PAST MCQs.txt"
+  }
+]

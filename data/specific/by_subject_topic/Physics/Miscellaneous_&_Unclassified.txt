@@ -1,0 +1,36 @@
+[DUHS_1199] (Physics -> Miscellaneous & Unclassified)
+Q: The value of Planck's constant is approximately:
+Options: 6.626 × 10^-34 J·s | 6.022 × 10^23 J·s | 3.0 × 10^8 J·s | 9.8 × 10^-10 J·s
+Answer: 6.626 × 10^-34 J·s
+Explanation: Planck's constant is approximately 6.626 × 10^-34 joule-seconds.
+----------------------------------------
+[DUHS_1226] (Physics -> Miscellaneous & Unclassified)
+Q: The process of nuclear fusion in the sun produces:
+Options: Helium | Carbon | Oxygen | Nitrogen
+Answer: Helium
+Explanation: Solar fusion mainly converts hydrogen into helium.
+----------------------------------------
+[DUHS_1235] (Physics -> Miscellaneous & Unclassified)
+Q: The energy produced in nuclear reactors is due to:
+Options: Nuclear fission | Nuclear fusion | Chemical reaction | Gravitational collapse
+Answer: Nuclear fission
+Explanation: Nuclear reactors generate energy mainly through controlled fission of heavy nuclei.
+----------------------------------------
+[DUHS_1269] (Physics -> Miscellaneous & Unclassified)
+Q: The wavefunction in quantum mechanics is denoted by:
+Options: Ψ | Φ | θ | ω
+Answer: Ψ
+Explanation: The quantum mechanical wavefunction is commonly denoted by the Greek letter psi (Ψ).
+----------------------------------------
+[DUHS_1273] (Physics -> Miscellaneous & Unclassified)
+Q: The de Broglie wavelength of a particle is inversely proportional to its:
+Options: Mass | Velocity | Momentum | All of the above
+Answer: All of the above
+Explanation: λ = h/p = h/(mv), so it is inversely related to mass, velocity, and momentum.
+----------------------------------------
+[DUHS_1280] (Physics -> Miscellaneous & Unclassified)
+Q: The process of nuclear fission in a reactor is controlled using:
+Options: Cadmium rods | Boron rods | Both A and B | Uranium rods
+Answer: Both A and B
+Explanation: Control rods made of cadmium or boron absorb neutrons to control fission.
+----------------------------------------

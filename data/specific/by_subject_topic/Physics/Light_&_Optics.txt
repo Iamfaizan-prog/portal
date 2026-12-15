@@ -1,0 +1,138 @@
+[DUHS_0014] (Physics -> Light & Optics)
+Q: If the intensity of monochromatic light increases, what happens in the photoelectric effect?
+Options: Photoelectric current increases | Threshold frequency increases | Stopping potential increases | Work function increases
+Answer: Photoelectric current increases
+Explanation: Higher intensity means more photons per second, so more electrons are emitted and current increases.
+----------------------------------------
+[DUHS_0029] (Physics -> Light & Optics)
+Q: A shadow is formed due to:
+Options: Rectilinear propagation of light | Refraction of light | Dispersion of light | Polarization of light
+Answer: Rectilinear propagation of light
+Explanation: Opaque objects block light travelling in straight lines, forming shadows.
+----------------------------------------
+[DUHS_0031] (Physics -> Light & Optics)
+Q: A diffraction grating is used to study:
+Options: Diffraction and interference of light | Only reflection | Only refraction | Magnetic induction
+Answer: Diffraction and interference of light
+Explanation: Gratings produce multiple-slit diffraction/interference patterns.
+----------------------------------------
+[DUHS_0032] (Physics -> Light & Optics)
+Q: Focal length is the distance between:
+Options: Optical center and principal focus | Two foci | Object and image always | Pole and center of curvature
+Answer: Optical center and principal focus
+Explanation: For a lens, focal length is measured from optical center to principal focus.
+----------------------------------------
+[DUHS_0098] (Physics -> Light & Optics)
+Q: When light enters from a denser to a rarer medium and bounces off, it is called:
+Options: Reflection | Refraction | Interference | Transmission
+Answer: Reflection
+Explanation: Bouncing back of light from a surface is reflection.
+----------------------------------------
+[DUHS_0180] (Physics -> Light & Optics)
+Q: When light enters from a denser to a rarer medium and bounces back, the phenomenon is:
+Options: Total internal reflection | Refraction | Diffraction | Dispersion
+Answer: Total internal reflection
+Explanation: At angles above critical angle, light reflects back into the denser medium.
+----------------------------------------
+[DUHS_0254] (Physics -> Light & Optics)
+Q: Minimum excitation potential of Bohr's first orbit in hydrogen atom is:
+Options: 13.6 v | 3.4 v | 10.2 v | 3.6 v
+Answer: 10.2 v
+Explanation: The transition from the ground state (n=1, -13.6 eV) to the first excited state (n=2, -3.4 eV) requires 10.2 eV of energy, corresponding to an excitation potential of 10.2 V.
+----------------------------------------
+[DUHS_0275] (Physics -> Light & Optics)
+Q: The phenomenon of splitting of white light into its component colours is called:
+Options: Reflection | Refraction | Dispersion | Diffraction
+Answer: Dispersion
+Explanation: Dispersion occurs when white light separates into its constituent wavelength colors due to different refractive indices in a medium.
+----------------------------------------
+[DUHS_0285] (Physics -> Light & Optics)
+Q: The process of emission of electrons from a metal surface when light falls on it is called:
+Options: Thermionic emission | Photoelectric emission | Field emission | Secondary emission
+Answer: Photoelectric emission
+Explanation: Photoelectric emission (the photoelectric effect) is the ejection of electrons from a material's surface upon absorbing photons with sufficient frequency.
+----------------------------------------
+[DUHS_0325] (Physics -> Light & Optics)
+Q: The reverse process of x-ray production is:
+Options: Compton's effect | Pair production | Photoelectric effect | Annihilation of matter
+Answer: Photoelectric effect
+Explanation: X-ray production is essentially the inverse of the photoelectric effect, where an electron emits an X-ray photon when captured.
+----------------------------------------
+[DUHS_0334] (Physics -> Light & Optics)
+Q: In photoelectric effect, when intensity of light increases then which quantity will increase?
+Options: Stopping potential | Work function | Frequency | Current
+Answer: Current
+Explanation: Increasing intensity increases the number of photoelectrons emitted, thus increasing current.
+----------------------------------------
+[DUHS_0337] (Physics -> Light & Optics)
+Q: Which experiment confirms the particle nature of light?
+Options: Interference | Diffraction | Polarization | Compton's effect
+Answer: Compton's effect
+Explanation: The Compton effect confirms the particle nature of light through photon-electron collisions.
+----------------------------------------
+[DUHS_0343] (Physics -> Light & Optics)
+Q: If kinetic energy of electron becomes four times then wavelength becomes:
+Options: Half | Double | Four times | One fourth
+Answer: Half
+Explanation: λ ∝ 1/√KE, so four times KE gives half the wavelength.
+----------------------------------------
+[DUHS_0346] (Physics -> Light & Optics)
+Q: The slope of energy frequency graph is:
+Options: Plank's constant | Wein's constant | Stephen constant | Compton's wavelength
+Answer: Plank's constant
+Explanation: E = hf, so the slope of E versus f is Planck's constant h.
+----------------------------------------
+[DUHS_0354] (Physics -> Light & Optics)
+Q: If electron, proton and alpha particle are moving with same velocity then which particle will have larger wavelength?
+Options: Alpha particle | Proton | Electron | All have same wavelength
+Answer: Electron
+Explanation: λ = h/(mv); for the same velocity, the lightest particle has the largest wavelength, so electron.
+----------------------------------------
+[DUHS_0406] (Physics -> Light & Optics)
+Q: Unit of power of lens is?
+Options: Diopter | Watt | Joule | Newton meter
+Answer: Diopter
+Explanation: Lens power is measured in diopters.
+----------------------------------------
+[DUHS_0611] (Physics -> Light & Optics)
+Q: Refractive index of water is:
+Options: 1.5 | 1 | 2.4 | 1.33
+Answer: 1.33
+Explanation: The refractive index of water is approximately 1.33.
+----------------------------------------
+[DUHS_0612] (Physics -> Light & Optics)
+Q: Human eye is similar to:
+Options: Microscope | Telescope | Camera | Periscope
+Answer: Camera
+Explanation: The human eye forms images similarly to a camera.
+----------------------------------------
+[DUHS_1405] (Physics -> Light & Optics)
+Q: Which of the following colors of visible light has the highest wavelength?
+Options: Blue | Violet | Red | Green
+Answer: Red
+Explanation: Red light has the longest wavelength in the visible spectrum (~700 nm).
+----------------------------------------
+[DUHS_1421] (Physics -> Light & Optics)
+Q: Circumference is measured by:
+Options: \pi r^2 | 2\pi r | mxv | Not
+Answer: 2\pi r
+Explanation: The formula for the circumference of a circle is 2\pi r.
+----------------------------------------
+[DUHS_1422] (Physics -> Light & Optics)
+Q: X-rays are also known by:
+Options: Roentgen rays | Gamma rays | Beta rays | Not
+Answer: Roentgen rays
+Explanation: X-rays were discovered by Wilhelm Röntgen and are sometimes called Röntgen rays.
+----------------------------------------
+[DUHS_1450] (Physics -> Light & Optics)
+Q: E = h\nu is the equation of Planck's quantum theory where 'h' is Planck's constant. Its value is:
+Options: 6.625×10^-34 J.s | 6.65×10^-27 erg.s | Both a & b | Not
+Answer: Both a & b
+Explanation: Planck's constant is approximately 6.626 × 10^-34 J·s or 6.626 × 10^-27 erg·s.
+----------------------------------------
+[DUHS_2479] (Physics -> Light & Optics)
+Q: According to quantum theory, what is true about an electron in a hydrogen atom undergoing a transition from n=5 to n=2?
+Options: A. It produces a Lyman-series line in the ultraviolet region | B. It involves absorption of a specific quantum of energy | C. It produces a Balmer-series line in the visible region | D. It produces a Paschen-series line in the infrared region
+Answer: C
+Explanation: Transitions to n=2 form the Balmer series in the visible region.
+----------------------------------------

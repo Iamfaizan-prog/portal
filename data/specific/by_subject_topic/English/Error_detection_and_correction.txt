@@ -1,0 +1,37 @@
+[DUHS_1551] (English -> Error detection and correction)
+Q: Identify the part of speech of carefully: "She carefully opened the box."
+Options: Noun | Verb | Adjective | Adverb
+Answer: Adverb
+Explanation: 'Carefully' modifies the verb 'opened', describing how the action was performed.
+----------------------------------------
+[DUHS_1552] (English -> Error detection and correction)
+Q: Choose the correct spelling:
+Options: Priviledge | Privilege | Privilage | Privlege
+Answer: Privilege
+Explanation: 'Privilege' is spelled with two 'i's and two 'e's.
+----------------------------------------
+[DUHS_1648] (English -> Error detection and correction)
+Q: Identify the part of speech of the underlined word in: 'He spoke politely to the teacher.'
+Options: Noun | Verb | Adjective | Adverb
+Answer: Adverb
+Explanation: 'Politely' modifies the verb 'spoke', making it an adverb.
+----------------------------------------
+[DUHS_1746] (English -> Error detection and correction)
+Q: Choose the correct word:
+"The judge gave a very ___ decision."
+Options: judicial | judicious | judgment | judiciously
+Answer: judicious
+Explanation: 'Judicious' means having, showing, or judged with good sense or discretion, which properly modifies the noun 'decision'.
+----------------------------------------
+[DUHS_1844] (English -> Error detection and correction)
+Q: Choose the correct word: "He spoke in a very ___ manner."
+Options: confident | confidential | confidence | confidently
+Answer: confidently
+Explanation: An adverb is needed to modify the verb 'spoke'; 'confidently' is correct.
+----------------------------------------
+[DUHS_1852] (English -> Error detection and correction)
+Q: Choose the correct spelling.
+Options: Privileged | Privilege | Priviledge | Previlige
+Answer: Privilege
+Explanation: The correctly spelled word is 'privilege'.
+----------------------------------------

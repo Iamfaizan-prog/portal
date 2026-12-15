@@ -1,0 +1,1134 @@
+[DUHS_0703] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Therapists who focus on altering faulty thought process are
+Options: A. Cognitive therapists | B. Humanistic therapists | C. Biological therapists | D. Psychodynamic therapists | E. None of these
+Answer: A. Cognitive therapists
+Explanation: Cognitive therapists focus on identifying and restructuring dysfunctional or faulty thought patterns and beliefs.
+----------------------------------------
+[DUHS_0704] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The semantic differential scale is used mainly to measure
+Options: A. Values | B. Opinions | C. Attitudes | D. Interests | E. None of these
+Answer: C. Attitudes
+Explanation: The semantic differential scale measures psychological meaning and attitudes toward stimulus objects.
+----------------------------------------
+[DUHS_0705] (Psychology & Communication Skills -> Psychology Foundations)
+Q: In developmental psychology, the term nature refers to
+Options: A. environmental | B. physical | C. biological | D. all of these
+Answer: C. biological
+Explanation: Nature refers to biological and genetic influences on development, as opposed to nurture (environmental influences).
+----------------------------------------
+[DUHS_0706] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Studies on maturation and learning have indicated
+Options: A. That environmental stimulation may effect growth | B. That some factor may affect normal development | C. That the two follow independent course | D. Both (A) and (B) | E. None of these
+Answer: D. Both (A) and (B)
+Explanation: Maturation and learning interact; both environmental stimulation and biological factors affect developmental growth.
+----------------------------------------
+[DUHS_0708] (Psychology & Communication Skills -> Psychology Foundations)
+Q: In closure, we tend to
+Options: A. complete figures that have a gap in them | B. prefer differential contours | C. associate the distal and proximal stimuli | D. view on the basis of texture gradient
+Answer: A. complete figures that have a gap in them
+Explanation: The Gestalt law of closure describes our perceptual tendency to fill in gaps and perceive incomplete figures as whole.
+----------------------------------------
+[DUHS_0709] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The powerful survival impulse that leads human infants to seek closeness to their parents is called
+Options: A. attachment | B. imprinting | C. egocentrism | D. conservation
+Answer: A. attachment
+Explanation: Attachment is the emotional bond that forms between infants and their primary caregivers, driving proximity-seeking behavior.
+----------------------------------------
+[DUHS_0710] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Not among stimulus cues that can aid perception of depth is
+Options: A. texture | B. light and shadow | C. convergence | D. linear perspective
+Answer: C. convergence
+Explanation: Convergence is a binocular muscle cue, whereas texture gradient, light and shadow, and linear perspective are monocular pictorial cues.
+----------------------------------------
+[DUHS_0711] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Probably the most insidious form of defense mechanism is
+Options: A. Reaction formation | B. Defensive identification | C. Projection | D. Withdrawal | E. None of these
+Answer: C. Projection
+Explanation: Projection involves attributing one's own unacceptable thoughts or impulses onto others, often considered highly insidious.
+----------------------------------------
+[DUHS_0713] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Rudolf Goekle used the word 'Psychology' for the first time in the year
+Options: A. 1590 AD | B. 1095 AD | C. 1950 AD | D. 1509 AD
+Answer: A. 1590 AD
+Explanation: Rudolf Goclenius (Goekle) first used the term 'psychologia' in a philosophical textbook in 1590.
+----------------------------------------
+[DUHS_0714] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The structuralist intended to identify the building blocks of
+Options: A. Consciousness | B. Subconsciousness | C. Unconsciousness | D. None of the above
+Answer: A. Consciousness
+Explanation: Structuralism (led by Wundt and Titchener) sought to break down mental processes into basic structural components of consciousness.
+----------------------------------------
+[DUHS_0717] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which type of research asks a representative sample of people to answer questions about their behaviors or opinions?
+Options: A. experiment | B. the survey | C. the case study | D. naturalistic observation
+Answer: B. the survey
+Explanation: Surveys gather self-reported attitudes, opinions, and behaviors from a representative sample of respondents.
+----------------------------------------
+[DUHS_0718] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Woodworth's approach to define Psychology is
+Options: A. Dynamic | B. Constant | C. Fluctuating | D. simple
+Answer: A. Dynamic
+Explanation: Robert Woodworth emphasized dynamic psychology, focusing on motivation and the driving forces behind behavior.
+----------------------------------------
+[DUHS_0719] (Psychology & Communication Skills -> Psychology Foundations)
+Q: From the following pioneers, which psychologist is associated with Behaviourism?
+Options: A. B.F. Skinner | B. William James | C. Megde Arnold | D. David Hull
+Answer: A. B.F. Skinner
+Explanation: B.F. Skinner was a principal figure in radical behaviorism, known for operant conditioning.
+----------------------------------------
+[DUHS_0721] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which one of the following is not listed as a classification of psychoneurosis?
+Options: A. Phobic reactions | B. Conversion reactions | C. Neurasthenic reactions | D. Delusional reactions | E. None of these
+Answer: D. Delusional reactions
+Explanation: Delusional reactions are classified as psychoses rather than psychoneuroses (neuroses).
+----------------------------------------
+[DUHS_0722] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Some of the most useful knowledge of human perception has been borrowed from
+Options: A. Chemistry | B. Physics | C. Sociology | D. Zoology
+Answer: B. Physics
+Explanation: Psychophysics studies the quantitative relation between physical stimuli (physics) and psychological sensation/perception.
+----------------------------------------
+[DUHS_0723] (Psychology & Communication Skills -> Psychology Foundations)
+Q: What refers to biological difference between males and females present at birth?
+Options: A. gender identity | B. gender role | C. sex | D. genotype
+Answer: C. sex
+Explanation: Biological differences at birth (chromosomes, anatomy) define biological sex, distinct from socially constructed gender.
+----------------------------------------
+[DUHS_0725] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Self-actualization is proposed by
+Options: A. Carl Rogers | B. Abraham Maslow | C. Sigmund Freud | D. William James
+Answer: B. Abraham Maslow
+Explanation: Abraham Maslow placed self-actualization at the apex of his hierarchy of human needs.
+----------------------------------------
+[DUHS_0726] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which of the following represents the correct developmental sequence?
+Options: A. Zygote, fetus, embryo, neonate, infant | B. Zygote, embryo, neonate, fetus, infant | C. Embryo, zygote, fetus, neonate, infant | D. Zygote, embryo, fetus, neonate, infant
+Answer: D. Zygote, embryo, fetus, neonate, infant
+Explanation: Prenatal development proceeds from zygote to embryo to fetus, followed postnatally by neonate and infant.
+----------------------------------------
+[DUHS_0727] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Two historical roots of psychology are
+Options: A. philosophy and chemistry | B. philosophy and physiology | C. Physiology and chemistry | D. Physiology and physics
+Answer: B. philosophy and physiology
+Explanation: Modern psychology emerged at the intersection of philosophical inquiry and physiological scientific methods.
+----------------------------------------
+[DUHS_0728] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who is a pioneer contributor to Cognitive Psychology?
+Options: A. Jean Piaget | B. Kohler | C. Chomsky | D. Kholberg
+Answer: A. Jean Piaget
+Explanation: Jean Piaget pioneered cognitive developmental psychology through his stages of cognitive development.
+----------------------------------------
+[DUHS_0730] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Chromosomal mapping studies have found that
+Options: A. Schizophrenia does not appear to have genetic components | B. Schizophrenia does appear to have a genetic component | C. Adoption studies do not reveal anything about schizophrenia | D. There is a single cause of schizophrenia
+Answer: B. Schizophrenia does appear to have a genetic component
+Explanation: Genetic and familial studies demonstrate a strong hereditary component in vulnerability to schizophrenia.
+----------------------------------------
+[DUHS_0731] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which branch of psychology compares human abilities with those of animals, particularly non-human primates?
+Options: A. Industrial Psychology | B. Social Psychology | C. Evolutionary Psychology | D. Animal Psychology
+Answer: D. Animal Psychology
+Explanation: Animal psychology (comparative psychology) studies animal behavior and compares it with human abilities.
+----------------------------------------
+[DUHS_0732] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who would comment that environment is of central importance?
+Options: A. Wundt | B. Dewey | C. Darwin | D. Watson
+Answer: D. Watson
+Explanation: John B. Watson, the father of behaviorism, emphasized environmental conditioning over innate factors.
+----------------------------------------
+[DUHS_0734] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The famous book 'Principles of Psychology' was authored by
+Options: A. Wilhelm Wundt | B. E. B. Titchener | C. J. B. Watson | D. William James
+Answer: D. William James
+Explanation: William James published the landmark textbook 'The Principles of Psychology' in 1890.
+----------------------------------------
+[DUHS_0735] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which of the following species has a brain more anatomically complex than humans?
+Options: A. dolphins | B. elephants | C. gorillas | D. chimpanzees | E. None of these
+Answer: E. None of these
+Explanation: Humans possess the most anatomically and functionally complex brain among all known species.
+----------------------------------------
+[DUHS_0736] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Anything which evokes a response in the organism is called
+Options: A. Experience | B. Thing | C. Situation | D. Incidence | E. Stimulus
+Answer: E. Stimulus
+Explanation: A stimulus is any detectable change or event in the environment that evokes a behavioral or physiological response.
+----------------------------------------
+[DUHS_0737] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Taste depends
+Options: A. On smell and taste buds | B. Only on one's taste buds | C. On genetic factors exclusively | D. None of these
+Answer: A. On smell and taste buds
+Explanation: Flavor perception relies heavily on the combination of gustatory receptors (taste buds) and olfactory input (smell).
+----------------------------------------
+[DUHS_0738] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A child is creating new schemata to account for new information; Piaget calls this process
+Options: A. equilibration | B. assimilation | C. operations | D. accommodation
+Answer: D. accommodation
+Explanation: Accommodation is the process of modifying existing cognitive structures or creating new schemata for new information.
+----------------------------------------
+[DUHS_0739] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A hungry person would find food to be a
+Options: A. Primary reinforcer | B. Secondary reinforcer | C. None of these | D. All of these
+Answer: A. Primary reinforcer
+Explanation: Primary reinforcers are biologically important stimuli (like food) that satisfy basic survival needs.
+----------------------------------------
+[DUHS_0742] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology can be literally defined as the
+Options: A. Science of mind | B. Science of behavior | C. Science of soul | D. Science of consciousness | E. None of these
+Answer: C. Science of soul
+Explanation: Etymologically, 'psyche' means soul and 'logos' means study, translating literally to the science of the soul.
+----------------------------------------
+[DUHS_0743] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The dominant approach in psychology today is
+Options: A. physiological psychology | B. cognitive psychology | C. ethnology | D. behaviorism
+Answer: B. cognitive psychology
+Explanation: Cognitive psychology remains the dominant paradigm, investigating mental processes such as thinking, memory, and perception.
+----------------------------------------
+[DUHS_0744] (Psychology & Communication Skills -> Psychology Foundations)
+Q: One of the major goals of humanistic therapy is to aid the individual in developing
+Options: A. stable family relations | B. unconscious thought processes | C. strong ego defenses | D. positive self-concepts
+Answer: D. positive self-concepts
+Explanation: Humanistic therapy emphasizes personal growth, self-acceptance, and developing a positive self-concept.
+----------------------------------------
+[DUHS_0745] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which of the following is commonly referred to as the father of developmental psychology?
+Options: A. G. Stanley Hall | B. Sigmund Freud | C. Erik Erikson | D. William James
+Answer: A. G. Stanley Hall
+Explanation: G. Stanley Hall is widely recognized as a pioneer and father of developmental psychology.
+----------------------------------------
+[DUHS_0746] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A major part of developmental psychology is devoted to the understanding of behavior of
+Options: A. Children | B. Adolescents | C. Women | D. Old people
+Answer: A. Children
+Explanation: Historically and empirically, developmental psychology has heavily focused on childhood and developmental milestones.
+----------------------------------------
+[DUHS_0747] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology deals with
+Options: A. only violent behavior | B. only normal behavior | C. mental states of individual humans | D. groups of people in interaction | E. None of these
+Answer: C. mental states of individual humans
+Explanation: Psychology scientifically investigates individual mental states, cognitive processes, and behavior.
+----------------------------------------
+[DUHS_0749] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who is the father of Experimental Psychology?
+Options: A. Wilhelm Wundt | B. Sigmund Freud | C. C.G. Jung | D. E.B. Titchener
+Answer: A. Wilhelm Wundt
+Explanation: Wilhelm Wundt established the first experimental psychology laboratory in Leipzig, Germany, in 1879.
+----------------------------------------
+[DUHS_0750] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The term 'cognition' means
+Options: A. free will | B. knowledge | C. observation | D. objectivity
+Answer: B. knowledge
+Explanation: Cognition refers to the mental action or process of acquiring knowledge and understanding through thought and experience.
+----------------------------------------
+[DUHS_0751] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Hope, happiness, optimism and flow taken together constitute
+Options: A. Cognitive psychology | B. Positive psychology | C. Humanistic psychology | D. Evolutionary psychology
+Answer: B. Positive psychology
+Explanation: Positive psychology studies human flourishing, optimal functioning, well-being, happiness, and optimism.
+----------------------------------------
+[DUHS_0753] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Coping behavior is
+Options: A. Often unconscious | B. A form of habitual behavior | C. Always goal-directed | D. Usually carried out directly
+Answer: C. Always goal-directed
+Explanation: Coping involves conscious or unconscious goal-directed efforts to master, tolerate, or reduce stress.
+----------------------------------------
+[DUHS_0754] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Behavior is controlled by what according to the theory of dualism?
+Options: A. the mind and the brain | B. the heart and the will | C. the body and the soul | D. the brain and the muscles
+Answer: C. the body and the soul
+Explanation: Cartesian and classical dualism posits that reality consists of two fundamental substances: the immaterial mind/soul and the physical body.
+----------------------------------------
+[DUHS_0755] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Two individuals who developed from one zygote are known as
+Options: A. heterozygous twins | B. homozygous twins | C. identical twins | D. b and c
+Answer: C. identical twins
+Explanation: Monozygotic twins develop from a single fertilized egg (zygote) and are commonly referred to as identical twins.
+----------------------------------------
+[DUHS_0756] (Psychology & Communication Skills -> Psychology Foundations)
+Q: In psychology, the nature-nurture debate refers to the relative influences of
+Options: A. paternal genes and maternal care | B. genes and environment | C. genotype and phenotype | D. genotype and karyotype
+Answer: B. genes and environment
+Explanation: The nature-nurture debate explores how biological/genetic makeup (nature) and environmental experiences (nurture) shape development.
+----------------------------------------
+[DUHS_0757] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which process results in the faithful duplication of genetic material?
+Options: A. genotyping | B. crossing over | C. mitosis | D. meiosis
+Answer: C. mitosis
+Explanation: Mitosis is the cell division process that results in two daughter cells each having the same number and kind of chromosomes as the parent nucleus.
+----------------------------------------
+[DUHS_1585] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology is the scientific study of:
+Options: Mind only | Behavior only | Mind and behavior | Brain only
+Answer: Mind and behavior
+Explanation: Modern psychology is formally defined as the scientific study of behavior and mental processes (mind).
+----------------------------------------
+[DUHS_1586] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist is linked with behaviorism?
+Options: Freud | Skinner | Maslow | Rogers
+Answer: Skinner
+Explanation: B.F. Skinner is a foundational figure in behaviorism, known for operant conditioning.
+----------------------------------------
+[DUHS_1588] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Short-term memory capacity is about:
+Options: 2-3 items | 5-9 items | 10-12 items | Unlimited
+Answer: 5-9 items
+Explanation: George Miller's classic research established short-term memory capacity as 7 plus or minus 2 items (5 to 9 items).
+----------------------------------------
+[DUHS_1591] (Psychology & Communication Skills -> Psychology Foundations)
+Q: IQ is calculated by:
+Options: CA/MA × 100 | MA/CA × 100 | CA/MA | MA - CA
+Answer: MA/CA × 100
+Explanation: Intelligence Quotient is calculated as Mental Age (MA) divided by Chronological Age (CA) multiplied by 100.
+----------------------------------------
+[DUHS_1592] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which memory stores skills like cycling?
+Options: Sensory | Declarative | Procedural | Episodic
+Answer: Procedural
+Explanation: Procedural memory is a type of implicit memory responsible for knowing how to perform motor skills and actions.
+----------------------------------------
+[DUHS_1593] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Learning without reinforcement is:
+Options: Operant | Classical | Latent | Trial and error
+Answer: Latent
+Explanation: Latent learning occurs without any obvious reinforcement or immediate demonstration in behavior.
+----------------------------------------
+[DUHS_1594] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist proposed hierarchy of needs?
+Options: Rogers | Maslow | Freud | Adler
+Answer: Maslow
+Explanation: Abraham Maslow proposed the humanistic hierarchy of human needs ranging from physiological to self-actualization.
+----------------------------------------
+[DUHS_1595] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The ability to solve problems quickly is:
+Options: Habit | Insight | Reflex | Drive
+Answer: Insight
+Explanation: Insight learning involves a sudden realization or flash of understanding to solve a problem.
+----------------------------------------
+[DUHS_1596] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which type of attention focuses on one stimulus?
+Options: Divided | Selective | Sustained | Alternating
+Answer: Selective
+Explanation: Selective attention allows an individual to focus on a particular stimulus while ignoring competing distractions.
+----------------------------------------
+[DUHS_1597] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Hallucination is a disorder of:
+Options: Thinking | Memory | Perception | Emotion
+Answer: Perception
+Explanation: A hallucination is a sensory perception experienced in the absence of an external stimulus.
+----------------------------------------
+[DUHS_1599] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Forgetting due to new information is:
+Options: Retroactive interference | Proactive interference | Decay | Repression
+Answer: Retroactive interference
+Explanation: Retroactive interference occurs when newly learned information disrupts the retrieval of older memories.
+----------------------------------------
+[DUHS_1600] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who proposed classical conditioning?
+Options: Skinner | Pavlov | Watson | Thorndike
+Answer: Pavlov
+Explanation: Ivan Pavlov discovered and detailed classical conditioning through his experiments with dogs.
+----------------------------------------
+[DUHS_1601] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Trial and error learning was proposed by:
+Options: Kohler | Thorndike | Pavlov | Bandura
+Answer: Thorndike
+Explanation: Edward Thorndike formulated the law of effect and trial-and-error learning using puzzle boxes.
+----------------------------------------
+[DUHS_1602] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Emotional stability is related to:
+Options: IQ | Personality | Motivation | Memory
+Answer: Personality
+Explanation: Emotional stability is a core personality trait (often associated with neuroticism in the Big Five model).
+----------------------------------------
+[DUHS_1603] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test is projective?
+Options: MMPI | WAIS | TAT | Stanford-Binet
+Answer: TAT
+Explanation: The Thematic Apperception Test (TAT) is a projective psychological test using ambiguous pictures.
+----------------------------------------
+[DUHS_1604] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Mental age refers to:
+Options: Physical growth | Chronological age | Level of intelligence | Emotional growth
+Answer: Level of intelligence
+Explanation: Mental age measures an individual's intellectual ability relative to typical age-based performance.
+----------------------------------------
+[DUHS_1606] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The branch dealing with workplace behavior is:
+Options: Clinical | Educational | Industrial | Social
+Answer: Industrial
+Explanation: Industrial-Organizational (I-O) psychology focuses on behavior in workplaces and organizational settings.
+----------------------------------------
+[DUHS_1607] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Learning by observing others is:
+Options: Conditioning | Insight | Observational | Reflex
+Answer: Observational
+Explanation: Observational learning (social learning) occurs by watching, retaining, and imitating others' behaviors.
+----------------------------------------
+[DUHS_1608] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which conflict causes maximum stress?
+Options: Approach-approach | Avoidance-avoidance | Approach-avoidance | Double approach
+Answer: Approach-avoidance
+Explanation: Approach-avoidance conflict involves a single goal with both appealing and unappealing characteristics, creating significant psychological tension and stress.
+----------------------------------------
+[DUHS_1609] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The study of child development is:
+Options: Social psychology | Developmental psychology | Clinical psychology | Abnormal psychology
+Answer: Developmental psychology
+Explanation: Developmental psychology scientifically studies human growth and changes across the lifespan, including childhood.
+----------------------------------------
+[DUHS_1611] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Motivation derived from internal satisfaction is:
+Options: Extrinsic | External | Intrinsic | Biological
+Answer: Intrinsic
+Explanation: Intrinsic motivation is driven by internal rewards and personal satisfaction.
+----------------------------------------
+[DUHS_1612] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which learning is sudden?
+Options: Trial and error | Conditioning | Insight | Latent
+Answer: Insight
+Explanation: Insight learning is characterized by a sudden comprehension of problem components.
+----------------------------------------
+[DUHS_1613] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A fixed pattern of behavior is:
+Options: Habit | Reflex | Instinct | Drive
+Answer: Instinct
+Explanation: An instinct is an innate, unlearned, and fixed pattern of behavior exhibited by all members of a species.
+----------------------------------------
+[DUHS_1614] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist emphasized self-concept?
+Options: Freud | Skinner | Rogers | Pavlov
+Answer: Rogers
+Explanation: Carl Rogers placed central emphasis on self-concept and unconditional positive regard in humanistic psychology.
+----------------------------------------
+[DUHS_1615] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Memory retrieval failure causes:
+Options: Encoding error | Forgetting | Amnesia | Interference
+Answer: Forgetting
+Explanation: Inability to retrieve stored information from memory results in forgetting.
+----------------------------------------
+[DUHS_1617] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The ability to adapt socially is:
+Options: Emotional intelligence | Academic intelligence | Mechanical intelligence | Creative intelligence
+Answer: Emotional intelligence
+Explanation: Emotional intelligence involves perceiving, understanding, and managing emotions to adapt socially and interact effectively.
+----------------------------------------
+[DUHS_1618] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which theory explains personality through traits?
+Options: Psychoanalytic | Trait theory | Humanistic | Learning theory
+Answer: Trait theory
+Explanation: Trait theory conceptualizes personality through enduring behavioral predispositions or traits.
+----------------------------------------
+[DUHS_1619] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The smallest unit of behavior is:
+Options: Reflex | Habit | Instinct | Drive
+Answer: Reflex
+Explanation: A reflex is an involuntary, automatic, and elemental response to a specific stimulus.
+----------------------------------------
+[DUHS_1620] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures aptitude?
+Options: IQ test | Achievement test | Aptitude test | Personality test
+Answer: Aptitude test
+Explanation: An aptitude test evaluates a person's capacity to acquire a specific skill or set of knowledge.
+----------------------------------------
+[DUHS_1621] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Motivation related to hunger is:
+Options: Social | Biological | Psychological | Cognitive
+Answer: Biological
+Explanation: Hunger is a primary biological drive necessary for survival and homeostasis.
+----------------------------------------
+[DUHS_1622] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which memory fades first?
+Options: LTM | STM | Procedural | Semantic
+Answer: STM
+Explanation: Short-term memory (STM) decays rapidly without rehearsal compared to long-term memory.
+----------------------------------------
+[DUHS_1624] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology helps in understanding:
+Options: Machines | Plants | Human behavior | Climate
+Answer: Human behavior
+Explanation: The primary focus and practical utility of psychology lie in understanding human behavior and mental processes.
+----------------------------------------
+[DUHS_1685] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology emerged as a science in:
+Options: 17th century | 18th century | 19th century | 20th century
+Answer: 19th century
+Explanation: Psychology established itself as an independent scientific discipline in the late 19th century (1879 by Wilhelm Wundt).
+----------------------------------------
+[DUHS_1686] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which school focuses on observable behavior?
+Options: Structuralism | Functionalism | Behaviorism | Gestalt
+Answer: Behaviorism
+Explanation: Behaviorism, championed by Watson and Skinner, restricts psychology strictly to the study of observable and measurable behavior.
+----------------------------------------
+[DUHS_1687] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who founded the first psychology laboratory?
+Options: Freud | Wundt | James | Watson
+Answer: Wundt
+Explanation: Wilhelm Wundt established the first experimental psychology laboratory in Leipzig, Germany, in 1879.
+----------------------------------------
+[DUHS_1688] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The smallest interval between stimulus and response is called:
+Options: Threshold | Latency | Reaction time | Reflex
+Answer: Reaction time
+Explanation: Reaction time measures the elapsed time between the presentation of a sensory stimulus and the subsequent behavioral response.
+----------------------------------------
+[DUHS_1689] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Sensory memory lasts for about:
+Options: Minutes | Hours | Seconds | Days
+Answer: Seconds
+Explanation: Sensory memory holds vast amounts of sensory information for only a fraction of a second to a few seconds.
+----------------------------------------
+[DUHS_1690] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which sense has the highest sensitivity?
+Options: Taste | Touch | Smell | Vision
+Answer: Vision
+Explanation: Human vision has extraordinarily high sensitivity, capable of detecting single photons of light under dark-adapted conditions.
+----------------------------------------
+[DUHS_1691] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Intelligence test was first designed for:
+Options: Adults | Soldiers | School children | Patients
+Answer: School children
+Explanation: Alfred Binet and Theodore Simon designed the first practical intelligence scale in 1905 to identify schoolchildren needing special educational assistance.
+----------------------------------------
+[DUHS_1692] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The pleasure principle is associated with:
+Options: Ego | Superego | Id | Conscious mind
+Answer: Id
+Explanation: In psychoanalytic theory, the Id operates on the pleasure principle, demanding immediate gratification of all basic urges and desires.
+----------------------------------------
+[DUHS_1693] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which process transfers information to LTM?
+Options: Rehearsal | Forgetting | Decay | Suppression
+Answer: Rehearsal
+Explanation: Maintenance and elaborative rehearsal transfer information from working/short-term memory into long-term memory (LTM).
+----------------------------------------
+[DUHS_1694] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The term "EQ" refers to:
+Options: Educational quotient | Emotional quotient | Ethical quotient | Experimental quotient
+Answer: Emotional quotient
+Explanation: EQ stands for Emotional Quotient, a measure of a person's emotional intelligence.
+----------------------------------------
+[DUHS_1695] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist emphasized free will?
+Options: Skinner | Freud | Rogers | Watson
+Answer: Rogers
+Explanation: Humanistic psychologists like Carl Rogers and Abraham Maslow strongly emphasized human potential, self-actualization, and free will.
+----------------------------------------
+[DUHS_1696] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Perception is best described as:
+Options: Sensation only | Interpretation of sensory input | Reflex action | Motor response
+Answer: Interpretation of sensory input
+Explanation: Perception involves organizing, interpreting, and giving meaning to raw sensory information.
+----------------------------------------
+[DUHS_1697] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which learning depends on reward?
+Options: Classical conditioning | Operant conditioning | Insight learning | Latent learning
+Answer: Operant conditioning
+Explanation: Operant conditioning relies on reinforcement (rewards) or punishment to shape voluntary behaviors.
+----------------------------------------
+[DUHS_1698] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who introduced the concept of defense mechanisms?
+Options: Jung | Adler | Freud | Erikson
+Answer: Freud
+Explanation: Sigmund Freud (and later Anna Freud) introduced psychoanalytic defense mechanisms used by the ego to reduce anxiety.
+----------------------------------------
+[DUHS_1700] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Forgetting due to passage of time is:
+Options: Interference | Repression | Decay | Displacement
+Answer: Decay
+Explanation: Trace decay theory proposes that memory traces fade automatically over time if not rehearsed or accessed.
+----------------------------------------
+[DUHS_1701] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which type of conflict involves two attractive choices?
+Options: Approach-avoidance | Avoidance-avoidance | Double avoidance | Approach-approach
+Answer: Approach-approach
+Explanation: An approach-approach conflict occurs when an individual must choose between two equally desirable or attractive goals.
+----------------------------------------
+[DUHS_1702] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The study of individual differences is called:
+Options: Social psychology | Abnormal psychology | Differential psychology | Educational psychology
+Answer: Differential psychology
+Explanation: Differential psychology studies how individuals differ in behavior, intelligence, personality, and ability.
+----------------------------------------
+[DUHS_1703] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures intelligence non-verbally?
+Options: WAIS | Stanford-Binet | Raven's Progressive Matrices | MMPI
+Answer: Raven's Progressive Matrices
+Explanation: Raven's Progressive Matrices is a classic non-verbal group test used to measure abstract reasoning and fluid intelligence.
+----------------------------------------
+[DUHS_1706] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Learning by imitation is called:
+Options: Conditioning | Insight | Observational learning | Trial and error
+Answer: Observational learning
+Explanation: Observational learning (social learning theory) involves acquiring new behaviors by watching and imitating others.
+----------------------------------------
+[DUHS_1707] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The ability to adjust to environment is:
+Options: Habit | Instinct | Intelligence | Reflex
+Answer: Intelligence
+Explanation: In psychology, intelligence is broadly defined as the cognitive capacity to learn, reason, solve problems, and adapt effectively to one's environment.
+----------------------------------------
+[DUHS_1708] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who proposed moral development stages?
+Options: Piaget | Kohlberg | Erikson | Freud
+Answer: Kohlberg
+Explanation: Lawrence Kohlberg formulated a prominent stage theory of moral development spanning preconventional, conventional, and postconventional levels.
+----------------------------------------
+[DUHS_1709] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The mental disorder involving split personality is:
+Options: Bipolar | OCD | Schizophrenia | Phobia
+Answer: Schizophrenia
+Explanation: Schizophrenia (historically conflated with split mind/personality in general tests, though technically a split from reality) is the keyed psychotic disorder here.
+----------------------------------------
+[DUHS_1710] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Memory loss for past events is called:
+Options: Anterograde amnesia | Retrograde amnesia | Aphasia | Agnosia
+Answer: Retrograde amnesia
+Explanation: Retrograde amnesia is the inability to retrieve memories stored before a traumatic brain injury or onset.
+----------------------------------------
+[DUHS_1712] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The reinforcement that removes unpleasant stimulus is:
+Options: Positive | Negative | Primary | Secondary
+Answer: Negative
+Explanation: Negative reinforcement strengthens a behavior by removing an aversive or unpleasant stimulus upon its execution.
+----------------------------------------
+[DUHS_1713] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The need for achievement theory was proposed by:
+Options: Maslow | McClelland | Herzberg | Skinner
+Answer: McClelland
+Explanation: David McClelland proposed the human motivation theory identifying three needs: achievement, affiliation, and power.
+----------------------------------------
+[DUHS_1714] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which factor does NOT influence learning?
+Options: Motivation | Maturation | Fatigue | Reflex
+Answer: Reflex
+Explanation: Reflexes are innate, unlearned biological automatic responses, whereas learning involves relatively permanent behavioral changes resulting from experience.
+----------------------------------------
+[DUHS_1715] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The process of organizing information is:
+Options: Encoding | Storage | Retrieval | Forgetting
+Answer: Encoding
+Explanation: Encoding is the initial process of transforming sensory input into a memory trace that can be stored.
+----------------------------------------
+[DUHS_1716] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who is associated with functionalism?
+Options: Watson | James | Pavlov | Skinner
+Answer: James
+Explanation: William James was a principal founder of functionalism, focusing on how mental and behavioral processes function.
+----------------------------------------
+[DUHS_1718] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The branch dealing with abnormal behavior is:
+Options: Social | Clinical | Industrial | Educational
+Answer: Clinical
+Explanation: Clinical psychology focuses on the assessment, diagnosis, and treatment of mental illnesses and abnormal behaviors.
+----------------------------------------
+[DUHS_1719] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A behavior followed by reward is likely to:
+Options: Disappear | Decrease | Increase | Remain same
+Answer: Increase
+Explanation: According to Thorndike's Law of Effect, behaviors followed by pleasant consequences or rewards increase in frequency.
+----------------------------------------
+[DUHS_1721] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Intelligence normally follows:
+Options: Uniform curve | Linear curve | Normal distribution | Random pattern
+Answer: Normal distribution
+Explanation: Scores on standardized intelligence tests follow a bell-shaped normal distribution curve across the general population.
+----------------------------------------
+[DUHS_1722] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The lowest level of Maslow's hierarchy is:
+Options: Safety | Love | Esteem | Physiological
+Answer: Physiological
+Explanation: Physiological needs (food, water, shelter, sleep) form the foundational base of Maslow's hierarchy of needs.
+----------------------------------------
+[DUHS_1723] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures personality traits objectively?
+Options: Rorschach | TAT | MMPI | Binet
+Answer: MMPI
+Explanation: The Minnesota Multiphasic Personality Inventory (MMPI) is a standardized, objective self-report personality inventory.
+----------------------------------------
+[DUHS_1724] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology is a bio-social science because it studies:
+Options: Brain only | Society only | Behavior of living beings | Emotions only
+Answer: Behavior of living beings
+Explanation: Psychology integrates biological foundations (brain, nervous system) with social/environmental influences on the behavior of living organisms.
+----------------------------------------
+[DUHS_1785] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Psychology was first defined as the study of:
+Options: Behavior | Mind | Brain | Emotions
+Answer: Mind
+Explanation: Historically, psychology originated from philosophy as the study of the psyche or mind before evolving into the study of behavior and mental processes.
+----------------------------------------
+[DUHS_1786] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist proposed stages of cognitive development?
+Options: Freud | Piaget | Skinner | Erikson
+Answer: Piaget
+Explanation: Jean Piaget formulated the comprehensive theory of cognitive development in children across four distinct stages.
+----------------------------------------
+[DUHS_1788] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Reinforcement increases the probability of:
+Options: Punishment | Behavior | Extinction | Forgetting
+Answer: Behavior
+Explanation: In operant conditioning, reinforcement is a consequence that increases the likelihood of a behavior being repeated.
+----------------------------------------
+[DUHS_1789] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which disorder involves alternating mania and depression?
+Options: Schizophrenia | Anxiety disorder | Bipolar disorder | OCD
+Answer: Bipolar disorder
+Explanation: Bipolar disorder is characterized by dramatic shifts in mood, energy, and activity levels ranging from manic highs to depressive lows.
+----------------------------------------
+[DUHS_1790] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The concept of IQ was first introduced by:
+Options: Terman | Binet | Spearman | Galton
+Answer: Binet
+Explanation: Alfred Binet developed the first practical intelligence test, laying the foundation for measuring mental age and intelligence quotient.
+----------------------------------------
+[DUHS_1791] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which sense adapts most quickly?
+Options: Vision | Hearing | Smell | Touch
+Answer: Smell
+Explanation: Olfactory receptors adapt rapidly to continuous stimuli through sensory adaptation, reducing our awareness of constant odors.
+----------------------------------------
+[DUHS_1792] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The method of introspection was used by:
+Options: Watson | Wundt | Skinner | Pavlov
+Answer: Wundt
+Explanation: Wilhelm Wundt used introspection as an experimental method to examine conscious experience in his laboratory.
+----------------------------------------
+[DUHS_1793] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Emotional stability is a trait in:
+Options: IQ theory | Big Five model | Psychoanalysis | Gestalt theory
+Answer: Big Five model
+Explanation: Emotional stability (or its inverse, neuroticism) is one of the core dimensions in the Big Five personality traits model.
+----------------------------------------
+[DUHS_1795] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A test that measures present performance is called:
+Options: Aptitude test | Intelligence test | Achievement test | Personality test
+Answer: Achievement test
+Explanation: An achievement test assesses knowledge, skills, or proficiency acquired up to the present moment in a specific area.
+----------------------------------------
+[DUHS_1797] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which learning is permanent due to association?
+Options: Insight | Conditioning | Imitation | Trial and error
+Answer: Conditioning
+Explanation: Conditioning establishes a learned, lasting association between stimuli or between a behavior and a consequence.
+----------------------------------------
+[DUHS_1798] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A person centered approach was developed by:
+Options: Maslow | Rogers | Adler | Jung
+Answer: Rogers
+Explanation: Carl Rogers developed person-centered therapy, a humanistic approach emphasizing empathy, genuineness, and unconditional positive regard.
+----------------------------------------
+[DUHS_1799] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The term "mental age" was introduced by:
+Options: Binet | Spearman | Galton | Wechsler
+Answer: Binet
+Explanation: Alfred Binet introduced the concept of mental age to express a child's intellectual development relative to their chronological age.
+----------------------------------------
+[DUHS_1800] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which factor affects perception most?
+Options: Sensation | Motivation | Reflex | Instinct
+Answer: Motivation
+Explanation: Internal psychological factors such as motivation, expectations, and needs heavily shape and bias human perception.
+----------------------------------------
+[DUHS_1801] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which memory system has unlimited capacity?
+Options: STM | LTM | Sensory | Working
+Answer: LTM
+Explanation: Long-term memory (LTM) has a vast, effectively limitless capacity for storing information over extended periods.
+----------------------------------------
+[DUHS_1803] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The process of forgetting due to new learning is:
+Options: Decay | Repression | Retroactive interference | Proactive recall
+Answer: Retroactive interference
+Explanation: Retroactive interference occurs when newly learned information disrupts the recall of older information.
+----------------------------------------
+[DUHS_1805] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who proposed psychosocial development stages?
+Options: Freud | Erikson | Piaget | Bandura
+Answer: Erikson
+Explanation: Erik Erikson outlined an eight-stage theory of psychosocial development spanning across the entire human lifespan.
+----------------------------------------
+[DUHS_1806] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Observational learning is also called:
+Options: Conditioning | Insight learning | Social learning | Latent learning
+Answer: Social learning
+Explanation: Social learning theory (associated with Albert Bandura) highlights learning through observing, imitating, and modeling others.
+----------------------------------------
+[DUHS_1807] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A graph representing intelligence distribution is:
+Options: Linear curve | Skewed curve | Normal curve | Bar diagram
+Answer: Normal curve
+Explanation: Intelligence test scores in a general population follow a bell-shaped normal distribution curve.
+----------------------------------------
+[DUHS_1808] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which disorder involves obsessions and compulsions?
+Options: OCD | PTSD | ADHD | Schizophrenia
+Answer: OCD
+Explanation: Obsessive-Compulsive Disorder (OCD) is characterized by intrusive thoughts (obsessions) and repetitive behaviors (compulsions).
+----------------------------------------
+[DUHS_1809] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The placebo effect demonstrates the role of:
+Options: Biology | Expectancy | Reinforcement | Reflex
+Answer: Expectancy
+Explanation: The placebo effect illustrates how a patient's psychological expectancy and belief in a treatment can produce real physiological improvement.
+----------------------------------------
+[DUHS_1811] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test is culture-fair?
+Options: Stanford-Binet | WAIS | Raven's matrices | MMPI
+Answer: Raven's matrices
+Explanation: Raven's Progressive Matrices rely on visual pattern matching and are designed to minimize cultural or linguistic bias.
+----------------------------------------
+[DUHS_1812] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Emotional intelligence was popularized by:
+Options: Gardner | Goleman | Sternberg | Terman
+Answer: Goleman
+Explanation: Daniel Goleman popularized the concept of emotional intelligence (EQ) through his bestselling 1995 book.
+----------------------------------------
+[DUHS_1813] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who introduced trial-and-error learning?
+Options: Kohler | Thorndike | Pavlov | Watson
+Answer: Thorndike
+Explanation: Edward Thorndike formulated the law of effect and trial-and-error learning using puzzle boxes with cats.
+----------------------------------------
+[DUHS_1814] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Motivation based on internal satisfaction is:
+Options: Extrinsic | Incentive | Intrinsic | Biological
+Answer: Intrinsic
+Explanation: Intrinsic motivation drives an individual to engage in an activity for its own inherent satisfaction rather than external rewards.
+----------------------------------------
+[DUHS_1816] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A psychological test must be:
+Options: Long | Easy | Reliable | Attractive
+Answer: Reliable
+Explanation: Reliability and validity are core psychometric requirements ensuring consistent and accurate measurement.
+----------------------------------------
+[DUHS_1817] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Learning without awareness is called:
+Options: Explicit | Implicit | Insight | Cognitive
+Answer: Implicit
+Explanation: Implicit learning occurs independently of conscious awareness about the knowledge being acquired.
+----------------------------------------
+[DUHS_1819] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which theory focuses on stimulus-response?
+Options: Cognitive | Humanistic | Behavioral | Psychoanalytic
+Answer: Behavioral
+Explanation: Behaviorism concentrates entirely on observable stimulus-response relationships while ignoring internal mental states.
+----------------------------------------
+[DUHS_1820] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The smallest unit of behavior is:
+Options: Reflex | Habit | Action | Thought
+Answer: Reflex
+Explanation: A reflex is an automatic, unlearned, involuntary response to a stimulus, representing the fundamental building block of behavioral reactions.
+----------------------------------------
+[DUHS_1821] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures neurotic tendencies?
+Options: DAT | MMPI | WAIS | SAT
+Answer: MMPI
+Explanation: The Minnesota Multiphasic Personality Inventory (MMPI) includes clinical scales designed to assess various psychological conditions and neurotic tendencies.
+----------------------------------------
+[DUHS_1822] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The term "IQ = 100" indicates:
+Options: Genius | Mental retardation | Average intelligence | Superior intelligence
+Answer: Average intelligence
+Explanation: An IQ score of 100 represents the exact median and mean representing normal or average intelligence.
+----------------------------------------
+[DUHS_1823] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Memory improvement by organization is called:
+Options: Chunking | Rehearsal | Encoding | Decay
+Answer: Chunking
+Explanation: Chunking involves grouping individual pieces of information into larger, meaningful units to expand working memory capacity.
+----------------------------------------
+[DUHS_1824] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist rejected introspection?
+Options: Wundt | Watson | James | Titchener
+Answer: Watson
+Explanation: John B. Watson rejected introspection as unscientific, establishing behaviorism based purely on external, measurable behavior.
+----------------------------------------
+[DUHS_1885] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The concept of operant conditioning was proposed by:
+Options: Pavlov | Skinner | Watson | Thorndike
+Answer: Skinner
+Explanation: B.F. Skinner is known for operant conditioning.
+----------------------------------------
+[DUHS_1888] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The fear of open spaces is called:
+Options: Claustrophobia | Agoraphobia | Acrophobia | Xenophobia
+Answer: Agoraphobia
+Explanation: Agoraphobia is the fear of open or crowded spaces.
+----------------------------------------
+[DUHS_1889] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Short-term memory capacity is approximately:
+Options: 3-5 items | 5-9 items | 10-12 items | Unlimited
+Answer: 5-9 items
+Explanation: Short-term memory capacity is often described as about 7 ± 2 items, i.e., 5-9 items.
+----------------------------------------
+[DUHS_1890] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who proposed the theory of conditioned reflex?
+Options: Watson | Pavlov | Skinner | Bandura
+Answer: Pavlov
+Explanation: Ivan Pavlov proposed the theory of conditioned reflexes through classical conditioning.
+----------------------------------------
+[DUHS_1891] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The superego develops during:
+Options: Infancy | Early childhood | Adolescence | Adulthood
+Answer: Early childhood
+Explanation: In psychoanalytic theory, the superego develops during early childhood, especially the phallic stage.
+----------------------------------------
+[DUHS_1892] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures aptitude?
+Options: Rorschach | MMPI | DAT | TAT
+Answer: DAT
+Explanation: DAT stands for Differential Aptitude Test, used to measure aptitude.
+----------------------------------------
+[DUHS_1894] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Insight learning was demonstrated by:
+Options: Pavlov | Thorndike | Kohler | Skinner
+Answer: Kohler
+Explanation: Wolfgang Kohler demonstrated insight learning with chimpanzees.
+----------------------------------------
+[DUHS_1895] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which hormone regulates sleep?
+Options: Adrenaline | Melatonin | Insulin | Thyroxine
+Answer: Melatonin
+Explanation: Melatonin is secreted by the pineal gland and helps regulate sleep-wake cycles.
+----------------------------------------
+[DUHS_1896] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Intelligence is best defined as:
+Options: Memory | Learning ability | Problem-solving capacity | Knowledge
+Answer: Problem-solving capacity
+Explanation: Intelligence is often defined as the capacity to solve problems and adapt effectively.
+----------------------------------------
+[DUHS_1897] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Delusions are:
+Options: False perceptions | False beliefs | Memory distortions | Hallucinations
+Answer: False beliefs
+Explanation: Delusions are false beliefs, whereas hallucinations are false perceptions.
+----------------------------------------
+[DUHS_1898] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The 'Big Five' personality model does NOT include:
+Options: Neuroticism | Openness | Honesty | Conscientiousness
+Answer: Honesty
+Explanation: The Big Five are openness, conscientiousness, extraversion, agreeableness, and neuroticism; honesty is not one of them.
+----------------------------------------
+[DUHS_1899] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which theory emphasizes unconscious motives?
+Options: Behaviorism | Humanistic | Psychoanalytic | Cognitive
+Answer: Psychoanalytic
+Explanation: Psychoanalytic theory, especially Freudian theory, emphasizes unconscious motives.
+----------------------------------------
+[DUHS_1901] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The test-retest method measures:
+Options: Validity | Reliability | Norms | Standardization
+Answer: Reliability
+Explanation: Test-retest reliability assesses consistency of scores over repeated administrations.
+----------------------------------------
+[DUHS_1902] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who developed the hierarchy of needs?
+Options: Rogers | Maslow | Freud | Adler
+Answer: Maslow
+Explanation: Abraham Maslow developed the hierarchy of needs.
+----------------------------------------
+[DUHS_1904] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which learning occurs without reinforcement?
+Options: Operant | Trial and error | Latent learning | Conditioning
+Answer: Latent learning
+Explanation: Latent learning occurs without obvious reinforcement and is demonstrated later when needed.
+----------------------------------------
+[DUHS_1906] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which schedule reinforces after unpredictable responses?
+Options: Fixed ratio | Fixed interval | Variable ratio | Variable interval
+Answer: Variable ratio
+Explanation: A variable ratio schedule reinforces after an unpredictable number of responses.
+----------------------------------------
+[DUHS_1907] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Memory loss due to brain injury is called:
+Options: Amnesia | Aphasia | Apraxia | Agnosia
+Answer: Amnesia
+Explanation: Amnesia is memory loss, which can result from brain injury or other causes.
+----------------------------------------
+[DUHS_1908] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who emphasized client-centered therapy?
+Options: Freud | Rogers | Skinner | Ellis
+Answer: Rogers
+Explanation: Carl Rogers developed client-centered therapy.
+----------------------------------------
+[DUHS_1909] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The father of cognitive psychology is:
+Options: Piaget | Bandura | Skinner | Watson
+Answer: Piaget
+Explanation: In this test key, Piaget is treated as the father of cognitive psychology.
+----------------------------------------
+[DUHS_1910] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The stage of trust vs mistrust occurs in:
+Options: Infancy | Childhood | Adolescence | Adulthood
+Answer: Infancy
+Explanation: Erikson's trust vs mistrust stage occurs in infancy.
+----------------------------------------
+[DUHS_1912] (Psychology & Communication Skills -> Psychology Foundations)
+Q: A high IQ with poor emotional control indicates low:
+Options: Intelligence | Aptitude | Emotional intelligence | Creativity
+Answer: Emotional intelligence
+Explanation: Poor emotional control despite high IQ suggests low emotional intelligence.
+----------------------------------------
+[DUHS_1913] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which process strengthens memory over time?
+Options: Encoding | Consolidation | Retrieval | Decay
+Answer: Consolidation
+Explanation: Consolidation stabilizes and strengthens memories over time.
+----------------------------------------
+[DUHS_1914] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The placebo effect occurs due to:
+Options: Drug chemistry | Genetic makeup | Expectation | Conditioning
+Answer: Expectation
+Explanation: The placebo effect is largely driven by expectation and belief.
+----------------------------------------
+[DUHS_1975] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The founder of psychoanalysis was:
+Options: Watson | Skinner | Freud | Pavlov
+Answer: Freud
+Explanation: Sigmund Freud founded psychoanalysis, emphasizing the unconscious mind.
+----------------------------------------
+[DUHS_1976] (Psychology & Communication Skills -> Psychology Foundations)
+Q: IQ primarily measures:
+Options: Emotional intelligence | Cognitive ability | Personality | Creativity
+Answer: Cognitive ability
+Explanation: Intelligence Quotient (IQ) tests are designed to assess cognitive abilities and intellectual potential.
+----------------------------------------
+[DUHS_1977] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The "id" operates on the:
+Options: Reality principle | Pleasure principle | Moral principle | Conscious principle
+Answer: Pleasure principle
+Explanation: In Freudian theory, the id seeks immediate gratification of basic urges, operating strictly on the pleasure principle.
+----------------------------------------
+[DUHS_1978] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Classical conditioning was proposed by:
+Options: Thorndike | Skinner | Pavlov | Kohler
+Answer: Pavlov
+Explanation: Ivan Pavlov discovered and formulated classical conditioning through his experiments with dogs.
+----------------------------------------
+[DUHS_1980] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The Rorschach test is a:
+Options: Intelligence test | Aptitude test | Projective test | Achievement test
+Answer: Projective test
+Explanation: The Rorschach inkblot test is a classic projective psychological test used to assess personality and emotional functioning.
+----------------------------------------
+[DUHS_1981] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Memory storage for a few seconds is called:
+Options: Long-term memory | Short-term memory | Sensory memory | Working memory
+Answer: Sensory memory
+Explanation: Sensory memory holds sensory information of environmental stimuli for a brief duration of a few seconds or less.
+----------------------------------------
+[DUHS_1982] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The father of behaviorism is:
+Options: Pavlov | Watson | Skinner | Bandura
+Answer: Watson
+Explanation: John B. Watson established the psychological school of behaviorism.
+----------------------------------------
+[DUHS_1984] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The concept of self-actualization was given by:
+Options: Freud | Maslow | Rogers | Adler
+Answer: Maslow
+Explanation: Abraham Maslow placed self-actualization at the pinnacle of his hierarchy of needs.
+----------------------------------------
+[DUHS_1985] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which learning theory emphasizes insight?
+Options: Trial and error | Classical conditioning | Operant conditioning | Gestalt
+Answer: Gestalt
+Explanation: Gestalt psychology emphasizes insight learning, where problem-solving occurs through sudden cognitive reorganization.
+----------------------------------------
+[DUHS_1986] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The unit of heredity is:
+Options: Chromosome | Gene | DNA | Cell
+Answer: Gene
+Explanation: Genes are the basic physical and functional units of heredity.
+----------------------------------------
+[DUHS_1988] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which schedule produces highest response rate?
+Options: Fixed ratio | Variable ratio | Fixed interval | Variable interval
+Answer: Variable ratio
+Explanation: Variable ratio schedules produce high, steady rates of response that are extremely resistant to extinction.
+----------------------------------------
+[DUHS_1989] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Intelligence quotient is calculated by:
+Options: MA/CA × 100 | CA/MA × 100 | MA + CA | MA - CA
+Answer: MA/CA × 100
+Explanation: IQ is calculated as Mental Age (MA) divided by Chronological Age (CA) multiplied by 100.
+----------------------------------------
+[DUHS_1990] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Who proposed multiple intelligences?
+Options: Spearman | Gardner | Binet | Terman
+Answer: Gardner
+Explanation: Howard Gardner proposed the theory of multiple intelligences, identifying distinct modalities of intelligence.
+----------------------------------------
+[DUHS_1991] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Hallucinations are:
+Options: False beliefs | Sensory experiences without stimulus | Memory loss | Mood swings
+Answer: Sensory experiences without stimulus
+Explanation: A hallucination is a perception in the absence of an external stimulus (e.g., hearing voices when none are present).
+----------------------------------------
+[DUHS_1993] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which personality type is described as outgoing?
+Options: Introvert | Neurotic | Extrovert | Psychotic
+Answer: Extrovert
+Explanation: An extrovert is characterized by sociability, outgoingness, and drawing energy from social interactions.
+----------------------------------------
+[DUHS_1994] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The sleep stage with dreaming is:
+Options: NREM-1 | NREM-2 | NREM-3 | REM
+Answer: REM
+Explanation: Rapid Eye Movement (REM) sleep is the stage most closely associated with vivid, narrative dreaming.
+----------------------------------------
+[DUHS_1995] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The law of effect was proposed by:
+Options: Pavlov | Thorndike | Watson | Skinner
+Answer: Thorndike
+Explanation: Edward Thorndike proposed the Law of Effect, stating that responses followed by satisfying outcomes are strengthened.
+----------------------------------------
+[DUHS_1996] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which psychologist emphasized observational learning?
+Options: Skinner | Pavlov | Bandura | Freud
+Answer: Bandura
+Explanation: Albert Bandura formulated social learning theory, emphasizing observational learning and modeling.
+----------------------------------------
+[DUHS_1997] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Emotional intelligence refers to:
+Options: Academic success | Managing emotions | Memory capacity | Problem solving
+Answer: Managing emotions
+Explanation: Emotional intelligence involves the ability to perceive, control, evaluate, and manage emotions effectively.
+----------------------------------------
+[DUHS_1998] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The superego represents:
+Options: Instincts | Reality | Moral standards | Conscious mind
+Answer: Moral standards
+Explanation: The superego acts as our moral conscience, embodying societal rules and internalized moral standards.
+----------------------------------------
+[DUHS_1999] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which disorder involves excessive fear?
+Options: Schizophrenia | Phobia | Depression | Bipolar disorder
+Answer: Phobia
+Explanation: A phobia is an anxiety disorder characterized by excessive, irrational fear of specific objects or situations.
+----------------------------------------
+[DUHS_2000] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The father of experimental psychology is:
+Options: Freud | Wundt | James | Adler
+Answer: Wundt
+Explanation: Wilhelm Wundt established the first experimental psychology laboratory in Leipzig, Germany, in 1879.
+----------------------------------------
+[DUHS_2001] (Psychology & Communication Skills -> Psychology Foundations)
+Q: Which test measures personality traits?
+Options: Stanford-Binet | Wechsler | MMPI | Binet-Simon
+Answer: MMPI
+Explanation: The Minnesota Multiphasic Personality Inventory (MMPI) is a widely used standardized psychometric test of adult personality and psychopathology.
+----------------------------------------
+[DUHS_2002] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The study of behavior and mental processes is called:
+Options: Sociology | Biology | Psychology | Anthropology
+Answer: Psychology
+Explanation: Psychology is scientifically defined as the study of behavior and mental processes.
+----------------------------------------
+[DUHS_2004] (Psychology & Communication Skills -> Psychology Foundations)
+Q: The tendency to recall recent information better is called:
+Options: Primacy effect | Recency effect | Interference | Decay
+Answer: Recency effect
+Explanation: The recency effect refers to better recall of items at the end of a list because they are still present in short-term memory.
+----------------------------------------

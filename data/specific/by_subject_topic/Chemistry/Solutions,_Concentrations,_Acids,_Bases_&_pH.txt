@@ -1,0 +1,150 @@
+[DUHS_0044] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: How is Kc affected by a catalyst added after equilibrium is reached?
+Options: Kc is not affected | Kc increases | Kc decreases | Kc becomes zero
+Answer: Kc is not affected
+Explanation: A catalyst speeds attainment of equilibrium but does not change the equilibrium constant.
+----------------------------------------
+[DUHS_0045] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: For aA + bB ⇌ cC + dD, the correct Kc expression is:
+Options: [C]^c[D]^d / [A]^a[B]^b | [A]^a[B]^b / [C]^c[D]^d | [C][D]/[A][B] | [A][B]/[C][D]
+Answer: [C]^c[D]^d / [A]^a[B]^b
+Explanation: Kc uses products over reactants, each raised to stoichiometric coefficient.
+----------------------------------------
+[DUHS_0105] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Which of the following is the strongest acid?
+Options: Hydrochloric acid | Ethanoic acid | Acetic acid | Carbonic acid
+Answer: Hydrochloric acid
+Explanation: HCl is a strong mineral acid; acetic/ethanoic acid is weak.
+----------------------------------------
+[DUHS_0107] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Degradation of ozone is catalyzed mainly by:
+Options: Chlorine | Iron | Oxygen | Zinc
+Answer: Chlorine
+Explanation: Chlorofluorocarbons release chlorine radicals that catalyze ozone destruction.
+----------------------------------------
+[DUHS_0112] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Which of the following is used as a disinfectant?
+Options: Chlorine | Bromine | Iodine | Fluorine
+Answer: Chlorine
+Explanation: Chlorine is widely used for water disinfection; iodine is also antiseptic, but chlorine is the standard disinfectant here.
+----------------------------------------
+[DUHS_0154] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Boric acid formula is:
+Options: H3BO3 | H2BO3 | HBO2 | B(OH)4
+Answer: H3BO3
+Explanation: Boric acid is H3BO3.
+----------------------------------------
+[DUHS_0218] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Which of the following is responsible for acid rain?
+Options: CO2 | SO2 | NO2 | All of these
+Answer: All of these
+Explanation: Gases like SO2, NO2, and CO2 dissolve in atmospheric moisture to form sulfurous/sulfuric, nitric, and carbonic acids, contributing to acid rain.
+----------------------------------------
+[DUHS_0228] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Indicators are complex molecules that themselves are:
+Options: Strong acids | Strong bases | Weak acids | Weak bases
+Answer: Weak acids
+Explanation: Most acid-base indicators (such as phenolphthalein) are complex weak organic acids or bases whose ionized and unionized forms exhibit distinct colors.
+----------------------------------------
+[DUHS_0229] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: When the product of the ionic concentration is equal to the solubility product, the solution is said to exist in:
+Options: Unsaturated | Saturated | Super saturated | None of these
+Answer: Saturated
+Explanation: When the ionic product (Qsp) equals the solubility product constant (Ksp), dynamic equilibrium is established, representing a saturated solution.
+----------------------------------------
+[DUHS_0235] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: The rate at which a substances reacts is proportional to its active mass and the rate of a chemical reaction is proportional to the product of the active masses of reactants is:
+Options: Boyle's Law | Law of Mass action | Charle's Law | Dalton's Law
+Answer: Law of Mass action
+Explanation: The Law of Mass Action, formulated by Guldberg and Waage, states that the rate of a chemical reaction is directly proportional to the product of the active masses of reacting species.
+----------------------------------------
+[DUHS_0427] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Equilibrium constant depends on?
+Options: Temperature | Pressure | Concentration | All of them
+Answer: Temperature
+Explanation: The equilibrium constant is temperature-dependent.
+----------------------------------------
+[DUHS_0428] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Unit of equilibrium constant depends on?
+Options: Concentration | Temperature | Pressure | All
+Answer: Concentration
+Explanation: The units of Kc depend on concentration units and the stoichiometric change in moles.
+----------------------------------------
+[DUHS_0556] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: What is the pH of blood?
+Options: 7.3 | 6 | 5 | 3
+Answer: 7.3
+Explanation: Blood pH is normally slightly alkaline, about 7.35–7.45; among options, 7.3 is correct.
+----------------------------------------
+[DUHS_0557] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: What is the pH of milk of magnesia?
+Options: 10.5 | 13 | 14 | none of them
+Answer: 10.5
+Explanation: Milk of magnesia is a weak base with pH around 10.5.
+----------------------------------------
+[DUHS_0599] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: The component of solution present in greater quantity is called:
+Options: Solute | Solvent | Solution | None of the above
+Answer: Solvent
+Explanation: The solvent is the component present in the greater amount in a solution.
+----------------------------------------
+[DUHS_0601] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: The process of separating insoluble particles from liquids is called:
+Options: Evaporation | Diffusion | Filtration | Polarization
+Answer: Filtration
+Explanation: Filtration separates insoluble solids from liquids.
+----------------------------------------
+[DUHS_0607] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: An ionic compound, that is found when an acid neutralizes a base is called:
+Options: Acids | Bases | Neutral | Salt
+Answer: Salt
+Explanation: Acid-base neutralization produces a salt and usually water.
+----------------------------------------
+[DUHS_0664] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Which mixture of acids (Aqua Regia) dissolves noble metals like gold?
+Options: A) Mixture of HCl and HNO3 | B) Mixture of H2SO4 and HNO3 | C) Mixture of HCl and H2SO4 | D) Mixture of H3PO4 and HCl
+Answer: A) Mixture of HCl and HNO3
+Explanation: Aqua regia is a freshly prepared mixture of concentrated hydrochloric acid and concentrated nitric acid in a 3:1 ratio.
+----------------------------------------
+[DUHS_1227] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: The pH of a buffer solution is given by:
+Options: pH = pKa + log(salt/acid) | pH = pKa - log(salt/acid) | pH = pKb + log(salt/base) | pH = 14 - pOH
+Answer: pH = pKa + log(salt/acid)
+Explanation: The Henderson-Hasselbalch equation is pH = pKa + log([salt]/[acid]).
+----------------------------------------
+[DUHS_1370] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Absolute zero (0 K) in Celsius is:
+Options: 273°C | 373°C | -373°C | -273.15°C (or -273°C)
+Answer: -273°C
+Explanation: Absolute zero is 0 K, which corresponds to -273.15°C.
+----------------------------------------
+[DUHS_1374] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: In acid, blue litmus paper color changes into:
+Options: Blue | Red | Green | Remains same
+Answer: Red
+Explanation: Acids turn blue litmus paper red.
+----------------------------------------
+[DUHS_1377] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: A solution which tends to resist changes in pH is called:
+Options: Buffer | Salt | Methane | Both b & c
+Answer: Buffer
+Explanation: A buffer solution resists pH change upon the addition of acidic or basic components.
+----------------------------------------
+[DUHS_1378] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: pH of pure water at 25°C is:
+Options: 3.4 | 6.6 | 7 | 8
+Answer: 7
+Explanation: Pure water is neutral with a pH of 7 at standard conditions.
+----------------------------------------
+[DUHS_1408] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Air contains nitrogen approximately:
+Options: 90% | 21% | 79% | Not
+Answer: 79%
+Explanation: Earth's atmosphere is composed of roughly 78-79% nitrogen gas by volume.
+----------------------------------------
+[DUHS_1490] (Chemistry -> Solutions, Concentrations, Acids, Bases & pH)
+Q: Sodium hydroxide (NaOH) is also called:
+Options: Caustic soda | Baking soda | Common salt | Soda ash
+Answer: Caustic soda
+Explanation: Sodium hydroxide is commonly known as caustic soda.
+----------------------------------------

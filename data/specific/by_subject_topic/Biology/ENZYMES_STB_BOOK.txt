@@ -1,0 +1,600 @@
+[DUHS_2920] (Biology -> ENZYMES_STB_BOOK)
+Q: Who coined the term 'enzyme' in 1878?
+Options: Thomas Cech | Sidney Altman | Friedrich Wilhelm Kuhn | Emil Fischer
+Answer: Friedrich Wilhelm Kuhn
+Explanation: The term enzyme was coined by Friedrich Wilhelm Kuhn in 1878.
+----------------------------------------
+[DUHS_2921] (Biology -> ENZYMES_STB_BOOK)
+Q: The Greek word roots of 'enzyme' ('En' and 'zyme') translate to:
+Options: Inside; yeast | Protein; catalyst | Active; site | Living; speed
+Answer: Inside; yeast
+Explanation: En means inside and zyme means yeast in Greek.
+----------------------------------------
+[DUHS_2922] (Biology -> ENZYMES_STB_BOOK)
+Q: Life depends on cell metabolism, which in turn depends on catalytic molecules called:
+Options: Enzymes | Lipids | Monomers | Salts
+Answer: Enzymes
+Explanation: Without enzymes, metabolic reactions and the dynamic steady state of the cell would cease.
+----------------------------------------
+[DUHS_2923] (Biology -> ENZYMES_STB_BOOK)
+Q: At low temperature and atmospheric pressure inside living cells, metabolic reactions without enzymes would occur:
+Options: Very slowly | Explosively fast | At boiling point only | With permanent denaturation
+Answer: Very slowly
+Explanation: Metabolic reactions proceed very slowly at low temperature and atmospheric pressure unless catalyzed by enzymes.
+----------------------------------------
+[DUHS_2924] (Biology -> ENZYMES_STB_BOOK)
+Q: In the 1980s, Thomas Cech and Sidney Altman discovered that certain RNA molecules act as enzymes called:
+Options: Holoenzymes | Ribozymes | Apoenzymes | Prosthetic groups
+Answer: Ribozymes
+Explanation: Thomas Cech and Sidney Altman discovered ribozymes (catalytic RNA molecules) in the 1980s.
+----------------------------------------
+[DUHS_2925] (Biology -> ENZYMES_STB_BOOK)
+Q: Ribozymes catalyze reactions involved in:
+Options: Processing genetic information in a cell | Fat hydrolysis into glycerol | Bacterial cell-wall synthesis | Maltose conversion into amylose
+Answer: Processing genetic information in a cell
+Explanation: Ribozymes catalyze reactions involved in processing genetic information used by a cell.
+----------------------------------------
+[DUHS_2926] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes are synthesized inside living cells and produced in the:
+Options: Protoplasm | Cell wall | Plasma membrane | Vacuole
+Answer: Protoplasm
+Explanation: Enzymes are biocatalysts produced in the protoplasm and synthesized inside the cell.
+----------------------------------------
+[DUHS_2927] (Biology -> ENZYMES_STB_BOOK)
+Q: Most enzymes are macromolecules of globular proteins with:
+Options: High molecular weight | Very low molecular weight | Linear fibrous structure | Single amino acid chains
+Answer: High molecular weight
+Explanation: Most enzymes are proteinaceous macromolecules of globular proteins with high molecular weight.
+----------------------------------------
+[DUHS_2928] (Biology -> ENZYMES_STB_BOOK)
+Q: Which of the following is an example of an enzyme made purely of protein?
+Options: Amylase | Acetyl CoA | NAD | FAD
+Answer: Amylase
+Explanation: Amylase and pepsin are examples of enzymes consisting of protein.
+----------------------------------------
+[DUHS_2929] (Biology -> ENZYMES_STB_BOOK)
+Q: Which molecule is listed as an example of a non-protein part along with protein in the introduction?
+Options: Acetyl CoA | Pepsin | Amylase | Trypsin
+Answer: Acetyl CoA
+Explanation: Acetyl CoA is cited as an example of a non-protein part alongside protein.
+----------------------------------------
+[DUHS_2930] (Biology -> ENZYMES_STB_BOOK)
+Q: An enzyme that acts inside the cell where it is produced is called an:
+Options: Endo-enzyme | Exo-enzyme | Apoenzyme | Prosthetic enzyme
+Answer: Endo-enzyme
+Explanation: Enzymes acting within the cell where they are produced are called endo-enzymes.
+----------------------------------------
+[DUHS_2931] (Biology -> ENZYMES_STB_BOOK)
+Q: An enzyme that acts outside the cell where it is produced is called an:
+Options: Exo-enzyme | Endo-enzyme | Holoenzyme | Ribozyme
+Answer: Exo-enzyme
+Explanation: Enzymes acting outside the cell are called exo-enzymes.
+----------------------------------------
+[DUHS_2932] (Biology -> ENZYMES_STB_BOOK)
+Q: Compared to its substrate, an enzyme is generally:
+Options: Much greater in size than the substrate | Much smaller than the substrate | Identical in molecular mass to the substrate | Destroyed after one collision with the substrate
+Answer: Much greater in size than the substrate
+Explanation: Enzymes are much greater in size than the substrate.
+----------------------------------------
+[DUHS_2933] (Biology -> ENZYMES_STB_BOOK)
+Q: Which ions or salts are given as examples of activators that accelerate enzyme activity?
+Options: Mn, Mg, Cl- | Na+, K+, Ca2+ | Fe3+, Cu+, Zn+ | H+, OH-, NH4+
+Answer: Mn, Mg, Cl-
+Explanation: Enzyme activity can be accelerated by ions or salts called activators such as Mn, Mg, and Cl-.
+----------------------------------------
+[DUHS_2934] (Biology -> ENZYMES_STB_BOOK)
+Q: Which statement accurately describes enzymes during and after a chemical reaction?
+Options: They remain chemically unchanged during and after the reaction | They are permanently converted into products | They lose all catalytic ability after one reaction | They alter the final reaction equilibrium
+Answer: They remain chemically unchanged during and after the reaction
+Explanation: Enzymes remain chemically unchanged during and after chemical reactions.
+----------------------------------------
+[DUHS_2935] (Biology -> ENZYMES_STB_BOOK)
+Q: Structurally, enzymes are three-dimensional ______ proteins.
+Options: Globular | Fibrous | Sheet-like | Inorganic
+Answer: Globular
+Explanation: Enzymes are three-dimensional globular proteins.
+----------------------------------------
+[DUHS_2936] (Biology -> ENZYMES_STB_BOOK)
+Q: The charge and shape of the active site of an enzyme are formed by:
+Options: Some amino acids present in the polypeptide chain | Free fatty acids floating in solution | Nucleic acid bases only | Inorganic salts alone
+Answer: Some amino acids present in the polypeptide chain
+Explanation: The charge and shape of the active site are formed by specific amino acids in the polypeptide chain.
+----------------------------------------
+[DUHS_2937] (Biology -> ENZYMES_STB_BOOK)
+Q: Amino acids that do not form the active site coil and fold in a specific way to maintain:
+Options: A globular symmetry | A rigid crystalline lattice | A linear strand | A covalent inhibitor bond
+Answer: A globular symmetry
+Explanation: The amino acids outside the active site come close and arrange in a specific way to coil and fold into globular symmetry.
+----------------------------------------
+[DUHS_2938] (Biology -> ENZYMES_STB_BOOK)
+Q: The active site of an enzyme consists of which two regions?
+Options: Binding site and catalytic site | Allosteric site and prosthetic site | Regulatory site and inhibitor site | Donor site and acceptor site
+Answer: Binding site and catalytic site
+Explanation: The active site has two regions: the binding site and the catalytic site.
+----------------------------------------
+[DUHS_2939] (Biology -> ENZYMES_STB_BOOK)
+Q: Which region of the active site forms temporary bonds with the substrate?
+Options: Binding site | Catalytic site | Allosteric site | Inhibitory site
+Answer: Binding site
+Explanation: The binding site is the region of the active site whose amino acids make temporary bonds with the substrate.
+----------------------------------------
+[DUHS_2940] (Biology -> ENZYMES_STB_BOOK)
+Q: Amino acids responsible for catalytic activity are located in the:
+Options: Catalytic site | Binding site | Allosteric site | Prosthetic group
+Answer: Catalytic site
+Explanation: Amino acids responsible for catalytic activity form the catalytic site.
+----------------------------------------
+[DUHS_2941] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes composed of both a protein part and a non-protein part are called:
+Options: Conjugated enzymes | Simple enzymes | Ribozymes | Uncompetitive enzymes
+Answer: Conjugated enzymes
+Explanation: Enzymes made up of a protein and a non-protein part are called conjugated enzymes.
+----------------------------------------
+[DUHS_2942] (Biology -> ENZYMES_STB_BOOK)
+Q: The non-protein part of a conjugated enzyme is called a:
+Options: Co-factor | Apo-enzyme | Holoenzyme | Substrate
+Answer: Co-factor
+Explanation: The non-protein part of a conjugated enzyme is called a co-factor.
+----------------------------------------
+[DUHS_2943] (Biology -> ENZYMES_STB_BOOK)
+Q: What is the role of the co-factor in a conjugated enzyme?
+Options: Attachment of substrate at the active site and performing catalytic activity | Permanent denaturation of the polypeptide chain | Blocking the active site with an extra peptide | Increasing activation energy
+Answer: Attachment of substrate at the active site and performing catalytic activity
+Explanation: The co-factor is responsible for substrate attachment at the active site and catalytic activity.
+----------------------------------------
+[DUHS_2944] (Biology -> ENZYMES_STB_BOOK)
+Q: Inorganic co-factors are metallic ions that attach at the time of substrate binding and are:
+Options: Detachable | Covalently permanent | Vitamin derivatives | Always inhibitory
+Answer: Detachable
+Explanation: Inorganic co-factors are metallic ions that are detachable and attach at the time of substrate binding.
+----------------------------------------
+[DUHS_2945] (Biology -> ENZYMES_STB_BOOK)
+Q: Co-enzymes are organic co-factors derived from vitamins, such as:
+Options: Nicotine in NAD and Flavin in FAD | Mg-containing porphyrin in chlorophyll | Mn and Cl- ions | HCl and pepsinogen
+Answer: Nicotine in NAD and Flavin in FAD
+Explanation: Co-enzymes are vitamin derivatives like nicotine in NAD and flavin in FAD.
+----------------------------------------
+[DUHS_2946] (Biology -> ENZYMES_STB_BOOK)
+Q: Which organic co-factor is bonded covalently as a permanent part of the enzyme and does not detach?
+Options: Prosthetic group | Co-enzyme | Activator | Competitive inhibitor
+Answer: Prosthetic group
+Explanation: A prosthetic group is an organic co-factor bonded covalently as a permanent part of the enzyme.
+----------------------------------------
+[DUHS_2947] (Biology -> ENZYMES_STB_BOOK)
+Q: Mg-containing porphyrin of chlorophyll is cited in the chapter as an example of a:
+Options: Prosthetic group | Co-enzyme | Apo-enzyme | Competitive inhibitor
+Answer: Prosthetic group
+Explanation: Mg-containing porphyrin of chlorophyll is given as an example of a prosthetic group.
+----------------------------------------
+[DUHS_2948] (Biology -> ENZYMES_STB_BOOK)
+Q: A conjugated enzyme without its co-factor is called an ______, and the activated enzyme with its co-factor is called a ______.
+Options: Apo-enzyme; Holoenzyme | Holoenzyme; Apo-enzyme | Co-enzyme; Prosthetic group | Pepsin; Pepsinogen
+Answer: Apo-enzyme; Holoenzyme
+Explanation: Without its co-factor, a conjugated enzyme is an apo-enzyme (cannot work alone); with it, the active complex is a holoenzyme.
+----------------------------------------
+[DUHS_2949] (Biology -> ENZYMES_STB_BOOK)
+Q: Pepsinogen secreted by gastric glands of the stomach is inactive because:
+Options: An additional polypeptide chain blocks its active site | It lacks a prosthetic group | It is bound to a non-competitive inhibitor | Its active site is permanently denatured
+Answer: An additional polypeptide chain blocks its active site
+Explanation: Pepsinogen is inactive due to the presence of an additional polypeptide chain blocking its active site.
+----------------------------------------
+[DUHS_2950] (Biology -> ENZYMES_STB_BOOK)
+Q: When pepsinogen reacts with HCl, it becomes active pepsin because:
+Options: The additional polypeptide chain is removed | A co-enzyme is covalently attached | The substrate is converted into a cofactor | The pH rises to 8.5
+Answer: The additional polypeptide chain is removed
+Explanation: HCl removes the extra polypeptide chain from pepsinogen, converting it into active pepsin.
+----------------------------------------
+[DUHS_2951] (Biology -> ENZYMES_STB_BOOK)
+Q: In enzyme catalysis, substrate (S) binds to enzyme (E) to form ES, converts to product (P) to form EP, and then releases product to give:
+Options: E + P | ES + EP | E + S | P + EP
+Answer: E + P
+Explanation: The reaction sequence is E + S -> ES -> EP -> E + P.
+----------------------------------------
+[DUHS_2952] (Biology -> ENZYMES_STB_BOOK)
+Q: During a chemical reaction catalyzed by an enzyme, the quantity and shape of the enzyme:
+Options: Remain the same before and after the reaction | Double after each cycle | Change permanently after product release | Decrease to zero
+Answer: Remain the same before and after the reaction
+Explanation: The quantity and shape of the enzyme remain the same before and after the chemical reaction.
+----------------------------------------
+[DUHS_2953] (Biology -> ENZYMES_STB_BOOK)
+Q: The Lock and Key model was proposed by ______ in ______.
+Options: Emil Fischer; 1898 | Daniel Koshland; 1959 | Friedrich Kuhn; 1878 | Sidney Altman; 1980
+Answer: Emil Fischer; 1898
+Explanation: Emil Fischer proposed the lock and key model in 1898.
+----------------------------------------
+[DUHS_2954] (Biology -> ENZYMES_STB_BOOK)
+Q: In the Lock and Key model, the active site has a distinct ______ and distribution of charge complementary to its substrate.
+Options: Shape (Rigid) | Flexible shape | Covalent inhibitor | Variable pH
+Answer: Shape (Rigid)
+Explanation: The lock and key model describes a rigid active site with a distinct shape and charge distribution complementary to the substrate.
+----------------------------------------
+[DUHS_2955] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes described by the Lock and Key model work in ______ specificity, catalyzing only one substrate.
+Options: Absolute | Non-specific | Allosteric | Uncompetitive
+Answer: Absolute
+Explanation: Lock and key enzymes act with absolute specificity, catalyzing only one substrate while rejecting even fairly similar molecules.
+----------------------------------------
+[DUHS_2956] (Biology -> ENZYMES_STB_BOOK)
+Q: Who proposed the Induced Fit model, and in which year?
+Options: Daniel Koshland; 1959 | Emil Fischer; 1898 | Friedrich Kuhn; 1878 | Thomas Cech; 1980
+Answer: Daniel Koshland; 1959
+Explanation: Koshland proposed the induced fit model in 1959.
+----------------------------------------
+[DUHS_2957] (Biology -> ENZYMES_STB_BOOK)
+Q: According to the Induced Fit model, when a substrate combines with an enzyme, it:
+Options: Induces a change in enzyme structure that makes catalytic activity more efficient | Prevents any change in the active site | Destroys the enzyme immediately | Replaces the co-factor with water
+Answer: Induces a change in enzyme structure that makes catalytic activity more efficient
+Explanation: Binding of substrate induces a structural change in the enzyme that enables more efficient catalytic activity.
+----------------------------------------
+[DUHS_2958] (Biology -> ENZYMES_STB_BOOK)
+Q: Activation energy is defined as the minimum quantity of energy required to:
+Options: Activate atoms or molecules to a condition where they can undergo chemical transformation | Denature all proteins in a cell | Shift reaction equilibrium toward substrates | Detach a prosthetic group
+Answer: Activate atoms or molecules to a condition where they can undergo chemical transformation
+Explanation: Activation energy is the minimum energy needed to activate atoms or molecules for chemical transformation.
+----------------------------------------
+[DUHS_2959] (Biology -> ENZYMES_STB_BOOK)
+Q: Why can heat not simply be supplied in living systems to provide activation energy?
+Options: Biomolecules are sensitive to heat | Heat decreases molecular collisions | Heat increases pH above 10 | Heat converts substrates into co-enzymes
+Answer: Biomolecules are sensitive to heat
+Explanation: In living systems, high heat cannot be applied as activation energy because biomolecules are heat-sensitive.
+----------------------------------------
+[DUHS_2960] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes lower activation energy by:
+Options: Forming an intermediate complex with energy-rich and energy-poor molecules that has lower activation energy | Increasing the energy barrier between reactants and products | Changing the equilibrium constant of the reaction | Adding inorganic salts to the substrate
+Answer: Forming an intermediate complex with energy-rich and energy-poor molecules that has lower activation energy
+Explanation: Enzymes form an intermediate complex with lower activation energy so more molecules can react.
+----------------------------------------
+[DUHS_2961] (Biology -> ENZYMES_STB_BOOK)
+Q: When an enzyme lowers activation energy, the reaction equilibrium (ratio of reactant and product concentration) is:
+Options: Not altered | Doubled | Halved | Reversed permanently
+Answer: Not altered
+Explanation: Lowering activation energy accelerates the rate without altering reaction equilibrium.
+----------------------------------------
+[DUHS_2962] (Biology -> ENZYMES_STB_BOOK)
+Q: The rate of enzyme activity is measured as the quantity of substrate transformed into product in:
+Options: Unit time (1 second) | One hour | One reaction cycle | One degree Celsius
+Answer: Unit time (1 second)
+Explanation: The rate of enzyme activity is the quantity of substrate transformed into product per unit time (1 second).
+----------------------------------------
+[DUHS_2963] (Biology -> ENZYMES_STB_BOOK)
+Q: Molecules that bind away from the active site and increase active site function are called:
+Options: Allosteric activators | Competitive inhibitors | Uncompetitive inhibitors | Prosthetic groups
+Answer: Allosteric activators
+Explanation: Molecules binding away from the active site that increase its function are called allosteric activators.
+----------------------------------------
+[DUHS_2964] (Biology -> ENZYMES_STB_BOOK)
+Q: Allosteric activators do not bind covalently to enzymes, so their interactions are:
+Options: Reversible | Irreversible | Denaturing | Hydrolytic
+Answer: Reversible
+Explanation: Allosteric activators bind non-covalently, making their interactions reversible.
+----------------------------------------
+[DUHS_2965] (Biology -> ENZYMES_STB_BOOK)
+Q: According to the chapter, an increase of 10°C in temperature generally:
+Options: Doubles the rate of reaction | Halves the rate of reaction | Denatures all enzymes immediately | Stops molecular motion
+Answer: Doubles the rate of reaction
+Explanation: An increase in 10°C of temperature is estimated to double the rate of reaction.
+----------------------------------------
+[DUHS_2966] (Biology -> ENZYMES_STB_BOOK)
+Q: At 0°C, enzyme activity is reduced to a minimum, while the enzymes themselves:
+Options: Are not destroyed | Are completely denatured | Become covalent inhibitors | Convert into ribozymes
+Answer: Are not destroyed
+Explanation: At 0°C, enzyme activity is reduced to a minimum, but enzymes are not destroyed.
+----------------------------------------
+[DUHS_2967] (Biology -> ENZYMES_STB_BOOK)
+Q: Human enzymes are highly active around ______, and all are completely denatured at ______.
+Options: 37°C; 100°C | 25°C; 60°C | 42°C; 70°C | 0°C; 50°C
+Answer: 37°C; 100°C
+Explanation: Human enzymes are highly active at about 37°C and are completely denatured at 100°C.
+----------------------------------------
+[DUHS_2968] (Biology -> ENZYMES_STB_BOOK)
+Q: Most enzymes in higher organisms have an optimum temperature between:
+Options: 25°C to 42°C | 0°C to 20°C | 50°C to 80°C | 70°C to 100°C
+Answer: 25°C to 42°C
+Explanation: Most enzymes in higher organisms have an optimum temperature between 25°C and 42°C.
+----------------------------------------
+[DUHS_2969] (Biology -> ENZYMES_STB_BOOK)
+Q: Thermophilic bacteria survive in hot springs because their optimum temperature is:
+Options: 70°C or higher | Exactly 37°C | Below 10°C | 25°C to 30°C
+Answer: 70°C or higher
+Explanation: Thermophilic bacteria in hot springs have an optimum temperature of 70°C or higher.
+----------------------------------------
+[DUHS_2970] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes from thermophilic bacteria are also used in:
+Options: Biological washing powder at high-temperature washing | Low-temperature ice cream making | Neutralizing gastric acid in vivo | Breaking cellulose into starch
+Answer: Biological washing powder at high-temperature washing
+Explanation: Thermophilic bacterial enzymes are used in biological washing powder for high-temperature washing.
+----------------------------------------
+[DUHS_2971] (Biology -> ENZYMES_STB_BOOK)
+Q: A small change in pH causes ionization of amino acid side chains that form ______ structure of the enzyme, making it inactive.
+Options: Tertiary and quaternary | Primary peptide only | Inorganic metallic | Hydrocarbon
+Answer: Tertiary and quaternary
+Explanation: pH strongly affects charges on amino acid side chains forming tertiary and quaternary structure.
+----------------------------------------
+[DUHS_2972] (Biology -> ENZYMES_STB_BOOK)
+Q: The majority of human digestive enzymes work in the pH range of:
+Options: 7 to 8 | 1.0 to 2.0 | 3.0 to 4.0 | 9.5 to 11.0
+Answer: 7 to 8
+Explanation: Most human digestive enzymes work in the pH range of 7 to 8.
+----------------------------------------
+[DUHS_2973] (Biology -> ENZYMES_STB_BOOK)
+Q: Gastric pepsin works in a highly acidic environment with an optimum pH of ______ and an active range of ______.
+Options: 1.4; 1.5 to 2.5 | 8.5; 7.5 to 9.0 | 7.0; 6.0 to 8.0 | 5.0; 4.0 to 6.0
+Answer: 1.4; 1.5 to 2.5
+Explanation: Pepsin has an optimum pH of 1.4 and works in the range of 1.5 to 2.5.
+----------------------------------------
+[DUHS_2974] (Biology -> ENZYMES_STB_BOOK)
+Q: Pancreatic amylase is cited in the chapter as working at a highly alkaline pH of:
+Options: 8.5 | 1.4 | 2.5 | 4.0
+Answer: 8.5
+Explanation: Amylase released from the pancreas works at a highly alkaline pH of 8.5.
+----------------------------------------
+[DUHS_2975] (Biology -> ENZYMES_STB_BOOK)
+Q: If substrate concentration is unlimited, enzyme activity is ______ to enzyme concentration.
+Options: Directly proportional | Inversely proportional | Unrelated | Zero
+Answer: Directly proportional
+Explanation: When substrate is abundant, enzyme activity is directly proportional to enzyme concentration.
+----------------------------------------
+[DUHS_2976] (Biology -> ENZYMES_STB_BOOK)
+Q: Under real conditions where substrate concentration is limited, increasing enzyme concentration causes enzyme activity to:
+Options: Increase initially and then remain constant after some time | Increase infinitely without limit | Drop to zero immediately | Reverse the direction of reaction
+Answer: Increase initially and then remain constant after some time
+Explanation: Because substrate is limited in real conditions, activity rises initially with enzyme concentration and then levels off.
+----------------------------------------
+[DUHS_2977] (Biology -> ENZYMES_STB_BOOK)
+Q: When enzyme concentration is kept constant and substrate concentration increases, the rate of reaction increases until:
+Options: Available enzyme becomes saturated with substrate | Temperature reaches 100°C | The co-enzyme is destroyed | pH becomes 14
+Answer: Available enzyme becomes saturated with substrate
+Explanation: The reaction rate rises with substrate concentration until the available enzyme reaches saturation.
+----------------------------------------
+[DUHS_2978] (Biology -> ENZYMES_STB_BOOK)
+Q: At a very high substrate concentration, the substrate exerts a(n) ______ effect upon enzyme action.
+Options: Inhibiting | Accelerating | Permanent activating | Neutral
+Answer: Inhibiting
+Explanation: At very high concentrations, substrate exerts an inhibiting effect on enzyme action.
+----------------------------------------
+[DUHS_2979] (Biology -> ENZYMES_STB_BOOK)
+Q: After reaching maximum velocity, further increase in substrate concentration has no effect due to:
+Options: Higher quantity of substrate than enzyme and accumulation of end product | Complete absence of water | Conversion of enzyme into a zymogen | Drop in temperature to 0°C
+Answer: Higher quantity of substrate than enzyme and accumulation of end product
+Explanation: Page 35 states two reasons: (a) higher quantity of substrate than enzyme, and (b) accumulation of end product.
+----------------------------------------
+[DUHS_2980] (Biology -> ENZYMES_STB_BOOK)
+Q: How can an inhibitor decrease enzyme activity according to Section 2.4.1?
+Options: By combining directly with enzymes or reacting with activators so activators are unavailable | By supplying extra HCl to zymogens | By lowering activation energy | By increasing substrate concentration
+Answer: By combining directly with enzymes or reacting with activators so activators are unavailable
+Explanation: Inhibitors act by binding directly to enzymes or reacting with activators so they cannot activate the enzyme.
+----------------------------------------
+[DUHS_2981] (Biology -> ENZYMES_STB_BOOK)
+Q: Which three types of enzyme inhibition are presented in Section 2.4.1?
+Options: Competitive, non-competitive, and un-competitive (anticompetitive) | Reversible, irreversible, and thermal | Allosteric, zymogenic, and hydrolytic | Endogenous, exogenous, and catalytic
+Answer: Competitive, non-competitive, and un-competitive (anticompetitive)
+Explanation: The chapter lists three types of inhibition: competitive, non-competitive, and un-competitive (anticompetitive).
+----------------------------------------
+[DUHS_2982] (Biology -> ENZYMES_STB_BOOK)
+Q: Competitive inhibition occurs when molecules very similar to the substrate bind to the ______ instead of the original substrate.
+Options: Active site | Allosteric site | Prosthetic group | Reaction product
+Answer: Active site
+Explanation: Competitive inhibitors resemble the substrate and bind to the active site.
+----------------------------------------
+[DUHS_2983] (Biology -> ENZYMES_STB_BOOK)
+Q: Reversible competitive inhibition can be overcome by:
+Options: Increasing substrate concentration so more substrate molecules enter available active sites | Adding more competitive inhibitor | Heating the enzyme to 100°C | Removing the catalytic site
+Answer: Increasing substrate concentration so more substrate molecules enter available active sites
+Explanation: Increasing substrate concentration overcomes reversible competitive inhibition by outcompeting inhibitor molecules.
+----------------------------------------
+[DUHS_2984] (Biology -> ENZYMES_STB_BOOK)
+Q: Penicillin acts as a competitive inhibitor by blocking the enzyme responsible for:
+Options: Constructing the bacterial cell wall | Digestion of lipids in the stomach | Converting glucose-6-phosphate to fructose-6-phosphate | DNA replication in humans
+Answer: Constructing the bacterial cell wall
+Explanation: Penicillin is a competitive inhibitor that blocks the enzyme responsible for bacterial cell-wall construction.
+----------------------------------------
+[DUHS_2985] (Biology -> ENZYMES_STB_BOOK)
+Q: Binding sites away from the active site where non-competitive inhibitors bind are called:
+Options: Allosteric sites | Catalytic clefts | Substrate pockets | Peptide bonds
+Answer: Allosteric sites
+Explanation: Sites away from the active site are called allosteric sites (Allos = away).
+----------------------------------------
+[DUHS_2986] (Biology -> ENZYMES_STB_BOOK)
+Q: Non-competitive binding at an allosteric site causes the enzyme to change shape, making the active site:
+Options: Unresponsive to the substrate or less effective at catalyzing conversion to product | Identical in shape to a co-enzyme | Able to bind two substrates at once | Immune to pH changes
+Answer: Unresponsive to the substrate or less effective at catalyzing conversion to product
+Explanation: Non-competitive binding alters enzyme shape so the active site becomes unresponsive or less effective.
+----------------------------------------
+[DUHS_2987] (Biology -> ENZYMES_STB_BOOK)
+Q: Un-competitive (anticompetitive) inhibition occurs when an inhibitor binds:
+Options: Only to the enzyme-substrate complex (E-S-Complex) | Only to the free active site before substrate binds | To inorganic co-factors in solution | To the finished product only
+Answer: Only to the enzyme-substrate complex (E-S-Complex)
+Explanation: Un-competitive inhibition occurs when an inhibitor binds only to the E-S complex.
+----------------------------------------
+[DUHS_2988] (Biology -> ENZYMES_STB_BOOK)
+Q: Un-competitive inhibition typically occurs in reactions involving:
+Options: Two or more substrates or products | A single substrate and no product | Thermophilic bacteria only | Purely inorganic catalysts
+Answer: Two or more substrates or products
+Explanation: Un-competitive inhibition typically occurs in reactions with two or more substrates or products.
+----------------------------------------
+[DUHS_2989] (Biology -> ENZYMES_STB_BOOK)
+Q: Feedback inhibition is a biological control mechanism in which an enzyme's activity is inhibited by:
+Options: Its own product | A rise in pH to 12 | An allosteric activator | Complete loss of protoplasm
+Answer: Its own product
+Explanation: Feedback inhibition occurs when an enzyme is inhibited by its own product.
+----------------------------------------
+[DUHS_2990] (Biology -> ENZYMES_STB_BOOK)
+Q: In most enzymatic pathways regulated by feedback inhibition, the end product of the pathway binds at an allosteric site on:
+Options: The first enzyme of the pathway, shutting down the pathway | The last enzyme only, speeding up product release | The substrate molecule | The cell membrane
+Answer: The first enzyme of the pathway, shutting down the pathway
+Explanation: The pathway end product binds to an allosteric site on the first enzyme of the pathway to shut it down.
+----------------------------------------
+[DUHS_2991] (Biology -> ENZYMES_STB_BOOK)
+Q: Which of the following is listed as a significance of enzyme inhibition on Page 36?
+Options: Used as a strategy in drug discovery and biological control | Eliminates the need for metabolic pathways | Converts globular proteins into fibrous ones | Prevents all chemical reactions in cells
+Answer: Used as a strategy in drug discovery and biological control
+Explanation: Enzyme inhibition serves as a biological control mechanism and is used in drug discovery, pathway analysis, and disease screening.
+----------------------------------------
+[DUHS_2992] (Biology -> ENZYMES_STB_BOOK)
+Q: Enzymes can be classified on two main bases:
+Options: Types of reactions they perform and substrate on which they act | Molecular weight and color | Optimum temperature and melting point | Presence or absence of a nucleus
+Answer: Types of reactions they perform and substrate on which they act
+Explanation: Enzymes are classified by the types of reactions they perform or the substrate on which they act.
+----------------------------------------
+[DUHS_2993] (Biology -> ENZYMES_STB_BOOK)
+Q: Oxido reductases perform oxidation and reduction reactions by:
+Options: Removing and adding H+ respectively | Adding water across peptide bonds | Joining two molecules by condensation | Rearranging isomers without H+
+Answer: Removing and adding H+ respectively
+Explanation: Oxido reductases perform oxidation and reduction by removing and adding H+ respectively.
+----------------------------------------
+[DUHS_2994] (Biology -> ENZYMES_STB_BOOK)
+Q: Ferredoxin reducing substance is given in the chapter as an example of an:
+Options: Oxido reductase | Hydrolase | Ligase | Isomerase
+Answer: Oxido reductase
+Explanation: Ferredoxin reducing substance is cited as an example of an oxido reductase.
+----------------------------------------
+[DUHS_2995] (Biology -> ENZYMES_STB_BOOK)
+Q: Transfer of a phosphate group from ATP to hexose is an example of a reaction catalyzed by a:
+Options: Transferase | Hydrolase | Lyase | Isomerase
+Answer: Transferase
+Explanation: Transferases transfer a group from one substance to another, such as phosphate from ATP to hexose.
+----------------------------------------
+[DUHS_2996] (Biology -> ENZYMES_STB_BOOK)
+Q: Hydrolases are digestive enzymes that break bonds using H2O to:
+Options: Convert oligomers into monomers | Synthesize polymers from single ions | Remove groups without water | Form isomers from glucose
+Answer: Convert oligomers into monomers
+Explanation: Hydrolases break bonds by hydrolysis (using H2O) to convert oligomers into monomers.
+----------------------------------------
+[DUHS_2997] (Biology -> ENZYMES_STB_BOOK)
+Q: Which class of enzymes catalyzes the breakdown of specific covalent bonds and removal of groups without hydrolysis?
+Options: Lyase | Hydrolase | Transferase | Oxido reductase
+Answer: Lyase
+Explanation: Lyases catalyze the breakdown of specific covalent bonds and removal of groups without hydrolysis.
+----------------------------------------
+[DUHS_2998] (Biology -> ENZYMES_STB_BOOK)
+Q: Conversion of glucose-6-phosphate into fructose-6-phosphate during glycolysis is catalyzed by:
+Options: Isomerase | Ligase | Hydrolase | Lyase
+Answer: Isomerase
+Explanation: Isomerases catalyze intramolecular rearrangement to form another isomer, such as glucose-6-phosphate to fructose-6-phosphate.
+----------------------------------------
+[DUHS_2999] (Biology -> ENZYMES_STB_BOOK)
+Q: Ligases (synthetases) catalyze condensation reactions such as those involving:
+Options: DNA polymerase and RNA polymerase | Trypsin and pepsin | Lipase and maltase | Cellulase and sucrase
+Answer: DNA polymerase and RNA polymerase
+Explanation: Ligases (synthetases) catalyze condensation reactions such as DNA and RNA polymerases.
+----------------------------------------
+[DUHS_3000] (Biology -> ENZYMES_STB_BOOK)
+Q: In classification based upon substrate, protease acts on proteins (e.g., trypsin, pepsin), while lipase performs hydrolysis of fats into:
+Options: Glycerol and fatty acids | Glucose and maltose | Nucleotides and ribose | Amino acids and ammonia
+Answer: Glycerol and fatty acids
+Explanation: Lipase performs hydrolysis of fats into glycerol and fatty acids.
+----------------------------------------
+[DUHS_3001] (Biology -> ENZYMES_STB_BOOK)
+Q: Under glycosidase (acting on carbohydrates), amylase acts on ______ to convert it into ______.
+Options: Amylose; maltose | Cellulose; sucrose | Lactose; cellulose | Maltose; fats
+Answer: Amylose; maltose
+Explanation: Amylase acts on amylose to convert it into maltose.
+----------------------------------------
+[DUHS_3002] (Biology -> ENZYMES_STB_BOOK)
+Q: Which set of enzymes all act on carbohydrate molecules under glycosidase in Section 2.5.1?
+Options: Cellulase, maltase, sucrase, lactase | Pepsin, trypsin, lipase, nuclease | RNAase, DNAase, ATPase, amylase | Hexokinase, isomerase, ligase, lyase
+Answer: Cellulase, maltase, sucrase, lactase
+Explanation: Cellulase (cellulose), maltase (maltose), sucrase (sucrose), and lactase (lactose) are carbohydrate-acting enzymes listed under glycosidase.
+----------------------------------------
+[DUHS_3003] (Biology -> ENZYMES_STB_BOOK)
+Q: Nucleases act on different nucleic acids; examples listed in the chapter include:
+Options: RNAase, DNAase, ATPase | Amylase, cellulase, lactase | Pepsin, trypsin, lipase | NAD, FAD, Acetyl CoA
+Answer: RNAase, DNAase, ATPase
+Explanation: Nucleases act on nucleic acids, with examples listed as RNAase, DNAase, and ATPase.
+----------------------------------------
+[DUHS_3004] (Biology -> ENZYMES_STB_BOOK)
+Q: In the Lock and Key model, what happens to molecules that are only fairly similar to the complementary substrate?
+Options: They are rejected by the enzyme | They bind covalently to the active site | They are converted into products twice as fast | They act as prosthetic groups
+Answer: They are rejected by the enzyme
+Explanation: Because the active site is rigid and complementary to a specific substrate, it rejects even fairly similar molecules.
+----------------------------------------
+[DUHS_3005] (Biology -> ENZYMES_STB_BOOK)
+Q: Which statement correctly contrasts co-enzymes and prosthetic groups?
+Options: Co-enzymes attach during substrate binding and are detachable, whereas prosthetic groups are covalently bonded and permanent | Prosthetic groups are inorganic ions, whereas co-enzymes are covalently permanent | Co-enzymes are made of protein, whereas prosthetic groups are made of RNA | Neither co-enzymes nor prosthetic groups are organic
+Answer: Co-enzymes attach during substrate binding and are detachable, whereas prosthetic groups are covalently bonded and permanent
+Explanation: Co-enzymes are detachable organic co-factors, while prosthetic groups are covalently bonded permanent parts of the enzyme.
+----------------------------------------
+[DUHS_3006] (Biology -> ENZYMES_STB_BOOK)
+Q: Why does an apo-enzyme fail to catalyze a reaction on its own?
+Options: It is a conjugated enzyme lacking its required co-factor | It has been heated to 100°C | It already has products permanently bound to its active site | It is a carbohydrate rather than a protein
+Answer: It is a conjugated enzyme lacking its required co-factor
+Explanation: An apo-enzyme is a conjugated enzyme without its co-factor and cannot work separately.
+----------------------------------------
+[DUHS_3007] (Biology -> ENZYMES_STB_BOOK)
+Q: Which sequence of events occurs when substrate (S) enters an enzyme's active site according to Section 2.2?
+Options: S binds active site to form ES -> S converts to product while attached to form EP -> product releases from active site | Product binds active site to form EP -> substrate forms from product -> enzyme is consumed | Enzyme changes into substrate -> ES forms -> EP stays permanently attached | HCl removes polypeptide -> product forms -> enzyme denatures
+Answer: S binds active site to form ES -> S converts to product while attached to form EP -> product releases from active site
+Explanation: Substrate binds the active site forming ES, converts into product while attached forming EP, and then product is released.
+----------------------------------------
+[DUHS_3008] (Biology -> ENZYMES_STB_BOOK)
+Q: In a non-living system, how is activation energy typically supplied to increase effective collisions?
+Options: By using heat | By using ribozymes | By using feedback inhibition | By using pepsinogen
+Answer: By using heat
+Explanation: In non-living systems, heat is used to increase effective collisions and supply activation energy.
+----------------------------------------
+[DUHS_3009] (Biology -> ENZYMES_STB_BOOK)
+Q: Why does raising temperature above an enzyme's optimum temperature decrease the rate of reaction?
+Options: Because enzymes are sensitive to temperature due to their proteinaceous composition and denature | Because substrates stop moving completely at high heat | Because activation energy drops to zero | Because competitive inhibitors are destroyed
+Answer: Because enzymes are sensitive to temperature due to their proteinaceous composition and denature
+Explanation: Enzymes are sensitive to temperature due to their proteinaceous composition; above optimum temperature, activity drops and denaturation occurs.
+----------------------------------------
+[DUHS_3010] (Biology -> ENZYMES_STB_BOOK)
+Q: Comparing pepsin and pancreatic amylase in Section 2.3.2, which statement is correct?
+Options: Pepsin works at highly acidic pH (optimum 1.4), whereas pancreatic amylase works at highly alkaline pH (8.5) | Pepsin works at pH 8.5, whereas pancreatic amylase works at pH 1.4 | Both work best at neutral pH 7.0 | Neither enzyme is affected by changes in pH
+Answer: Pepsin works at highly acidic pH (optimum 1.4), whereas pancreatic amylase works at highly alkaline pH (8.5)
+Explanation: Pepsin works in highly acidic conditions (optimum pH 1.4), whereas pancreatic amylase works at pH 8.5.
+----------------------------------------
+[DUHS_3011] (Biology -> ENZYMES_STB_BOOK)
+Q: In feedback inhibition during a metabolic pathway, when does inhibition decrease so more product can be made?
+Options: Once the product is consumed | When more inhibitor is added | When the temperature reaches 100°C | When the active site is permanently removed
+Answer: Once the product is consumed
+Explanation: Once the product is consumed, feedback inhibition is reduced and more product is formed.
+----------------------------------------
+[DUHS_3012] (Biology -> ENZYMES_STB_BOOK)
+Q: Feedback inhibition is classified in Section 2.4.1 as an example of:
+Options: Reversible non-competitive enzyme inhibition | Irreversible competitive inhibition | Un-competitive inhibition only | Inorganic activation
+Answer: Reversible non-competitive enzyme inhibition
+Explanation: Feedback inhibition is an example of reversible non-competitive enzyme inhibition.
+----------------------------------------
+[DUHS_3013] (Biology -> ENZYMES_STB_BOOK)
+Q: Which enzyme group catalyzes intramolecular rearrangement of atoms within a molecule to form another isomer?
+Options: Isomerase | Transferase | Hydrolase | Oxido reductase
+Answer: Isomerase
+Explanation: Isomerases catalyze intramolecular rearrangement of atoms to form another isomer.
+----------------------------------------
+[DUHS_3014] (Biology -> ENZYMES_STB_BOOK)
+Q: Which of the following is a digestive enzyme group that breaks bonds by adding H2O?
+Options: Hydrolase | Ligase | Isomerase | Lyase
+Answer: Hydrolase
+Explanation: Hydrolases are digestive enzymes responsible for breaking bonds by hydrolysis (H2O).
+----------------------------------------
+[DUHS_3015] (Biology -> ENZYMES_STB_BOOK)
+Q: Which enzyme acts on proteins according to Section 2.5.1?
+Options: Protease (e.g., trypsin, pepsin) | Lipase | Cellulase | Lactase
+Answer: Protease (e.g., trypsin, pepsin)
+Explanation: Protease acts on proteins, with examples including trypsin and pepsin.
+----------------------------------------
+[DUHS_3016] (Biology -> ENZYMES_STB_BOOK)
+Q: Cellulase acts specifically on:
+Options: Cellulose | Maltose | Sucrose | Lactose
+Answer: Cellulose
+Explanation: In Section 2.5.1, cellulase acts on cellulose.
+----------------------------------------
+[DUHS_3017] (Biology -> ENZYMES_STB_BOOK)
+Q: Maltase, sucrase, and lactase act respectively on:
+Options: Maltose, sucrose, and lactose | Lactose, maltose, and sucrose | Amylose, cellulose, and starch | RNA, DNA, and ATP
+Answer: Maltose, sucrose, and lactose
+Explanation: Maltase acts on maltose, sucrase acts on sucrose, and lactase acts on lactose.
+----------------------------------------
+[DUHS_3018] (Biology -> ENZYMES_STB_BOOK)
+Q: Allosteric activators may be influenced by which two factors mentioned on Page 33?
+Options: Thermal factor and concentration of substrates | Presence of HCl and bacterial cell walls | DNA and RNA polymerases | Prosthetic covalent bonds
+Answer: Thermal factor and concentration of substrates
+Explanation: Page 33 states that allosteric activators may be influenced by thermal factors and substrate concentration.
+----------------------------------------
+[DUHS_3019] (Biology -> ENZYMES_STB_BOOK)
+Q: Life is described in the chapter introduction as a meshwork involving chemical reactions that:
+Options: Synthesize large molecules, cleave large molecules, and utilize or liberate energy | Only synthesize lipids at 100°C | Occur without cellular organization | Destroy enzymes during every step
+Answer: Synthesize large molecules, cleave large molecules, and utilize or liberate energy
+Explanation: Metabolic reactions synthesize large molecules, cleave large molecules, and utilize or liberate energy.
+----------------------------------------

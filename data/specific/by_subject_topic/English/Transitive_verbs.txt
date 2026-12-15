@@ -1,0 +1,6 @@
+[DUHS_0015] (English -> Transitive verbs)
+Q: A transitive verb is one that:
+Options: Takes a direct object | Does not take an object | Is always passive | Only links subject and complement
+Answer: Takes a direct object
+Explanation: Transitive verbs require a direct object to complete meaning.
+----------------------------------------

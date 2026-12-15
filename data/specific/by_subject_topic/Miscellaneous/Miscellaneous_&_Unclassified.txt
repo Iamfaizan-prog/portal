@@ -1,0 +1,192 @@
+[DUHS_1915] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If 3x - 7 = 11, x equals:
+Options: 4 | 5 | 6 | 7
+Answer: 6
+Explanation: 3x - 7 = 11 gives 3x = 18, so x = 6.
+----------------------------------------
+[DUHS_1916] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The value of cos 60° is:
+Options: 0 | 1/2 | √3/2 | 1
+Answer: 1/2
+Explanation: cos 60° = 1/2.
+----------------------------------------
+[DUHS_1917] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The quadratic equation x² - 9 = 0 has roots:
+Options: 3, -3 | 9, -9 | 0, 9 | -3 only
+Answer: 3, -3
+Explanation: x² = 9 gives x = ±3.
+----------------------------------------
+[DUHS_1918] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The area of a circle with radius 7 is:
+Options: 44 | 49 | 154 | 308
+Answer: 154
+Explanation: Area = πr² = 22/7 × 49 = 154.
+----------------------------------------
+[DUHS_1919] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If a matrix has order 2 × 3, it has:
+Options: 5 elements | 6 elements | 8 elements | 9 elements
+Answer: 6 elements
+Explanation: A 2 × 3 matrix has 2 × 3 = 6 elements.
+----------------------------------------
+[DUHS_1920] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The mean of first 10 natural numbers is:
+Options: 4 | 5 | 5.5 | 6
+Answer: 5.5
+Explanation: Mean = (1 + 2 + ... + 10)/10 = 55/10 = 5.5.
+----------------------------------------
+[DUHS_1921] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If sin θ = 1, θ equals:
+Options: 0° | 30° | 90° | 180°
+Answer: 90°
+Explanation: sin 90° = 1.
+----------------------------------------
+[DUHS_1922] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The solution of |x| = 5 is:
+Options: x = 5 | x = -5 | x = ±5 | x = 0
+Answer: x = ±5
+Explanation: The absolute value equation |x| = 5 gives x = 5 or x = -5.
+----------------------------------------
+[DUHS_1923] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The degree of polynomial 4x³ - x + 7 is:
+Options: 1 | 2 | 3 | 4
+Answer: 3
+Explanation: The highest power of x is 3, so the degree is 3.
+----------------------------------------
+[DUHS_1924] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If A U B = 10 and A ∩ B = 2, then total elements =
+Options: 8 | 10 | 12 | 14
+Answer: 12
+Explanation: Using n(A∪B) = n(A) + n(B) - n(A∩B), we get n(A)+n(B) = 10 + 2 = 12.
+----------------------------------------
+[DUHS_2711] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: All squares are rectangles. All rectangles are polygons. Conclusions: I. All squares are polygons. II. Some polygons are squares.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: C. I and II
+Explanation: Both conclusions logically follow from the categorical syllogism.
+----------------------------------------
+[DUHS_2712] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: No metal is a liquid. Some liquids are water. Conclusions: I. Some water is not metal. II. All water is metal.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: D. I and II are inappropriate
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2713] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: All fruits are sweet. Some sweet items are healthy. Conclusions: I. All fruits are healthy. II. Some healthy items are fruits.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: A. Only I
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2714] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: Some actors are singers. All singers are dancers. Conclusions: I. Some actors are dancers. II. Some dancers are actors. III. All dancers are singers.
+Options: A. Only I and III | B. Only I and II | C. Only II and III | D. I, II and III are inappropriate
+Answer: B. Only I and II
+Explanation: Conclusions I and II logically follow from the given premises.
+----------------------------------------
+[DUHS_2715] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: No car is a bike. All bikes are cycles. Conclusions: I. Some cycles are not cars. II. Some cycles are bikes.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: C. I and II
+Explanation: Both conclusions follow logically from the premises.
+----------------------------------------
+[DUHS_2716] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: Some rings are gold. Some gold are silver. All silver are precious. Conclusions: I. Some gold are precious. II. Some precious are silver. III. Some rings are silver.
+Options: A. Only I and II | B. Only II and III | C. Only I and III | D. I, II and III
+Answer: A. Only I and II
+Explanation: Conclusions I and II follow from the syllogism rules.
+----------------------------------------
+[DUHS_2717] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: No plant is a stone. All stones are rocks. Conclusions: I. Some rocks are stones. II. Some rocks are not plants.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: C. I and II
+Explanation: Both conclusions follow logically.
+----------------------------------------
+[DUHS_2718] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Statements: All roads are paths. All paths are bridges. Conclusions: I. All roads are bridges. II. Some bridges are roads.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: C. I and II
+Explanation: Both conclusions follow logically from the transitive property of universal affirmative statements.
+----------------------------------------
+[DUHS_2719] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Questions/Statements: Some dogs are pets. All pets are loyal. Conclusions: I. Some dogs are loyal. II. Some loyal are dogs.
+Options: A. Only I | B. Only II | C. I and II | D. I and II are inappropriate
+Answer: C. I and II
+Explanation: Both conclusions logically follow from the given categorical syllogism.
+----------------------------------------
+[DUHS_0178] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Which of the following is an endothermic process among the listed single-best options?
+Options: Sublimation | Respiration | Combustion | Condensation
+Answer: Sublimation
+Explanation: Sublimation absorbs heat; evaporation and boiling are also endothermic, but sublimation is a standard endothermic example.
+----------------------------------------
+[DUHS_0297] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: In Pakistan, ______ is the top milk producing buffalo.
+Options: Nili-Lahore | Nili-Ravi | Kundo | Godavari
+Answer: Nili-Ravi
+Explanation: Nili-Ravi is a well-known high milk-producing buffalo breed in Pakistan.
+----------------------------------------
+[DUHS_0298] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: The part of earth where life exists is called:
+Options: Ecology | Biosphere | Population | Species
+Answer: Biosphere
+Explanation: The biosphere is the zone of Earth where life exists, including land, water, and atmosphere.
+----------------------------------------
+[DUHS_0314] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Deforestation result with the great loss in ______.
+Options: Biosphere | Biodiversity | Population | Trees
+Answer: Biodiversity
+Explanation: Deforestation causes habitat destruction and a major loss of biodiversity.
+----------------------------------------
+[DUHS_0563] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: A car having length of 30 cm and height of 2 m. Calculate the area of the car.
+Options: 0.2 m² | 0.4 m² | 0.6 m² | 0.8 m²
+Answer: 0.6 m²
+Explanation: Area = 0.30 m × 2 m = 0.6 m².
+----------------------------------------
+[DUHS_0564] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Convert 600 grams into kg.
+Options: 0.2 kg | 0.4 kg | 0.6 kg | 0.8 kg
+Answer: 0.6 kg
+Explanation: 600 g ÷ 1000 = 0.6 kg.
+----------------------------------------
+[DUHS_0565] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If there are 20 candies in a box, how many candies are available in 40 boxes?
+Options: 200 | 400 | 600 | 800
+Answer: 800
+Explanation: 20 × 40 = 800 candies.
+----------------------------------------
+[DUHS_0566] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If one mile is equal to 1.6 km, then 10 miles are equal to how many meters?
+Options: 160 m | 1600 m | 16000 m | 160000 m
+Answer: 16000 m
+Explanation: 10 miles = 16 km = 16000 m.
+----------------------------------------
+[DUHS_0567] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: One kilometer is equal to?
+Options: 10 m | 100 m | 1000 m | 10000 m
+Answer: 1000 m
+Explanation: 1 km = 1000 m.
+----------------------------------------
+[DUHS_0568] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If X = 4Y and Y = 6, then X + Y = ?
+Options: 10 | 20 | 30 | 40
+Answer: 30
+Explanation: X = 4 × 6 = 24; X + Y = 24 + 6 = 30.
+----------------------------------------
+[DUHS_0569] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: A boy plays a game two hours in a day. How many days does he play in a month?
+Options: 1 day | 2 days | 2.5 days | 3 days
+Answer: 2.5 days
+Explanation: 2 hours/day × 30 days = 60 hours = 2.5 days.
+----------------------------------------
+[DUHS_0570] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: Convert 45.6% into decimal numbers.
+Options: 4560 | 0.456 | 45600 | none of them
+Answer: 0.456
+Explanation: 45.6% = 45.6/100 = 0.456.
+----------------------------------------
+[DUHS_0571] (Miscellaneous -> Miscellaneous & Unclassified)
+Q: If X = 9 and Y = 10, then X − Y = ?
+Options: 1 | -1 | 2 | -2
+Answer: -1
+Explanation: 9 − 10 = −1.
+----------------------------------------

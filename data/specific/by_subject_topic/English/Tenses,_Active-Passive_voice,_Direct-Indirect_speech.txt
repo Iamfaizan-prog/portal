@@ -1,0 +1,94 @@
+[DUHS_0016] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Which statement about active and passive voice is incorrect?
+Options: Passive voice always uses 'by' | Active voice usually has subject performing action | Passive voice focuses on action/object | Voice changes sentence structure
+Answer: Passive voice always uses 'by'
+Explanation: The agent may be omitted in passive voice; 'by' is not compulsory.
+----------------------------------------
+[DUHS_0289] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: They ______ television every evening.
+Options: watch | watches | watching | be watching
+Answer: watch
+Explanation: With the plural subject 'They' and simple present habitual action, the base verb 'watch' is correct.
+----------------------------------------
+[DUHS_0290] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: This photograph ______ taken a long time ago.
+Options: is | are | was | were
+Answer: was
+Explanation: The singular subject 'This photograph' and past time 'a long time ago' require 'was' in the passive voice.
+----------------------------------------
+[DUHS_0623] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Select the correct Negative form of sentence: "We took examination today."
+Options: We have not taken examination today. | We had not taken examination today. | We did not take examination today. | We will not take examination today.
+Answer: We did not take examination today.
+Explanation: The past simple negative uses did not + base verb.
+----------------------------------------
+[DUHS_1544] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct form: "If I ___ rich, I would help the poor."
+Options: am | was | were | will be
+Answer: were
+Explanation: This is a second conditional sentence expressing a hypothetical state, requiring the subjunctive 'were'.
+----------------------------------------
+[DUHS_1545] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Identify the correct passive voice: "They are repairing the road."
+Options: The road repaired. | The road is repaired. | The road is being repaired. | The road has repaired.
+Answer: The road is being repaired.
+Explanation: Present continuous active ('are repairing') converts to present continuous passive ('is being repaired').
+----------------------------------------
+[DUHS_1554] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct indirect speech: She said, "I am tired."
+Options: She said she was tired. | She said she is tired. | She said she has tired. | She said she will be tired.
+Answer: She said she was tired.
+Explanation: In indirect speech, present tense ('am') shifts to past tense ('was') when the reporting verb is in the past ('said').
+----------------------------------------
+[DUHS_1644] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Identify the correct indirect speech for: He said, "I will complete the task."
+Options: He said he will complete the task. | He said he would complete the task. | He said he completes the task. | He said he has completed the task.
+Answer: He said he would complete the task.
+Explanation: In indirect speech, the reporting verb is past ('said'), so 'will' changes to 'would'.
+----------------------------------------
+[DUHS_1652] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Identify the tense: 'They have been waiting for hours.'
+Options: Present perfect | Present continuous | Present perfect continuous | Past perfect
+Answer: Present perfect continuous
+Explanation: 'Have been' + present participle ('waiting') indicates the present perfect continuous tense.
+----------------------------------------
+[DUHS_1743] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Identify the correct indirect speech:
+She said, "I have been waiting for hours."
+Options: She said she was waiting for hours. | She said she had been waiting for hours. | She said she is waiting for hours. | She said she waited for hours.
+Answer: She said she had been waiting for hours.
+Explanation: Present perfect continuous ('have been waiting') shifts to past perfect continuous ('had been waiting') in indirect speech.
+----------------------------------------
+[DUHS_1753] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct transformation:
+"They are repairing the bridge."
+Options: The bridge is repaired. | The bridge has been repaired. | The bridge is being repaired. | The bridge was being repaired.
+Answer: The bridge is being repaired.
+Explanation: Present continuous active ('are repairing') transforms into present continuous passive ('is being repaired').
+----------------------------------------
+[DUHS_1843] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Identify the correct transformation: "He said, 'She has finished her work.'"
+Options: He said she finished her work. | He said she had finished her work. | He said she has finished her work. | He says she had finished her work.
+Answer: He said she had finished her work.
+Explanation: In indirect speech, present perfect backshifts to past perfect.
+----------------------------------------
+[DUHS_1853] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct voice: "People speak English all over the world."
+Options: English is spoken all over the world. | English has spoken all over the world. | English is being spoken all over the world. | English was spoken all over the world.
+Answer: English is spoken all over the world.
+Explanation: Simple present active is converted to simple present passive: is/are + past participle.
+----------------------------------------
+[DUHS_1933] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct passive voice:
+"They will finalize the proposal tomorrow."
+Options: The proposal will be finalized tomorrow. | The proposal is finalized tomorrow. | The proposal was finalized tomorrow. | The proposal has been finalized tomorrow.
+Answer: The proposal will be finalized tomorrow.
+Explanation: Future simple active ("will finalize") converts to future simple passive ("will be finalized").
+----------------------------------------
+[DUHS_1939] (English -> Tenses, Active/Passive voice, Direct/Indirect speech)
+Q: Choose the correct indirect speech:
+He said, "I am going home."
+Options: He said that he was going home. | He said that he is going home. | He said that I was going home. | He said he will go home.
+Answer: He said that he was going home.
+Explanation: Present continuous tense changes to past continuous in indirect speech, and pronouns shift accordingly.
+----------------------------------------

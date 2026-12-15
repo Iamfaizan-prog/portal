@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "CHEM-201",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The hybridization of carbon atoms in acetylene is:",
+    "options": ["sp³", "sp²", "sp", "sp³d"],
+    "correct_answer": "sp",
+    "explanation": "Ethyne (HC≡CH) has a triple bond; each carbon is sp-hybridized with a linear 180° geometry.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-202",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following elements has the largest atomic radius?",
+    "options": ["Lithium", "Sodium", "Potassium", "Rubidium"],
+    "correct_answer": "Rubidium",
+    "explanation": "Atomic radius increases down a group; Rb is farthest down among the options.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-203",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The rate law of a reaction is R = k[A]²[B]. The overall order of reaction is:",
+    "options": ["First order", "Third order", "Second order", "Fourth order"],
+    "correct_answer": "Third order",
+    "explanation": "Overall order = 2 + 1 = 3.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-204",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is commonly known as carbolic acid?",
+    "options": ["Phenol", "Ethanol", "Acetic acid", "Benzoic acid"],
+    "correct_answer": "Phenol",
+    "explanation": "Phenol (C₆H₅OH) is traditionally called carbolic acid.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-205",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The bond order of an oxygen molecule is:",
+    "options": ["1", "3", "2", "2.5"],
+    "correct_answer": "2",
+    "explanation": "O₂ has a double bond (bond order 2) in MO theory with two unpaired electrons in π*.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-206",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The oxidation of ethyl alcohol with excess acidified potassium dichromate under reflux produces:",
+    "options": ["Ethene", "Ethyne", "Ethanal only", "Ethanoic acid"],
+    "correct_answer": "Ethanoic acid",
+    "explanation": "Excess oxidant under reflux oxidizes ethanol → ethanal → ethanoic acid.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-207",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of groups in the modern periodic table is:",
+    "options": ["18", "7", "16", "8"],
+    "correct_answer": "18",
+    "explanation": "The modern (long form) periodic table has 18 vertical groups.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-208",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following represents an oxidation half-reaction?",
+    "options": ["Cu²⁺ + 2e⁻ → Cu", "Fe²⁺ → Fe³⁺ + e⁻", "Cl₂ + 2e⁻ → 2Cl⁻", "Ag⁺ + e⁻ → Ag"],
+    "correct_answer": "Fe²⁺ → Fe³⁺ + e⁻",
+    "explanation": "Loss of electrons (oxidation number +2 → +3) is oxidation.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-209",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The general formula of open-chain alkanes is:",
+    "options": ["CnH2n", "CnH2n−2", "CnH2n+2", "CnHn"],
+    "correct_answer": "CnH2n+2",
+    "explanation": "Saturated acyclic alkanes follow CnH2n+2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-210",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The quantum number that describes the orientation of an orbital in space is:",
+    "options": ["Principal quantum number", "Spin quantum number", "Azimuthal quantum number", "Magnetic quantum number"],
+    "correct_answer": "Magnetic quantum number",
+    "explanation": "The magnetic quantum number (m) specifies orbital orientation.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-211",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is the strongest base in aqueous solution?",
+    "options": ["NH₃", "NaOH", "CH₃NH₂", "C₆H₅NH₂"],
+    "correct_answer": "NaOH",
+    "explanation": "NaOH is a strong Arrhenius base, fully dissociating to give OH⁻.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-212",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of benzene with chlorine in the presence of FeCl₃ produces:",
+    "options": ["Chlorobenzene", "Benzyl chloride", "Cyclohexane", "Hexachloroethane"],
+    "correct_answer": "Chlorobenzene",
+    "explanation": "Electrophilic aromatic substitution gives chlorobenzene (FeCl₃ is the Lewis-acid catalyst).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-213",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of unpaired electrons in Mn²⁺ is:",
+    "options": ["1", "3", "5", "2"],
+    "correct_answer": "5",
+    "explanation": "Mn²⁺ is 3d⁵ → five unpaired electrons (Hund's rule).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-214",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is an example of a secondary alcohol?",
+    "options": ["Methanol", "Ethanol", "2-Methylpropan-2-ol", "Propan-2-ol"],
+    "correct_answer": "Propan-2-ol",
+    "explanation": "In propan-2-ol the –OH carbon is attached to two other carbons → secondary.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-215",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The mathematical expression for percentage yield is:",
+    "options": ["Theoretical yield / Actual yield × 100", "Actual yield / Theoretical yield × 100", "Actual yield × Theoretical yield", "Actual yield + Theoretical yield"],
+    "correct_answer": "Actual yield / Theoretical yield × 100",
+    "explanation": "% yield = (actual yield / theoretical yield) × 100.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-216",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The geometry of XeF₄ is:",
+    "options": ["Square planar", "Tetrahedral", "Trigonal planar", "Linear"],
+    "correct_answer": "Square planar",
+    "explanation": "XeF₄ is AX₄E₂ (two lone pairs on Xe) → square planar.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-217",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following compounds gives a white precipitate with silver nitrate solution?",
+    "options": ["NaBr", "NaI", "NaCl", "NaNO₃"],
+    "correct_answer": "NaCl",
+    "explanation": "AgCl is a white precipitate; AgBr is pale yellow, AgI yellow.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-218",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of a Grignard reagent with carbon dioxide followed by acidic hydrolysis produces:",
+    "options": ["Alcohol", "Ketone", "Aldehyde", "Carboxylic acid"],
+    "correct_answer": "Carboxylic acid",
+    "explanation": "RMgX + CO₂ → RCOO⁻MgX⁺ → RCOOH (after H₃O⁺).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-219",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "At constant temperature, doubling the pressure of a fixed amount of an ideal gas causes its volume to become:",
+    "options": ["Double", "Half", "Four times", "Unchanged"],
+    "correct_answer": "Half",
+    "explanation": "Boyle's law: V ∝ 1/P at constant T.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-220",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of CH₃COOCH₂CH₃ is:",
+    "options": ["Ethyl ethanoate", "Methyl propanoate", "Ethyl methanoate", "Propyl ethanoate"],
+    "correct_answer": "Ethyl ethanoate",
+    "explanation": "Acetate (ethanoate) ester of ethanol → ethyl ethanoate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-221",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following elements is a metalloid?",
+    "options": ["Sodium", "Calcium", "Silicon", "Chlorine"],
+    "correct_answer": "Silicon",
+    "explanation": "Silicon is a metalloid (Si, Ge, As, Sb, Te).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-222",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The color of hydrated copper sulfate crystals is:",
+    "options": ["White", "Green", "Yellow", "Blue"],
+    "correct_answer": "Blue",
+    "explanation": "CuSO₄·5H₂O is blue; anhydrous CuSO₄ is white.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-223",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following is the correct order of repulsion between electron pairs according to VSEPR theory?",
+    "options": ["BP–BP > LP–BP > LP–LP", "LP–LP > LP–BP > BP–BP", "LP–BP > LP–LP > BP–BP", "All repulsions are equal"],
+    "correct_answer": "LP–LP > LP–BP > BP–BP",
+    "explanation": "Lone-pair–lone-pair repulsion is strongest, followed by LP–BP, then BP–BP.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-224",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of ethanoic acid with ethanol produces:",
+    "options": ["Ethyl ethanoate and water", "Ethanal and hydrogen", "Ethene and oxygen", "Methanol and carbon dioxide"],
+    "correct_answer": "Ethyl ethanoate and water",
+    "explanation": "Fischer esterification: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-225",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is the correct expression for the half-life of a first-order reaction?",
+    "options": ["t½ = k/0.693", "t½ = 2k", "t½ = 0.693/k", "t½ = k²"],
+    "correct_answer": "t½ = 0.693/k",
+    "explanation": "First-order half-life is independent of initial concentration.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-226",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The principal constituent of limestone is:",
+    "options": ["CaO", "CaSO₄", "CaCl₂", "CaCO₃"],
+    "correct_answer": "CaCO₃",
+    "explanation": "Limestone is predominantly calcium carbonate (CaCO₃).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-227",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of electrons in an Al³⁺ ion is:",
+    "options": ["13", "10", "16", "12"],
+    "correct_answer": "10",
+    "explanation": "Al (Z = 13) loses 3 electrons → 10 electrons (same as Ne).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-228",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following reagents is commonly used to reduce aldehydes to primary alcohols?",
+    "options": ["NaBH₄", "KMnO₄", "K₂Cr₂O₇", "HNO₃"],
+    "correct_answer": "NaBH₄",
+    "explanation": "NaBH₄ is a mild reducing agent converting aldehydes to primary alcohols.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-229",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The process in which a solid changes directly into vapor is called:",
+    "options": ["Condensation", "Fusion", "Sublimation", "Deposition"],
+    "correct_answer": "Sublimation",
+    "explanation": "Sublimation: solid → gas without passing through the liquid state.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-230",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following has the highest bond dissociation energy among halogen molecules?",
+    "options": ["F₂", "Br₂", "I₂", "Cl₂"],
+    "correct_answer": "Cl₂",
+    "explanation": "Cl₂ (~243 kJ mol⁻¹) has a higher BDE than F₂ (weak F–F due to lone-pair repulsion), Br₂, I₂.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-231",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The chemical formula of plaster of Paris is:",
+    "options": ["CaSO₄·2H₂O", "CaSO₄·½H₂O", "CaCO₃", "Ca(OH)₂"],
+    "correct_answer": "CaSO₄·½H₂O",
+    "explanation": "Plaster of Paris is calcium sulfate hemihydrate; gypsum is the dihydrate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-232",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The major product of the reaction between propene and HBr in the presence of peroxide is:",
+    "options": ["1-Bromopropane", "2-Bromopropane", "1,2-Dibromopropane", "Propan-2-ol"],
+    "correct_answer": "1-Bromopropane",
+    "explanation": "Peroxide effect (anti-Markovnikov): Br adds to the terminal carbon → 1-bromopropane.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-233",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The value of the ionic product of water at 25°C is:",
+    "options": ["1 × 10⁻⁷", "1 × 10⁻¹⁰", "1 × 10⁻¹⁴", "1 × 10⁻¹"],
+    "correct_answer": "1 × 10⁻¹⁴",
+    "explanation": "Kw = [H⁺][OH⁻] = 1 × 10⁻¹⁴ at 25 °C.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-234",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of d-electrons in Fe³⁺ is:",
+    "options": ["3", "6", "4", "5"],
+    "correct_answer": "5",
+    "explanation": "Fe (3d⁶ 4s²) → Fe³⁺ (3d⁵): five d electrons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-235",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds contains an ester functional group?",
+    "options": ["CH₃COOH", "CH₃COOCH₃", "CH₃COCH₃", "CH₃CH₂OH"],
+    "correct_answer": "CH₃COOCH₃",
+    "explanation": "Methyl ethanoate (CH₃COOCH₃) contains the –COO– ester group.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-236",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The SI unit of pressure is:",
+    "options": ["Pascal", "Joule", "Newton", "Watt"],
+    "correct_answer": "Pascal",
+    "explanation": "1 Pa = 1 N m⁻² is the SI unit of pressure.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-237",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following statements regarding a catalyst is correct?",
+    "options": ["It changes the enthalpy of reaction.", "It changes the equilibrium constant.", "It provides an alternative reaction pathway.", "It increases the energy of products."],
+    "correct_answer": "It provides an alternative reaction pathway.",
+    "explanation": "A catalyst lowers Ea via a new pathway without changing ΔH or K.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-238",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The number of structural isomers of pentane is:",
+    "options": ["2", "4", "5", "3"],
+    "correct_answer": "3",
+    "explanation": "Pentane isomers: n-pentane, 2-methylbutane, 2,2-dimethylpropane.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-239",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is a basic oxide?",
+    "options": ["CO₂", "Na₂O", "SO₃", "P₄O₁₀"],
+    "correct_answer": "Na₂O",
+    "explanation": "Na₂O is a metal oxide that forms NaOH with water → basic.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-240",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "question": "The compound commonly known as glycerol contains how many hydroxyl groups?",
+    "options": ["Three", "One", "Two", "Four"],
+    "correct_answer": "Three",
+    "explanation": "Glycerol (propane-1,2,3-triol) has three –OH groups.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-241",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following laws states that the total pressure of a gas mixture is the sum of the partial pressures of its components?",
+    "options": ["Boyle's law", "Charles's law", "Dalton's law", "Graham's law"],
+    "correct_answer": "Dalton's law",
+    "explanation": "Dalton's law of partial pressures: P_total = ΣP_i.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-242",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkyl halide with excess alcoholic ammonia generally favors the formation of a:",
+    "options": ["Ketone", "Carboxylic acid", "Ether", "Primary amine"],
+    "correct_answer": "Primary amine",
+    "explanation": "Excess NH₃ favours monoalkylation → primary amine (RNH₂).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-243",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The oxidation number of chlorine in HClO₄ is:",
+    "options": ["+1", "+7", "+5", "−1"],
+    "correct_answer": "+7",
+    "explanation": "+1 + x + 4(−2) = 0 → x = +7.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-244",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The shape of an s-orbital is:",
+    "options": ["Spherical", "Dumbbell-shaped", "Double dumbbell-shaped", "Trigonal"],
+    "correct_answer": "Spherical",
+    "explanation": "s-orbitals are spherically symmetric around the nucleus.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-245",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is the correct formula for molarity?",
+    "options": ["Moles of solute / Mass of solution in kg", "Mass of solute / Volume of solvent", "Moles of solute / Volume of solution in liters", "Moles of solvent / Mass of solute"],
+    "correct_answer": "Moles of solute / Volume of solution in liters",
+    "explanation": "Molarity M = n(solute) / V(solution in L).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-246",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of benzene with concentrated nitric acid requires which catalyst?",
+    "options": ["NaOH", "HCl", "ZnCl₂", "Concentrated H₂SO₄"],
+    "correct_answer": "Concentrated H₂SO₄",
+    "explanation": "Nitration uses nitrating mixture (conc. HNO₃ + conc. H₂SO₄) to generate NO₂⁺.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-247",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following elements shows a diagonal relationship with lithium?",
+    "options": ["Calcium", "Magnesium", "Aluminium", "Beryllium"],
+    "correct_answer": "Magnesium",
+    "explanation": "Li and Mg show diagonal relationship (similar properties).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-248",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The functional group present in acyl chlorides is:",
+    "options": ["–COCl", "–Cl", "–COOH", "–CHO"],
+    "correct_answer": "–COCl",
+    "explanation": "Acyl chlorides contain the –COCl group (e.g., CH₃COCl).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-249",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The enthalpy change of a reaction is independent of the pathway followed. This statement represents:",
+    "options": ["Boyle's law", "Faraday's law", "Hess's law", "Raoult's law"],
+    "correct_answer": "Hess's law",
+    "explanation": "Hess's law: ΔH is a state function, independent of route.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-250",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is the most stable carbocation among simple alkyl carbocations?",
+    "options": ["Methyl carbocation", "Primary carbocation", "Secondary carbocation", "Tertiary carbocation"],
+    "correct_answer": "Tertiary carbocation",
+    "explanation": "Tertiary carbocations are stabilized by three hyperconjugative/inductive alkyl groups.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-251",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The molecular formula of ethylene glycol is:",
+    "options": ["C₂H₄O", "C₂H₆O₂", "C₃H₈O₃", "C₂H₄O₂"],
+    "correct_answer": "C₂H₆O₂",
+    "explanation": "Ethylene glycol is HOCH₂CH₂OH = C₂H₆O₂.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-252",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is the strongest reducing agent among the alkali metals in aqueous solution under standard conditions?",
+    "options": ["Lithium", "Sodium", "Potassium", "Rubidium"],
+    "correct_answer": "Lithium",
+    "explanation": "Li has the most negative standard reduction potential due to high hydration energy of Li⁺.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-253",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The value of the universal gas constant R in SI units is approximately:",
+    "options": ["0.0821 J mol⁻¹ K⁻¹", "1.987 J mol⁻¹ K⁻¹", "8.314 J mol⁻¹ K⁻¹", "22.4 J mol⁻¹ K⁻¹"],
+    "correct_answer": "8.314 J mol⁻¹ K⁻¹",
+    "explanation": "R = 8.314 J mol⁻¹ K⁻¹ (or 0.0821 L atm mol⁻¹ K⁻¹).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-254",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is used in the manufacture of Bakelite?",
+    "options": ["Ethanol and ethanoic acid", "Methane and ethane", "Ethene and propene", "Phenol and formaldehyde"],
+    "correct_answer": "Phenol and formaldehyde",
+    "explanation": "Bakelite is a phenol–formaldehyde thermosetting resin.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-255",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The principal quantum number determines primarily the:",
+    "options": ["Spin of an electron", "Main energy level and size of an orbital", "Orientation of an orbital", "Shape of an orbital"],
+    "correct_answer": "Main energy level and size of an orbital",
+    "explanation": "n gives the shell → main energy and size.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-256",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "question": "The process of converting vegetable oils into solid or semisolid fats is called:",
+    "options": ["Hydrogenation", "Hydrolysis", "Dehydration", "Nitration"],
+    "correct_answer": "Hydrogenation",
+    "explanation": "Catalytic hydrogenation saturates C=C bonds, hardening oils.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-257",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is a common ore of aluminium?",
+    "options": ["Hematite", "Galena", "Bauxite", "Magnetite"],
+    "correct_answer": "Bauxite",
+    "explanation": "Bauxite (hydrated Al₂O₃) is the main aluminium ore.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-258",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of sodium metal with ethanol releases:",
+    "options": ["Carbon dioxide", "Oxygen", "Methane", "Hydrogen"],
+    "correct_answer": "Hydrogen",
+    "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-259",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The unit of the rate constant for a second-order reaction is:",
+    "options": ["s⁻¹", "dm³ mol⁻¹ s⁻¹", "mol dm⁻³ s⁻¹", "dm⁶ mol⁻² s⁻¹"],
+    "correct_answer": "dm³ mol⁻¹ s⁻¹",
+    "explanation": "For second-order, k has units dm³ mol⁻¹ s⁻¹.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-260",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The number of sigma bonds formed by the carbon atom in methane is:",
+    "options": ["Four", "Two", "Three", "Five"],
+    "correct_answer": "Four",
+    "explanation": "CH₄ carbon forms four C–H sigma bonds (sp³).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-261",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following gases is evolved when dilute hydrochloric acid reacts with zinc?",
+    "options": ["Oxygen", "Carbon dioxide", "Hydrogen", "Chlorine"],
+    "correct_answer": "Hydrogen",
+    "explanation": "Zn + 2HCl → ZnCl₂ + H₂↑.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-262",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The product of the reaction of acetyl chloride with water is:",
+    "options": ["Ethanol and HCl", "Ethanal and HCl", "Acetone and water", "Ethanoic acid and HCl"],
+    "correct_answer": "Ethanoic acid and HCl",
+    "explanation": "CH₃COCl + H₂O → CH₃COOH + HCl.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-263",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The pOH of a solution having pH 9 at 25°C is:",
+    "options": ["9", "5", "7", "14"],
+    "correct_answer": "5",
+    "explanation": "pH + pOH = 14 → pOH = 14 − 9 = 5.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-264",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following molecules contains an incomplete octet around its central atom?",
+    "options": ["BF₃", "CH₄", "NH₃", "H₂O"],
+    "correct_answer": "BF₃",
+    "explanation": "Boron in BF₃ has only six electrons → Lewis acid with incomplete octet.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-265",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The most abundant gas in the Earth's atmosphere is:",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
+    "correct_answer": "Nitrogen",
+    "explanation": "N₂ makes up ~78% of dry air.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-266",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of benzene with CH₃Cl in the presence of anhydrous AlCl₃ produces:",
+    "options": ["Phenol", "Benzaldehyde", "Benzoic acid", "Toluene"],
+    "correct_answer": "Toluene",
+    "explanation": "Friedel–Crafts alkylation → methylbenzene (toluene).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-267",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The number of electrons required to reduce one Cu²⁺ ion to metallic copper is:",
+    "options": ["One", "Two", "Three", "Four"],
+    "correct_answer": "Two",
+    "explanation": "Cu²⁺ + 2e⁻ → Cu(s).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-268",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is a colligative property?",
+    "options": ["Osmotic pressure", "Surface tension", "Viscosity", "Refractive index"],
+    "correct_answer": "Osmotic pressure",
+    "explanation": "Osmotic pressure depends on number of solute particles (colligative).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-269",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The functional group present in nitriles is:",
+    "options": ["–NO₂", "–NH₂", "–C≡N", "–N=N–"],
+    "correct_answer": "–C≡N",
+    "explanation": "Nitriles (R–C≡N) contain the cyano group.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-270",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The electronic configuration of the valence shell of noble gases, except helium, is:",
+    "options": ["ns²np⁴", "ns²np⁵", "ns¹", "ns²np⁶"],
+    "correct_answer": "ns²np⁶",
+    "explanation": "Noble gases (except He) have full octet ns²np⁶.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-271",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is least reactive toward nucleophilic addition?",
+    "options": ["Methanal", "Propanone", "Ethanal", "Propanal"],
+    "correct_answer": "Propanone",
+    "explanation": "Ketones are less reactive than aldehydes; propanone is the only ketone listed.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-272",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of molecules present in 11.2 dm³ of an ideal gas at 0°C and 1 atm is approximately:",
+    "options": ["3.011 × 10²³", "6.022 × 10²³", "12.044 × 10²³", "1.505 × 10²³"],
+    "correct_answer": "3.011 × 10²³",
+    "explanation": "11.2 dm³ at STP = 0.5 mol → 3.011 × 10²³ molecules.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-273",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following factors increases the rate of reaction between a solid and a liquid?",
+    "options": ["Decreasing temperature", "Decreasing concentration", "Increasing the surface area of the solid", "Increasing the particle size of the solid"],
+    "correct_answer": "Increasing the surface area of the solid",
+    "explanation": "More surface area → more collision sites → faster rate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-274",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The polymer formed by the addition polymerization of ethene is:",
+    "options": ["Nylon", "PVC", "Bakelite", "Polyethylene"],
+    "correct_answer": "Polyethylene",
+    "explanation": "nC₂H₄ → (–CH₂–CH₂–)ₙ polyethylene.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-275",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The oxidation state of fluorine in its compounds is:",
+    "options": ["+1", "−1", "+7", "+3"],
+    "correct_answer": "−1",
+    "explanation": "F is the most electronegative element and always shows −1 in compounds.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-276",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The geometry of the ammonium ion, NH₄⁺, is:",
+    "options": ["Tetrahedral", "Trigonal pyramidal", "Square planar", "Bent"],
+    "correct_answer": "Tetrahedral",
+    "explanation": "NH₄⁺ is AX₄ with no lone pair → tetrahedral (109.5°).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-277",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following metals is commonly used in the manufacture of stainless steel to improve corrosion resistance?",
+    "options": ["Sodium", "Calcium", "Chromium", "Potassium"],
+    "correct_answer": "Chromium",
+    "explanation": "Cr forms a passive Cr₂O₃ layer that protects stainless steel.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-278",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The compound formed by replacing the hydroxyl group of a carboxylic acid with an amino group is a/an:",
+    "options": ["Ester", "Ether", "Aldehyde", "Amide"],
+    "correct_answer": "Amide",
+    "explanation": "RCOOH → RCONH₂ (amide) by replacing –OH with –NH₂.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-279",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is the correct expression for the equilibrium constant of N₂ + 3H₂ ⇌ 2NH₃?",
+    "options": ["Kc = [N₂][H₂]³/[NH₃]²", "Kc = [NH₃]²/[N₂][H₂]³", "Kc = [NH₃]/[N₂][H₂]", "Kc = [NH₃]²/[N₂]²[H₂]"],
+    "correct_answer": "Kc = [NH₃]²/[N₂][H₂]³",
+    "explanation": "Kc = (products)^coeff / (reactants)^coeff.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-280",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The common name of methanoic acid is:",
+    "options": ["Formic acid", "Acetic acid", "Butyric acid", "Oxalic acid"],
+    "correct_answer": "Formic acid",
+    "explanation": "HCOOH = methanoic acid = formic acid.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-281",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of electrons that can occupy a single atomic orbital is:",
+    "options": ["One", "Four", "Two", "Six"],
+    "correct_answer": "Two",
+    "explanation": "Each orbital holds two electrons with opposite spins (Pauli).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-282",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following alkyl halides has the weakest carbon-halogen bond?",
+    "options": ["CH₃F", "CH₃Cl", "CH₃Br", "CH₃I"],
+    "correct_answer": "CH₃I",
+    "explanation": "C–I is the weakest C–X bond (bond strength decreases down the group).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-283",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following changes generally results in an increase in entropy?",
+    "options": ["Freezing of water", "Vaporization of water", "Condensation of steam", "Crystallization of salt"],
+    "correct_answer": "Vaporization of water",
+    "explanation": "Liquid → gas has the largest positive ΔS.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-284",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The coordination number of the central metal ion in [Cu(NH₃)₄]²⁺ is:",
+    "options": ["Four", "Two", "Six", "Eight"],
+    "correct_answer": "Four",
+    "explanation": "Four NH₃ ligands coordinate to Cu²⁺ (square planar).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-285",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is commonly known as aniline?",
+    "options": ["C₆H₅OH", "C₆H₅CH₃", "C₆H₅NH₂", "C₆H₅COOH"],
+    "correct_answer": "C₆H₅NH₂",
+    "explanation": "Aniline = aminobenzene (C₆H₅NH₂).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-286",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The rate of diffusion of a gas is inversely proportional to the square root of its molar mass. This is known as:",
+    "options": ["Dalton's law", "Boyle's law", "Charles's law", "Graham's law"],
+    "correct_answer": "Graham's law",
+    "explanation": "Graham's law: r ∝ 1/√M.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-287",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following has the greatest electron affinity in terms of energy released upon electron addition?",
+    "options": ["Fluorine", "Chlorine", "Bromine", "Iodine"],
+    "correct_answer": "Chlorine",
+    "explanation": "Chlorine has the highest electron affinity (more negative ΔH_eg) than fluorine due to small size of F.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-288",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of calcium carbide with water produces:",
+    "options": ["Ethyne", "Ethene", "Methane", "Ethane"],
+    "correct_answer": "Ethyne",
+    "explanation": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ (acetylene/ethyne).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-289",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The mass of one mole of sodium carbonate, Na₂CO₃, is approximately:",
+    "options": ["84 g", "100 g", "106 g", "98 g"],
+    "correct_answer": "106 g",
+    "explanation": "23×2 + 12 + 16×3 = 46 + 12 + 48 = 106 g mol⁻¹.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-290",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reagent used to distinguish aldehydes and ketones from ordinary alcohols is:",
+    "options": ["Sodium metal", "Sodium bicarbonate", "Ferric chloride", "2,4-Dinitrophenylhydrazine"],
+    "correct_answer": "2,4-Dinitrophenylhydrazine",
+    "explanation": "2,4-DNP gives a yellow/orange precipitate with carbonyl compounds (aldehydes and ketones).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-291",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following substances acts as a drying agent due to its strong affinity for water?",
+    "options": ["Sodium chloride", "Concentrated sulfuric acid", "Dilute hydrochloric acid", "Ethanol"],
+    "correct_answer": "Concentrated sulfuric acid",
+    "explanation": "Conc. H₂SO₄ is a strong dehydrating/drying agent.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-292",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The process of splitting a chemical compound using electrical energy is called:",
+    "options": ["Electrolysis", "Hydrolysis", "Photolysis", "Sublimation"],
+    "correct_answer": "Electrolysis",
+    "explanation": "Electrolysis uses electrical energy to drive a non-spontaneous decomposition.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-293",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of angular nodes in a p-orbital is:",
+    "options": ["Zero", "Two", "One", "Three"],
+    "correct_answer": "One",
+    "explanation": "Angular nodes = l = 1 for p orbitals.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-294",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of phenol with sodium hydroxide produces:",
+    "options": ["Sodium benzoate", "Sodium ethoxide", "Benzene", "Sodium phenoxide"],
+    "correct_answer": "Sodium phenoxide",
+    "explanation": "C₆H₅OH + NaOH → C₆H₅ONa (sodium phenoxide) + H₂O.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-295",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The color of anhydrous copper sulfate is:",
+    "options": ["Blue", "White", "Green", "Purple"],
+    "correct_answer": "White",
+    "explanation": "Anhydrous CuSO₄ is white; the pentahydrate is blue.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-296",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The equilibrium constant of a reaction is much greater than one. This indicates that equilibrium favors:",
+    "options": ["Products", "Reactants", "Neither reactants nor products", "Only the catalyst"],
+    "correct_answer": "Products",
+    "explanation": "K >> 1 → equilibrium lies far to the product side.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-297",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is the simplest ketone?",
+    "options": ["Methanal", "Ethanal", "Propanone", "Butanone"],
+    "correct_answer": "Propanone",
+    "explanation": "A ketone needs at least three carbons → propanone (acetone).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-298",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The total number of atoms in one molecule of sulfuric acid is:",
+    "options": ["Five", "Six", "Eight", "Seven"],
+    "correct_answer": "Seven",
+    "explanation": "H₂SO₄ = 2 H + 1 S + 4 O = 7 atoms.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-299",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of benzene with an acyl chloride in the presence of anhydrous AlCl₃ is called:",
+    "options": ["Friedel–Crafts alkylation", "Friedel–Crafts acylation", "Wurtz reaction", "Cannizzaro reaction"],
+    "correct_answer": "Friedel–Crafts acylation",
+    "explanation": "Acyl chloride + AlCl₃ → acylium ion → aryl ketone (Friedel–Crafts acylation).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-300",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following statements about an oxidizing agent is correct?",
+    "options": ["It accepts electrons and undergoes reduction.", "It donates electrons and undergoes oxidation.", "It always increases its oxidation number.", "It never participates in electron transfer."],
+    "correct_answer": "It accepts electrons and undergoes reduction.",
+    "explanation": "Oxidizing agent gains electrons and is itself reduced.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-301",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of two molecules of methyl bromide with sodium metal in dry ether produces:",
+    "options": ["Methane", "Ethane", "Ethene", "Ethyne"],
+    "correct_answer": "Ethane",
+    "explanation": "Wurtz reaction: 2CH₃Br + 2Na → C₂H₆ + 2NaBr.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-302",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following has the highest first ionization energy?",
+    "options": ["Boron", "Carbon", "Oxygen", "Nitrogen"],
+    "correct_answer": "Nitrogen",
+    "explanation": "N has a stable half-filled 2p³ configuration, making its IE higher than O.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-303",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of moles present in 5.85 g of NaCl is approximately:",
+    "options": ["0.1 mole", "0.5 mole", "1 mole", "2 moles"],
+    "correct_answer": "0.1 mole",
+    "explanation": "M(NaCl) = 58.5 g mol⁻¹ → 5.85 g ÷ 58.5 = 0.1 mol.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-304",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following aldehydes undergoes the Cannizzaro reaction?",
+    "options": ["Ethanal", "Propanal", "Methanal", "Butanal"],
+    "correct_answer": "Methanal",
+    "explanation": "Cannizzaro requires no α-H; methanal (HCHO) has none.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-305",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The anode in an electrolytic cell is connected to the:",
+    "options": ["Negative terminal", "Positive terminal", "Salt bridge", "Neutral terminal"],
+    "correct_answer": "Positive terminal",
+    "explanation": "In electrolytic cells, the anode is the positive electrode (oxidation).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-306",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The shape of the chlorine trifluoride molecule, ClF₃, is:",
+    "options": ["Trigonal planar", "Linear", "Tetrahedral", "T-shaped"],
+    "correct_answer": "T-shaped",
+    "explanation": "ClF₃ is AX₃E₂ → T-shaped (two lone pairs on Cl).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-307",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is commonly used as a solvent in nail polish removers?",
+    "options": ["Acetone", "Methane", "Ethyne", "Formic acid"],
+    "correct_answer": "Acetone",
+    "explanation": "Acetone (propanone) is a common volatile organic solvent in nail polish removers.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-308",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The rate of a first-order reaction becomes how many times greater when the reactant concentration is doubled?",
+    "options": ["Four times", "Eight times", "Two times", "Remains unchanged"],
+    "correct_answer": "Two times",
+    "explanation": "Rate ∝ [A]¹, so doubling [A] doubles the rate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-309",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following alkali metals forms a normal oxide as its principal product when burned in oxygen?",
+    "options": ["Potassium", "Lithium", "Rubidium", "Cesium"],
+    "correct_answer": "Lithium",
+    "explanation": "Li forms Li₂O (normal oxide); Na forms peroxide, K/Rb/Cs form superoxides.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-310",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkyl halide with potassium cyanide generally produces:",
+    "options": ["Alcohol", "Amine", "Ether", "Alkyl cyanide"],
+    "correct_answer": "Alkyl cyanide",
+    "explanation": "KCN is a nucleophile (CN⁻) → R–CN (alkyl cyanide).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-311",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The maximum number of electrons in the fourth principal energy level is:",
+    "options": ["32", "18", "16", "8"],
+    "correct_answer": "32",
+    "explanation": "n = 4 → 2n² = 32 electrons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-312",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The enthalpy change associated with the formation of one mole of a compound from its constituent elements in their standard states is called:",
+    "options": ["Standard enthalpy of combustion", "Standard enthalpy of neutralization", "Standard enthalpy of formation", "Standard enthalpy of atomization"],
+    "correct_answer": "Standard enthalpy of formation",
+    "explanation": "ΔH°f is defined for 1 mol of compound from elements in standard states.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-313",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following compounds has the highest solubility in water at room temperature?",
+    "options": ["Hexane", "Ethanol", "Benzene", "Toluene"],
+    "correct_answer": "Ethanol",
+    "explanation": "Ethanol is fully miscible with water due to hydrogen bonding.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-314",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The oxidation number of sulfur in H₂S is:",
+    "options": ["+2", "+4", "+6", "−2"],
+    "correct_answer": "−2",
+    "explanation": "2(+1) + x = 0 → x = −2.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-315",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of acetone with hydrogen in the presence of nickel produces:",
+    "options": ["Propan-2-ol", "Propan-1-ol", "Propanal", "Propanoic acid"],
+    "correct_answer": "Propan-2-ol",
+    "explanation": "Catalytic hydrogenation of ketones gives secondary alcohols (propan-2-ol).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-316",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is the correct expression for the solubility product of AgCl?",
+    "options": ["Ksp = [AgCl]", "Ksp = [Ag⁺]/[Cl⁻]", "Ksp = [Ag⁺][Cl⁻]", "Ksp = [Ag⁺]²[Cl⁻]"],
+    "correct_answer": "Ksp = [Ag⁺][Cl⁻]",
+    "explanation": "For AgCl(s) ⇌ Ag⁺ + Cl⁻, Ksp = [Ag⁺][Cl⁻].",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-317",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following elements belongs to the 3d transition series?",
+    "options": ["Calcium", "Titanium", "Aluminium", "Barium"],
+    "correct_answer": "Titanium",
+    "explanation": "Titanium (3d² 4s²) is the second member of the 3d series.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-318",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The general formula of open-chain alkenes containing one double bond is:",
+    "options": ["CnH2n+2", "CnH2n−2", "CnHn", "CnH2n"],
+    "correct_answer": "CnH2n",
+    "explanation": "One C=C double bond gives CnH2n.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-319",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following represents the correct expression for molality?",
+    "options": ["Moles of solute per kilogram of solvent", "Moles of solute per liter of solution", "Grams of solute per liter of solvent", "Moles of solvent per kilogram of solution"],
+    "correct_answer": "Moles of solute per kilogram of solvent",
+    "explanation": "Molality m = n(solute) / kg(solvent).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-320",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The most common oxidation state of scandium in its compounds is:",
+    "options": ["+1", "+2", "+3", "+4"],
+    "correct_answer": "+3",
+    "explanation": "Sc (3d¹ 4s²) typically loses 3 electrons → Sc³⁺.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-321",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds can undergo aldol condensation?",
+    "options": ["Methanal", "Ethanal", "Benzaldehyde", "Methanoic acid"],
+    "correct_answer": "Ethanal",
+    "explanation": "Aldol condensation requires at least one α-H; ethanal has three.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-322",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The molecular shape of gaseous SO₂ is:",
+    "options": ["Linear", "Tetrahedral", "Trigonal pyramidal", "Bent"],
+    "correct_answer": "Bent",
+    "explanation": "SO₂ is AX₂E₁ → bent (angular).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-323",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of moles of oxygen required for the complete combustion of one mole of methane is:",
+    "options": ["Two", "One", "Three", "Four"],
+    "correct_answer": "Two",
+    "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-324",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is used in the preparation of formalin?",
+    "options": ["Ethanol", "Acetone", "Formaldehyde", "Acetic acid"],
+    "correct_answer": "Formaldehyde",
+    "explanation": "Formalin is an aqueous solution of formaldehyde (~37–40%).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-325",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The addition of a common ion to a saturated solution of a sparingly soluble salt generally:",
+    "options": ["Increases its solubility", "Decreases its solubility", "Increases its solubility product constant", "Has no effect on its solubility"],
+    "correct_answer": "Decreases its solubility",
+    "explanation": "Common-ion effect shifts the dissolution equilibrium left (Le Chatelier).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-326",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following has the greatest number of unpaired electrons in its ground-state atom?",
+    "options": ["Zn", "Cu", "Sc", "Cr"],
+    "correct_answer": "Cr",
+    "explanation": "Cr: 3d⁵ 4s¹ → 6 unpaired electrons (Hund's rule).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-327",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of CH₃CH(CH₃)CH₃ is:",
+    "options": ["2-Methylpropane", "But-1-ene", "2-Methylbutane", "Propane"],
+    "correct_answer": "2-Methylpropane",
+    "explanation": "Branched C₄H₁₀ with a methyl on C2 → 2-methylpropane (isobutane).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-328",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The temperature above which a gas cannot be liquefied by pressure alone is called:",
+    "options": ["Boiling temperature", "Absolute temperature", "Critical temperature", "Freezing temperature"],
+    "correct_answer": "Critical temperature",
+    "explanation": "Above Tc, a gas cannot be liquefied regardless of applied pressure.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-329",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following reagents converts a carboxylic acid into an acyl chloride?",
+    "options": ["NaOH", "SOCl₂", "NaCl", "H₂O"],
+    "correct_answer": "SOCl₂",
+    "explanation": "RCOOH + SOCl₂ → RCOCl + SO₂ + HCl.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-330",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The number of electrons in the valence shell of phosphorus is:",
+    "options": ["Three", "Four", "Six", "Five"],
+    "correct_answer": "Five",
+    "explanation": "P: [Ne] 3s² 3p³ → 5 valence electrons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-331",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The hydrogenation of benzene under suitable catalytic conditions produces:",
+    "options": ["Cyclohexane", "Cyclohexene only", "Toluene", "Hexane"],
+    "correct_answer": "Cyclohexane",
+    "explanation": "Complete hydrogenation (3 H₂, Ni) → cyclohexane.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-332",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "If the concentration of a reactant is doubled in a second-order reaction with R = k[A]², the reaction rate becomes:",
+    "options": ["Two times", "Three times", "Four times", "Eight times"],
+    "correct_answer": "Four times",
+    "explanation": "Rate ∝ [A]² → doubling [A] quadruples the rate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-333",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following compounds is commonly known as blue vitriol?",
+    "options": ["FeSO₄·7H₂O", "CuSO₄·5H₂O", "ZnSO₄·7H₂O", "MgSO₄·7H₂O"],
+    "correct_answer": "CuSO₄·5H₂O",
+    "explanation": "CuSO₄·5H₂O is blue vitriol.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-334",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The dehydration of ethanol with concentrated sulfuric acid at approximately 140°C mainly produces:",
+    "options": ["Ethene", "Ethanal", "Ethanoic acid", "Diethyl ether"],
+    "correct_answer": "Diethyl ether",
+    "explanation": "At 140 °C, intermolecular dehydration → diethyl ether; at 170 °C → ethene.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-335",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is the correct electronic configuration of Mg²⁺?",
+    "options": ["1s² 2s² 2p⁶", "1s² 2s² 2p⁶ 3s²", "1s² 2s² 2p⁵", "1s² 2s² 2p⁶ 3s¹"],
+    "correct_answer": "1s² 2s² 2p⁶",
+    "explanation": "Mg²⁺ is isoelectronic with Ne: 1s² 2s² 2p⁶.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-336",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The oxidation number of carbon in CO₂ is:",
+    "options": ["−4", "+2", "+4", "Zero"],
+    "correct_answer": "+4",
+    "explanation": "x + 2(−2) = 0 → x = +4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-337",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The characteristic reaction of aldehydes and ketones is:",
+    "options": ["Electrophilic substitution", "Nucleophilic addition", "Free radical substitution", "Elimination"],
+    "correct_answer": "Nucleophilic addition",
+    "explanation": "The polarized C=O bond makes carbonyls undergo nucleophilic addition.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-338",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following solids is an example of a covalent network solid?",
+    "options": ["Sodium chloride", "Ice", "Copper", "Diamond"],
+    "correct_answer": "Diamond",
+    "explanation": "Diamond is a giant covalent network of sp³ carbons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-339",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The chemical formula of Epsom salt is:",
+    "options": ["MgSO₄·7H₂O", "CaSO₄·2H₂O", "Na₂CO₃·10H₂O", "CuSO₄·5H₂O"],
+    "correct_answer": "MgSO₄·7H₂O",
+    "explanation": "Epsom salt = magnesium sulfate heptahydrate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-340",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reduction of nitrobenzene produces:",
+    "options": ["Phenol", "Benzaldehyde", "Aniline", "Benzoic acid"],
+    "correct_answer": "Aniline",
+    "explanation": "Sn/HCl or H₂/Pd reduction of nitrobenzene gives aniline (C₆H₅NH₂).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-341",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following has the lowest pH at equal molar concentrations?",
+    "options": ["NaOH", "HCl", "CH₃COOH", "NaCl"],
+    "correct_answer": "HCl",
+    "explanation": "HCl is a strong acid, giving the highest [H⁺] and lowest pH.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-342",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The molecular geometry of gaseous COCl₂ is:",
+    "options": ["Linear", "Tetrahedral", "Trigonal pyramidal", "Trigonal planar"],
+    "correct_answer": "Trigonal planar",
+    "explanation": "COCl₂ is AX₃ on the sp² carbon → trigonal planar.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-343",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The process in which larger hydrocarbon molecules are broken into smaller molecules is called:",
+    "options": ["Cracking", "Polymerization", "Esterification", "Condensation"],
+    "correct_answer": "Cracking",
+    "explanation": "Thermal or catalytic cracking converts heavy hydrocarbons into lighter ones.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-344",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following represents the Arrhenius equation?",
+    "options": ["k = Ea/RT", "k = RT/Ea", "k = Ae^(−Ea/RT)", "k = A + EaRT"],
+    "correct_answer": "k = Ae^(−Ea/RT)",
+    "explanation": "Arrhenius: k = A exp(−Ea/RT).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-345",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following compounds is responsible for the temporary hardness of water?",
+    "options": ["Calcium chloride", "Calcium bicarbonate", "Calcium sulfate", "Sodium chloride"],
+    "correct_answer": "Calcium bicarbonate",
+    "explanation": "Temporary hardness is due to bicarbonates of Ca²⁺/Mg²⁺; sulfates/chlorides cause permanent hardness.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-346",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of a Grignard reagent with water produces:",
+    "options": ["Alcohol", "Aldehyde", "Ketone", "Alkane"],
+    "correct_answer": "Alkane",
+    "explanation": "RMgX + H₂O → RH + Mg(OH)X.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-347",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The total number of protons present in one molecule of H₂O is:",
+    "options": ["10", "8", "18", "16"],
+    "correct_answer": "10",
+    "explanation": "Two H (1 each) + one O (8) = 10 protons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-348",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following substances has a positive standard enthalpy of fusion?",
+    "options": ["No crystalline substance", "Only ionic substances", "Ice", "Only metallic substances"],
+    "correct_answer": "Ice",
+    "explanation": "Melting of any solid is endothermic (ΔH_fusion > 0); ice is an example.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-349",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following ions has a d¹⁰ electronic configuration?",
+    "options": ["Fe²⁺", "Cu⁺", "Mn²⁺", "Cr³⁺"],
+    "correct_answer": "Cu⁺",
+    "explanation": "Cu (3d¹⁰ 4s¹) → Cu⁺ (3d¹⁰) diamagnetic.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-350",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The oxidation of toluene with hot alkaline KMnO₄ followed by acidification produces:",
+    "options": ["Benzaldehyde", "Phenol", "Benzyl alcohol", "Benzoic acid"],
+    "correct_answer": "Benzoic acid",
+    "explanation": "Vigorous oxidation of the side chain converts –CH₃ to –COOH → benzoic acid.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-351",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following has the greatest rate of diffusion under identical conditions?",
+    "options": ["Oxygen", "Nitrogen", "Hydrogen", "Carbon dioxide"],
+    "correct_answer": "Hydrogen",
+    "explanation": "Graham's law: lightest gas (H₂, M = 2) diffuses fastest.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-352",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The IUPAC name of CH₃OCH₂CH₃ is:",
+    "options": ["Methoxyethane", "Ethoxyethane", "Propan-1-ol", "Methoxymethane"],
+    "correct_answer": "Methoxyethane",
+    "explanation": "CH₃–O–C₂H₅: the smaller alkyl (methyl) as alkoxy substituent → methoxyethane.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-353",
+    "subject": "Chemistry",
+    "topic": "Biomolecules",
+    "question": "Which of the following elements is essential for the synthesis of thyroid hormones?",
+    "options": ["Bromine", "Chlorine", "Fluorine", "Iodine"],
+    "correct_answer": "Iodine",
+    "explanation": "Thyroxine (T₄) and T₃ contain iodine.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-354",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The equilibrium constant for a reaction is equal to the reaction quotient when:",
+    "options": ["The reaction begins", "The reaction reaches equilibrium", "A catalyst is added", "All reactants are removed"],
+    "correct_answer": "The reaction reaches equilibrium",
+    "explanation": "At equilibrium Q = K (no net change).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-355",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of ethyne with ammoniacal silver nitrate produces a precipitate of:",
+    "options": ["Silver chloride", "Silver oxide", "Silver acetylide", "Silver bromide"],
+    "correct_answer": "Silver acetylide",
+    "explanation": "Terminal alkynes (ethyne) form insoluble silver acetylide with [Ag(NH₃)₂]⁺.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-356",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The spin quantum number of an electron can have the values:",
+    "options": ["+½ and −½", "+1 and −1", "0 and 1", "+2 and −2"],
+    "correct_answer": "+½ and −½",
+    "explanation": "Spin quantum number ms = ±½.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-357",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following compounds is known as laughing gas?",
+    "options": ["NO", "NO₂", "N₂O₅", "N₂O"],
+    "correct_answer": "N₂O",
+    "explanation": "Nitrous oxide (N₂O) is laughing gas.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-358",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The hydrolysis of ethyl ethanoate under acidic conditions produces:",
+    "options": ["Methanol and propanoic acid", "Ethanol and ethanoic acid", "Ethanal and methanol", "Ethene and water"],
+    "correct_answer": "Ethanol and ethanoic acid",
+    "explanation": "Acid hydrolysis of CH₃COOC₂H₅ → CH₃COOH + C₂H₅OH.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-359",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The mass of copper deposited by passing two Faradays of electricity through a Cu²⁺ solution is approximately:",
+    "options": ["31.75 g", "127 g", "63.5 g", "15.875 g"],
+    "correct_answer": "63.5 g",
+    "explanation": "Cu²⁺ requires 2 F per mole; 2 F → 1 mol Cu = 63.5 g.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-360",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following compounds exhibits hydrogen bonding between its own molecules?",
+    "options": ["HF", "HCl", "HBr", "HI"],
+    "correct_answer": "HF",
+    "explanation": "HF forms strong intermolecular H-bonds; the heavier HX do not.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-361",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The monomer used in the preparation of PVC is:",
+    "options": ["Ethene", "Propene", "Styrene", "Vinyl chloride"],
+    "correct_answer": "Vinyl chloride",
+    "explanation": "PVC = poly(vinyl chloride) from CH₂=CHCl.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-362",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The rate-determining step in a multistep chemical reaction is generally the:",
+    "options": ["Fastest step", "Slowest step", "Final step in every reaction", "First step in every reaction"],
+    "correct_answer": "Slowest step",
+    "explanation": "The slowest elementary step determines overall rate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-363",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following elements exhibits a diagonal relationship with beryllium?",
+    "options": ["Magnesium", "Calcium", "Aluminium", "Sodium"],
+    "correct_answer": "Aluminium",
+    "explanation": "Be and Al show diagonal relationship (e.g., amphoteric oxides, covalent halides).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-364",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of two alkyl groups attached to an oxygen atom characterizes which class of organic compounds?",
+    "options": ["Ethers", "Esters", "Aldehydes", "Ketones"],
+    "correct_answer": "Ethers",
+    "explanation": "Ethers have the general structure R–O–R′.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-365",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of molecules in 4 g of hydrogen gas is approximately:",
+    "options": ["6.022 × 10²³", "3.011 × 10²³", "2.408 × 10²⁴", "1.204 × 10²⁴"],
+    "correct_answer": "1.204 × 10²⁴",
+    "explanation": "4 g H₂ = 2 mol → 2 × 6.022 × 10²³ = 1.2044 × 10²⁴ molecules.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-366",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is a neutral ligand?",
+    "options": ["Cl⁻", "NH₃", "CN⁻", "OH⁻"],
+    "correct_answer": "NH₃",
+    "explanation": "NH₃ is a neutral ligand; Cl⁻, CN⁻, OH⁻ are anionic.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-367",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The acidity of phenol is greater than that of ethanol mainly because:",
+    "options": ["Phenol has a greater molecular mass.", "Ethanol contains more hydrogen atoms.", "The phenoxide ion is stabilized by resonance.", "Phenol does not contain a hydroxyl group."],
+    "correct_answer": "The phenoxide ion is stabilized by resonance.",
+    "explanation": "Phenoxide resonance delocalizes the negative charge into the aromatic ring.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-368",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The unit of the rate constant for a zero-order reaction is:",
+    "options": ["mol dm⁻³ s⁻¹", "s⁻¹", "dm³ mol⁻¹ s⁻¹", "dm⁶ mol⁻² s⁻¹"],
+    "correct_answer": "mol dm⁻³ s⁻¹",
+    "explanation": "Rate = k for zero-order → k has units of rate (mol dm⁻³ s⁻¹).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-369",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is commonly known as green vitriol?",
+    "options": ["CuSO₄·5H₂O", "ZnSO₄·7H₂O", "MgSO₄·7H₂O", "FeSO₄·7H₂O"],
+    "correct_answer": "FeSO₄·7H₂O",
+    "explanation": "Green vitriol = ferrous sulfate heptahydrate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-370",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The carbon-carbon bond angle in ethene is approximately:",
+    "options": ["90°", "120°", "109.5°", "180°"],
+    "correct_answer": "120°",
+    "explanation": "sp² carbons give trigonal planar geometry (~120°).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-371",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following is the correct expression for Gibbs free energy change at constant temperature?",
+    "options": ["ΔG = ΔH + TΔS", "ΔG = TΔH − ΔS", "ΔG = ΔH − TΔS", "ΔG = ΔS − TΔH"],
+    "correct_answer": "ΔG = ΔH − TΔS",
+    "explanation": "Gibbs equation: ΔG = ΔH − TΔS.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-372",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reduction of ethanoic acid with LiAlH₄ produces:",
+    "options": ["Ethanol", "Ethene", "Ethyne", "Methanol"],
+    "correct_answer": "Ethanol",
+    "explanation": "LiAlH₄ reduces carboxylic acids fully → primary alcohol (ethanol).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-373",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following ions has the largest ionic radius?",
+    "options": ["Al³⁺", "Mg²⁺", "Na⁺", "O²⁻"],
+    "correct_answer": "O²⁻",
+    "explanation": "All are isoelectronic (10 e⁻); least nuclear charge (O²⁻, Z = 8) gives the largest radius.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-374",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The gas evolved at the anode during electrolysis of molten sodium chloride is:",
+    "options": ["Hydrogen", "Chlorine", "Oxygen", "Nitrogen"],
+    "correct_answer": "Chlorine",
+    "explanation": "2Cl⁻ → Cl₂ + 2e⁻ at the anode.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-375",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is an example of a primary alkyl halide?",
+    "options": ["2-Bromopropane", "2-Bromo-2-methylpropane", "1-Bromopropane", "2-Chlorobutane"],
+    "correct_answer": "1-Bromopropane",
+    "explanation": "The C bearing –Br is attached to only one other carbon.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-376",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "The relationship between the pressure and absolute temperature of a fixed amount of gas at constant volume is described by:",
+    "options": ["Gay-Lussac's law", "Boyle's law", "Graham's law", "Avogadro's law"],
+    "correct_answer": "Gay-Lussac's law",
+    "explanation": "Gay-Lussac: P ∝ T at constant V and n.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-377",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The chemical formula of borax is:",
+    "options": ["NaBO₂", "H₃BO₃", "B₂O₃", "Na₂B₄O₇·10H₂O"],
+    "correct_answer": "Na₂B₄O₇·10H₂O",
+    "explanation": "Borax is sodium tetraborate decahydrate.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-378",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds reacts most readily with Tollens' reagent?",
+    "options": ["Propanone", "Methanal", "Ethanol", "Diethyl ether"],
+    "correct_answer": "Methanal",
+    "explanation": "Aldehydes reduce Tollens' reagent; methanal is the most reactive aldehyde.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-379",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The total number of orbitals in the second principal energy level is:",
+    "options": ["Two", "Three", "Four", "Eight"],
+    "correct_answer": "Four",
+    "explanation": "n = 2 → 2s + 2p = 1 + 3 = 4 orbitals.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-380",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "An increase in temperature favors which direction of a reversible reaction?",
+    "options": ["Endothermic direction", "Exothermic direction", "Forward direction in every case", "Reverse direction in every case"],
+    "correct_answer": "Endothermic direction",
+    "explanation": "Le Chatelier: raising T shifts equilibrium toward the endothermic side.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-381",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "The reaction of an alkyl halide with sodium alkoxide to prepare an ether is called:",
+    "options": ["Wurtz reaction", "Cannizzaro reaction", "Aldol condensation", "Williamson ether synthesis"],
+    "correct_answer": "Williamson ether synthesis",
+    "explanation": "R–X + R′–ONa → R–O–R′ + NaX (Williamson synthesis).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-382",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following elements is a constituent of brass?",
+    "options": ["Iron", "Zinc", "Aluminium", "Magnesium"],
+    "correct_answer": "Zinc",
+    "explanation": "Brass is an alloy of copper and zinc.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-383",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of moles of NaOH present in 250 mL of a 2 M solution is:",
+    "options": ["2 moles", "1 mole", "0.5 mole", "0.25 mole"],
+    "correct_answer": "0.5 mole",
+    "explanation": "n = M × V(L) = 2 × 0.25 = 0.5 mol.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-384",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following molecules has a bond angle of 180°?",
+    "options": ["Ethyne", "Ethene", "Methane", "Ammonia"],
+    "correct_answer": "Ethyne",
+    "explanation": "sp-hybridized ethyne has a linear 180° geometry.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-385",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The oxidation state of manganese in MnO₂ is:",
+    "options": ["+2", "+7", "+6", "+4"],
+    "correct_answer": "+4",
+    "explanation": "x + 2(−2) = 0 → x = +4.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-386",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds contains a chiral carbon atom?",
+    "options": ["Propan-2-ol", "Butan-2-ol", "Ethanol", "Propanone"],
+    "correct_answer": "Butan-2-ol",
+    "explanation": "C2 in butan-2-ol bears four different groups (–H, –OH, –CH₃, –C₂H₅).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-387",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "The process of converting an ore into its oxide by heating strongly in excess air is called:",
+    "options": ["Calcination", "Smelting", "Roasting", "Electroplating"],
+    "correct_answer": "Roasting",
+    "explanation": "Roasting heats ores in excess air to form oxides (sulfides → oxides).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-388",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "The pH of a 0.01 M NaOH solution at 25°C is approximately:",
+    "options": ["12", "2", "7", "10"],
+    "correct_answer": "12",
+    "explanation": "pOH = −log(0.01) = 2 → pH = 14 − 2 = 12.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-389",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following is the correct order of boiling points of straight-chain alkanes?",
+    "options": ["Butane < Propane < Ethane < Methane", "Ethane < Methane < Butane < Propane", "Propane < Butane < Methane < Ethane", "Methane < Ethane < Propane < Butane"],
+    "correct_answer": "Methane < Ethane < Propane < Butane",
+    "explanation": "Boiling point increases with chain length (stronger London forces).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-390",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds is formed when ethanoic acid reacts with ammonia and the resulting salt is heated?",
+    "options": ["Ethylamine", "Ethanamide", "Ethanol", "Ethanal"],
+    "correct_answer": "Ethanamide",
+    "explanation": "CH₃COOH + NH₃ → CH₃COONH₄ → heat → CH₃CONH₂ (ethanamide).",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-391",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "Which of the following is the principal cause of the characteristic colors of many transition metal ions?",
+    "options": ["Complete filling of s-orbitals", "Absence of electrons", "Electronic transitions between split d-orbitals", "Complete filling of all electron shells"],
+    "correct_answer": "Electronic transitions between split d-orbitals",
+    "explanation": "d–d transitions absorb visible light; complementary color is observed.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-392",
+    "subject": "Chemistry",
+    "topic": "Atomic Structure & Periodic Table",
+    "question": "The total number of valence electrons in a carbonate ion, CO₃²⁻, is:",
+    "options": ["24", "22", "20", "26"],
+    "correct_answer": "24",
+    "explanation": "4 (C) + 3×6 (O) + 2 (charge) = 24 valence electrons.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-393",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following factors does not change the equilibrium composition of a reversible reaction at constant temperature?",
+    "options": ["Change in reactant concentration", "Change in product concentration", "Change in pressure when gaseous mole numbers differ", "Addition of a catalyst"],
+    "correct_answer": "Addition of a catalyst",
+    "explanation": "A catalyst only speeds up attaining equilibrium; it does not shift position or alter K.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-394",
+    "subject": "Chemistry",
+    "topic": "Solutions, Concentrations, Acids, Bases & pH",
+    "question": "Which of the following is the correct order of basic strength in aqueous solution?",
+    "options": ["CH₃NH₂ > NH₃ > C₆H₅NH₂", "NH₃ > CH₃NH₂ > C₆H₅NH₂", "C₆H₅NH₂ > NH₃ > CH₃NH₂", "NH₃ > C₆H₅NH₂ > CH₃NH₂"],
+    "correct_answer": "CH₃NH₂ > NH₃ > C₆H₅NH₂",
+    "explanation": "Alkyl group stabilizes the conjugate acid (methylamine > ammonia); phenyl group destabilizes (aniline weakest). [Options reconstructed — original options were corrupted in OCR.]",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-395",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following statements regarding the equilibrium constant of an exothermic reaction when temperature is increased is correct?",
+    "options": ["It decreases.", "It increases.", "It always becomes zero.", "It remains unchanged."],
+    "correct_answer": "It decreases.",
+    "explanation": "Higher T shifts exothermic equilibrium left → K decreases.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-396",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The chemical formula of boric acid is:",
+    "options": ["H₂BO₃", "H₃BO₃", "H₃PO₄", "HBO₂"],
+    "correct_answer": "H₃BO₃",
+    "explanation": "Boric acid = orthoboric acid = H₃BO₃.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-397",
+    "subject": "Chemistry",
+    "topic": "Stoichiometry & Chemical Calculations",
+    "question": "The number of water molecules present in one formula unit of copper sulfate pentahydrate is:",
+    "options": ["Two", "Three", "Five", "Seven"],
+    "correct_answer": "Five",
+    "explanation": "CuSO₄·5H₂O contains 5 waters of crystallization.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-398",
+    "subject": "Chemistry",
+    "topic": "Organic Chemistry Basics & Hydrocarbons",
+    "question": "Which of the following compounds can undergo the Cannizzaro reaction because it lacks alpha hydrogen atoms?",
+    "options": ["Propanal", "Ethanal", "Butanal", "Benzaldehyde"],
+    "correct_answer": "Benzaldehyde",
+    "explanation": "Benzaldehyde (C₆H₅CHO) has no α-H, so it undergoes Cannizzaro disproportionation.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-399",
+    "subject": "Chemistry",
+    "topic": "Chemical Bonding & States of Matter",
+    "question": "Which of the following laws states that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules?",
+    "options": ["Avogadro's law", "Boyle's law", "Graham's law", "Dalton's law"],
+    "correct_answer": "Avogadro's law",
+    "explanation": "Avogadro: V ∝ n at constant T and P.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  },
+  {
+    "id": "CHEM-400",
+    "subject": "Chemistry",
+    "topic": "Miscellaneous",
+    "question": "Which of the following compounds is commonly used as a mild antacid?",
+    "options": ["Sodium chloride", "Sodium bicarbonate", "Sodium hydroxide", "Sulfuric acid"],
+    "correct_answer": "Sodium bicarbonate",
+    "explanation": "NaHCO₃ neutralizes excess stomach HCl gently → mild antacid.",
+    "source_pdf": "600 HIGH-YIELD SOLVED CHEMISTRY PAST MCQs.txt"
+  }
+]

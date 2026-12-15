@@ -1,0 +1,24 @@
+[DUHS_1628] (Miscellaneous -> Mathematics / Geometry)
+Q: Area of rectangle =
+Options: l + w | 2(l + w) | l × w | l^2
+Answer: l × w
+Explanation: The area of a rectangle is calculated as length multiplied by width.
+----------------------------------------
+[DUHS_1633] (Miscellaneous -> Mathematics / Geometry)
+Q: A triangle has how many sides?
+Options: 2 | 3 | 4 | 5
+Answer: 3
+Explanation: A triangle is a polygon with three edges and three vertices.
+----------------------------------------
+[DUHS_1727] (Miscellaneous -> Mathematics / Geometry)
+Q: The perimeter of a square of side 6 is:
+Options: 12 | 18 | 24 | 36
+Answer: 24
+Explanation: Perimeter of a square = 4 × side = 4 × 6 = 24.
+----------------------------------------
+[DUHS_1731] (Miscellaneous -> Mathematics / Geometry)
+Q: A straight angle measures:
+Options: 90° | 180° | 270° | 360°
+Answer: 180°
+Explanation: A straight angle forms a straight line and measures exactly 180 degrees.
+----------------------------------------

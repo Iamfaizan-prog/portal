@@ -1,0 +1,846 @@
+[DUHS_0060] (Biology -> Bioenergetics)
+Q: Pyruvate is converted to CO2 in which process?
+Options: Krebs cycle/link reaction | Calvin cycle | Glycolysis | Electron transport chain
+Answer: Krebs cycle/link reaction
+Explanation: Pyruvate is decarboxylated to acetyl-CoA and then CO2 is released in the Krebs cycle.
+----------------------------------------
+[DUHS_0061] (Biology -> Bioenergetics)
+Q: Light reaction takes place in:
+Options: Thylakoid | Stroma | Cytoplasm | Mitochondrial matrix
+Answer: Thylakoid
+Explanation: Light-dependent reactions occur in thylakoid membranes.
+----------------------------------------
+[DUHS_0062] (Biology -> Bioenergetics)
+Q: Net ATP produced in glycolysis is:
+Options: 2 | 4 | 36 | 38
+Answer: 2
+Explanation: Glycolysis yields 4 ATP but uses 2, so net ATP = 2.
+----------------------------------------
+[DUHS_0300] (Biology -> Bioenergetics)
+Q: Substances in plants that absorb visible light are called:
+Options: Tagmen | Locus | Chlorophyll | Pigment
+Answer: Pigment
+Explanation: Pigments are substances that absorb visible light; chlorophyll is one important plant pigment.
+----------------------------------------
+[DUHS_0303] (Biology -> Bioenergetics)
+Q: The process of exchange of gases in plants takes place mainly through minute opening called:
+Options: Guard cells | Stomata | Grana | Granulues
+Answer: Stomata
+Explanation: Stomata are minute pores in plant epidermis that allow gas exchange.
+----------------------------------------
+[DUHS_0315] (Biology -> Bioenergetics)
+Q: Chlorophyll molecules mainly absorb ______ from visible light.
+Options: Infra-red | Orange red | Indigo | Green
+Answer: Orange red
+Explanation: Chlorophyll absorbs mainly blue-violet and orange-red wavelengths and reflects green.
+----------------------------------------
+[DUHS_0387] (Biology -> Bioenergetics)
+Q: Light reaction starts from?
+Options: Photosystem one | Photosystem two | Both a and b | Reaction center
+Answer: Photosystem two
+Explanation: Non-cyclic light reactions begin at photosystem II.
+----------------------------------------
+[DUHS_0460] (Biology -> Bioenergetics)
+Q: Which metabolic process converts ADP to ATP?
+Options: Photosynthesis | Respiration | Fermentation | Transpiration
+Answer: Respiration
+Explanation: Cellular respiration generates ATP by phosphorylating ADP, mainly via oxidative phosphorylation.
+----------------------------------------
+[DUHS_0488] (Biology -> Bioenergetics)
+Q: Krebs cycle occurs in?
+Options: Mitochondria | Chloroplast | Lysosomes | All of them
+Answer: Mitochondria
+Explanation: The Krebs cycle occurs in the mitochondrial matrix.
+----------------------------------------
+[DUHS_0493] (Biology -> Bioenergetics)
+Q: Glycolysis occurs in?
+Options: Cytoplasm | Mitochondria | Chloroplast | Lysosomes
+Answer: Cytoplasm
+Explanation: Glycolysis takes place in the cytoplasm and does not require mitochondria.
+----------------------------------------
+[DUHS_0647] (Biology -> Bioenergetics)
+Q: What is the primary cellular process that releases energy stored in nutrients?
+Options: A) Photosynthesis | B) Respiration | C) Fermentation | D) Transpiration
+Answer: B) Respiration
+Explanation: Cellular respiration breaks down nutrient molecules to release energy in the form of ATP.
+----------------------------------------
+[DUHS_0785] (Biology -> Bioenergetics)
+Q: The process by which cells break down glucose to produce ATP is called:
+Options: Photosynthesis | Cellular respiration | Mitosis | Phagocytosis
+Answer: Cellular respiration
+Explanation: Cellular respiration breaks down glucose to release energy as ATP.
+----------------------------------------
+[DUHS_0885] (Biology -> Bioenergetics)
+Q: The primary energy currency of the cell is:
+Options: DNA | RNA | ATP | ADP
+Answer: ATP
+Explanation: ATP is the main energy currency of cells.
+----------------------------------------
+[DUHS_0912] (Biology -> Bioenergetics)
+Q: Which of the following requires oxygen to produce ATP?
+Options: Aerobic Respiration | Anaerobic Respiration (Glycolysis) | Both | Neither
+Answer: Aerobic Respiration
+Explanation: Aerobic respiration requires oxygen for ATP production.
+----------------------------------------
+[DUHS_0963] (Biology -> Bioenergetics)
+Q: The sum of all chemical reactions in the body is:
+Options: Anabolism | Catabolism | Metabolism | Homeostasis
+Answer: Metabolism
+Explanation: Metabolism is the total of all chemical reactions.
+----------------------------------------
+[DUHS_1099] (Biology -> Bioenergetics)
+Q: The first step in cellular respiration, which occurs in the cytoplasm, is:
+Options: Krebs Cycle | Electron Transport Chain | Glycolysis | Fermentation
+Answer: Glycolysis
+Explanation: Glycolysis occurs in cytoplasm and begins glucose breakdown.
+----------------------------------------
+[DUHS_1100] (Biology -> Bioenergetics)
+Q: The end product of glycolysis is:
+Options: Glucose | Pyruvate | Acetyl CoA | Lactate
+Answer: Pyruvate
+Explanation: Glycolysis produces pyruvate.
+----------------------------------------
+[DUHS_1101] (Biology -> Bioenergetics)
+Q: The process that produces lactic acid in muscle cells when oxygen is low is:
+Options: Aerobic respiration | Alcoholic fermentation | Lactic acid fermentation | Krebs cycle
+Answer: Lactic acid fermentation
+Explanation: Low oxygen causes lactic acid fermentation in muscles.
+----------------------------------------
+[DUHS_1102] (Biology -> Bioenergetics)
+Q: The total number of ATP molecules produced from one glucose molecule in aerobic respiration is approximately:
+Options: 2 | 16 | 32 | 64
+Answer: 32
+Explanation: Aerobic respiration yields about 30-32 ATP per glucose in many texts.
+----------------------------------------
+[DUHS_1241] (Biology -> Bioenergetics)
+Q: The process of conversion of glucose into glycogen is called:
+Options: Glycolysis | Glycogenesis | Glycogenolysis | Gluconeogenesis
+Answer: Glycogenesis
+Explanation: Glycogenesis is the synthesis of glycogen from glucose.
+----------------------------------------
+[DUHS_1256] (Biology -> Bioenergetics)
+Q: The process of synthesis of glucose in plants is called:
+Options: Respiration | Photosynthesis | Fermentation | Transpiration
+Answer: Photosynthesis
+Explanation: Photosynthesis synthesizes glucose from CO2 and water using light energy.
+----------------------------------------
+[DUHS_1532] (Biology -> Bioenergetics)
+Q: ..... is a biochemical process during which simple carbohydrates (glucose) are broken down to release energy:
+Options: Digestion | Respiration | Circulation | Breathing
+Answer: Respiration
+Explanation: Cellular respiration breaks down glucose to generate ATP.
+----------------------------------------
+[DUHS_1639] (Biology -> Bioenergetics)
+Q: Photosynthesis occurs in:
+Options: Mitochondria | Chloroplast | Nucleus | Vacuole
+Answer: Chloroplast
+Explanation: Photosynthesis takes place inside chloroplasts, specifically within the thylakoid membranes and stroma.
+----------------------------------------
+[DUHS_1836] (Biology -> Bioenergetics)
+Q: The green pigment in plants is:
+Options: Carotene | Xanthophyll | Chlorophyll | Melanin
+Answer: Chlorophyll
+Explanation: Chlorophyll is the primary light-absorbing green pigment found in chloroplasts necessary for photosynthesis.
+----------------------------------------
+[DUHS_2016] (Biology -> Bioenergetics)
+Q: Photosynthesis occurs in:
+Options: Mitochondria | Ribosomes | Chloroplast | Vacuole
+Answer: Chloroplast
+Explanation: Chloroplasts contain chlorophyll and are the sites where photosynthesis takes place in plant cells.
+----------------------------------------
+[DUHS_2045] (Biology -> Bioenergetics)
+Q: It is the universal process organism's breakdown complex compounds containing carbon in a way that allows cells to harvest a maximum of usable energy:
+Options: Breathing | Respiration | Digestion | Photosynthesis
+Answer: Respiration
+Explanation: Cellular respiration breaks down carbon compounds to harvest chemical energy in the form of ATP.
+----------------------------------------
+[DUHS_2046] (Biology -> Bioenergetics)
+Q: Cellular respiration is essentially a/an:
+Options: Reduction process | Hydrogenation process | Oxidation process | Hydration process
+Answer: Oxidation process
+Explanation: Respiration involves the controlled oxidation of respiratory substrates (like glucose) to release energy.
+----------------------------------------
+[DUHS_2047] (Biology -> Bioenergetics)
+Q: The site where the following reaction takes place is: Glycolysis pathway leading to pyruvate/lactate
+Options: Stroma of chloroplast | Nucleoplasm | Mitochondrial matrix | Cytoplasm
+Answer: Cytoplasm
+Explanation: Glycolysis takes place in the cytoplasmic matrix of the cell.
+----------------------------------------
+[DUHS_2048] (Biology -> Bioenergetics)
+Q: The most common respiratory substrate used as a source of energy by the cells is:
+Options: Glucose | Fructose | Sucrose | Ribose
+Answer: Glucose
+Explanation: Glucose is the primary and most common respiratory fuel utilized by cells.
+----------------------------------------
+[DUHS_2049] (Biology -> Bioenergetics)
+Q: How many CO2 molecules are produced during respiration in mitochondria from one glucose molecule?
+Options: 3 | 4 | 5 | 6
+Answer: 6
+Explanation: A total of 6 CO2 molecules are released per glucose molecule (2 during link reaction in mitochondria and 4 during the Krebs cycle).
+----------------------------------------
+[DUHS_2050] (Biology -> Bioenergetics)
+Q: The end product of glycolysis in anaerobic respiration is:
+Options: Ethanol and Carbon dioxide | Lactate | Pyruvate | Acetyl CoA
+Answer: Pyruvate
+Explanation: Glycolysis invariably converts glucose into pyruvate as its final product before subsequent fermentation pathways.
+----------------------------------------
+[DUHS_2051] (Biology -> Bioenergetics)
+Q: Lactic acid fermentation occurs in:
+Options: Smooth muscles | Skeletal muscles | Cardiac muscles | Un-striated muscles
+Answer: Skeletal muscles
+Explanation: During rigorous exercise when oxygen is scarce, skeletal muscles undergo lactic acid fermentation.
+----------------------------------------
+[DUHS_2052] (Biology -> Bioenergetics)
+Q: In anaerobic respiration, only __ of the energy present within the chemical bond of glucose is converted into ATP.
+Options: 2% | 38% | 40% | 60%
+Answer: 2%
+Explanation: Anaerobic respiration yields very little energy, converting only about 2% of the total chemical bond energy of glucose into ATP.
+----------------------------------------
+[DUHS_2053] (Biology -> Bioenergetics)
+Q: The most primitive respiratory process occurring in a living cell is:
+Options: Lactic acid fermentation | Alcoholic fermentation | Glycolysis | Krebs cycle
+Answer: Glycolysis
+Explanation: Glycolysis is considered the most ancient and universal metabolic pathway, occurring in both anaerobic and aerobic organisms.
+----------------------------------------
+[DUHS_2054] (Biology -> Bioenergetics)
+Q: In glycolysis, the process that converts glucose to glucose 6-phosphate is called:
+Options: Dephosphorylation | Hydration | Phosphorylation | Isomerization
+Answer: Phosphorylation
+Explanation: The transfer of a phosphate group from ATP to glucose to form glucose 6-phosphate is a phosphorylation reaction.
+----------------------------------------
+[DUHS_2055] (Biology -> Bioenergetics)
+Q: Which of the following molecule splits into trioses during glycolysis?
+Options: Fructose 6-bisphosphate | Fructose 1,3-bisphosphate | Glucose 6-phosphate | Fructose 1,6-bisphosphate
+Answer: Fructose 1,6-bisphosphate
+Explanation: Fructose 1,6-bisphosphate is cleaved by aldolase into two 3-carbon triose phosphates (G3P and DHAP).
+----------------------------------------
+[DUHS_2056] (Biology -> Bioenergetics)
+Q: Dihydroxyacetone phosphate is an isomer of:
+Options: Ribulose 1,5-bisphosphate | Phosphoglyceric acid | Glyceraldehyde 3-phosphate | Phosphoenol pyruvate
+Answer: Glyceraldehyde 3-phosphate
+Explanation: Dihydroxyacetone phosphate (DHAP) and glyceraldehyde 3-phosphate (G3P) are interconvertible triose phosphate isomers.
+----------------------------------------
+[DUHS_2057] (Biology -> Bioenergetics)
+Q: It is energy yielding step of glycolysis:
+Options: Glucose into glucose 6-phosphate | 1,3-bisphosphoglycerate into 3-phosphoglycerate | Fructose 6-phosphate into fructose 1,6-bisphosphate | 3-phosphoglycerate into 2-phosphoglycerate
+Answer: 1,3-bisphosphoglycerate into 3-phosphoglycerate
+Explanation: This step involves substrate-level phosphorylation where ATP is produced from ADP.
+----------------------------------------
+[DUHS_2058] (Biology -> Bioenergetics)
+Q: The fate of pyruvic acid depends upon:
+Options: Availability of O2 | Presence of enzymes | Energy status of the cell | Presence of anti-metabolites
+Answer: Availability of O2
+Explanation: Whether pyruvate enters aerobic respiration (Krebs cycle) or fermentation depends primarily on oxygen availability.
+----------------------------------------
+[DUHS_2059] (Biology -> Bioenergetics)
+Q: During pyruvic acid to Acetyl Co-A conversion, all phenomenon occurs except:
+Options: Decarboxylation | Addition of Co-A | Oxidation of NAD | Oxidation of pyruvate
+Answer: Oxidation of NAD
+Explanation: During pyruvate oxidation, NAD+ is reduced to NADH (not oxidized; NAD+ acts as the oxidizing agent).
+----------------------------------------
+[DUHS_2060] (Biology -> Bioenergetics)
+Q: Acceptor of acetyl Co-A in Krebs cycle is:
+Options: Oxaloacetate | Succinate | Citrate | Fumarate
+Answer: Oxaloacetate
+Explanation: Acetyl-CoA condenses with oxaloacetate to form citrate at the start of the Krebs cycle.
+----------------------------------------
+[DUHS_2061] (Biology -> Bioenergetics)
+Q: Oxidative decarboxylation occurs when:
+Options: Citrate is converted into isocitrate | alpha-ketoglutarate is converted into succinate | Fumarate is converted into malate | Succinate is converted into fumarate
+Answer: alpha-ketoglutarate is converted into succinate
+Explanation: The conversion of alpha-ketoglutarate to succinyl-CoA / succinate involves both oxidation and loss of CO2 (oxidative decarboxylation).
+----------------------------------------
+[DUHS_2062] (Biology -> Bioenergetics)
+Q: How many NADH are produced, when one acetyl co-A is oxidized during Krebs's cycle?
+Options: 1 | 2 | 3 | 4
+Answer: 3
+Explanation: Oxidation of one acetyl-CoA through one turn of the Krebs cycle produces 3 NADH molecules.
+----------------------------------------
+[DUHS_2063] (Biology -> Bioenergetics)
+Q: Each carrier in electron transport chain is first __ and then __.
+Options: Broken-down, regenerate | Generated, broken down | Oxidized, reduced | Reduced, oxidized
+Answer: Reduced, oxidized
+Explanation: Electrons flow down the chain by carriers accepting electrons (getting reduced) and passing them on (getting oxidized).
+----------------------------------------
+[DUHS_2064] (Biology -> Bioenergetics)
+Q: During chemiosmosis in respiration, H+ are pumped from:
+Options: Matrix to lumen of cristae | Stroma to thylakoid interior space | Lumen of cristae to matrix | Thylakoid interior space to stroma
+Answer: Matrix to lumen of cristae
+Explanation: In mitochondrial respiration, protons are pumped from the mitochondrial matrix into the intermembrane space (lumen of cristae).
+----------------------------------------
+[DUHS_2065] (Biology -> Bioenergetics)
+Q: The final electron acceptor in respiratory electron transport chain in mitochondria is:
+Options: FAD | NADP | CO2 | O2
+Answer: O2
+Explanation: Molecular oxygen (O2) serves as the final terminal electron acceptor in the mitochondrial electron transport chain.
+----------------------------------------
+[DUHS_2066] (Biology -> Bioenergetics)
+Q: If oxygen is available, complete breakdown of glucose produce __ ATP molecules in prokaryotes.
+Options: 20 | 36 | 38 | 40
+Answer: 38
+Explanation: Prokaryotes lack mitochondria, avoiding the shuttle cost of cytosolic NADH, resulting in a net yield of 38 ATP.
+----------------------------------------
+[DUHS_2067] (Biology -> Bioenergetics)
+Q: One FADH2 during oxidative phosphorylation produces:
+Options: 1 ATP | 2 ATP | 3 ATP | 4 ATP
+Answer: 2 ATP
+Explanation: Oxidation of one FADH2 molecule via the electron transport chain yields approximately 2 ATP molecules.
+----------------------------------------
+[DUHS_2068] (Biology -> Bioenergetics)
+Q: Fats and proteins can be used as respiratory fuel. Which of the following serves a common molecule produced through their catabolism?
+Options: Acetyl CoA | Pyruvate | G3P | Lactate
+Answer: Acetyl CoA
+Explanation: Catabolism of fatty acids (beta-oxidation) and certain amino acids funnels into acetyl-CoA before entering the Krebs cycle.
+----------------------------------------
+[DUHS_2069] (Biology -> Bioenergetics)
+Q: During alcoholic fermentation the intermediate two carbon product formed due to decarboxylation is:
+Options: Pyruvate | Ethanol | Acetaldehyde | Lactic acid
+Answer: Acetaldehyde
+Explanation: Decarboxylation of pyruvate in alcoholic fermentation yields the two-carbon intermediate acetaldehyde.
+----------------------------------------
+[DUHS_2070] (Biology -> Bioenergetics)
+Q: Site of __ is same in prokaryotic and eukaryotic cells.
+Options: Link Reaction | Fermentation | Respiratory chain | Krebs cycle
+Answer: Fermentation
+Explanation: Fermentation takes place in the cytoplasm of both prokaryotic and eukaryotic cells.
+----------------------------------------
+[DUHS_2071] (Biology -> Bioenergetics)
+Q: Both ATP production and consumption are the feature of only:
+Options: Glycolysis | Link reaction | Krebs cycle | Electron transport chain
+Answer: Glycolysis
+Explanation: Glycolysis consumes 2 ATP in its preparatory phase and produces 4 ATP in its pay-off phase.
+----------------------------------------
+[DUHS_2072] (Biology -> Bioenergetics)
+Q: The chemical formula of pyruvic acid is:
+Options: C3H4O3 | C3H6O3 | C6H12O6 | C2H4O2
+Answer: C3H4O3
+Explanation: Pyruvic acid is a 3-carbon alpha-keto acid with the molecular formula C3H4O3.
+----------------------------------------
+[DUHS_2073] (Biology -> Bioenergetics)
+Q: It is the end product of preparatory phase of glycolysis:
+Options: G3P | Pyruvate | PEP | Lactate
+Answer: G3P
+Explanation: The preparatory phase of glycolysis cleaves hexose into triose phosphates, specifically G3P and DHAP.
+----------------------------------------
+[DUHS_2074] (Biology -> Bioenergetics)
+Q: How many total ATP molecules are produced during glycolysis?
+Options: 2 | 4 | 34 | 36
+Answer: 4
+Explanation: Glycolysis produces a gross total of 4 ATP molecules via substrate-level phosphorylation (net gain of 2 ATP).
+----------------------------------------
+[DUHS_2075] (Biology -> Bioenergetics)
+Q: Which of the following reaction is not catalyzed by isomerase?
+Options: Glucose-6-phosphate to fructose-6-phosphate | Dihydroxy acetone phosphate to glyceraldehyde 3-phosphate | 1,3-bisphosphoglycerate to 3-phosphoglycerate | 3-phosphoglycerate to 2-phosphoglycerate
+Answer: 3-phosphoglycerate to 2-phosphoglycerate
+Explanation: The conversion of 3-phosphoglycerate to 2-phosphoglycerate is catalyzed by a mutase enzyme (phosphoglyceromutase), not an isomerase.
+----------------------------------------
+[DUHS_2076] (Biology -> Bioenergetics)
+Q: The type of phosphorylation takes place during EMP pathway is:
+Options: Substrate level phosphorylation | Oxidative phosphorylation | Non-cyclic photophosphorylation | Cyclic photophosphorylation
+Answer: Substrate level phosphorylation
+Explanation: ATP formation during the EMP pathway (glycolysis) occurs via substrate-level phosphorylation.
+----------------------------------------
+[DUHS_2077] (Biology -> Bioenergetics)
+Q: Low level of citrate in mitochondria:
+Options: Activates phosphofructokinase | Inhibits phosphofructokinase | Inhibits pyruvate decarboxylase | Activates cytochromes
+Answer: Activates phosphofructokinase
+Explanation: High citrate inhibits phosphofructokinase (PFK), so low citrate levels relieve this inhibition, effectively activating PFK.
+----------------------------------------
+[DUHS_2078] (Biology -> Bioenergetics)
+Q: Malate is oxidized by __ to oxaloacetate in Krebs cycle.
+Options: ATP | NAD | NADP | FAD
+Answer: NAD
+Explanation: NAD+ acts as the oxidizing agent in the conversion of malate to oxaloacetate, producing NADH.
+----------------------------------------
+[DUHS_2079] (Biology -> Bioenergetics)
+Q: All of the following are directly produced during pyruvic acid oxidation except:
+Options: Carbon dioxide | NADH | ATP | Acetate
+Answer: ATP
+Explanation: Pyruvate oxidation (link reaction) produces carbon dioxide, NADH, and Acetyl-CoA (acetate), but no ATP is directly synthesized.
+----------------------------------------
+[DUHS_2540] (Biology -> Bioenergetics)
+Q: Cheating is easy. But the consequences are hard. I swear by ALLAH RAB UL KAREEM that I will not use any source of copy to do this test, and I will be held accountable on the Day of Judgement.
+Options: A. YES | B. NO
+Answer: A. YES
+Explanation: Honor pledge included at the start of the mock test.
+----------------------------------------
+[DUHS_2541] (Biology -> Bioenergetics)
+Q: Cellular respiration is essentially a process of:
+Options: A. Energy storage in glucose | B. Energy transformation from fuel to ATP | C. Carbon fixation | D. Oxygen production
+Answer: B. Energy transformation from fuel to ATP
+Explanation: Cellular respiration breaks down organic molecules (fuel) to release energy stored in ATP.
+----------------------------------------
+[DUHS_2542] (Biology -> Bioenergetics)
+Q: Which of the following is the most reduced co-enzyme?
+Options: A. NAD+ | B. NADH2 | C. FAD | D. ADP
+Answer: B. NADH2
+Explanation: NADH2 carries both electrons and protons, representing a fully reduced form of the coenzyme NAD+.
+----------------------------------------
+[DUHS_2543] (Biology -> Bioenergetics)
+Q: How many CO2 molecules are produced from the total aerobic breakdown of one glucose molecule?
+Options: A. 2 | B. 4 | C. 6 | D. 36
+Answer: C. 6
+Explanation: Complete aerobic oxidation of one 6-carbon glucose molecule yields 6 molecules of CO2 (2 in pyruvate oxidation, 4 in Krebs cycle).
+----------------------------------------
+[DUHS_2544] (Biology -> Bioenergetics)
+Q: Why is water a necessary byproduct of aerobic respiration?
+Options: A. To keep the cell hydrated | B. Because oxygen must be reduced after accepting electrons | C. To dissolve the CO2 | D. Because glucose contains water
+Answer: B. Because oxygen must be reduced after accepting electrons
+Explanation: At the end of the electron transport chain, terminal oxygen accepts electrons and protons to form water.
+----------------------------------------
+[DUHS_2545] (Biology -> Bioenergetics)
+Q: What happens to the 'oxidation energy' liberated in the ETC?
+Options: A. It is used to pump protons | B. It is lost as light | C. It is used to synthesize glucose | D. None
+Answer: A. It is used to pump protons
+Explanation: Energy released as electrons move down the ETC is harnessed to pump protons across the inner mitochondrial membrane.
+----------------------------------------
+[DUHS_2546] (Biology -> Bioenergetics)
+Q: In the absence of oxygen, what is the net ATP yield from one glucose molecule in a yeast cell?
+Options: A. 2 ATP | B. 36 ATP | C. 0 ATP | D. 4 ATP
+Answer: A. 2 ATP
+Explanation: Anaerobic respiration (alcoholic fermentation) yields a net gain of 2 ATP per glucose via glycolysis.
+----------------------------------------
+[DUHS_2547] (Biology -> Bioenergetics)
+Q: Identify the 3-carbon intermediate that acts as a 'hub' connecting glycolysis, fermentation and aerobic respiration.
+Options: A. Acetyl-CoA | B. Pyruvate | C. Citrate | D. Glucose
+Answer: B. Pyruvate
+Explanation: Pyruvate is the end product of glycolysis and serves as the branching point for fermentation or aerobic respiration.
+----------------------------------------
+[DUHS_2548] (Biology -> Bioenergetics)
+Q: Which of the following are anaerobic processes? I. Glycolysis II. Krebs Cycle III. Lactic Acid Fermentation IV. Alcoholic Fermentation
+Options: A. I only | B. I, III and IV | C. II and III only | D. All of the above
+Answer: B. I, III and IV
+Explanation: Glycolysis, lactic acid fermentation, and alcoholic fermentation do not require oxygen, whereas the Krebs cycle requires aerobic conditions.
+----------------------------------------
+[DUHS_2549] (Biology -> Bioenergetics)
+Q: Which stage of respiration produces the most ATP?
+Options: A. Glycolysis | B. Krebs cycle | C. Electron Transport Chain | D. Pyruvate oxidation
+Answer: C. Electron Transport Chain
+Explanation: Oxidative phosphorylation via the electron transport chain produces the vast majority of ATP in cellular respiration.
+----------------------------------------
+[DUHS_2550] (Biology -> Bioenergetics)
+Q: What is the total number of Krebs cycles needed to process the products of one glucose?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: B. 2
+Explanation: One glucose splits into two pyruvates, each of which is converted into Acetyl-CoA to run one turn of the Krebs cycle (2 turns total).
+----------------------------------------
+[DUHS_2551] (Biology -> Bioenergetics)
+Q: How many molecules of fatty acid are produced from the hydrolysis of one fat molecule?
+Options: A. 1 | B. 3 | C. 2 | D. 4
+Answer: B. 3
+Explanation: A triglyceride (fat molecule) consists of one glycerol molecule esterified to three fatty acid chains.
+----------------------------------------
+[DUHS_2552] (Biology -> Bioenergetics)
+Q: Carbon chains of proteins can be oxidized in which two stages of respiration?
+Options: A. Glycolysis or Krebs cycle | B. Krebs cycle or ETC | C. Glycolysis or fermentation | D. Pyruvate oxidation or ETC
+Answer: C. Glycolysis or fermentation
+Explanation: Amino acids enter respiratory pathways after deamination as intermediates of glycolysis or the Krebs cycle.
+----------------------------------------
+[DUHS_2553] (Biology -> Bioenergetics)
+Q: Fatty acids are converted into which molecule before entering the respiratory pathway?
+Options: A. Pyruvate | B. Acetyl-CoA | C. Citrate | D. Oxaloacetate
+Answer: A. Pyruvate
+Explanation: Fatty acid beta-oxidation yields Acetiles that feed into Acetyl-CoA, or through pathways converting to acetyl-CoA.
+----------------------------------------
+[DUHS_2554] (Biology -> Bioenergetics)
+Q: Into which glycolysis intermediate is glycerol converted?
+Options: A. Glucose-6-phosphate | B. 3-phosphoglyceraldehyde (G3P) | C. Pyruvate | D. Phosphoenolpyruvate
+Answer: B. 3-phosphoglyceraldehyde (G3P)
+Explanation: Glycerol from fat breakdown enters glycolysis by being phosphorylated and converted into G3P (triose phosphate).
+----------------------------------------
+[DUHS_2555] (Biology -> Bioenergetics)
+Q: Under what conditions do living organisms use fats and proteins for energy?
+Options: A. During periods of high sugar intake | B. In the absence of enough sugar or during illness | C. Only during sleep | D. Only during photosynthesis
+Answer: B. In the absence of enough sugar or during illness
+Explanation: Carbohydrates are preferred energy sources; fats and proteins are catabolized when carbohydrates are scarce or under starvation/illness.
+----------------------------------------
+[DUHS_2556] (Biology -> Bioenergetics)
+Q: How many protons (H+) are released when one NADH2 is oxidized?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: B. 2
+Explanation: Oxidation of NADH2 releases electrons and protons (2 H+ ions per molecule transferred/released).
+----------------------------------------
+[DUHS_2557] (Biology -> Bioenergetics)
+Q: What specific structures of the mitochondria house the respiratory chain?
+Options: A. Outer membrane pores | B. Matrix granules | C. Cristae | D. Ribosomes
+Answer: C. Cristae
+Explanation: The inner mitochondrial membrane folds into cristae, which contain the protein complexes of the electron transport chain.
+----------------------------------------
+[DUHS_2558] (Biology -> Bioenergetics)
+Q: Which of the following is NOT a part of the ATPase complex function?
+Options: A. It is coupled with the ETC | B. It is called an H+ pump | C. It synthesizes ATP using liberated energy | D. It reduces NAD to NADH2
+Answer: D. It reduces NAD to NADH2
+Explanation: ATP synthase (ATPase complex) synthesizes ATP from ADP and Pi using proton motive force, rather than reducing NAD.
+----------------------------------------
+[DUHS_2559] (Biology -> Bioenergetics)
+Q: If cytochrome c is inhibited, which of the following will occur?
+Options: A. ATP synthesis will increase | B. NADH2 will stop being oxidized | C. Water formation will cease | D. Glucose will be synthesized
+Answer: C. Water formation will cease
+Explanation: Inhibiting cytochrome c blocks electron flow to oxygen at the end of the ETC, stopping water formation.
+----------------------------------------
+[DUHS_2560] (Biology -> Bioenergetics)
+Q: What is the net gain of ATP molecules from the complete oxidation of one glucose molecule?
+Options: A. 2 ATP | B. 34 ATP | C. 36 ATP | D. 38 ATP
+Answer: C. 36 ATP
+Explanation: Aerobic respiration typically yields a net gain of 36 ATP (or up to 38 depending on shuttle systems used).
+----------------------------------------
+[DUHS_2561] (Biology -> Bioenergetics)
+Q: Why does FADH2 yield less ATP than NADH2?
+Options: A. It has less energy | B. It enters the ETC at a later point, bypassing the first ATP site | C. It is only produced in the cytosol | D. It cannot be oxidized by oxygen
+Answer: B. It enters the ETC at a later point, bypassing the first ATP site
+Explanation: FADH2 delivers electrons to Complex II, bypassing the first proton-pumping site, resulting in fewer protons pumped and less ATP.
+----------------------------------------
+[DUHS_2562] (Biology -> Bioenergetics)
+Q: How many molecules of ATP are formed from the oxidation of one molecule of NADH2 in the ETC?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: C. 3
+Explanation: Each NADH2 yields approximately 3 ATP molecules during oxidative phosphorylation.
+----------------------------------------
+[DUHS_2563] (Biology -> Bioenergetics)
+Q: What is the final byproduct formed at the end of the Electron Transport Chain?
+Options: A. CO2 | B. Pyruvate | C. Water (H2O) | D. Ethyl alcohol
+Answer: C. Water (H2O)
+Explanation: Oxygen accepts electrons and hydrogen ions at the end of the ETC to produce water.
+----------------------------------------
+[DUHS_2564] (Biology -> Bioenergetics)
+Q: What is the terminal electron acceptor in the Electron Transport Chain?
+Options: A. NAD | B. FAD | C. An atom of oxygen | D. Co-enzyme Q
+Answer: C. An atom of oxygen
+Explanation: Oxygen is the final electron acceptor in aerobic cellular respiration.
+----------------------------------------
+[DUHS_2565] (Biology -> Bioenergetics)
+Q: Which cytochrome oxidizes co-enzyme Q?
+Options: A. Cytochrome b | B. Cytochrome c | C. Cytochrome a | D. Cytochrome a3
+Answer: B. Cytochrome c
+Explanation: Cytochrome b/c complexes pass electrons to Cytochrome c during the electron transport chain sequence.
+----------------------------------------
+[DUHS_2566] (Biology -> Bioenergetics)
+Q: In the oxidative phase of glycolysis, which molecule acts as the electron acceptor when glyceraldehyde-3-phosphate (G3P) is oxidized?
+Options: A. FAD | B. NAD+ | C. Oxygen | D. Coenzyme Q
+Answer: B. NAD+
+Explanation: NAD+ is reduced to NADH during the oxidation of G3P in glycolysis.
+----------------------------------------
+[DUHS_2567] (Biology -> Bioenergetics)
+Q: The ETC begins with the oxidation of which molecule?
+Options: A. FADH2 | B. NADH2 | C. ATP | D. Oxygen
+Answer: B. NADH2
+Explanation: The electron transport chain initiates with the oxidation of NADH2 at Complex I.
+----------------------------------------
+[DUHS_2568] (Biology -> Bioenergetics)
+Q: The Electron Transport Chain is specifically located in which part of the cell?
+Options: A. Outer mitochondrial membrane | B. Inner membrane (cristae) of mitochondria | C. Matrix of mitochondria | D. Cytosol
+Answer: B. Inner membrane (cristae) of mitochondria
+Explanation: The ETC protein complexes are embedded in the inner mitochondrial membrane.
+----------------------------------------
+[DUHS_2569] (Biology -> Bioenergetics)
+Q: What is the primary purpose of the Electron Transport Chain?
+Options: A. To produce glucose from CO2 | B. To oxidize NADH2 and FADH2 to liberate energy for ATP synthesis | C. To decarboxylate pyruvate | D. To synthesize lactic acid
+Answer: B. To oxidize NADH2 and FADH2 to liberate energy for ATP synthesis
+Explanation: The ETC reoxidizes coenzymes and creates a proton gradient used by ATP synthase.
+----------------------------------------
+[DUHS_2570] (Biology -> Bioenergetics)
+Q: All of the following intermediates of the Krebs cycle contain at least four carbons EXCEPT:
+Options: A. Succinate | B. Oxaloacetate | C. Alpha-ketoglutarate | D. Acetyl-CoA
+Answer: D. Acetyl-CoA
+Explanation: Acetyl-CoA is a 2-carbon molecule, whereas succinate, oxaloacetate, and alpha-ketoglutarate have 4 or 5 carbons.
+----------------------------------------
+[DUHS_2571] (Biology -> Bioenergetics)
+Q: Which of the following are products of a single turn of the Krebs cycle? I. 3 NADH2 II. 1 FADH2 III. 2 CO2 IV. 1 ATP
+Options: A. I and II only | B. I, II and III only | C. II and IV only | D. I, II, III and IV
+Answer: D. I, II, III and IV
+Explanation: A single turn of the Krebs cycle produces 3 NADH2, 1 FADH2, 2 CO2, and 1 ATP.
+----------------------------------------
+[DUHS_2572] (Biology -> Bioenergetics)
+Q: How many total CO2 molecules are released within the Krebs cycle itself per glucose molecule?
+Options: A. 2 | B. 4 | C. 6 | D. 0
+Answer: D. 4
+Explanation: Each turn of the Krebs cycle releases 2 CO2. Since 2 turns occur per glucose, 4 CO2 molecules are released in the cycle itself.
+----------------------------------------
+[DUHS_2573] (Biology -> Bioenergetics)
+Q: If a toxin inhibits the enzyme at Step 3 of the Krebs cycle, which intermediate will accumulate?
+Options: A. Citrate | B. Isocitrate | C. Alpha-ketoglutarate | D. Succinyl-CoA
+Answer: B. Isocitrate
+Explanation: Inhibition of the enzyme converting isocitrate causes isocitrate to accumulate.
+----------------------------------------
+[DUHS_2574] (Biology -> Bioenergetics)
+Q: Water (H2O) is added to which intermediate to form malate?
+Options: A. Succinate | B. Fumarate | C. Isocitrate | D. Oxaloacetate
+Answer: B. Fumarate
+Explanation: Addition of water to fumarate yields malate in the Krebs cycle.
+----------------------------------------
+[DUHS_2575] (Biology -> Bioenergetics)
+Q: Which intermediate in the Krebs cycle is formed after the first release of CO2 and NADH2?
+Options: A. Succinyl-CoA | B. Alpha-ketoglutarate | C. Citrate | D. Fumarate
+Answer: B. Alpha-ketoglutarate
+Explanation: Oxidative decarboxylation of isocitrate yields alpha-ketoglutarate along with the first CO2 and NADH2.
+----------------------------------------
+[DUHS_2576] (Biology -> Bioenergetics)
+Q: How many ATP molecules are produced via substrate-level phosphorylation in one turn of the Krebs cycle?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: A. 1
+Explanation: One GTP (equivalent to 1 ATP) is produced by substrate-level phosphorylation per turn of the Krebs cycle.
+----------------------------------------
+[DUHS_2577] (Biology -> Bioenergetics)
+Q: How many molecules of FADH2 are produced in a single turn of the Krebs cycle?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: A. 1
+Explanation: One FADH2 molecule is produced per turn of the Krebs cycle.
+----------------------------------------
+[DUHS_2578] (Biology -> Bioenergetics)
+Q: How many molecules of NADH2 are produced in a single turn of the Krebs cycle?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: C. 3
+Explanation: Three molecules of NADH2 are produced per turn of the Krebs cycle.
+----------------------------------------
+[DUHS_2579] (Biology -> Bioenergetics)
+Q: Why is the Krebs cycle called the Tri-carboxylic Acid (TCA) Cycle?
+Options: A. Because it has three decarboxylation steps | B. Because citric acid has three carboxylic acid groups | C. Because it produces three ATP | D. Because it involves three different enzymes
+Answer: B. Because citric acid has three carboxylic acid groups
+Explanation: Citrate (citric acid) contains three carboxyl groups (-COOH), giving rise to the name TCA cycle.
+----------------------------------------
+[DUHS_2580] (Biology -> Bioenergetics)
+Q: How many molecules of NADH2 are produced per glucose molecule during the oxidation of pyruvate stage?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: B. 2
+Explanation: Conversion of two pyruvates to two Acetyl-CoAs produces 2 NADH2 total.
+----------------------------------------
+[DUHS_2581] (Biology -> Bioenergetics)
+Q: For every two molecules of pyruvate entering the aerobic pathway, how many molecules of CO2 are produced during pyruvate oxidation?
+Options: A. 1 | B. 2 | C. 4 | D. 6
+Answer: B. 2
+Explanation: Each 3-carbon pyruvate loses one CO2 during its conversion to 2-carbon Acetyl-CoA (2 CO2 for two pyruvates).
+----------------------------------------
+[DUHS_2582] (Biology -> Bioenergetics)
+Q: Before entering the Krebs cycle, pyruvate is converted into which 2-carbon radical?
+Options: A. Citrate | B. Acetyl | C. Oxaloacetate | D. Succinate
+Answer: B. Acetyl
+Explanation: Pyruvate is decarboxylated to form an acetyl group, which attaches to coenzyme A to form Acetyl-CoA.
+----------------------------------------
+[DUHS_2583] (Biology -> Bioenergetics)
+Q: What happens to the NADH2 produced during the first step of alcoholic fermentation?
+Options: A. It enters the ETC | B. It is oxidized back to NAD in the next step | C. It is stored for the Krebs cycle | D. It is converted to FADH2
+Answer: B. It is oxidized back to NAD in the next step
+Explanation: Fermentation recycles NADH to NAD+ during the reduction of acetaldehyde to ethanol so glycolysis can continue.
+----------------------------------------
+[DUHS_2584] (Biology -> Bioenergetics)
+Q: How many molecules of CO2 are released during the alcoholic fermentation of one glucose molecule?
+Options: A. 1 | B. 2 | C. 3 | D. 6
+Answer: B. 2
+Explanation: Alcoholic fermentation of one glucose molecule produces two molecules of ethanol and two molecules of CO2.
+----------------------------------------
+[DUHS_2585] (Biology -> Bioenergetics)
+Q: Which of the following is NOT a product of alcoholic fermentation?
+Options: A. Ethyl alcohol | B. Carbon dioxide | C. Lactic acid | D. NAD (recycled)
+Answer: C. Lactic acid
+Explanation: Lactic acid is produced in lactic acid fermentation, not alcoholic fermentation.
+----------------------------------------
+[DUHS_2586] (Biology -> Bioenergetics)
+Q: What is the final electron acceptor in the reduction step of alcoholic fermentation?
+Options: A. Oxygen | B. NAD | C. Acetyl (acetaldehyde) | D. Pyruvate
+Answer: C. Acetyl (acetaldehyde)
+Explanation: Acetaldehyde acts as the final electron acceptor, being reduced to ethanol while oxidizing NADH to NAD+.
+----------------------------------------
+[DUHS_2587] (Biology -> Bioenergetics)
+Q: What is the net gain of ATP in lactic acid fermentation?
+Options: A. 36 ATP | B. 2 ATP | C. 4 ATP | D. 0 ATP
+Answer: B. 2 ATP
+Explanation: Lactic acid fermentation yields a net gain of 2 ATP per glucose molecule from glycolysis.
+----------------------------------------
+[DUHS_2588] (Biology -> Bioenergetics)
+Q: If a cell is undergoing extreme physical activities, which pathway is pyruvate likely to take in human muscle?
+Options: A. Alcoholic fermentation | B. Krebs cycle | C. Lactic acid fermentation | D. Electron transport chain
+Answer: C. Lactic acid fermentation
+Explanation: During strenuous exercise when oxygen is limited, human muscle cells resort to lactic acid fermentation.
+----------------------------------------
+[DUHS_2589] (Biology -> Bioenergetics)
+Q: The pathway of pyruvate depends on which two factors?
+Options: A. Availability of glucose and ATP | B. Availability of enzyme and organisms (aerobic/anaerobic) | C. Concentration of CO2 and H2O | D. Amount of light and chlorophyll
+Answer: B. Availability of enzyme and organisms (aerobic/anaerobic)
+Explanation: Pyruvate's metabolic fate depends on the organism's enzymatic machinery and oxygen availability.
+----------------------------------------
+[DUHS_2590] (Biology -> Bioenergetics)
+Q: How many molecules of NADH2 are produced during the oxidative phase of glycolysis per glucose?
+Options: A. 1 | B. 2 | C. 3 | D. 4
+Answer: B. 2
+Explanation: Glycolysis produces 2 NADH molecules during the oxidation of two G3P molecules.
+----------------------------------------
+[DUHS_2591] (Biology -> Bioenergetics)
+Q: What is the net gain of ATP from the glycolysis of a single glucose molecule?
+Options: A. 4 ATP | B. 2 ATP | C. 36 ATP | D. 0 ATP
+Answer: B. 2 ATP
+Explanation: Glycolysis consumes 2 ATP and produces 4 ATP, resulting in a net gain of 2 ATP.
+----------------------------------------
+[DUHS_2592] (Biology -> Bioenergetics)
+Q: How many ATP molecules are produced via substrate-level phosphorylation during the oxidative phase of one glucose molecule?
+Options: A. 2 | B. 4 | C. 36 | D. 38
+Answer: B. 4
+Explanation: Four total ATP are produced via substrate-level phosphorylation in the payoff phase of glycolysis.
+----------------------------------------
+[DUHS_2593] (Biology -> Bioenergetics)
+Q: Which molecule acts as the electron acceptor during the oxidation of triose phosphate in glycolysis?
+Options: A. FAD | B. NAD | C. Oxygen | D. Cytochrome c
+Answer: B. NAD
+Explanation: NAD+ accepts electrons during the oxidation of triose phosphate.
+----------------------------------------
+[DUHS_2594] (Biology -> Bioenergetics)
+Q: In the oxidative phase, what is removed from the triose phosphate (3-PGAl)?
+Options: A. Oxygen and ATP | B. Two electrons and two protons (H+) | C. One CO2 molecule | D. One acetyl group
+Answer: B. Two electrons and two protons (H+)
+Explanation: Oxidation involves the removal of hydrogen atoms (electrons and protons) from G3P.
+----------------------------------------
+[DUHS_2595] (Biology -> Bioenergetics)
+Q: All of the following occur during the Preparatory Phase EXCEPT:
+Options: A. Phosphorylation of glucose | B. Consumption of ATP | C. Cleavage of a hexose into trioses | D. Reduction of NAD+
+Answer: D. Reduction of NAD+
+Explanation: Reduction of NAD+ occurs in the payoff/oxidative phase, not the preparatory phase.
+----------------------------------------
+[DUHS_2596] (Biology -> Bioenergetics)
+Q: How many carbon atoms are present in the final products of the Preparatory Phase?
+Options: A. 6 carbons in one molecule | B. 3 carbons in each of the two molecules | C. 2 carbons in each of the three molecules | D. 4 carbons in one molecule
+Answer: D. 4 carbons in one molecule
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2597] (Biology -> Bioenergetics)
+Q: If a cell lacks the enzyme to isomerize G-6-P, which molecule would accumulate?
+Options: A. Fructose-6-phosphate | B. Glucose-6-phosphate | C. Pyruvate | D. Citrate
+Answer: B. Glucose-6-phosphate
+Explanation: Without the isomerase enzyme, G-6-P cannot convert to F-6-P and thus accumulates.
+----------------------------------------
+[DUHS_2598] (Biology -> Bioenergetics)
+Q: Which of the following represents the correct sequence of intermediates in the Preparatory Phase?
+Options: A. Glucose -> F-6-P -> G-6-P -> Triose | B. Glucose -> G-6-P -> F-6-P -> F-1,6-diP | C. Glucose -> F-1,6-diP -> G-6-P -> Triose | D. Glucose -> G-6-P -> Triose -> F-6-P
+Answer: B. Glucose -> G-6-P -> F-6-P -> F-1,6-diP
+Explanation: Glucose is phosphorylated to G-6-P, isomerized to F-6-P, and further phosphorylated to Fructose-1,6-bisphosphate.
+----------------------------------------
+[DUHS_2599] (Biology -> Bioenergetics)
+Q: Why is the first phase of glycolysis called the Preparatory Phase?
+Options: A. Because it prepares ATP for the cell | B. Because it consumes energy to prime the glucose molecule for later cleavage | C. Because it reduces NAD to NADH2 | D. Because it occurs in the mitochondria to prepare for the Krebs cycle
+Answer: B. Because it consumes energy to prime the glucose molecule for later cleavage
+Explanation: Energy (ATP) is invested to phosphorylate and destabilize glucose into cleavable trioses.
+----------------------------------------
+[DUHS_2600] (Biology -> Bioenergetics)
+Q: Fructose-1,6-biphosphate is cleaved into which two specific triose molecules?
+Options: A. Two molecules of G3P | B. One dihydroxyacetone phosphate and one 3-phosphoglyceraldehyde | C. Two molecules of pyruvate | D. One malate and one citrate
+Answer: B. One dihydroxyacetone phosphate and one 3-phosphoglyceraldehyde
+Explanation: Aldolase cleaves F-1,6-bisphosphate into DHAP and G3P.
+----------------------------------------
+[DUHS_2601] (Biology -> Bioenergetics)
+Q: How many molecules of ATP are consumed during the Preparatory Phase of glycolysis?
+Options: A. 1 | B. 2 | C. 4 | D. 0
+Answer: B. 2
+Explanation: Two ATP molecules are invested during the preparatory phase of glycolysis.
+----------------------------------------
+[DUHS_2602] (Biology -> Bioenergetics)
+Q: During the first step of the Preparatory Phase, glucose is phosphorylated into which intermediate?
+Options: A. Fructose-6-phosphate | B. Glucose-6-phosphate | C. Glyceraldehyde-3-phosphate | D. Dihydroxyacetone phosphate
+Answer: B. Glucose-6-phosphate
+Explanation: Hexokinase phosphorylates glucose into glucose-6-phosphate.
+----------------------------------------
+[DUHS_2603] (Biology -> Bioenergetics)
+Q: Which of the following is NOT required for the process of glycolysis to proceed?
+Options: A. ATP | B. Oxygen | C. Glucose | D. Both A and B
+Answer: B. Oxygen
+Explanation: Glycolysis is an anaerobic process and does not require oxygen.
+----------------------------------------
+[DUHS_2604] (Biology -> Bioenergetics)
+Q: Glycolysis is defined as the anaerobic breakdown of glucose into which of the following?
+Options: A. Two molecules of Acetyl-CoA | B. Two molecules of citrate | C. Two molecules of pyruvate | D. One molecule of lactic acid
+Answer: C. Two molecules of pyruvate
+Explanation: Glycolysis splits one glucose molecule into two pyruvate molecules.
+----------------------------------------
+[DUHS_2605] (Biology -> Bioenergetics)
+Q: Which of the following statements best differentiates aerobic respiration from anaerobic respiration based on energy yield and end products?
+Options: A. Aerobic respiration yields 2 ATP and produces ethanol | B. Anaerobic respiration yields 36 ATP and produces CO2 and H2O | C. Aerobic respiration yields a large amount of ATP with CO2 and H2O as end products | D. Anaerobic respiration yields more ATP than aerobic respiration
+Answer: C. Aerobic respiration yields a large amount of ATP with CO2 and H2O as end products
+Explanation: Aerobic respiration fully oxidizes glucose to CO2 and H2O, yielding a high amount of ATP.
+----------------------------------------
+[DUHS_2606] (Biology -> Bioenergetics)
+Q: During cellular respiration, the initial step common to both aerobic and anaerobic pathways results in:
+Options: A. Formation of CO2 and H2O | B. Breakdown of glucose into two pyruvate molecules | C. Production of lactic acid directly from glucose | D. Conversion of glucose into ethanol and CO2
+Answer: B. Breakdown of glucose into two pyruvate molecules
+Explanation: Glycolysis is the common initial pathway for both aerobic and anaerobic respiration.
+----------------------------------------
+[DUHS_2607] (Biology -> Bioenergetics)
+Q: Which step in the Krebs cycle involves a dehydration reaction, removing water?
+Options: A. Citrate -> cis-aconitate | B. Fumarate -> malate | C. Succinyl CoA -> succinate | D. Alpha-ketoglutarate -> succinyl CoA
+Answer: B. Fumarate -> malate
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2608] (Biology -> Bioenergetics)
+Q: When your body burns fats for energy, glycerol gets converted into what before entering glycolysis?
+Options: A. Acetyl-CoA | B. Pyruvate | C. G3P | D. Oxaloacetate
+Answer: C. G3P
+Explanation: Glycerol is converted into G3P (glyceraldehyde-3-phosphate) to enter glycolysis.
+----------------------------------------
+[DUHS_2609] (Biology -> Bioenergetics)
+Q: How many NADH are produced when one Acetyl-CoA is oxidized during the Krebs cycle?
+Options: A. 1 | B. 2 | C. 3 | D. 6
+Answer: C. 3
+Explanation: Each turn of the Krebs cycle (per Acetyl-CoA) produces 3 NADH molecules.
+----------------------------------------
+[DUHS_2610] (Biology -> Bioenergetics)
+Q: In chemiosmosis, what triggers ATP synthesis?
+Options: A. Protons flowing from the matrix to the intermembrane space | B. Protons flowing from the intermembrane space to the matrix through the FO channel | C. Electrons moving from cytochrome c to Complex IV | D. Oxygen combining with hydrogen to make water
+Answer: B. Protons flowing from the intermembrane space to the matrix through the FO channel
+Explanation: Protons flow down their electrochemical gradient from the intermembrane space into the matrix through ATP synthase.
+----------------------------------------
+[DUHS_2611] (Biology -> Bioenergetics)
+Q: If electrons come from FADH2 instead of NADH, where do they enter the chain?
+Options: A. Complex I | B. Complex II | C. Complex III | D. Cytochrome c
+Answer: B. Complex II
+Explanation: FADH2 transfers its electrons to Complex II (succinate dehydrogenase) in the ETC.
+----------------------------------------
+[DUHS_2612] (Biology -> Bioenergetics)
+Q: Starting from NADH, what is the correct order of electron flow?
+Options: A. Complex I -> Coenzyme Q -> Complex III -> Cytochrome c -> Complex IV | B. Complex II -> Coenzyme Q -> Complex III -> Cytochrome c -> Complex IV | C. Complex I -> Complex II -> Complex III -> Complex IV | D. Complex IV -> Cytochrome c -> Complex III -> Coenzyme Q -> Complex I
+Answer: A. Complex I -> Coenzyme Q -> Complex III -> Cytochrome c -> Complex IV
+Explanation: Electrons from NADH enter Complex I, pass to Coenzyme Q, then Complex III, Cytochrome c, and finally Complex IV.
+----------------------------------------
+[DUHS_2613] (Biology -> Bioenergetics)
+Q: Which molecule in the Krebs cycle has five carbons?
+Options: A. Citrate | B. Alpha-ketoglutarate | C. Succinyl CoA | D. Fumarate
+Answer: B. Alpha-ketoglutarate
+Explanation: Alpha-ketoglutarate is a 5-carbon intermediate in the Krebs cycle.
+----------------------------------------
+[DUHS_2614] (Biology -> Bioenergetics)
+Q: For one glucose molecule, what does the Krebs cycle produce in total?
+Options: A. 2 CO2, 1 ATP, 3 NADH, 1 FADH2 | B. 4 CO2, 2 ATP, 6 NADH, 2 FADH2 | C. 6 CO2, 2 ATP, 8 NADH, 2 FADH2 | D. 4 CO2, 4 ATP, 6 NADH, 2 FADH2
+Answer: B. 4 CO2, 2 ATP, 6 NADH, 2 FADH2
+Explanation: Two turns of the Krebs cycle per glucose yield 4 CO2, 2 ATP, 6 NADH, and 2 FADH2.
+----------------------------------------
+[DUHS_2615] (Biology -> Bioenergetics)
+Q: A scientist inhibits the enzyme succinate dehydrogenase in the Krebs cycle. Which of the following will directly accumulate?
+Options: A. Citrate | B. Succinate | C. Fumarate | D. Malate
+Answer: B. Succinate
+Explanation: Inhibiting succinate dehydrogenase prevents the conversion of succinate to fumarate, causing succinate to accumulate.
+----------------------------------------
+[DUHS_2616] (Biology -> Bioenergetics)
+Q: Where does the very first CO2 get released in the Krebs cycle?
+Options: A. Citrate -> isocitrate | B. Isocitrate -> alpha-ketoglutarate | C. Alpha-ketoglutarate -> succinyl CoA | D. Succinyl CoA -> succinate
+Answer: B. Isocitrate -> alpha-ketoglutarate
+Explanation: The first decarboxylation in the Krebs cycle occurs when isocitrate is converted to alpha-ketoglutarate.
+----------------------------------------
+[DUHS_2617] (Biology -> Bioenergetics)
+Q: What is the real difference between alcoholic and lactic acid fermentation?
+Options: A. Lactic acid fermentation removes CO2, but alcoholic fermentation does not | B. Alcoholic fermentation leaves two carbons, while lactic acid fermentation leaves three | C. Lactic acid fermentation happens in yeast, while alcoholic fermentation happens in humans | D. Alcoholic fermentation recycles FAD, while lactic acid fermentation recycles NAD+
+Answer: B. Alcoholic fermentation leaves two carbons, while lactic acid fermentation leaves three
+Explanation: Alcoholic fermentation produces 2-carbon ethanol (via acetaldehyde with CO2 loss), whereas lactic acid fermentation produces 3-carbon lactic acid without CO2 loss.
+----------------------------------------
+[DUHS_2618] (Biology -> Bioenergetics)
+Q: For each glucose molecule, how many CO2 and NADH come from pyruvate oxidation?
+Options: A. 1 CO2 and 1 NADH | B. 2 CO2 and 2 NADH | C. 3 CO2 and 3 NADH | D. 4 CO2 and 2 NADH
+Answer: B. 2 CO2 and 2 NADH
+Explanation: Oxidation of 2 pyruvates per glucose yields 2 CO2 and 2 NADH.
+----------------------------------------
+[DUHS_2619] (Biology -> Bioenergetics)
+Q: In glycolysis, where does substrate-level phosphorylation actually happen?
+Options: A. Fructose-6-phosphate -> fructose-1,6-bisphosphate | B. 1,3-bisphosphoglycerate -> 3-phosphoglycerate | C. Glucose -> glucose-6-phosphate | D. G3P -> 1,3-bisphosphoglycerate
+Answer: B. 1,3-bisphosphoglycerate -> 3-phosphoglycerate
+Explanation: Substrate-level phosphorylation occurs when high-energy phosphate is transferred to ADP from 1,3-BPG and PEP.
+----------------------------------------
+[DUHS_2620] (Biology -> Bioenergetics)
+Q: Where does the very first reduction of NAD+ to NADH happen during glycolysis?
+Options: A. When glucose gets phosphorylated | B. When DHAP gets converted to G3P | C. When G3P is dehydrogenated and picks up a phosphate | D. When 2-phosphoglycerate loses water
+Answer: C. When G3P is dehydrogenated and picks up a phosphate
+Explanation: The oxidation of glyceraldehyde-3-phosphate reduces NAD+ to NADH.
+----------------------------------------

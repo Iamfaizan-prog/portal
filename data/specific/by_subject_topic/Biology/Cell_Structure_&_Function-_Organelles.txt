@@ -1,0 +1,276 @@
+[DUHS_1281] (Biology -> Cell Structure & Function: Organelles)
+Q: Study of tissue is called......
+Options: Haematology | Histology | Cytology | Physiology
+Answer: Histology
+Explanation: Histology is the branch of biology that studies the microscopic structure of tissues.
+----------------------------------------
+[DUHS_1287] (Biology -> Cell Structure & Function: Organelles)
+Q: Which character differentiates living things from non-living organisms?
+Options: They live in the same ecosystem. | They are acted upon by the same environment | They are highly organized, and complex made of one or more cells and contain genetic material | Both a and b
+Answer: They are highly organized, and complex made of one or more cells and contain genetic material
+Explanation: Cellular organization, complexity, and genetic material are key defining characteristics of living organisms.
+----------------------------------------
+[DUHS_1300] (Biology -> Cell Structure & Function: Organelles)
+Q: How many centrioles form a centrosome, which is present only in animal cells?
+Options: Two | Three | Four | Five
+Answer: Two
+Explanation: A centrosome typically contains a pair of centrioles arranged at right angles to each other.
+----------------------------------------
+[DUHS_1301] (Biology -> Cell Structure & Function: Organelles)
+Q: Ribosomes make:
+Options: Carbohydrates | Proteins | Lipids | Vitamins
+Answer: Proteins
+Explanation: Ribosomes are the cellular machinery responsible for protein synthesis.
+----------------------------------------
+[DUHS_1302] (Biology -> Cell Structure & Function: Organelles)
+Q: The membrane surrounding the large central vacuole of plant is called:
+Options: Chloroplast | Leucoplast | Chromoplast | Tonoplast
+Answer: Tonoplast
+Explanation: The tonoplast is the cytoplasmic membrane that surrounds the vacuole of a plant cell.
+----------------------------------------
+[DUHS_1303] (Biology -> Cell Structure & Function: Organelles)
+Q: Prokaryotic cells do not have membrane bound:
+Options: Organs | Organelles | Cells | Tissue
+Answer: Organelles
+Explanation: Prokaryotes lack membrane-bound organelles such as a nucleus, mitochondria, or endoplasmic reticulum.
+----------------------------------------
+[DUHS_1304] (Biology -> Cell Structure & Function: Organelles)
+Q: Study of cell is called:
+Options: Cytology | Homology | Virology | Histology
+Answer: Cytology
+Explanation: Cytology (cell biology) is the branch of biology that studies cells.
+----------------------------------------
+[DUHS_1305] (Biology -> Cell Structure & Function: Organelles)
+Q: Microtubules and microfilaments are the types of:
+Options: Cytoskeleton | Lysosomes | Peroxisome | Glyoxysome
+Answer: Cytoskeleton
+Explanation: Microtubules, microfilaments, and intermediate filaments comprise the cytoskeleton of eukaryotic cells.
+----------------------------------------
+[DUHS_1308] (Biology -> Cell Structure & Function: Organelles)
+Q: Cell membrane is found:
+Options: Only in plant cell | Only in animal Cell | Only in Bacterial cell | In all types of cell
+Answer: In all types of cell
+Explanation: All living cells (both prokaryotic and eukaryotic) are bounded by a cell membrane (plasma membrane).
+----------------------------------------
+[DUHS_1309] (Biology -> Cell Structure & Function: Organelles)
+Q: The process of taking fluid in large amount by cell membrane is called:
+Options: Osmosis | Diffusion | Phagocytosis | Active transport
+Answer: Phagocytosis
+Explanation: Phagocytosis (or pinocytosis for fluids) is a form of endocytosis where cells ingest extracellular material.
+----------------------------------------
+[DUHS_1310] (Biology -> Cell Structure & Function: Organelles)
+Q: The process of movement of molecules from lower to higher concentration is called:
+Options: Diffusion | Osmosis | Active transport | Passive transport
+Answer: Active transport
+Explanation: Active transport moves molecules against their concentration gradient (from lower to higher concentration) utilizing energy.
+----------------------------------------
+[DUHS_1311] (Biology -> Cell Structure & Function: Organelles)
+Q: Ribosomes take part in:
+Options: Secretion of enzymes | Protein synthesis | Carbohydrates formation | Storage of energy
+Answer: Protein synthesis
+Explanation: Ribosomes translate mRNA to synthesize proteins.
+----------------------------------------
+[DUHS_1312] (Biology -> Cell Structure & Function: Organelles)
+Q: Mitochondria take part in:
+Options: Energy production | Protein Synthesis | Both A and B | None
+Answer: Both A and B
+Explanation: Mitochondria produce ATP (energy) via cellular respiration and also contain their own ribosomes for protein synthesis.
+----------------------------------------
+[DUHS_1313] (Biology -> Cell Structure & Function: Organelles)
+Q: Mitochondria and ribosomes are present in:
+Options: In plant cell only | In animal cell | In plant and animal cell | In plant, animal, bacterial cell
+Answer: In plant and animal cell
+Explanation: Eukaryotic cells (plants and animals) contain membrane-bound mitochondria and 80S ribosomes (bacteria have 70S ribosomes and no mitochondria).
+----------------------------------------
+[DUHS_1314] (Biology -> Cell Structure & Function: Organelles)
+Q: White plastid is called:
+Options: Chromoplasts | Chloroplast | Leucoplasts | Cytoplasts
+Answer: Leucoplasts
+Explanation: Leucoplasts are colorless, non-pigmented plastids involved in storage.
+----------------------------------------
+[DUHS_1315] (Biology -> Cell Structure & Function: Organelles)
+Q: The function of leucoplasts is:
+Options: Enzyme secretion | Attracting insects | Storage of food | None
+Answer: Storage of food
+Explanation: Leucoplasts specialize in storing starches, lipids, and proteins.
+----------------------------------------
+[DUHS_1316] (Biology -> Cell Structure & Function: Organelles)
+Q: Green plastids in plants are called:
+Options: Leucoplasts | Chloroplasts | Chromoplasts | Cytoplasts
+Answer: Chloroplasts
+Explanation: Chloroplasts contain chlorophyll and carry out photosynthesis.
+----------------------------------------
+[DUHS_1317] (Biology -> Cell Structure & Function: Organelles)
+Q: The plastid which contain different colours other than green is:
+Options: Leucoplasts | Chloroplasts | Chromoplasts | Cytoplasts
+Answer: Chromoplasts
+Explanation: Chromoplasts contain carotenoid pigments responsible for different colors in flowers and fruits.
+----------------------------------------
+[DUHS_1321] (Biology -> Cell Structure & Function: Organelles)
+Q: The membrane surrounding the vacuole is known as:
+Options: Tonoplast | Leucoplast | Chromoplast | Chloroplast
+Answer: Tonoplast
+Explanation: Tonoplast is the vacuolar membrane.
+----------------------------------------
+[DUHS_1322] (Biology -> Cell Structure & Function: Organelles)
+Q: Cell membrane is composed of:
+Options: Protein and lipids | Protein and carbohydrates | Lipids and Carbohydrates | None
+Answer: Protein and lipids
+Explanation: Cell membranes are primarily composed of a phospholipid bilayer and associated proteins.
+----------------------------------------
+[DUHS_1323] (Biology -> Cell Structure & Function: Organelles)
+Q: Chromosomes are produced/found inside the:
+Options: Nucleolus | Nucleus | Cytoplasm | Mitochondria
+Answer: Nucleus
+Explanation: Eukaryotic chromosomes reside within the nucleus.
+----------------------------------------
+[DUHS_1324] (Biology -> Cell Structure & Function: Organelles)
+Q: Fluid mosaic bilayer model of cell membrane was proposed by:
+Options: Danielli and Davson | Robert Hook | Singer and Nicholson | Robert Brown
+Answer: Singer and Nicholson
+Explanation: Singer and Nicolson proposed the fluid mosaic model of membrane structure in 1972.
+----------------------------------------
+[DUHS_1325] (Biology -> Cell Structure & Function: Organelles)
+Q: The instrument which is used to study microorganisms is called:
+Options: Microscope | Telescope | Illumination | Centrifuge
+Answer: Microscope
+Explanation: Microscopes magnify small objects like microorganisms for study.
+----------------------------------------
+[DUHS_1326] (Biology -> Cell Structure & Function: Organelles)
+Q: The microscope in which the visible light is used as source of illumination is called:
+Options: Electron microscope | X-ray microscope | Light microscope | Telescope
+Answer: Light microscope
+Explanation: Light microscopes use visible light and lenses to image specimens.
+----------------------------------------
+[DUHS_1327] (Biology -> Cell Structure & Function: Organelles)
+Q: The microscope in which short wavelength electron beam (or X-rays) is used as source of illumination is called:
+Options: Dissecting microscope | X-rays microscope | Light microscope | Electron Microscope
+Answer: Electron Microscope
+Explanation: Electron microscopes use beams of electrons to achieve high resolution.
+----------------------------------------
+[DUHS_1328] (Biology -> Cell Structure & Function: Organelles)
+Q: The isolation of cell components is called:
+Options: Isolation | Composition | Fractionation | Decomposition
+Answer: Fractionation
+Explanation: Cell fractionation is the technique used to separate cellular components.
+----------------------------------------
+[DUHS_1329] (Biology -> Cell Structure & Function: Organelles)
+Q: The spinning action in Fractionation is called:
+Options: Centrifugation | Centralization | Liberation | Isolation
+Answer: Centrifugation
+Explanation: Centrifugation spins cell homogenates at high speeds to separate fractions based on density.
+----------------------------------------
+[DUHS_1452] (Biology -> Cell Structure & Function: Organelles)
+Q: Which statement is incorrect regarding cells?
+Options: All organisms are composed of one or more cells | Cell is structural and functional unit of life | Cell is basic unit of life | All are correct
+Answer: All are correct
+Explanation: All these statements form core tenets of classical cell theory.
+----------------------------------------
+[DUHS_1453] (Biology -> Cell Structure & Function: Organelles)
+Q: Which of the following is NOT the function of cell membrane?
+Options: Protection of cytoplasm | Protein synthesis | Regulating passage of different molecules | Cellular transportation
+Answer: Protein synthesis
+Explanation: Protein synthesis is carried out by ribosomes, not the cell membrane.
+----------------------------------------
+[DUHS_1454] (Biology -> Cell Structure & Function: Organelles)
+Q: Emergence of cell theory is proposed by:
+Options: Robert Brown | Schwann | Schleiden | Both b & c
+Answer: Both b & c
+Explanation: Matthias Schleiden and Theodor Schwann formulated the foundational cell theory.
+----------------------------------------
+[DUHS_1455] (Biology -> Cell Structure & Function: Organelles)
+Q: The word 'karyon' means:
+Options: Cytoplasm | Cell | Nucleus | Not
+Answer: Nucleus
+Explanation: 'Karyon' is Greek for kernel or nucleus.
+----------------------------------------
+[DUHS_1456] (Biology -> Cell Structure & Function: Organelles)
+Q: Magnification is a means of ..... apparent size of an object.
+Options: Decreasing | Increasing | Contrast | No
+Answer: Increasing
+Explanation: Magnification increases the apparent size of an object under observation.
+----------------------------------------
+[DUHS_1459] (Biology -> Cell Structure & Function: Organelles)
+Q: Study of nucleus is called:
+Options: Morphology | Cytokinesis | Karyology | Not
+Answer: Karyology
+Explanation: Karyology is the branch of cytology studying chromosome structure and nucleus.
+----------------------------------------
+[DUHS_1463] (Biology -> Cell Structure & Function: Organelles)
+Q: Nucleus was discovered by:
+Options: Robert Hooke | Robert Brown | William Harvey | Not
+Answer: Robert Brown
+Explanation: Robert Brown discovered the cell nucleus in 1831.
+----------------------------------------
+[DUHS_1465] (Biology -> Cell Structure & Function: Organelles)
+Q: Resolution of a microscope is the capacity to:
+Options: Combine | Reinforce | Separate | Not
+Answer: Separate
+Explanation: Resolving power is the ability to distinguish two close objects as separate entities.
+----------------------------------------
+[DUHS_1466] (Biology -> Cell Structure & Function: Organelles)
+Q: The electron microscope was invented around:
+Options: 1635 | 1735 | 1931 | 1950
+Answer: 1931
+Explanation: Max Knoll and Ernst Ruska built the first prototype electron microscope in 1931.
+----------------------------------------
+[DUHS_1467] (Biology -> Cell Structure & Function: Organelles)
+Q: The electron microscope uses a beam of:
+Options: Electrons | Protons | Neutrons | Positrons
+Answer: Electrons
+Explanation: Electron microscopes utilize accelerated electrons as sources of illumination.
+----------------------------------------
+[DUHS_1468] (Biology -> Cell Structure & Function: Organelles)
+Q: Nucleus is filled with a gel-like substance called:
+Options: Cytoplasm | Chromoplast | Centroplasm | Nucleoplasm
+Answer: Nucleoplasm
+Explanation: Nucleoplasm (karyolymph) is the protoplasm contained within the nucleus.
+----------------------------------------
+[DUHS_1469] (Biology -> Cell Structure & Function: Organelles)
+Q: Chromosomes present inside the nucleus are composed of DNA and:
+Options: Carbohydrates | Proteins | Lipids | Minerals
+Answer: Proteins
+Explanation: Eukaryotic chromosomes consist of DNA complexed with histone proteins (chromatin).
+----------------------------------------
+[DUHS_1471] (Biology -> Cell Structure & Function: Organelles)
+Q: There are how many main types of Endoplasmic Reticulum?
+Options: Two | Three | Four | Five
+Answer: Two
+Explanation: Endoplasmic reticulum is divided into Rough ER (RER) and Smooth ER (SER).
+----------------------------------------
+[DUHS_1472] (Biology -> Cell Structure & Function: Organelles)
+Q: Golgi complex is mainly concerned with cell:
+Options: Metabolism | Secretion | Function | Distribution
+Answer: Secretion
+Explanation: The Golgi apparatus modifies, sorts, and packages proteins for secretion.
+----------------------------------------
+[DUHS_1473] (Biology -> Cell Structure & Function: Organelles)
+Q: Mitochondria are concerned with cellular:
+Options: Excretion | Respiration | Digestion | Reproduction
+Answer: Respiration
+Explanation: Mitochondria are the sites of cellular respiration and oxidative phosphorylation.
+----------------------------------------
+[DUHS_1474] (Biology -> Cell Structure & Function: Organelles)
+Q: Plastids are of how many major types?
+Options: Two | Three | Four | Five
+Answer: Three
+Explanation: Plastids are classified into chloroplasts, chromoplasts, and leucoplasts.
+----------------------------------------
+[DUHS_1508] (Biology -> Cell Structure & Function: Organelles)
+Q: Mitochondria are also known as:
+Options: Power house of cell | Plastids | Chondriosomes | a & c right
+Answer: a & c right
+Explanation: Mitochondria are called the powerhouse of the cell and were historically termed chondriosomes.
+----------------------------------------
+[DUHS_1925] (Biology -> Cell Structure & Function: Organelles)
+Q: Which organelle is involved in protein synthesis?
+Options: Mitochondria | Ribosomes | Lysosomes | Vacuole
+Answer: Ribosomes
+Explanation: Ribosomes are the site of protein synthesis.
+----------------------------------------
+[DUHS_1929] (Biology -> Cell Structure & Function: Organelles)
+Q: Respiration occurs in which cell organelle?
+Options: Chloroplast | Ribosome | Mitochondria | Nucleus
+Answer: Mitochondria
+Explanation: Mitochondria are the site of cellular respiration and ATP production.
+----------------------------------------

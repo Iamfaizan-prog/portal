@@ -1,0 +1,3032 @@
+[DUHS_0009] (Biological Molecules & Enzymes)
+Q: Which set contains three amino acids used for identification?
+Options: Glycine, alanine, valine | Glucose, sucrose, lactose | Cholesterol, wax, oil | Adenine, guanine, cytosine
+Answer: Glycine, alanine, valine
+Explanation: Glycine, alanine, and valine are standard amino acids.
+
+----------------------------------------
+
+[DUHS_0026] (Biological Molecules & Enzymes)
+Q: In mammalian body composition, approximately 18% is:
+Options: Protein | Carbohydrate | Water | Lipid
+Answer: Protein
+Explanation: Protein accounts for about 18% of mammalian body mass; water is much higher.
+
+----------------------------------------
+
+[DUHS_0063] (Biological Molecules & Enzymes)
+Q: What is one role of rubisco?
+Options: Oxygenase activity | DNA replication | Protein digestion | ATP synthesis
+Answer: Oxygenase activity
+Explanation: Rubisco can act as an oxygenase in photorespiration and as a carboxylase in Calvin cycle.
+
+----------------------------------------
+
+[DUHS_0064] (Biological Molecules & Enzymes)
+Q: Which enzyme fixes atmospheric CO2 by adding it to RuBP?
+Options: Rubisco | Pepsin | Amylase | Lipase
+Answer: Rubisco
+Explanation: Rubisco catalyzes CO2 fixation to ribulose-1,5-bisphosphate.
+
+----------------------------------------
+
+[DUHS_0116] (Biological Molecules & Enzymes)
+Q: Which of the following is a structural protein?
+Options: Collagen | Hemoglobin | Enzymes | Insulin
+Answer: Collagen
+Explanation: Collagen provides structural support in connective tissue.
+
+----------------------------------------
+
+[DUHS_0165] (Biological Molecules & Enzymes)
+Q: Which protein is present in the extracellular matrix?
+Options: Collagen | Keratin | Actin | Myosin
+Answer: Collagen
+Explanation: Collagen is a major extracellular matrix protein.
+
+----------------------------------------
+
+[DUHS_0220] (Biological Molecules & Enzymes)
+Q: Scurvy is caused by deficiency of vitamin:
+Options: A | B | C | D
+Answer: C
+Explanation: Vitamin C (ascorbic acid) deficiency impairs collagen hydroxylation and synthesis, resulting in scurvy.
+
+----------------------------------------
+
+[DUHS_0221] (Biological Molecules & Enzymes)
+Q: Deficiency of vitamin K causes:
+Options: Anemia | Prolong bleeding | Tooth decay | Goiter
+Answer: Prolong bleeding
+Explanation: Vitamin K is an indispensable cofactor for the hepatic synthesis of clotting factors II, VII, IX, and X; deficiency causes prolonged bleeding.
+
+----------------------------------------
+
+[DUHS_0302] (Biological Molecules & Enzymes)
+Q: At the catalytic site of enzyme ______ are responsible for catalytic activity.
+Options: Co-factor | Co-enzyme | Amino acid | Prosthetic
+Answer: Amino acid
+Explanation: The active/catalytic site is formed by specific amino acid residues that participate in catalysis.
+
+----------------------------------------
+
+[DUHS_0316] (Biological Molecules & Enzymes)
+Q: The nucleic acids are polymers of five sugar based compound called ______.
+Options: Nucleic acid | DNA | RNA | Nucleotide
+Answer: Nucleotide
+Explanation: Nucleic acids are polymers of nucleotides, each containing a sugar, phosphate, and nitrogenous base.
+
+----------------------------------------
+
+[DUHS_0379] (Biological Molecules & Enzymes)
+Q: Basic element of organic molecules is?
+Options: Carbon | Hydrogen | Oxygen | Sulphur
+Answer: Carbon
+Explanation: Carbon is the fundamental element of organic molecules.
+
+----------------------------------------
+
+[DUHS_0380] (Biological Molecules & Enzymes)
+Q: pH of salivary amylase is?
+Options: 6.8 | 7.7 | 8.8 | 9.9
+Answer: 6.8
+Explanation: Salivary amylase works optimally at a slightly acidic to neutral pH around 6.8.
+
+----------------------------------------
+
+[DUHS_0381] (Biological Molecules & Enzymes)
+Q: Enzyme was discovered by?
+Options: Paul Filter and D.D. Woods | Friedrich Wilhelm Kühne | Khoslend | None
+Answer: Friedrich Wilhelm Kühne
+Explanation: Friedrich Wilhelm Kühne coined the term enzyme.
+
+----------------------------------------
+
+[DUHS_0382] (Biological Molecules & Enzymes)
+Q: Enzymes work on?
+Options: Negative feedback | Positive feedback | Both a and b | None
+Answer: Negative feedback
+Explanation: Enzyme activity in metabolic pathways is commonly regulated by negative feedback inhibition.
+
+----------------------------------------
+
+[DUHS_0441] (Biological Molecules & Enzymes)
+Q: What is the formula for hemoglobin?
+Options: Hb (Hemoglobin) | H2O | CO2 | O2
+Answer: Hb (Hemoglobin)
+Explanation: Hemoglobin is commonly abbreviated as Hb; it is a protein in red blood cells.
+
+----------------------------------------
+
+[DUHS_0442] (Biological Molecules & Enzymes)
+Q: What is the functional group of an amino acid?
+Options: Carboxyl (-COOH) | Amino (-NH2) | Hydroxy (-OH) | Methyl (-CH3)
+Answer: Amino (-NH2)
+Explanation: Amino acids contain an amino group (-NH2) and a carboxyl group (-COOH); the amino group is the characteristic basic functional group.
+
+----------------------------------------
+
+[DUHS_0443] (Biological Molecules & Enzymes)
+Q: Where is the quaternary structure found?
+Options: Protein | Carbohydrate | DNA | RNA
+Answer: Protein
+Explanation: Quaternary structure describes the arrangement of multiple polypeptide subunits in a protein.
+
+----------------------------------------
+
+[DUHS_0445] (Biological Molecules & Enzymes)
+Q: Which enzyme converts starch into maltose?
+Options: Amylase | Protease | Lipase | Trypsin
+Answer: Amylase
+Explanation: Amylase breaks down starch into maltose and other smaller sugars.
+
+----------------------------------------
+
+[DUHS_0453] (Biological Molecules & Enzymes)
+Q: Glucose and fructose are:
+Options: Structural isomers | Stereoisomers | Enantiomers | Epimers
+Answer: Structural isomers
+Explanation: Glucose and fructose have the same molecular formula but different structural arrangements.
+
+----------------------------------------
+
+[DUHS_0454] (Biological Molecules & Enzymes)
+Q: Where is glycogen primarily stored?
+Options: Liver | Muscles | Brain | Kidneys
+Answer: Liver
+Explanation: The liver is the primary site for glycogen storage and blood glucose regulation.
+
+----------------------------------------
+
+[DUHS_0458] (Biological Molecules & Enzymes)
+Q: What is the primary function of carbohydrates?
+Options: Energy storage | Energy production | Cell signaling | Cell structure
+Answer: Energy production
+Explanation: Carbohydrates are the body's main quick energy source and are used in ATP production.
+
+----------------------------------------
+
+[DUHS_0468] (Biological Molecules & Enzymes)
+Q: What is the name of the linkage between amino groups?
+Options: Peptide bond | Hydrogen bond | Ionic bond | Covalent bond
+Answer: Peptide bond
+Explanation: A peptide bond forms between the amino group of one amino acid and the carboxyl group of another.
+
+----------------------------------------
+
+[DUHS_0481] (Biological Molecules & Enzymes)
+Q: What are enzymes that function within cells called?
+Options: Exoenzymes | Endoenzymes | Ectoenzymes | Lysosomal enzymes
+Answer: Endoenzymes
+Explanation: Endoenzymes are intracellular enzymes that function inside the cell.
+
+----------------------------------------
+
+[DUHS_0482] (Biological Molecules & Enzymes)
+Q: What protein helps transport lipids in blood?
+Options: Lipoprotein | Glycoprotein | Hemoglobin | Myoglobin
+Answer: Lipoprotein
+Explanation: Lipoproteins transport lipids such as cholesterol and triglycerides in the blood.
+
+----------------------------------------
+
+[DUHS_0484] (Biological Molecules & Enzymes)
+Q: Most abundant protein on earth is?
+Options: Collagen | Keratin | Rubisco | All of them
+Answer: Rubisco
+Explanation: Rubisco is the most abundant protein on Earth because of its role in photosynthesis.
+
+----------------------------------------
+
+[DUHS_0485] (Biological Molecules & Enzymes)
+Q: Competitive inhibitors attack on?
+Options: Active site | Allosteric site | Both a and b | none of them
+Answer: Active site
+Explanation: Competitive inhibitors bind directly to the enzyme active site and compete with the substrate.
+
+----------------------------------------
+
+[DUHS_0486] (Biological Molecules & Enzymes)
+Q: Enzymes mostly work on?
+Options: Negative feedback | Positive feedback | Both can be possible | none of them
+Answer: Negative feedback
+Explanation: Enzyme-regulated metabolic pathways are commonly controlled by negative feedback inhibition.
+
+----------------------------------------
+
+[DUHS_0629] (Biological Molecules & Enzymes)
+Q: What is the functional group of an amino acid?
+Options: A) Carboxyl (-COOH) | B) Amino (-NH2) | C) Hydroxyl (-OH) | D) Methyl (-CH3)
+Answer: B) Amino (-NH2)
+Explanation: Amino acids are characterized by having both a basic amino group (-NH2) and an acidic carboxyl group (-COOH).
+
+----------------------------------------
+
+[DUHS_0630] (Biological Molecules & Enzymes)
+Q: Where is the quaternary structure found?
+Options: A) Protein | B) Carbohydrate | C) DNA | D) RNA
+Answer: A) Protein
+Explanation: Quaternary structure is the level of protein structure where multiple polypeptide chains (subunits) assemble together.
+
+----------------------------------------
+
+[DUHS_0632] (Biological Molecules & Enzymes)
+Q: Which enzyme converts starch into maltose?
+Options: A) Amylase | B) Protease | C) Lipase | D) Trypsin
+Answer: A) Amylase
+Explanation: Amylase (such as salivary and pancreatic amylase) breaks down starches into maltose and smaller dextrins.
+
+----------------------------------------
+
+[DUHS_0639] (Biological Molecules & Enzymes)
+Q: Night blindness is caused by a deficiency of which vitamin?
+Options: A) Vitamin A | B) Vitamin B | C) Vitamin C | D) Vitamin D
+Answer: A) Vitamin A
+Explanation: Vitamin A is essential for forming rhodopsin, a pigment in the retina; its deficiency leads to night blindness (nyctalopia).
+
+----------------------------------------
+
+[DUHS_0643] (Biological Molecules & Enzymes)
+Q: What is the best natural source providing 80-90% of vitamin D?
+Options: A) Sunlight | B) Diet | C) Supplements | D) Fortified foods
+Answer: A) Sunlight
+Explanation: The majority of vitamin D in humans is synthesized in the skin through exposure to ultraviolet (UV) sunlight.
+
+----------------------------------------
+
+[DUHS_0644] (Biological Molecules & Enzymes)
+Q: Which of the following is a primary plant-based source of protein?
+Options: A) Carbohydrates | B) Fats | C) Nuts and legumes | D) Fruits and vegetables
+Answer: C) Nuts and legumes
+Explanation: Nuts and legumes are rich dietary sources of plant proteins.
+
+----------------------------------------
+
+[DUHS_0645] (Biological Molecules & Enzymes)
+Q: What is the primary function of carbohydrates in living organisms?
+Options: A) Energy storage | B) Genetic coding | C) Hormone regulation | D) Insulation
+Answer: A) Energy storage
+Explanation: Carbohydrates primarily serve as a readily available source of energy and energy storage (e.g., starch and glycogen).
+
+----------------------------------------
+
+[DUHS_0652] (Biological Molecules & Enzymes)
+Q: What are pro-vitamins?
+Options: A) Active vitamins | B) Inactive vitamins | C) Vitamin precursors | D) Vitamin antagonists
+Answer: C) Vitamin precursors
+Explanation: Pro-vitamins are chemical compounds that can be converted within the body into active vitamins (e.g., beta-carotene into vitamin A).
+
+----------------------------------------
+
+[DUHS_0655] (Biological Molecules & Enzymes)
+Q: What is the name of the linkage between amino acids in proteins?
+Options: A) Peptide bond | B) Hydrogen bond | C) Ionic bond | D) Covalent bond
+Answer: A) Peptide bond
+Explanation: Amino acids are joined together by peptide bonds formed via condensation reactions.
+
+----------------------------------------
+
+[DUHS_0657] (Biological Molecules & Enzymes)
+Q: Which of the following are fat-soluble vitamins?
+Options: A) Vitamin A and K | B) Vitamin B and C | C) Vitamin B and E | D) Vitamin C and D
+Answer: A) Vitamin A and K
+Explanation: Vitamins A, D, E, and K are fat-soluble vitamins, whereas B-complex and C are water-soluble.
+
+----------------------------------------
+
+[DUHS_0668] (Biological Molecules & Enzymes)
+Q: What are enzymes that function within cells called?
+Options: A) Exoenzymes | B) Endoenzymes | C) Ectoenzymes | D) Lysosomal enzymes
+Answer: B) Endoenzymes
+Explanation: Endoenzymes (intracellular enzymes) function inside the cell where they are synthesized.
+
+----------------------------------------
+
+[DUHS_0669] (Biological Molecules & Enzymes)
+Q: What protein helps transport lipids in the blood?
+Options: A) Lipoprotein | B) Glycoprotein | C) Hemoglobin | D) Myoglobin
+Answer: A) Lipoprotein
+Explanation: Lipoproteins are biochemical assemblies that transport hydrophobic lipid molecules (fats) in water, blood plasma, and extracellular fluids.
+
+----------------------------------------
+
+[DUHS_0688] (Biological Molecules & Enzymes)
+Q: Which of the following have maximum calorific value?
+Options: Carbohydrates | Fats | Proteins | Vitamins
+Answer: Fats
+Explanation: Fats provide about 9 kcal per gram, which is higher than carbohydrates and proteins.
+
+----------------------------------------
+
+[DUHS_0689] (Biological Molecules & Enzymes)
+Q: Which of the following vitamins promote healthy functioning of eyes in human beings?
+Options: Vitamin B | Vitamin C | Vitamin A | Vitamin D
+Answer: Vitamin A
+Explanation: Vitamin A is essential for normal vision, especially rod function and retinal health.
+
+----------------------------------------
+
+[DUHS_0699] (Biological Molecules & Enzymes)
+Q: Match the following: A. Beriberi — 1. Vitamin A; B. Scurvy — 2. Vitamin B; C. Rickets — 3. Vitamin C; D. Night Blindness — 4. Vitamin D
+Options: A-2, B-3, C-4, D-1 | A-1, B-2, C-3, D-4 | A-2, B-4, C-3, D-1 | A-4, B-3, C-2, D-1
+Answer: A-2, B-3, C-4, D-1
+Explanation: Beriberi is linked to vitamin B deficiency, scurvy to vitamin C, rickets to vitamin D, and night blindness to vitamin A.
+
+----------------------------------------
+
+[DUHS_0758] (Biological Molecules & Enzymes)
+Q: Which sugar is commonly found in fruits?
+Options: Fructose | Galactose | Glucose | Lactose
+Answer: Fructose
+Explanation: Fructose is the sugar commonly found in fruits.
+
+----------------------------------------
+
+[DUHS_0759] (Biological Molecules & Enzymes)
+Q: Which protein helps build bones and teeth?
+Options: Albumin | Collagen | Hemoglobin | Fibrin
+Answer: Collagen
+Explanation: Collagen is a structural protein important in bone and dental tissues.
+
+----------------------------------------
+
+[DUHS_0761] (Biological Molecules & Enzymes)
+Q: What are the elements of nutrition?
+Options: Carbohydrates | Proteins | Fats | All of the above
+Answer: All of the above
+Explanation: Carbohydrates, proteins, and fats are major nutritional components.
+
+----------------------------------------
+
+[DUHS_0764] (Biological Molecules & Enzymes)
+Q: What do amylases break down carbohydrates into?
+Options: Fatty acids | Polypeptides | Amino acids | Simple sugars
+Answer: Simple sugars
+Explanation: Amylases hydrolyze starch and carbohydrates into simple sugars.
+
+----------------------------------------
+
+[DUHS_0767] (Biological Molecules & Enzymes)
+Q: What are pulses a good source of?
+Options: Carbohydrates | Proteins | Fats | Vitamins
+Answer: Proteins
+Explanation: Pulses are legumes and are a good plant source of proteins.
+
+----------------------------------------
+
+[DUHS_0768] (Biological Molecules & Enzymes)
+Q: Which nutrient has the highest calorific value?
+Options: Carbohydrates | Fats | Proteins | Vitamins
+Answer: Fats
+Explanation: Fats provide about 9 kcal per gram, the highest among nutrients.
+
+----------------------------------------
+
+[DUHS_0774] (Biological Molecules & Enzymes)
+Q: Which nutrient builds structural components?
+Options: Carbohydrates | Protein | Fat | Fiber
+Answer: Protein
+Explanation: Proteins are major structural components of tissues.
+
+----------------------------------------
+
+[DUHS_0776] (Biological Molecules & Enzymes)
+Q: How many calories does 1 gram of fat equal?
+Options: 4 kcal | 6 kcal | 8 kcal | 9 kcal
+Answer: 8 kcal
+Explanation: The key lists 8 kcal as correct and accepts 9 kcal; standard physiological value is about 9 kcal/g.
+
+----------------------------------------
+
+[DUHS_0791] (Biological Molecules & Enzymes)
+Q: Enzymes are biological catalysts that are typically:
+Options: Carbohydrates | Lipids | Proteins | Nucleic Acids
+Answer: Proteins
+Explanation: Most enzymes are proteins that lower activation energy.
+
+----------------------------------------
+
+[DUHS_0883] (Biological Molecules & Enzymes)
+Q: Which of the following is a carbohydrate?
+Options: Collagen | Glycogen | Phospholipid | Enzyme
+Answer: Glycogen
+Explanation: Glycogen is a storage polysaccharide.
+
+----------------------------------------
+
+[DUHS_0884] (Biological Molecules & Enzymes)
+Q: Amino acids are the building blocks of:
+Options: Nucleic Acids | Proteins | Lipids | Carbohydrates
+Answer: Proteins
+Explanation: Amino acids polymerize to form proteins.
+
+----------------------------------------
+
+[DUHS_0886] (Biological Molecules & Enzymes)
+Q: Which pH value represents a basic (alkaline) solution?
+Options: 1.5 | 6.8 | 7.0 | 9.2
+Answer: 9.2
+Explanation: A pH above 7 is basic; 9.2 is alkaline.
+
+----------------------------------------
+
+[DUHS_0887] (Biological Molecules & Enzymes)
+Q: A long-chain fatty acid is an example of a:
+Options: Nucleic Acid | Protein | Lipid | Carbohydrate
+Answer: Lipid
+Explanation: Fatty acids are building blocks of lipids.
+
+----------------------------------------
+
+[DUHS_0888] (Biological Molecules & Enzymes)
+Q: The process of building complex molecules from simpler ones is called:
+Options: Catabolism | Anabolism | Metabolism | Hydrolysis
+Answer: Anabolism
+Explanation: Anabolism builds complex molecules and requires energy.
+
+----------------------------------------
+
+[DUHS_0889] (Biological Molecules & Enzymes)
+Q: Which of these is a nucleic acid?
+Options: Glucose | Insulin | RNA | Collagen
+Answer: RNA
+Explanation: RNA is a nucleic acid.
+
+----------------------------------------
+
+[DUHS_0890] (Biological Molecules & Enzymes)
+Q: The bond that holds amino acids together is a:
+Options: Ionic bond | Hydrogen bond | Peptide bond | Glycosidic bond
+Answer: Peptide bond
+Explanation: Peptide bonds link amino acids in proteins.
+
+----------------------------------------
+
+[DUHS_0999] (Biological Molecules & Enzymes)
+Q: The specific molecule that an enzyme acts upon is called its:
+Options: Product | Substrate | Cofactor | Activator
+Answer: Substrate
+Explanation: The substrate is the molecule bound and acted on by an enzyme.
+
+----------------------------------------
+
+[DUHS_1000] (Biological Molecules & Enzymes)
+Q: Enzymes speed up chemical reactions by lowering the:
+Options: Activation energy | Substrate concentration | Overall energy yield | Temperature
+Answer: Activation energy
+Explanation: Enzymes lower activation energy required for reactions.
+
+----------------------------------------
+
+[DUHS_1001] (Biological Molecules & Enzymes)
+Q: A drastic change in pH or temperature can cause an enzyme to lose its shape and function, a process called:
+Options: Saturation | Denaturation | Inhibition | Catalysis
+Answer: Denaturation
+Explanation: Denaturation disrupts enzyme structure and function.
+
+----------------------------------------
+
+[DUHS_1049] (Biological Molecules & Enzymes)
+Q: The primary source of immediate energy for the body is:
+Options: Proteins | Fats | Carbohydrates | Vitamins
+Answer: Carbohydrates
+Explanation: Carbohydrates provide readily available glucose for energy.
+
+----------------------------------------
+
+[DUHS_1050] (Biological Molecules & Enzymes)
+Q: Vitamins A, D, E, and K are:
+Options: Water-soluble | Fat-soluble | Stored in muscles | Not stored in the body
+Answer: Fat-soluble
+Explanation: A, D, E, and K are fat-soluble vitamins.
+
+----------------------------------------
+
+[DUHS_1148] (Biological Molecules & Enzymes)
+Q: The essential amino acids are those that:
+Options: The body can synthesize | Must be obtained from diet | Are only found in plants | Are only found in animals
+Answer: Must be obtained from diet
+Explanation: Essential amino acids cannot be synthesized sufficiently by the body.
+
+----------------------------------------
+
+[DUHS_1192] (Biological Molecules & Enzymes)
+Q: The enzyme that breaks down fats is:
+Options: Amylase | Lipase | Pepsin | Trypsin
+Answer: Lipase
+Explanation: Lipase catalyzes the hydrolysis of fats into fatty acids and glycerol.
+
+----------------------------------------
+
+[DUHS_1195] (Biological Molecules & Enzymes)
+Q: The monomer of proteins is:
+Options: Nucleotide | Amino acid | Fatty acid | Monosaccharide
+Answer: Amino acid
+Explanation: Proteins are polymers made of amino acid monomers.
+
+----------------------------------------
+
+[DUHS_1211] (Biological Molecules & Enzymes)
+Q: The process of converting starch into glucose is catalyzed by:
+Options: Pepsin | Amylase | Lipase | Trypsin
+Answer: Amylase
+Explanation: Amylase hydrolyzes starch into simpler sugars such as glucose.
+
+----------------------------------------
+
+[DUHS_1230] (Biological Molecules & Enzymes)
+Q: The type of bond formed between two nucleotides is:
+Options: Peptide bond | Glycosidic bond | Phosphodiester bond | Hydrogen bond
+Answer: Phosphodiester bond
+Explanation: Nucleotides in a nucleic acid strand are linked by phosphodiester bonds.
+
+----------------------------------------
+
+[DUHS_1252] (Biological Molecules & Enzymes)
+Q: The enzyme that breaks down proteins in the small intestine is:
+Options: Pepsin | Trypsin | Amylase | Lipase
+Answer: Trypsin
+Explanation: Trypsin is a pancreatic protease that digests proteins in the small intestine.
+
+----------------------------------------
+
+[DUHS_1258] (Biological Molecules & Enzymes)
+Q: The bond between two monosaccharides in maltose is:
+Options: Peptide bond | Glycosidic bond | Phosphodiester bond | Hydrogen bond
+Answer: Glycosidic bond
+Explanation: Monosaccharides are joined by glycosidic bonds.
+
+----------------------------------------
+
+[DUHS_1376] (Biomolecules & Enzymes)
+Q: Fat-soluble vitamins are mainly stored in the:
+Options: Liver | Skin | Stomach | Cannot be stored
+Answer: Liver
+Explanation: Vitamins A, D, E, and K are fat-soluble and primarily stored in the liver and adipose tissue.
+
+----------------------------------------
+
+[DUHS_1411] (Biomolecules & Enzymes)
+Q: Biological catalysts are:
+Options: Enzymes | Fat | Amino acid | Glucose
+Answer: Enzymes
+Explanation: Enzymes are proteinaceous biological catalysts that speed up biochemical reactions.
+
+----------------------------------------
+
+[DUHS_1528] (Biological Molecules & Enzymes)
+Q: Branch of biology which deals with the study of chemical processes in the living body is known as:
+Options: Biotechnology | Biochemistry | Mycology | Anatomy
+Answer: Biochemistry
+Explanation: Biochemistry investigates chemical reactions within living organisms.
+
+----------------------------------------
+
+[DUHS_1529] (Biological Molecules & Enzymes)
+Q: Plants store their food mainly in the form of:
+Options: Amino acid | Cellulose | Starch | Chitin
+Answer: Starch
+Explanation: Plants store carbohydrates as starch granules.
+
+----------------------------------------
+
+[DUHS_1530] (Biological Molecules & Enzymes)
+Q: A process during which polymers are broken down into their subunits (monomers) by the addition of water is called:
+Options: Hydrolysis | Condensation | Dehydration | N.O.T
+Answer: Hydrolysis
+Explanation: Hydrolysis cleavage reactions use water molecules to break polymer bonds.
+
+----------------------------------------
+
+[DUHS_2020] (Biological Molecules & Enzymes)
+Q: Most of the enzymes belong to which class of biomolecules?
+Options: Carbohydrates | Lipids | Proteins | Nucleic acids
+Answer: Proteins
+Explanation: Almost all enzymes are globular proteins, consisting of polypeptide chains folded into complex 3D structures.
+
+----------------------------------------
+
+[DUHS_2021] (Biological Molecules & Enzymes)
+Q: Enzyme will not become functional until it attains:
+Options: Primary Structure | Secondary structure | Tertiary structure | Quaternary structure
+Answer: Tertiary structure
+Explanation: Enzymes require a specific three-dimensional folding pattern, known as the tertiary structure, to form a functional active site.
+
+----------------------------------------
+
+[DUHS_2022] (Biological Molecules & Enzymes)
+Q: A statement that is not correct about enzymes:
+Options: They increase the rate of reaction | They cannot start chemical reactions | They lower the activation energy | They contaminate end product
+Answer: They contaminate end product
+Explanation: Enzymes remain unchanged at the end of a reaction and do not contaminate the end products.
+
+----------------------------------------
+
+[DUHS_2023] (Biological Molecules & Enzymes)
+Q: Enzymes increase the rate of reaction by:
+Options: Increasing activation energy | Lowering activation energy | Increasing pH | Decreasing pI
+Answer: Lowering activation energy
+Explanation: Enzymes catalyze reactions by lowering the activation energy barrier required for reactants to transform into products.
+
+----------------------------------------
+
+[DUHS_2024] (Biological Molecules & Enzymes)
+Q: It is the common requirement of all enzymes working in living organisms:
+Options: Aqueous medium | Basic medium | Acidic medium | Alkaline medium
+Answer: Aqueous medium
+Explanation: Enzymes function universally in living organisms within an aqueous (water-based) medium.
+
+----------------------------------------
+
+[DUHS_2025] (Biological Molecules & Enzymes)
+Q: Zinc ion is attached to the active site of the enzyme carboxypeptidase. The zinc ion functions as:
+Options: A coenzyme molecule | An activator | An inhibitor molecule | Controller of allosteric site
+Answer: An activator
+Explanation: Inorganic metal ions like zinc tightly bound to enzymes serve as activators or prosthetic groups crucial for catalytic activity.
+
+----------------------------------------
+
+[DUHS_2026] (Biological Molecules & Enzymes)
+Q: Coenzymes are mostly derived from:
+Options: Peptide fragments | Mineral salts | Metal ions | Vitamins
+Answer: Vitamins
+Explanation: Many essential coenzymes (such as NAD+, FAD, and CoA derivatives) are derived from dietary vitamins.
+
+----------------------------------------
+
+[DUHS_2027] (Biological Molecules & Enzymes)
+Q: When apoenzyme is separated from its metal component, its activity is:
+Options: Lost | Decreased | Increased | Remains unaffected
+Answer: Lost
+Explanation: The apoenzyme protein portion alone is generally inactive without its non-protein cofactor/metal component (holoenzyme formation).
+
+----------------------------------------
+
+[DUHS_2028] (Biological Molecules & Enzymes)
+Q: The active sites of enzymes are composed of:
+Options: Few nucleotides | Few nucleosides | Few saccharides | Few amino acids
+Answer: Few amino acids
+Explanation: The active site consists of a small number of amino acid residues responsible for binding and catalysis.
+
+----------------------------------------
+
+[DUHS_2029] (Biological Molecules & Enzymes)
+Q: Binding site of enzyme is involved in all of the following except:
+Options: Breakdown of ES complex | Formation of ES complex | Binding of substrate | Recognition of substrate
+Answer: Breakdown of ES complex
+Explanation: The breakdown of the enzyme-substrate (ES) complex is handled by the catalytic site, while the binding site handles recognition and attachment.
+
+----------------------------------------
+
+[DUHS_2030] (Biological Molecules & Enzymes)
+Q: In feedback inhibition, a metabolic pathway is switched off by:
+Options: Rise in temperature | Lack of substrate | Accumulation of end product | Accumulation of substrate
+Answer: Accumulation of end product
+Explanation: Feedback inhibition occurs when the end product of a metabolic pathway acts as an inhibitor to an early enzyme in the pathway.
+
+----------------------------------------
+
+[DUHS_2031] (Biological Molecules & Enzymes)
+Q: According to lock and key model, the active site is regarded as:
+Options: Rigid and specific | Flexible and specific | Rigid and non-specific | Flexible and non-specific
+Answer: Rigid and specific
+Explanation: Emil Fischer's lock and key model proposes that the enzyme active site has a fixed, rigid geometry complementary to the substrate.
+
+----------------------------------------
+
+[DUHS_2032] (Biological Molecules & Enzymes)
+Q: Which of the following enzyme follow the induced fit mechanism, and considered as the regulatory enzymes?
+Options: Sucrase | Urease | Maltase | Hexokinase
+Answer: Hexokinase
+Explanation: Hexokinase undergoes induced conformational change upon substrate binding and serves as a key regulatory enzyme in glycolysis.
+
+----------------------------------------
+
+[DUHS_2033] (Biological Molecules & Enzymes)
+Q: In term of enzyme action, 'maximum temperature' refers to a temperature at which:
+Options: Enzymes start to denature | Enzymes start to re-nature | Enzymes work best | Enzymes are reactivated
+Answer: Enzymes work best
+Explanation: The maximum rate of enzyme activity occurs at the optimum/maximum working temperature before thermal denaturation sets in.
+
+----------------------------------------
+
+[DUHS_2034] (Biological Molecules & Enzymes)
+Q: What is the required medium for the maximum activity of the given enzymes? Pepsin, Lipase
+Options: Pepsin: Basic, Lipase: Acidic | Pepsin: Acidic, Lipase: Acidic | Pepsin: Acidic, Lipase: Basic | Pepsin: Basic, Lipase: Basic
+Answer: Pepsin: Acidic, Lipase: Basic
+Explanation: Pepsin operates in the acidic environment of the stomach, whereas pancreatic/intestinal lipases function in basic/alkaline medium.
+
+----------------------------------------
+
+[DUHS_2035] (Biological Molecules & Enzymes)
+Q: Rate of reaction is doubled for every __ rise in temperature.
+Options: 10°C | 20°C | 30°C | 40°C
+Answer: 10°C
+Explanation: The temperature coefficient (Q10) dictates that enzyme reaction rates double with every 10°C increase in temperature up to the optimum.
+
+----------------------------------------
+
+[DUHS_2036] (Biological Molecules & Enzymes)
+Q: Effect of increased substrate concentration on enzyme activity:
+Options: Decrease the rate of reaction | Increase the reaction rate until all active sites are saturated | Have no effect on the reaction rate | Increase the rate of reaction in a straight diagonal line
+Answer: Increase the reaction rate until all active sites are saturated
+Explanation: Reaction velocity increases with substrate concentration until a maximum velocity (Vmax) is reached when all active sites are saturated.
+
+----------------------------------------
+
+[DUHS_2037] (Biological Molecules & Enzymes)
+Q: Non-competitive inhibitors react with enzymes at/through:
+Options: Allosteric site | Active site | Passive site | Catalytic site
+Answer: Allosteric site
+Explanation: Non-competitive inhibitors bind to the allosteric site, altering the enzyme's conformation and rendering the active site inactive.
+
+----------------------------------------
+
+[DUHS_2038] (Biological Molecules & Enzymes)
+Q: Ions of heavy metals cause denaturation and inactivity of enzyme by breaking:
+Options: Ionic bond | Disulphide bridge | Hydrogen bridge | Hydrophobic interaction
+Answer: Disulphide bridge
+Explanation: Heavy metal ions react with sulfhydryl groups and disrupt disulphide bridges and ionic bonds, denaturing the protein structure.
+
+----------------------------------------
+
+[DUHS_2039] (Biological Molecules & Enzymes)
+Q: It acts as an inhibitor of succinate dehydrogenase:
+Options: Fumaric acid | Pyruvic acid | Malonic acid | Citric acid
+Answer: Malonic acid
+Explanation: Malonic acid acts as a classic competitive inhibitor of succinate dehydrogenase due to its structural similarity to succinate.
+
+----------------------------------------
+
+[DUHS_2040] (Biological Molecules & Enzymes)
+Q: An enzyme and a membrane receptor molecule are similar in that they:
+Options: Act as catalysts | Require ATP to function | Supply energy for the cell | Bind to molecules of a particular shape
+Answer: Bind to molecules of a particular shape
+Explanation: Both enzymes and membrane receptors feature highly specific binding sites designed to recognize and attach to particular molecular shapes.
+
+----------------------------------------
+
+[DUHS_2041] (Biological Molecules & Enzymes)
+Q: NAD is an important:
+Options: Enzyme | Co-enzyme | Hormone | Vitamin
+Answer: Co-enzyme
+Explanation: Nicotinamide adenine dinucleotide (NAD) functions as a crucial coenzyme in redox reactions during cellular respiration.
+
+----------------------------------------
+
+[DUHS_2042] (Biological Molecules & Enzymes)
+Q: A condition that supports the denaturation of enzymes in temperature from optimum temperature is:
+Options: Slight change in pH | Decrease | Extremely high temperature | Increase
+Answer: Extremely high temperature
+Explanation: Extremely high temperatures cause excessive thermal agitation that breaks intramolecular hydrogen and ionic bonds, denaturing the enzyme.
+
+----------------------------------------
+
+[DUHS_2043] (Biological Molecules & Enzymes)
+Q: Reversible inhibitors affect the enzyme catalyzed reaction by:
+Options: Forming covalent bonds with active site | Destroying the globular structure | Forming weak bonds with enzymes | Activating the catalytic sites
+Answer: Forming weak bonds with enzymes
+Explanation: Reversible inhibitors bind to enzymes via non-covalent, weak interactions such as hydrogen bonds and hydrophobic interactions.
+
+----------------------------------------
+
+[DUHS_2044] (Biological Molecules & Enzymes)
+Q: Competitive inhibitors are:
+Options: Homologous to substrate | Analogous to substrate | Smaller than substrate | Larger than the substrate
+Answer: Analogous to substrate
+Explanation: Competitive inhibitors share structural analogy with the normal substrate, allowing them to compete for binding at the active site.
+
+----------------------------------------
+
+[DUHS_2181] (Biological Molecules & Enzymes)
+Q: If all water is evaporated from a cell, the remaining mass consists of many carbon-containing long-chain molecules known as:
+Options: Protoplasm | Dry Weight | Biomolecules | Inorganic ions
+Answer: Biomolecules
+Explanation: The dry mass is mainly composed of carbon-containing biomolecules.
+
+----------------------------------------
+
+[DUHS_2182] (Biological Molecules & Enzymes)
+Q: Approximately what percentage of biomolecules are formed by the six major elements (C, H, O, N, P, S)?
+Options: 70% | 90% | 98% | 100%
+Answer: 98%
+Explanation: CHONPS make up about 98% of biomolecules.
+
+----------------------------------------
+
+[DUHS_2183] (Biological Molecules & Enzymes)
+Q: In a typical mammalian cell, the percentage of carbohydrates is:
+Options: 3% | 4% | 2% | 18%
+Answer: 4%
+Explanation: Typical mammalian cell carbohydrate content is about 4% in this syllabus context.
+
+----------------------------------------
+
+[DUHS_2184] (Biological Molecules & Enzymes)
+Q: Which of the following statements is true regarding the chemical composition of cells?
+Options: All cells in a body contain the same amount of biomolecules. | Protoplasm contains 50% to 70% water. | Mammalian cells contain 0.25% DNA. | Bacterial cells contain more protein than mammalian cells.
+Answer: Mammalian cells contain 0.25% DNA.
+Explanation: DNA is present in a small percentage, about 0.25%, in mammalian cells.
+
+----------------------------------------
+
+[DUHS_2185] (Biological Molecules & Enzymes)
+Q: Which of the following is a requirement for the process of condensation to take place?
+Options: Release of water and energy | Proper enzymes and energy expense | Addition of water and energy release | Breakdown of covalent bonds
+Answer: Proper enzymes and energy expense
+Explanation: Condensation synthesis requires enzymes and energy input.
+
+----------------------------------------
+
+[DUHS_2186] (Biological Molecules & Enzymes)
+Q: Hydrolysis is best described as:
+Options: The synthesis of polymers | The removal of H2O to break bonds | The addition of H2O to break bonds | An energy-consuming process to build subunits
+Answer: The addition of H2O to break bonds
+Explanation: Hydrolysis uses water to cleave bonds.
+
+----------------------------------------
+
+[DUHS_2187] (Biological Molecules & Enzymes)
+Q: Water is considered the 'cradle of life' primarily because of its:
+Options: Chemical formula H2O | Abundance in the atmosphere | Unique properties and role as a medium of life | Presence in 70% of bacterial cells
+Answer: Unique properties and role as a medium of life
+Explanation: Water's unique properties make it a vital medium for life.
+
+----------------------------------------
+
+[DUHS_2188] (Biological Molecules & Enzymes)
+Q: The separation of electrical charges in a water molecule, creating partial positive and negative poles, is called:
+Options: Ionization | Dipole | Hydrogen bonding | Hydrophobic exclusion
+Answer: Dipole
+Explanation: Water is polar, forming a dipole.
+
+----------------------------------------
+
+[DUHS_2189] (Biological Molecules & Enzymes)
+Q: The attractive force between water molecules and the cell wall of xylem vessels is an example of:
+Options: Cohesion | Adhesion | Hydrophobic exclusion | Surface tension
+Answer: Adhesion
+Explanation: Adhesion is attraction between water and other surfaces.
+
+----------------------------------------
+
+[DUHS_2190] (Biological Molecules & Enzymes)
+Q: What is the specific heat of water defined as?
+Options: Energy needed to evaporate 1 g of water | Energy needed to raise the temperature of 1 g of water by 1°C | Energy needed to ionize water into H+ and OH- | Energy needed to freeze water at 0°C | All
+Answer: Energy needed to raise the temperature of 1 g of water by 1°C
+Explanation: Specific heat is heat required to raise 1 g by 1°C.
+
+----------------------------------------
+
+[DUHS_2191] (Biological Molecules & Enzymes)
+Q: The high heat of vaporization of water (574 kcal/kg) is significant because it:
+Options: Prevents water from freezing | Provides a cooling effect during evaporation | Allows water to act as a buffer | Helps in the transport of minerals in plants
+Answer: Provides a cooling effect during evaporation
+Explanation: Evaporation absorbs large heat, producing cooling.
+
+----------------------------------------
+
+[DUHS_2192] (Biological Molecules & Enzymes)
+Q: Which of the following is NOT a property of water?
+Options: Low density of ice | High specific heat | High viscosity | Hydrophobic exclusion
+Answer: High viscosity
+Explanation: Water has low viscosity, not high viscosity.
+
+----------------------------------------
+
+[DUHS_2193] (Biological Molecules & Enzymes)
+Q: How does water protect protoplasm against sudden thermal changes?
+Options: Through ionization | By acting as a temperature stabilizer due to high specific heat | By excluding hydrophobic substances | By creating tension in xylem
+Answer: By acting as a temperature stabilizer due to high specific heat
+Explanation: High specific heat buffers temperature changes.
+
+----------------------------------------
+
+[DUHS_2194] (Biological Molecules & Enzymes)
+Q: Which of the following is a ketotriose produced during respiration?
+Options: Glycerose | Glyceraldehyde | Dihydroxyacetone | Ribulose
+Answer: Dihydroxyacetone
+Explanation: Dihydroxyacetone is a ketotriose.
+
+----------------------------------------
+
+[DUHS_2195] (Biological Molecules & Enzymes)
+Q: In carbohydrates, the ratio of hydrogen to oxygen is generally:
+Options: 1:1 | 2:1 | 1:2 | 3:1
+Answer: 2:1
+Explanation: Carbohydrates generally have H:O = 2:1.
+
+----------------------------------------
+
+[DUHS_2196] (Biological Molecules & Enzymes)
+Q: Tetrose sugars are rare in nature but are found in some:
+Options: Plants | Bacteria | Animals | Fungi
+Answer: Bacteria
+Explanation: Tetroses occur in some bacteria.
+
+----------------------------------------
+
+[DUHS_2197] (Biological Molecules & Enzymes)
+Q: Which of the following is an example of an aldehyde?
+Options: Fructose | Sorbose | Galactose | Piscose
+Answer: Galactose
+Explanation: Galactose is an aldohexose.
+
+----------------------------------------
+
+[DUHS_2198] (Biological Molecules & Enzymes)
+Q: Which of the following statements about glucose is FALSE?
+Options: It is found in ripe fruits and honey. | It is an aldo-sugar. | It is a ketone. | It is found in all known polysaccharides in combined state.
+Answer: It is a ketone.
+Explanation: Glucose is an aldo sugar, not a ketone.
+
+----------------------------------------
+
+[DUHS_2199] (Biological Molecules & Enzymes)
+Q: D-Glucose and L-Glucose are examples of:
+Options: Structural isomers | Stereoisomers (mirror images) | Polymers | Oligosaccharides
+Answer: Stereoisomers (mirror images)
+Explanation: D and L forms are mirror-image stereoisomers.
+
+----------------------------------------
+
+[DUHS_2200] (Biological Molecules & Enzymes)
+Q: Why are L-sugars not digested or metabolized in the human body?
+Options: They have zero calories. | They are toxic. | Body enzymes are specific only to right-handed (D) sugars. | They are too large to pass through the gut.
+Answer: Body enzymes are specific only to right-handed (D) sugars.
+Explanation: Enzyme specificity prevents metabolism of L-sugars.
+
+----------------------------------------
+
+[DUHS_2201] (Biological Molecules & Enzymes)
+Q: Which sugar is used as an artificial sweetener for diabetic patients due to its inability to be metabolized?
+Options: D-Glucose | D-Fructose | Left-handed sugars (L-sugars) | Sucrose
+Answer: Left-handed sugars (L-sugars)
+Explanation: L-sugars are not metabolized and can act as artificial sweeteners.
+
+----------------------------------------
+
+[DUHS_2202] (Biological Molecules & Enzymes)
+Q: The covalent bond formed between two monosaccharides is called a:
+Options: Peptide linkage | Phosphodiester linkage | Glycosidic bond | Ester linkage
+Answer: Glycosidic bond
+Explanation: Monosaccharides join by glycosidic bonds.
+
+----------------------------------------
+
+[DUHS_2203] (Biological Molecules & Enzymes)
+Q: Which of the following is a nonreducing sugar?
+Options: Maltose | Lactose | Sucrose | Glucose
+Answer: Sucrose
+Explanation: Sucrose is nonreducing because both anomeric carbons are involved.
+
+----------------------------------------
+
+[DUHS_2204] (Biological Molecules & Enzymes)
+Q: Sucrose is a disaccharide composed of:
+Options: Glucose and galactose | Glucose and fructose | Two glucose units | Glucose and ribose
+Answer: Glucose and fructose
+Explanation: Sucrose = glucose + fructose.
+
+----------------------------------------
+
+[DUHS_2205] (Biological Molecules & Enzymes)
+Q: Why do plants transport sugar in the form of sucrose?
+Options: It is the sweetest sugar. | It is non-reducing and chemically nonreactive during transport. | It is a monosaccharide. | It gives a blue colour with iodine.
+Answer: It is non-reducing and chemically nonreactive during transport.
+Explanation: Sucrose is nonreducing and stable for transport.
+
+----------------------------------------
+
+[DUHS_2206] (Biological Molecules & Enzymes)
+Q: Amylopectin is a chain of glucose and is in hot water.
+Options: Straight; soluble | Branched; insoluble | Straight; insoluble | Branched; soluble
+Answer: Branched; insoluble
+Explanation: Amylopectin is branched and generally insoluble in hot water.
+
+----------------------------------------
+
+[DUHS_2207] (Biological Molecules & Enzymes)
+Q: Which polysaccharide gives a red colour with iodine?
+Options: Starch | Cellulose | Glycogen | Chitin
+Answer: Glycogen
+Explanation: Glycogen gives a red-brown color with iodine.
+
+----------------------------------------
+
+[DUHS_2208] (Biological Molecules & Enzymes)
+Q: Which of the following is the most abundant carbohydrate found in nature?
+Options: Starch | Glycogen | Cellulose | Chitin
+Answer: Cellulose
+Explanation: Cellulose is the most abundant natural carbohydrate.
+
+----------------------------------------
+
+[DUHS_2209] (Biological Molecules & Enzymes)
+Q: Cellulose is not digested in the human body because:
+Options: It is a straight-chain molecule. | It is highly insoluble. | It contains nitrogen. | Humans lack the specific enzymes to break it down.
+Answer: Humans lack the specific enzymes to break it down.
+Explanation: Humans lack cellulase.
+
+----------------------------------------
+
+[DUHS_2210] (Biological Molecules & Enzymes)
+Q: Chitin is a polymer of:
+Options: Glucose | N-acetyl glucosamine | Fructose | B and C
+Answer: N-acetyl glucosamine
+Explanation: Chitin is a polymer of N-acetylglucosamine.
+
+----------------------------------------
+
+[DUHS_2211] (Biological Molecules & Enzymes)
+Q: Which polysaccharide contains nitrogen for increased hydrogen bonding and strength?
+Options: Cellulose | Starch | Chitin | Glycogen
+Answer: Chitin
+Explanation: Chitin contains nitrogen, strengthening it.
+
+----------------------------------------
+
+[DUHS_2212] (Biological Molecules & Enzymes)
+Q: Pure and unmodified chitin is:
+Options: Hard and brittle | Translucent, pliable and resilient | Blue in colour | Found in the human liver
+Answer: Translucent, pliable and resilient
+Explanation: Pure chitin is flexible and resilient.
+
+----------------------------------------
+
+[DUHS_2213] (Biological Molecules & Enzymes)
+Q: The exoskeleton of insects contains chitin in a modified form combined with:
+Options: Proteinaceous matrix | Calcium carbonate | Lipids | Cellulose
+Answer: Proteinaceous matrix
+Explanation: Insect exoskeleton has chitin in a protein matrix.
+
+----------------------------------------
+
+[DUHS_2214] (Biological Molecules & Enzymes)
+Q: Which of the following does NOT give a colour with iodine?
+Options: Starch | Glycogen | Cellulose | Amylopectin
+Answer: Cellulose
+Explanation: Cellulose does not give an iodine color.
+
+----------------------------------------
+
+[DUHS_2215] (Biological Molecules & Enzymes)
+Q: Hemoglobin is composed of four chains: alpha chains and beta chains.
+Options: 1; 3 | 2; 2 | 4; 0 | 0; 4
+Answer: 2; 2
+Explanation: Hemoglobin has two alpha and two beta chains.
+
+----------------------------------------
+
+[DUHS_2216] (Biological Molecules & Enzymes)
+Q: In sickle-cell anaemia, which amino acid is replaced by valine at the sixth position of the hemoglobin chain?
+Options: Glycine | Alanine | Glutamic acid | Serine
+Answer: Glutamic acid
+Explanation: Glutamic acid is replaced by valine in HbS.
+
+----------------------------------------
+
+[DUHS_2217] (Biological Molecules & Enzymes)
+Q: Fibrous proteins are generally in water and perform roles.
+Options: Soluble; functional | Insoluble; structural | Soluble; structural | Insoluble; functional
+Answer: Insoluble; structural
+Explanation: Fibrous proteins are insoluble and structural.
+
+----------------------------------------
+
+[DUHS_2218] (Biological Molecules & Enzymes)
+Q: Which of the following is an example of a globular protein?
+Options: Keratin | Collagen | Hemoglobin | Silk
+Answer: Hemoglobin
+Explanation: Hemoglobin is a globular protein.
+
+----------------------------------------
+
+[DUHS_2219] (Biological Molecules & Enzymes)
+Q: Which protein provides elastic stabilization of myosin and actin filaments?
+Options: Tubulin | Titin | Fibrillin | Elastin
+Answer: Titin
+Explanation: Titin provides elastic stabilization in muscle sarcomeres.
+
+----------------------------------------
+
+[DUHS_2220] (Biological Molecules & Enzymes)
+Q: Mucoids is another name for:
+Options: Glycolipids | Glycoproteins | Lipoproteins | Nucleoproteins
+Answer: Glycoproteins
+Explanation: Mucoids are glycoproteins.
+
+----------------------------------------
+
+[DUHS_2221] (Biological Molecules & Enzymes)
+Q: Lipids contain a much ratio of oxygen than carbohydrates.
+Options: Higher | Lesser | Equal | Similar
+Answer: Lesser
+Explanation: Lipids have less oxygen than carbohydrates.
+
+----------------------------------------
+
+[DUHS_2222] (Biological Molecules & Enzymes)
+Q: Saturated acylglycerols (fats) usually contain fatty acids with:
+Options: One or more double bonds | No double bonds | Triple bonds | Nitrogen atoms
+Answer: No double bonds
+Explanation: Saturated fatty acids have no double bonds.
+
+----------------------------------------
+
+[DUHS_2223] (Biological Molecules & Enzymes)
+Q: Which of the following is an unsaturated fatty acid found in seeds?
+Options: Stearin | Linolin | Palmitic acid | B and C
+Answer: Linolin
+Explanation: Linoleic/linolenic acid is unsaturated and found in seeds.
+
+----------------------------------------
+
+[DUHS_2224] (Biological Molecules & Enzymes)
+Q: A phospholipid molecule is formed by replacing one fatty acid of a triglyceride with:
+Options: Glucose | Phosphate and choline | Another glycerol | Amino acid
+Answer: Phosphate and choline
+Explanation: A phosphate group plus choline replaces a fatty acid.
+
+----------------------------------------
+
+[DUHS_2225] (Biological Molecules & Enzymes)
+Q: In a phospholipid, the head containing phosphate and choline is while the fatty-acid tails are
+Options: Hydrophobic; hydrophilic | Hydrophilic; hydrophobic | Non-polar; polar | Insoluble; soluble
+Answer: Hydrophilic; hydrophobic
+Explanation: Phosphate head is hydrophilic; tails are hydrophobic.
+
+----------------------------------------
+
+[DUHS_2226] (Biological Molecules & Enzymes)
+Q: The principal source of superior machine lubricants is:
+Options: Beeswax | Sperm whales | Petroleum | Cutin
+Answer: Sperm whales
+Explanation: Spermaceti oil from sperm whales was historically used as a superior lubricant.
+
+----------------------------------------
+
+[DUHS_2227] (Biological Molecules & Enzymes)
+Q: Steroids contain a steroid nucleus made of carbon atoms arranged in rings.
+Options: 10;3 | 17;4 | 20;5 | 6;2
+Answer: 17;4
+Explanation: Steroid nucleus has 17 carbons in four rings.
+
+----------------------------------------
+
+[DUHS_2228] (Biological Molecules & Enzymes)
+Q: Prostaglandins are involved in:
+Options: Photosynthesis | Induction of labour and immunity | Transport of oxygen | Storage of glucose
+Answer: Induction of labour and immunity
+Explanation: Prostaglandins mediate labor, immunity, and inflammation.
+
+----------------------------------------
+
+[DUHS_2229] (Biological Molecules & Enzymes)
+Q: Phospholipids are related to vital cell functions such as:
+Options: Muscle contraction | Regulation of cell permeability | Synthesis of DNA | Digestion of food
+Answer: Regulation of cell permeability
+Explanation: Phospholipids are key membrane components regulating permeability.
+
+----------------------------------------
+
+[DUHS_2230] (Biological Molecules & Enzymes)
+Q: Stearin has the molecular formula:
+Options: C6H12O6 | C57H110O6 | C5H10O5 | C5H8
+Answer: C57H110O6
+Explanation: Stearin is a triglyceride with formula C57H110O6.
+
+----------------------------------------
+
+[DUHS_2231] (Biological Molecules & Enzymes)
+Q: Which lipid forms the protective coating (cuticle) on the leaves of plants?
+Options: Phospholipids | Waxes (cutin) | Terpenes | Steroids
+Answer: Waxes (cutin)
+Explanation: Cutin waxes form the plant cuticle.
+
+----------------------------------------
+
+[DUHS_2232] (Biological Molecules & Enzymes)
+Q: A nucleotide consists of three components: pentose sugar, nitrogenous base and:
+Options: Glycerol | Phosphate group | Amino group | Fatty acid
+Answer: Phosphate group
+Explanation: Nucleotide = sugar + base + phosphate.
+
+----------------------------------------
+
+[DUHS_2233] (Biological Molecules & Enzymes)
+Q: A nucleoside is a nucleotide without a:
+Options: Nitrogenous base | Pentose sugar | Phosphate group | Hydrogen bond
+Answer: Phosphate group
+Explanation: Nucleoside lacks phosphate.
+
+----------------------------------------
+
+[DUHS_2234] (Biological Molecules & Enzymes)
+Q: Which of the following is a double-ring purine base?
+Options: Cytosine | Thymine | Guanine | Uracil
+Answer: Guanine
+Explanation: Guanine is a purine with two rings.
+
+----------------------------------------
+
+[DUHS_2235] (Biological Molecules & Enzymes)
+Q: The distance (width) between the two helices of DNA is:
+Options: 10 Å | 20 Å | 34 Å | 2 Å
+Answer: 20 Å
+Explanation: DNA helix width is about 20 Å.
+
+----------------------------------------
+
+[DUHS_2236] (Biological Molecules & Enzymes)
+Q: Each turn of the DNA duplex consists of base pairs.
+Options: 5 | 10 | 20 | 100
+Answer: 10
+Explanation: One helical turn contains about 10 base pairs.
+
+----------------------------------------
+
+[DUHS_2237] (Biological Molecules & Enzymes)
+Q: The step in which gene information is copied into mRNA is called:
+Options: Translation | Transcription | Replication | Mutation
+Answer: Transcription
+Explanation: Transcription copies DNA into mRNA.
+
+----------------------------------------
+
+[DUHS_2238] (Biological Molecules & Enzymes)
+Q: Which type of RNA constitutes about 80% of the total RNA in a cell?
+Options: mRNA | tRNA | rRNA | None of the above
+Answer: rRNA
+Explanation: rRNA is the most abundant RNA.
+
+----------------------------------------
+
+[DUHS_2239] (Biological Molecules & Enzymes)
+Q: tRNA molecules are the smallest, consisting of nucleotides.
+Options: 3 to 4 | 70 to 90 | 1000+ | 20
+Answer: 70 to 90
+Explanation: tRNA has about 70-90 nucleotides.
+
+----------------------------------------
+
+[DUHS_2240] (Biological Molecules & Enzymes)
+Q: Cerebroside are conjugated molecules made of:
+Options: Lipids and proteins | Lipids and carbohydrates | Proteins and nucleic acids | Carbohydrates and proteins
+Answer: Lipids and carbohydrates
+Explanation: Cerebrosides are glycolipids.
+
+----------------------------------------
+
+[DUHS_2241] (Biological Molecules & Enzymes)
+Q: Messenger RNA (mRNA) length depends on the:
+Options: Size of the cell | Size of the gene | Number of ribosomes | Amount of tRNA available
+Answer: Size of the gene
+Explanation: mRNA length reflects the gene's coding sequence.
+
+----------------------------------------
+
+[DUHS_2242] (Biological Molecules & Enzymes)
+Q: Triplets of nucleotides on mRNA that encode one amino acid are called:
+Options: Anticodons | Codons | Genes | Promoters
+Answer: Codons
+Explanation: mRNA triplets are codons.
+
+----------------------------------------
+
+[DUHS_2243] (Biological Molecules & Enzymes)
+Q: Which base is present in RNA but NOT in DNA?
+Options: Adenine | Guanine | Cytosine | Uracil
+Answer: Uracil
+Explanation: Uracil replaces thymine in RNA.
+
+----------------------------------------
+
+[DUHS_2244] (Biological Molecules & Enzymes)
+Q: Glycoproteins (mucoids) perform functions in:
+Options: Transport of lipids | Antigens of blood groups | Storage of energy | Formation of chromosomes
+Answer: Antigens of blood groups
+Explanation: Glycoproteins act as blood group antigens.
+
+----------------------------------------
+
+[DUHS_2245] (Biological Molecules & Enzymes)
+Q: The phosphodiester bond links the 3' carbon of one sugar to the carbon of the next.
+Options: 1' | 3' | 5' | 2'
+Answer: 5'
+Explanation: Phosphodiester bonds link 3' to 5' carbons.
+
+----------------------------------------
+
+[DUHS_2246] (Biological Molecules & Enzymes)
+Q: Which of the following is a functional unit of hereditary material?
+Options: Nucleotide | Nucleoside | Gene | Codon
+Answer: Gene
+Explanation: The gene is the functional unit of heredity.
+
+----------------------------------------
+
+[DUHS_2247] (Biological Molecules & Enzymes)
+Q: A laboratory technician is tasked with identifying three unknown polysaccharide samples (X, Y and Z). After performing an iodine test, Sample X turns blue, Sample Y turns red and Sample Z shows no colour change. Based on these results, identify the samples correctly:
+Options: X: Glycogen; Y: Starch; Z: Cellulose | X: Cellulose; Y: Glycogen; Z: Starch | X: Starch; Y: Glycogen; Z: Cellulose | X: Starch; Y: Cellulose; Z: Glycogen
+Answer: X: Starch; Y: Glycogen; Z: Cellulose
+Explanation: Starch gives blue, glycogen red, cellulose no color with iodine.
+
+----------------------------------------
+
+[DUHS_2248] (Biological Molecules & Enzymes)
+Q: Which of the following statements about prostaglandins is NOT correct?
+Options: They act as local hormones in mammalian tissues. | They are synthesized from arachidonic acid. | They have uniform effects on blood pressure in all tissues. | They are involved in inflammation and pain sensation.
+Answer: They have uniform effects on blood pressure in all tissues.
+Explanation: Prostaglandin effects vary by tissue.
+
+----------------------------------------
+
+[DUHS_2249] (Biological Molecules & Enzymes)
+Q: A protein consists of 150 amino acids. What will be the approximate number of nucleotides in the corresponding mRNA?
+Options: 150 | 449 | 450 | 451
+Answer: 450
+Explanation: 150 amino acids require about 150 codons = 450 nucleotides.
+
+----------------------------------------
+
+[DUHS_2250] (Biological Molecules & Enzymes)
+Q: Which of the following correctly matches an RNA type with its characteristic?
+Options: mRNA - Largest proportion of total RNA | rRNA - Platform for protein synthesis | tRNA - Contains codons | rRNA - Smallest RNA molecule
+Answer: rRNA - Platform for protein synthesis
+Explanation: rRNA forms the ribosomal platform for translation.
+
+----------------------------------------
+
+[DUHS_2251] (Biological Molecules & Enzymes)
+Q: Which of the following is NOT true about rRNA?
+Options: It is transcribed from DNA. | It is similar in sequence from bacteria to higher organisms. | It carries amino acids to the ribosome. | It forms ribosomal subunits with proteins.
+Answer: It carries amino acids to the ribosome.
+Explanation: tRNA carries amino acids, not rRNA.
+
+----------------------------------------
+
+[DUHS_2252] (Biological Molecules & Enzymes)
+Q: All of the following compounds can combine with phosphatidic acid to form phospholipids EXCEPT:
+Options: Choline | Ethanolamine | Glycine | Serine
+Answer: Glycine
+Explanation: Glycine is not a standard phospholipid head group here.
+
+----------------------------------------
+
+[DUHS_2253] (Biological Molecules & Enzymes)
+Q: Phosphatidic acid is most structurally similar to:
+Options: Monoglyceride | Diglyceride | Triglyceride | Sterol
+Answer: Diglyceride
+Explanation: Phosphatidic acid is a diacylglycerol phosphate.
+
+----------------------------------------
+
+[DUHS_2254] (Biological Molecules & Enzymes)
+Q: Which of the following statements about triglycerides is correct?
+Options: They contain free hydroxyl (-OH) groups. | They are charged molecules. | They are also called neutral lipids. | They contain only one fatty-acid chain.
+Answer: They are also called neutral lipids.
+Explanation: Triglycerides are neutral lipids.
+
+----------------------------------------
+
+[DUHS_2255] (Biological Molecules & Enzymes)
+Q: The glycosidic linkage in lactose is formed between:
+Options: C-1 of glucose and C-4 of galactose | C-1 of galactose and C-4 of glucose | C-2 of galactose and C-4 of glucose | C-1 of galactose and C-6 of glucose
+Answer: C-1 of galactose and C-4 of glucose
+Explanation: Lactose is galactose beta-1,4 linked to glucose.
+
+----------------------------------------
+
+[DUHS_2256] (Biological Molecules & Enzymes)
+Q: All of the following statements about maltose are correct EXCEPT:
+Options: It is commonly known as malt sugar. | It is found in germinating seeds. | It is formed by a condensation reaction. | It contains a beta (1→4) glycosidic linkage.
+Answer: It contains a beta (1→4) glycosidic linkage.
+Explanation: Maltose has an alpha(1→4) linkage.
+
+----------------------------------------
+
+[DUHS_2257] (Biological Molecules & Enzymes)
+Q: Artificial sweeteners are often used by diabetic patients. Their effectiveness is mainly due to:
+Options: Their rapid metabolism into glucose | Their inability to bind with digestive enzymes | Their conversion into insulin | Their storage as glycogen
+Answer: Their inability to bind with digestive enzymes
+Explanation: They are not metabolized because enzymes do not act on them.
+
+----------------------------------------
+
+[DUHS_2258] (Biological Molecules & Enzymes)
+Q: Which statement correctly describes a property of water?
+Options: A relatively large amount of heat is needed to increase its temperature. | At normal room temperature, its molecules are bound together by ionic bonds. | The highest density of water occurs below its freezing point. | Water acts as a solvent for non-polar molecules.
+Answer: A relatively large amount of heat is needed to increase its temperature.
+Explanation: Water has high specific heat.
+
+----------------------------------------
+
+[DUHS_2259] (Biological Molecules & Enzymes)
+Q: In mammalian cells, which molecule is present in the least percentage?
+Options: RNA | Protein | DNA | Lipids
+Answer: DNA
+Explanation: DNA is present in the smallest percentage among these.
+
+----------------------------------------
+
+[DUHS_2260] (Biological Molecules & Enzymes)
+Q: Which of the following biological molecules releases the highest energy per gram?
+Options: Carbohydrates | Lipids | Proteins | Water
+Answer: Lipids
+Explanation: Lipids yield the most energy per gram.
+
+----------------------------------------
+
+[DUHS_2362] (Biological Molecules & Enzymes)
+Q: An enzyme that works outside the cell where it was produced is called:
+Options: A. Endo-enzyme | B. Apo-enzyme | C. Exo-enzyme | D. Both B & C
+Answer: C. Exo-enzyme
+Explanation: Exo-enzymes function extracellularly (e.g., digestive enzymes secreted into the gut).
+
+----------------------------------------
+
+[DUHS_2363] (Biological Molecules & Enzymes)
+Q: Which statement about enzyme size is correct?
+Options: A. Enzymes are smaller than their substrates | B. Enzymes and substrates are roughly the same size | C. Enzymes are much larger than the substrate | D. All
+Answer: C. Enzymes are much larger than the substrate
+Explanation: Enzymes are large macromolecular proteins, whereas their specific substrates are typically much smaller molecules.
+
+----------------------------------------
+
+[DUHS_2364] (Biological Molecules & Enzymes)
+Q: Which ion acts as an inorganic activator for enzyme activity?
+Options: A. Fe3+ | B. Cl- | C. Na+ | D. SO42-
+Answer: B. Cl-
+Explanation: Chloride ions (Cl-) act as activators for specific enzymes such as salivary amylase.
+
+----------------------------------------
+
+[DUHS_2365] (Biological Molecules & Enzymes)
+Q: All of the following affect enzyme activity EXCEPT:
+Options: A. Temperature | B. pH | C. Enzyme concentration | D. Atmospheric pressure
+Answer: D. Atmospheric pressure
+Explanation: Enzyme activity is influenced by temperature, pH, and concentrations of enzyme/substrate, but not by standard atmospheric pressure.
+
+----------------------------------------
+
+[DUHS_2366] (Biological Molecules & Enzymes)
+Q: The three-dimensional globular shape of an enzyme specifically reacts with:
+Options: A. Product | B. Co-factor | C. Substrate | D. Activator
+Answer: C. Substrate
+Explanation: The 3D conformation creates an active site that specifically binds and reacts with the substrate.
+
+----------------------------------------
+
+[DUHS_2367] (Biological Molecules & Enzymes)
+Q: The charge and shape of the active site are determined by:
+Options: A. Substrate density | B. Specific amino acids in the polypeptide chain | C. Atmospheric pressure | D. Presence of water
+Answer: B. Specific amino acids in the polypeptide chain
+Explanation: The specific sequence and R-groups of amino acids determine the precise charge and spatial configuration of the active site.
+
+----------------------------------------
+
+[DUHS_2368] (Biological Molecules & Enzymes)
+Q: The region of the active site that makes temporary bonds with the substrate is the:
+Options: A. Catalytic site | B. Binding site | C. Allosteric site | D. Prosthetic site
+Answer: B. Binding site
+Explanation: The binding site recognizes and anchors the substrate via temporary bonds, while the catalytic site carries out the reaction.
+
+----------------------------------------
+
+[DUHS_2369] (Biological Molecules & Enzymes)
+Q: An enzyme made of both protein and non-protein parts is known as:
+Options: A. Simple enzyme | B. Conjugated enzyme | C. Ribozyme | D. Both B & C
+Answer: B. Conjugated enzyme
+Explanation: Conjugated enzymes (holoenzymes) consist of a protein part (apoenzyme) and a non-protein co-factor.
+
+----------------------------------------
+
+[DUHS_2370] (Biological Molecules & Enzymes)
+Q: Which co-factor is detachable and inorganic?
+Options: A. Co-enzymes | B. Activators | C. Prosthetic groups | D. Holoenzymes
+Answer: B. Activators
+Explanation: Inorganic ions that detach easily are called activators.
+
+----------------------------------------
+
+[DUHS_2371] (Biological Molecules & Enzymes)
+Q: Co-enzymes like NAD and FAD are derivatives of:
+Options: A. Proteins | B. Vitamins like nicotine or flavin | C. Nucleic acids | D. All
+Answer: B. Vitamins like nicotine or flavin
+Explanation: Many coenzymes are organic molecules derived from vitamins (e.g., niacin in NAD, riboflavin in FAD).
+
+----------------------------------------
+
+[DUHS_2372] (Biological Molecules & Enzymes)
+Q: A prosthetic group is characterized by being:
+Options: A. Inorganic and detachable | B. Organic and detachable | C. Covalently and permanently bonded | D. Part of the catalytic site only
+Answer: C. Covalently and permanently bonded
+Explanation: Prosthetic groups are tightly, often covalently, bound non-protein molecules.
+
+----------------------------------------
+
+[DUHS_2373] (Biological Molecules & Enzymes)
+Q: Mg-containing porphyrin of chlorophyll is an example of:
+Options: A. Co-enzyme | B. Activator | C. Prosthetic group | D. Apo-enzyme
+Answer: C. Prosthetic group
+Explanation: Magnesium porphyrin rings act as prosthetic groups in chlorophyll-protein complexes.
+
+----------------------------------------
+
+[DUHS_2374] (Biological Molecules & Enzymes)
+Q: An inactive enzyme consisting only of the protein chain is called:
+Options: A. Holoenzyme | B. Apo-enzyme | C. Co-factor | D. Activator
+Answer: B. Apo-enzyme
+Explanation: The protein portion alone, which is inactive without its co-factor, is the apoenzyme.
+
+----------------------------------------
+
+[DUHS_2376] (Biological Molecules & Enzymes)
+Q: In E + S -> EP -> E + P, 'EP' represents:
+Options: A. Enzyme-substrate complex | B. Enzyme-product complex | C. End product | D. Effective potential
+Answer: B. Enzyme-product complex
+Explanation: EP represents the enzyme-product complex formed after catalysis before product release.
+
+----------------------------------------
+
+[DUHS_2377] (Biological Molecules & Enzymes)
+Q: The Lock and Key model was proposed by Emil Fischer in:
+Options: A. 1878 | B. 1894 | C. 1959 | D. 1980
+Answer: B. 1894
+Explanation: Emil Fischer proposed the lock-and-key model of enzyme specificity in 1894.
+
+----------------------------------------
+
+[DUHS_2378] (Biological Molecules & Enzymes)
+Q: According to the Lock and Key model, the active site is:
+Options: A. Flexible | B. Rigid | C. Non-specific | D. Only in apo-enzymes
+Answer: B. Rigid
+Explanation: The lock and key model assumes a rigid, pre-formed active site structure.
+
+----------------------------------------
+
+[DUHS_2379] (Biological Molecules & Enzymes)
+Q: Which model suggests that the enzyme changes shape slightly when the substrate binds?
+Options: A. Lock and Key model | B. Induced fit model | C. Feedback model | D. Allosteric model
+Answer: B. Induced fit model
+Explanation: Daniel Koshland's induced fit model proposes that the active site molds itself around the substrate.
+
+----------------------------------------
+
+[DUHS_2380] (Biological Molecules & Enzymes)
+Q: Activation energy is defined as:
+Options: A. Energy released after a reaction | B. Minimum energy required to start a chemical transformation | C. Energy stored in the ES complex | D. Kinetic energy of the product
+Answer: B. Minimum energy required to start a chemical transformation
+Explanation: Activation energy is the energy barrier that reactant molecules must overcome to react.
+
+----------------------------------------
+
+[DUHS_2381] (Biological Molecules & Enzymes)
+Q: Living systems use enzymes to lower activation energy because:
+Options: A. High heat would damage biomolecules | B. Cells have no kinetic energy | C. Pressure is too high | D. Substrates are too large
+Answer: B
+Explanation: Enzymes lower activation energy so biochemical reactions proceed rapidly at body temperatures without thermal damage.
+
+----------------------------------------
+
+[DUHS_2382] (Biological Molecules & Enzymes)
+Q: Enzymes never alter the ___ of a reaction.
+Options: A. Rate | B. Equilibrium | C. Activation energy | D. Transition state
+Answer: A
+Explanation: Enzymes accelerate the rate of reaching equilibrium, but they do not change the thermodynamic equilibrium constant.
+
+----------------------------------------
+
+[DUHS_2383] (Biological Molecules & Enzymes)
+Q: Which statements are true? I. Enzymes are proteins. II. Enzymes increase effective collisions. III. Enzymes are destroyed at 0°C. IV. Enzymes remain unchanged after a reaction.
+Options: A. I, II and IV | B. I and IV only | C. II and III only | D. All of these
+Answer: B
+Explanation: Enzymes are proteins (mostly) and remain unchanged after catalyzing reactions. Low temperatures inactive them temporarily, not destroy them.
+
+----------------------------------------
+
+[DUHS_2384] (Biological Molecules & Enzymes)
+Q: The rate of enzyme activity is measured as:
+Options: A. Amount of enzyme per second | B. Quantity of substrate transformed into product per unit time | C. Temperature increase per minute | D. Substrate concentration per litre
+Answer: A
+Explanation: Reaction rate is quantified by substrate disappearance or product formation per unit time.
+
+----------------------------------------
+
+[DUHS_2385] (Biological Molecules & Enzymes)
+Q: If temperature increases from 20°C to 30°C within the optimum range, the rate of reaction:
+Options: A. Stays the same | B. Doubles | C. Halves | D. Stops
+Answer: B
+Explanation: According to Q10 temperature coefficient rules, enzyme reaction rates generally double for every 10°C rise within the optimal range.
+
+----------------------------------------
+
+[DUHS_2386] (Biological Molecules & Enzymes)
+Q: At 0°C, human enzymes are:
+Options: A. Destroyed | B. Denatured | C. Reduced to minimum activity but not destroyed | D. At their optimum
+Answer: B
+Explanation: At freezing temperatures, enzymes have minimal kinetic energy and activity, but their structure is preserved.
+
+----------------------------------------
+
+[DUHS_2387] (Biological Molecules & Enzymes)
+Q: Bacteria in hot springs have an optimum temperature of:
+Options: A. 37°C | B. 50°C | C. 70°C or higher | D. 100°C
+Answer: C
+Explanation: Thermophilic bacteria thrive and have enzymes adapted to high temperatures (70°C or higher).
+
+----------------------------------------
+
+[DUHS_2388] (Biological Molecules & Enzymes)
+Q: A slight change in pH causes ___ of amino-acid side chains.
+Options: A. Denaturation | B. Ionization | C. Coiling | D. Covalent bonding
+Answer: C
+Explanation: Changes in hydrogen ion concentration alter the ionization state of charged amino acid side chains in the active site.
+
+----------------------------------------
+
+[DUHS_2389] (Biological Molecules & Enzymes)
+Q: The optimum pH for pepsin is:
+Options: A. 1.4 | B. 7.0 | C. 8.5 | D. 2.5
+Answer: B
+Explanation: Pepsin operates efficiently in the highly acidic gastric juice around pH 1.4 - 2.0.
+
+----------------------------------------
+
+[DUHS_2390] (Biological Molecules & Enzymes)
+Q: The optimum pH for salivary amylase is:
+Options: A. 1.4-2.5 | B. 7-8 | C. 8.5 | D. 9.5
+Answer: B
+Explanation: Salivary amylase has an optimum pH near neutrality (6.8 to 7.0/8.0).
+
+----------------------------------------
+
+[DUHS_2391] (Biological Molecules & Enzymes)
+Q: Which enzyme works at the highly alkaline pH of 8.5?
+Options: A. Pepsin | B. Salivary amylase | C. Pancreatic enzymes | D. HCl
+Answer: C
+Explanation: Pancreatic and intestinal enzymes function in alkaline environments (pH around 8.0-8.5).
+
+----------------------------------------
+
+[DUHS_2392] (Biological Molecules & Enzymes)
+Q: If enzyme concentration is increased while substrate concentration is very high:
+Options: A. The rate remains constant | B. The rate increases | C. The rate decreases | D. The enzyme becomes denatured
+Answer: B
+Explanation: With abundant substrate, adding more enzyme increases the rate of reaction proportionally.
+
+----------------------------------------
+
+[DUHS_2393] (Biological Molecules & Enzymes)
+Q: Which is NOT a reason for the retarding effect at a very high substrate concentration?
+Options: A. Higher substrate concentration than enzyme concentration | B. Accumulation of end product | C. High pH levels | D. Saturation of active sites
+Answer: C
+Explanation: High pH levels are unrelated to substrate saturation effects.
+
+----------------------------------------
+
+[DUHS_2394] (Biological Molecules & Enzymes)
+Q: Substances that decrease enzyme activity are called:
+Options: A. Activators | B. Inhibitors | C. Co-factors | D. Pro-enzymes
+Answer: B
+Explanation: Inhibitors slow down or stop enzyme-catalyzed reactions.
+
+----------------------------------------
+
+[DUHS_2395] (Biological Molecules & Enzymes)
+Q: Competitive inhibitors bind to the:
+Options: A. Allosteric site | B. Active site | C. Co-factor | D. ES complex only
+Answer: B
+Explanation: Competitive inhibitors structurally resemble the substrate and bind directly to the active site.
+
+----------------------------------------
+
+[DUHS_2396] (Biological Molecules & Enzymes)
+Q: Penicillin is a competitive inhibitor that blocks:
+Options: A. Viral DNA construction | B. Bacterial cell-wall construction | C. Fungal spores | D. Protein synthesis
+Answer: B
+Explanation: Penicillin inhibits bacterial enzymes responsible for cell-wall peptidoglycan synthesis.
+
+----------------------------------------
+
+[DUHS_2397] (Biological Molecules & Enzymes)
+Q: Competitive inhibition can be overcome by:
+Options: A. Increasing enzyme concentration | B. Increasing substrate concentration | C. Decreasing temperature | D. Changing pH to 1.4
+Answer: B
+Explanation: Raising substrate concentration outcompetes the inhibitor for access to active sites.
+
+----------------------------------------
+
+[DUHS_2398] (Biological Molecules & Enzymes)
+Q: Non-competitive inhibitors bind to the:
+Options: A. Catalytic site | B. Allosteric site | C. Binding site | D. Substrate
+Answer: B
+Explanation: Non-competitive inhibitors bind to allosteric sites, altering enzyme conformation.
+
+----------------------------------------
+
+[DUHS_2399] (Biological Molecules & Enzymes)
+Q: Uncompetitive inhibition is also known as:
+Options: A. Feedback inhibition | B. Anticompetitive inhibition | C. Allosteric activation | D. Reversible inhibition
+Answer: B
+Explanation: Uncompetitive inhibition binds only to the enzyme-substrate complex.
+
+----------------------------------------
+
+[DUHS_2400] (Biological Molecules & Enzymes)
+Q: Feedback inhibition is a major control mechanism, especially for:
+Options: A. Increasing temperature | B. Drug discovery | C. Permanent denaturation | D. Creating prosthetic groups
+Answer: B
+Explanation: Feedback inhibition regulates metabolic pathways (or studied in drug discovery/metabolic regulation).
+
+----------------------------------------
+
+[DUHS_2401] (Biological Molecules & Enzymes)
+Q: Where does the end product bind in feedback inhibition?
+Options: A. Active site of the last enzyme | B. Allosteric site of the first enzyme | C. Substrate itself | D. Ribosomes
+Answer: B
+Explanation: The end product binds allosterically to the first enzyme in the pathway to inhibit it.
+
+----------------------------------------
+
+[DUHS_2402] (Biological Molecules & Enzymes)
+Q: Which best describes the binding site of an enzyme?
+Options: A. Region where chemical transformation occurs | B. Region whose amino acids make temporary bonds with the substrate | C. Permanent attachment site for prosthetic groups | D. Site where allosteric inhibitors bind
+Answer: B
+Explanation: The binding site recognizes and holds the substrate in place.
+
+----------------------------------------
+
+[DUHS_2403] (Biological Molecules & Enzymes)
+Q: An enzyme that needs a non-protein part but is missing it is called:
+Options: A. Holoenzyme | B. Co-factor | C. Apo-enzyme | D. Activator
+Answer: C
+Explanation: An apoenzyme lacks its essential non-protein co-factor.
+
+----------------------------------------
+
+[DUHS_2404] (Biological Molecules & Enzymes)
+Q: In E + S -> ES -> EP -> E + P what happens to the enzyme's quantity and shape?
+Options: A. Both remain the same before and after | B. Quantity remains the same, but shape is permanently altered | C. Quantity decreases | D. Shape remains the same, but quantity increases
+Answer: A
+Explanation: Enzymes act as catalysts and are regenerated unchanged at the end of the reaction.
+
+----------------------------------------
+
+[DUHS_2405] (Biological Molecules & Enzymes)
+Q: Sulphonamides are examples of:
+Options: A. Competitive inhibitors | B. Non-competitive inhibitors | C. Uncompetitive inhibitors | D. Activators
+Answer: A
+Explanation: Sulfa drugs act as competitive inhibitors in bacterial folic acid synthesis.
+
+----------------------------------------
+
+[DUHS_2406] (Biological Molecules & Enzymes)
+Q: Co-enzymes are mostly derived from:
+Options: A. Minerals | B. Vitamins | C. Carbohydrates | D. Both A & B
+Answer: B
+Explanation: Coenzymes are organic molecules frequently derived from vitamins.
+
+----------------------------------------
+
+[DUHS_2407] (Biological Molecules & Enzymes)
+Q: A prosthetic group is attached to an enzyme by:
+Options: A. Ionic bonds | B. Hydrogen bonds | C. Covalent bonds | D. Hydrophobic interactions
+Answer: C
+Explanation: Prosthetic groups are tightly bound, often via covalent bonds.
+
+----------------------------------------
+
+[DUHS_2408] (Biological Molecules & Enzymes)
+Q: All are true about competitive inhibitors EXCEPT:
+Options: A. They are structurally similar to the substrate | B. They bind to the allosteric site | C. Their effect is reduced by increasing substrate concentration | D. They are usually temporary and reversible
+Answer: B
+Explanation: Competitive inhibitors bind to the active site, not the allosteric site.
+
+----------------------------------------
+
+[DUHS_2409] (Biological Molecules & Enzymes)
+Q: A researcher increases substrate concentration and the reaction rate increases, overcoming the inhibitor. Which type of inhibition is involved?
+Options: A. Irreversible non-competitive inhibition | B. Competitive inhibition | C. Feedback inhibition | D. Allosteric inhibition
+Answer: B
+Explanation: Reversible competitive inhibition can be overcome by high substrate concentrations.
+
+----------------------------------------
+
+[DUHS_2410] (Biological Molecules & Enzymes)
+Q: Malonate is a competitive inhibitor of:
+Options: A. Aldolase | B. Succinate dehydrogenase | C. Carbonic anhydrase | D. Hexokinase
+Answer: B
+Explanation: Malonate competitively inhibits succinate dehydrogenase in the Krebs cycle.
+
+----------------------------------------
+
+[DUHS_2411] (Biological Molecules & Enzymes)
+Q: In competitive inhibition, the level of inhibition depends on:
+Options: A. Temperature | B. Relative concentrations of substrate and inhibitor | C. Molecular weight of the apoenzyme | D. Disulphide bridges
+Answer: B
+Explanation: The degree of competitive inhibition depends on the relative concentrations of substrate and inhibitor.
+
+----------------------------------------
+
+[DUHS_2412] (Biological Molecules & Enzymes)
+Q: Enzymes lower activation energy by:
+Options: A. Increasing cell temperature | B. Changing the equilibrium point | C. Stabilizing the transition state | D. Decreasing molecular collisions
+Answer: C
+Explanation: Enzymes stabilize the transition state intermediate, lowering the activation energy requirement.
+
+----------------------------------------
+
+[DUHS_2413] (Biological Molecules & Enzymes)
+Q: Which part of an enzyme is actually responsible for the chemical transformation of the substrate?
+Options: A. Binding site | B. Allosteric site | C. Catalytic site | D. Prosthetic group
+Answer: C
+Explanation: The catalytic site performs the actual chemical transformation of bound substrates.
+
+----------------------------------------
+
+[DUHS_2414] (Biological Molecules & Enzymes)
+Q: Which of the following is NOT true about co-enzymes?
+Options: A. They are organic molecules | B. They are often vitamin derivatives | C. They are permanently bonded to the enzyme | D. NAD and FAD are examples
+Answer: C
+Explanation: Coenzymes are loosely/detachably bound, unlike permanently bonded prosthetic groups.
+
+----------------------------------------
+
+[DUHS_2415] (Biological Molecules & Enzymes)
+Q: A metabolic pathway gets shut down when the final product binds to the allosteric site of the first enzyme. This process is called:
+Options: A. Competitive inhibition | B. Feedback inhibition | C. Activation | D. Uncompetitive inhibition
+Answer: B
+Explanation: Feedback inhibition regulates metabolic pathways through allosteric end-product binding.
+
+----------------------------------------
+
+[DUHS_2418] (Biological Molecules & Enzymes)
+Q: If an enzyme needs a non-protein part to work, what is the proper term for its complete working form?
+Options: A. Simple enzyme | B. Apoenzyme | C. Holoenzyme | D. Ribozyme
+Answer: C
+Explanation: A complete, catalytically active conjugated enzyme is called a holoenzyme.
+
+----------------------------------------
+
+[DUHS_2419] (Biological Molecules & Enzymes)
+Q: What is the main functional difference between the binding site and the catalytic site inside the active site?
+Options: A. The binding site makes the product, while the catalytic site holds the substrate | B. The binding site attaches to the substrate, while the catalytic site performs the chemical change | C. The binding site is permanent, while the catalytic site can come off | D. The binding site is only found in apoenzymes
+Answer: B
+Explanation: The binding site anchors the substrate, whereas the catalytic site executes the reaction.
+
+----------------------------------------
+
+[DUHS_2420] (Biological Molecules & Enzymes)
+Q: How is a prosthetic group different from a co-enzyme?
+Options: A. A prosthetic group is loosely attached, while a co-enzyme is permanent | B. A prosthetic group is inorganic, while a co-enzyme is always organic | C. A prosthetic group is covalently attached permanently, while a co-enzyme can detach | D. There is no difference because both are inorganic activators
+Answer: C
+Explanation: Prosthetic groups are permanently and tightly bound, whereas coenzymes detach after the reaction.
+
+----------------------------------------
+
+[DUHS_2422] (Biological Molecules & Enzymes)
+Q: How do irreversible non-competitive inhibitors, such as heavy-metal ions, work?
+Options: A. They resemble the substrate | B. They break disulphide bridges and block -SH groups | C. They raise the pH of the active site | D. They act as loose co-factors
+Answer: B
+Explanation: Heavy metal ions react with sulfhydryl (-SH) groups and disrupt disulfide linkages, permanently denaturing enzymes.
+
+----------------------------------------
+
+[DUHS_2423] (Biological Molecules & Enzymes)
+Q: Feedback inhibition is basically a type of:
+Options: A. Irreversible competitive inhibition | B. Reversible non-competitive inhibition | C. Permanent prosthetic attachment | D. Inorganic activation
+Answer: B
+Explanation: Feedback inhibition is typically a reversible allosteric non-competitive inhibition mechanism.
+
+----------------------------------------
+
+[DUHS_2424] (Biological Molecules & Enzymes)
+Q: Which statements are true? I. Enzymes get used up in reactions. II. Enzymes change the equilibrium of a reaction. III. Enzymes are sensitive to pH. IV. Enzymes are highly specific.
+Options: A. I and II | B. III and IV | C. II and III | D. I, III and IV
+Answer: B
+Explanation: Enzymes are sensitive to pH (III) and highly specific (IV). They are not used up and do not change equilibrium.
+
+----------------------------------------
+
+[DUHS_2425] (Biological Molecules & Enzymes)
+Q: Which of the following statements is true about enzyme-catalysed reactions?
+Options: A. The reaction is faster than the same reaction in the absence of the enzyme | B. The free-energy change is opposite to that of the reaction in the absence of the enzyme | C. The reaction always proceeds towards chemical equilibrium | D. Both A and B
+Answer: A
+Explanation: Enzymes accelerate reaction velocity compared to uncatalyzed reactions.
+
+----------------------------------------
+
+[DUHS_2426] (Biological Molecules & Enzymes)
+Q: The active site of an enzyme is the region that:
+Options: A. Binds allosteric regulators of the enzyme | B. Is involved in the catalytic reaction of the enzyme | C. Binds the products of the catalytic reaction | D. Is inhibited by the presence of a co-enzyme or co-factor
+Answer: B
+Explanation: The active site directly binds and catalytically transforms substrates.
+
+----------------------------------------
+
+[DUHS_2427] (Biological Molecules & Enzymes)
+Q: According to the induced fit hypothesis of enzyme catalysis, which of the following is correct?
+Options: A. Binding of the substrate depends on the shape of the active site | B. Some enzymes change their structure when activators bind | C. A competitive inhibitor can outcompete the substrate for the active site | D. Binding of the substrate changes the shape of the enzyme's active site
+Answer: D
+Explanation: Substrate binding induces a conformational change in the enzyme's active site.
+
+----------------------------------------
+
+[DUHS_2428] (Biological Molecules & Enzymes)
+Q: Increasing substrate concentration in an enzymatic reaction could overcome:
+Options: A. Denaturation of the enzyme | B. Allosteric inhibition | C. Competitive inhibition | D. Saturation of enzyme activity
+Answer: C
+Explanation: Competitive inhibition is surmountable by increasing substrate concentration.
+
+----------------------------------------
+
+[DUHS_2429] (Biological Molecules & Enzymes)
+Q: Competitive inhibitors block the entry of a substrate into the active site of an enzyme. This primarily depends on which property of the active site?
+Options: A. The ability of an enzyme to form a template for holding and joining molecules | B. The enzyme's ability to stretch reactants and move them towards a transition state | C. The enzyme providing an appropriate microenvironment conducive to a reaction | D. The enzyme forming covalent bonds with reactants
+Answer: C
+Explanation: Complementary shape and chemical microenvironment allow specific competitive binding.
+
+----------------------------------------
+
+[DUHS_2430] (Biological Molecules & Enzymes)
+Q: A series of enzymes catalyses the reaction X -> Y -> Z -> A. Product A binds to the enzyme that converts X to Y at a site other than the active site and decreases its activity. What is substance X?
+Options: A. A co-enzyme | B. An allosteric inhibitor | C. A substrate | D. An intermediate
+Answer: C
+Explanation: Substance X acts as the initial substrate for the first enzyme in the pathway.
+
+----------------------------------------
+
+[DUHS_2431] (Biological Molecules & Enzymes)
+Q: If an enzyme is added to a solution in which its substrate and product are already at equilibrium, what will occur?
+Options: A. Additional product will be formed | B. Additional substrate will be formed | C. The free energy of the system will change | D. Nothing; the reaction will remain at equilibrium
+Answer: D
+Explanation: Enzymes do not alter chemical equilibrium; if a system is already at equilibrium, net conversion remains zero.
+
+----------------------------------------
+
+[DUHS_2432] (Biological Molecules & Enzymes)
+Q: What is the mechanism of action of enzymes?
+Options: A. They act upon substrate molecules to release new substrate molecules | B. They increase activation energy | C. They decrease activation energy | D. They break product molecules to release new products
+Answer: C
+Explanation: Enzymes lower the activation energy required for reactions.
+
+----------------------------------------
+
+[DUHS_2433] (Biological Molecules & Enzymes)
+Q: A researcher observes that adding more substrate does not restore the maximum velocity of an enzyme-catalysed reaction inhibited by a compound. Which statement best explains this observation?
+Options: A. The inhibitor binds reversibly to the enzyme's active site | B. The inhibitor increases the affinity of the enzyme for the substrate | C. The inhibitor binds to a site other than the active site and alters enzyme conformation | D. The inhibitor is a co-enzyme required for catalytic activity
+Answer: C
+Explanation: This describes non-competitive/allosteric inhibition where Vmax cannot be reached regardless of substrate concentration.
+
+----------------------------------------
+
+[DUHS_2434] (Biological Molecules & Enzymes)
+Q: The covalently bonded non-protein part of an enzyme is called:
+Options: A. Activator | B. Prosthetic group | C. Co-enzyme | D. All
+Answer: B
+Explanation: A tightly or covalently bound non-protein group is a prosthetic group.
+
+----------------------------------------
+
+[DUHS_2435] (Biological Molecules & Enzymes)
+Q: Which of the following statements is incorrect with reference to enzyme action?
+Options: A. The substrate binds with the enzyme at its active site | B. A non-competitive inhibitor binds the enzyme at a site distinct from the active site | C. Addition of a large amount of succinate does not reverse the inhibition of succinate dehydrogenase by malonate | D. Malonate is a competitive inhibitor of succinate dehydrogenase
+Answer: C
+Explanation: Statement C is incorrect because malonate is a competitive inhibitor, meaning its inhibition CAN be reversed by adding excess succinate.
+
+----------------------------------------
+
+[DUHS_2436] (Biological Molecules & Enzymes)
+Q: The binding site for a substrate on an enzyme is the:
+Options: A. Regulatory site | B. Passive site | C. Active site | D. Both A & C
+Answer: C
+Explanation: The active site contains both binding and catalytic sub-regions.
+
+----------------------------------------
+
+[DUHS_2437] (Biological Molecules & Enzymes)
+Q: Ribozymes are the only biocatalysts that are made up of:
+Options: A. DNA | B. RNA | C. Protein | D. Both A & B
+Answer: B
+Explanation: Ribozymes are catalytic RNA molecules.
+
+----------------------------------------
+
+[DUHS_2438] (Biological Molecules & Enzymes)
+Q: The induced fit model differs from the Lock and Key model because the enzyme in this model:
+Options: A. Has a rigid and fixed active site | B. Changes shape to fit the substrate | C. Is non-specific in its action | D. Is denatured during the reaction
+Answer: B
+Explanation: The induced fit model features a flexible active site that changes shape upon substrate binding.
+
+----------------------------------------
+
+[DUHS_2439] (Biological Molecules & Enzymes)
+Q: The reaction rate of salivary amylase with starch decreases as the concentration of chloride ions is reduced. What is the role of chloride ions?
+Options: A. Allosteric inhibitors | B. Co-factors | C. Co-enzymes | D. Competitive inhibitors
+Answer: B
+Explanation: Chloride ions act as inorganic co-factors (activators) for amylase.
+
+----------------------------------------
+
+[DUHS_2440] (Biological Molecules & Enzymes)
+Q: Which of the following is incorrect about prosthetic groups?
+Options: A. They are inorganic compounds | B. They are tightly bound to the apoenzyme | C. Haem is a prosthetic group | D. Prosthetic groups are part of the active site of the enzyme
+Answer: A
+Explanation: Prosthetic groups can be organic or inorganic; stating they are strictly inorganic compounds is incorrect.
+
+----------------------------------------
+
+[DUHS_2720] (Biological Molecules & Enzymes)
+Q: Enzymes are chemically classified as which type of proteins?
+Options: Fibrous proteins | Globular proteins | Structural proteins | Membrane lipids
+Answer: Globular proteins
+Explanation: The notes state that enzymes are globular proteins.
+
+----------------------------------------
+
+[DUHS_2721] (Biological Molecules & Enzymes)
+Q: Synthesis of enzymes takes place by which process?
+Options: Transcription | Translation | Replication | Lysogeny
+Answer: Translation
+Explanation: Enzyme synthesis occurs by translation.
+
+----------------------------------------
+
+[DUHS_2722] (Biological Molecules & Enzymes)
+Q: The detachable organic part of an enzyme is called a:
+Options: Coenzyme | Activator | Apoenzyme | Substrate
+Answer: Coenzyme
+Explanation: Detachable organic parts are coenzymes.
+
+----------------------------------------
+
+[DUHS_2723] (Biological Molecules & Enzymes)
+Q: The detachable inorganic part of an enzyme is called an:
+Options: Coenzyme | Activator | Apoenzyme | Holoenzyme
+Answer: Activator
+Explanation: Detachable inorganic parts are activators.
+
+----------------------------------------
+
+[DUHS_2724] (Biological Molecules & Enzymes)
+Q: What happens to reactions in a living cell without enzymes?
+Options: They speed up | They slow down | They stop permanently | They become irreversible
+Answer: They slow down
+Explanation: Reactions without enzymes would slow down in a living cell.
+
+----------------------------------------
+
+[DUHS_2725] (Biological Molecules & Enzymes)
+Q: Substrate molecules may not fit correctly at the active site unless which molecule is present?
+Options: Cofactor | Product | Inhibitor | Lipid
+Answer: Cofactor
+Explanation: The notes state that without the cofactor molecule there is no proper fit or catalytic action.
+
+----------------------------------------
+
+[DUHS_2726] (Biological Molecules & Enzymes)
+Q: Vitamins are essential raw materials from which which molecules are made?
+Options: Coenzymes | Activators | Apoenzymes | Substrates
+Answer: Coenzymes
+Explanation: Vitamins are raw materials for coenzyme synthesis.
+
+----------------------------------------
+
+[DUHS_2727] (Biological Molecules & Enzymes)
+Q: The protein part of a holoenzyme is called the:
+Options: Apoenzyme | Coenzyme | Activator | Cofactor
+Answer: Apoenzyme
+Explanation: The protoniferous or protein part of holoenzyme is apoenzyme.
+
+----------------------------------------
+
+[DUHS_2728] (Biological Molecules & Enzymes)
+Q: Enzymes of photosynthesis are found in which organelle?
+Options: Mitochondria | Chloroplast | Ribosome | Golgi apparatus
+Answer: Chloroplast
+Explanation: Photosynthesis enzymes are found in chloroplasts.
+
+----------------------------------------
+
+[DUHS_2729] (Biological Molecules & Enzymes)
+Q: Enzymes of cellular respiration are found mainly in which organelle?
+Options: Mitochondria | Chloroplast | Nucleolus | SER
+Answer: Mitochondria
+Explanation: Cellular respiration enzymes are found in mitochondria.
+
+----------------------------------------
+
+[DUHS_2731] (Biological Molecules & Enzymes)
+Q: The charge and shape of an enzyme active site is formed by:
+Options: Some amino acids in the polypeptide chain | Only metal ions | Only vitamins | Only carbohydrates
+Answer: Some amino acids in the polypeptide chain
+Explanation: Active site charge and shape are formed by amino acids present in the polypeptide chain.
+
+----------------------------------------
+
+[DUHS_2732] (Biological Molecules & Enzymes)
+Q: According to the lock and key model, the active site is:
+Options: A rigid structure | A flexible fluid | A lipid bilayer | A nucleic acid
+Answer: A rigid structure
+Explanation: Lock and key model describes active site as rigid.
+
+----------------------------------------
+
+[DUHS_2733] (Biological Molecules & Enzymes)
+Q: Who modified the lock and key model?
+Options: Koshland | Nirenberg | Khorana | Lamarck
+Answer: Koshland
+Explanation: Koshland modified the lock and key model.
+
+----------------------------------------
+
+[DUHS_2734] (Biological Molecules & Enzymes)
+Q: When almost all active sites are occupied, the rate of reaction is:
+Options: Maximum | Zero | Minimum | Unaffected
+Answer: Maximum
+Explanation: Reaction rate is maximum when almost all active sites are occupied.
+
+----------------------------------------
+
+[DUHS_2735] (Biological Molecules & Enzymes)
+Q: All enzyme active sites are occupied when substrate concentration is:
+Options: High | Low | Zero | Neutral
+Answer: High
+Explanation: At high substrate concentration all active sites are occupied.
+
+----------------------------------------
+
+[DUHS_2736] (Biological Molecules & Enzymes)
+Q: Functional specificity of every enzyme is a consequence of its:
+Options: Specific chemistry and configuration | Random collisions | Lipid content | Cell wall thickness
+Answer: Specific chemistry and configuration
+Explanation: Specific chemistry and configuration determine enzyme specificity.
+
+----------------------------------------
+
+[DUHS_2737] (Biological Molecules & Enzymes)
+Q: A slight change in pH can change what at the enzyme active site?
+Options: Ionization of amino acids | Number of chromosomes | Ribosome size | Membrane lipids
+Answer: Ionization of amino acids
+Explanation: Slight pH change can alter ionization of amino acids at the active site.
+
+----------------------------------------
+
+[DUHS_2738] (Biological Molecules & Enzymes)
+Q: Extreme pH changes can cause enzyme denaturation by:
+Options: Breaking bonds in the enzyme | Adding coenzymes | Increasing substrate | Forming plasmids
+Answer: Breaking bonds in the enzyme
+Explanation: Extreme pH can break enzyme bonds and denature it.
+
+----------------------------------------
+
+[DUHS_2739] (Biological Molecules & Enzymes)
+Q: Irreversible inhibitors check reaction rate by occupying active sites or by:
+Options: Destroying globular structure | Adding vitamins | Increasing pH | Forming weak linkages
+Answer: Destroying globular structure
+Explanation: Irreversible inhibitors can occupy active sites or destroy globular structure.
+
+----------------------------------------
+
+[DUHS_2740] (Biological Molecules & Enzymes)
+Q: Reversible inhibitors form which type of linkages with the enzyme?
+Options: Weak linkages | Covalent irreversible bonds | Peptide bonds | Glycosidic bonds
+Answer: Weak linkages
+Explanation: Reversible inhibitors form weak linkages with enzyme.
+
+----------------------------------------
+
+[DUHS_2741] (Biological Molecules & Enzymes)
+Q: The effect of reversible inhibitors can be neutralized by increasing:
+Options: Substrate concentration | Enzyme denaturation | Temperature to boiling | pH to extreme
+Answer: Substrate concentration
+Explanation: Increasing substrate concentration can partly or completely neutralize reversible inhibitors.
+
+----------------------------------------
+
+[DUHS_2742] (Biological Molecules & Enzymes)
+Q: Competitive inhibitors bind to binding sites because of:
+Options: Structural similarity with substrate | Lack of charge | Lipid solubility | Presence of cellulose
+Answer: Structural similarity with substrate
+Explanation: Competitive inhibitors resemble substrate structurally.
+
+----------------------------------------
+
+[DUHS_2743] (Biological Molecules & Enzymes)
+Q: Non-competitive inhibitors form an enzyme-inhibitor complex at:
+Options: A point other than the active site | The active site only | The ribosome | The nucleus
+Answer: A point other than the active site
+Explanation: Non-competitive inhibitors bind away from the active site.
+
+----------------------------------------
+
+[DUHS_2744] (Biological Molecules & Enzymes)
+Q: Malonic acid does not fit the active site, so:
+Options: No product is formed | More product is formed | Enzyme becomes coenzyme | Substrate becomes vitamin
+Answer: No product is formed
+Explanation: Malonic acid cannot fit the active site and no product forms.
+
+----------------------------------------
+
+[DUHS_2920] (ENZYMES_STB_BOOK)
+Q: Who coined the term 'enzyme' in 1878?
+Options: Thomas Cech | Sidney Altman | Friedrich Wilhelm Kuhn | Emil Fischer
+Answer: Friedrich Wilhelm Kuhn
+Explanation: The term enzyme was coined by Friedrich Wilhelm Kuhn in 1878.
+
+----------------------------------------
+
+[DUHS_2921] (ENZYMES_STB_BOOK)
+Q: The Greek word roots of 'enzyme' ('En' and 'zyme') translate to:
+Options: Inside; yeast | Protein; catalyst | Active; site | Living; speed
+Answer: Inside; yeast
+Explanation: En means inside and zyme means yeast in Greek.
+
+----------------------------------------
+
+[DUHS_2922] (ENZYMES_STB_BOOK)
+Q: Life depends on cell metabolism, which in turn depends on catalytic molecules called:
+Options: Enzymes | Lipids | Monomers | Salts
+Answer: Enzymes
+Explanation: Without enzymes, metabolic reactions and the dynamic steady state of the cell would cease.
+
+----------------------------------------
+
+[DUHS_2923] (ENZYMES_STB_BOOK)
+Q: At low temperature and atmospheric pressure inside living cells, metabolic reactions without enzymes would occur:
+Options: Very slowly | Explosively fast | At boiling point only | With permanent denaturation
+Answer: Very slowly
+Explanation: Metabolic reactions proceed very slowly at low temperature and atmospheric pressure unless catalyzed by enzymes.
+
+----------------------------------------
+
+[DUHS_2924] (ENZYMES_STB_BOOK)
+Q: In the 1980s, Thomas Cech and Sidney Altman discovered that certain RNA molecules act as enzymes called:
+Options: Holoenzymes | Ribozymes | Apoenzymes | Prosthetic groups
+Answer: Ribozymes
+Explanation: Thomas Cech and Sidney Altman discovered ribozymes (catalytic RNA molecules) in the 1980s.
+
+----------------------------------------
+
+[DUHS_2925] (ENZYMES_STB_BOOK)
+Q: Ribozymes catalyze reactions involved in:
+Options: Processing genetic information in a cell | Fat hydrolysis into glycerol | Bacterial cell-wall synthesis | Maltose conversion into amylose
+Answer: Processing genetic information in a cell
+Explanation: Ribozymes catalyze reactions involved in processing genetic information used by a cell.
+
+----------------------------------------
+
+[DUHS_2926] (ENZYMES_STB_BOOK)
+Q: Enzymes are synthesized inside living cells and produced in the:
+Options: Protoplasm | Cell wall | Plasma membrane | Vacuole
+Answer: Protoplasm
+Explanation: Enzymes are biocatalysts produced in the protoplasm and synthesized inside the cell.
+
+----------------------------------------
+
+[DUHS_2927] (ENZYMES_STB_BOOK)
+Q: Most enzymes are macromolecules of globular proteins with:
+Options: High molecular weight | Very low molecular weight | Linear fibrous structure | Single amino acid chains
+Answer: High molecular weight
+Explanation: Most enzymes are proteinaceous macromolecules of globular proteins with high molecular weight.
+
+----------------------------------------
+
+[DUHS_2928] (ENZYMES_STB_BOOK)
+Q: Which of the following is an example of an enzyme made purely of protein?
+Options: Amylase | Acetyl CoA | NAD | FAD
+Answer: Amylase
+Explanation: Amylase and pepsin are examples of enzymes consisting of protein.
+
+----------------------------------------
+
+[DUHS_2929] (ENZYMES_STB_BOOK)
+Q: Which molecule is listed as an example of a non-protein part along with protein in the introduction?
+Options: Acetyl CoA | Pepsin | Amylase | Trypsin
+Answer: Acetyl CoA
+Explanation: Acetyl CoA is cited as an example of a non-protein part alongside protein.
+
+----------------------------------------
+
+[DUHS_2930] (ENZYMES_STB_BOOK)
+Q: An enzyme that acts inside the cell where it is produced is called an:
+Options: Endo-enzyme | Exo-enzyme | Apoenzyme | Prosthetic enzyme
+Answer: Endo-enzyme
+Explanation: Enzymes acting within the cell where they are produced are called endo-enzymes.
+
+----------------------------------------
+
+[DUHS_2931] (ENZYMES_STB_BOOK)
+Q: An enzyme that acts outside the cell where it is produced is called an:
+Options: Exo-enzyme | Endo-enzyme | Holoenzyme | Ribozyme
+Answer: Exo-enzyme
+Explanation: Enzymes acting outside the cell are called exo-enzymes.
+
+----------------------------------------
+
+[DUHS_2932] (ENZYMES_STB_BOOK)
+Q: Compared to its substrate, an enzyme is generally:
+Options: Much greater in size than the substrate | Much smaller than the substrate | Identical in molecular mass to the substrate | Destroyed after one collision with the substrate
+Answer: Much greater in size than the substrate
+Explanation: Enzymes are much greater in size than the substrate.
+
+----------------------------------------
+
+[DUHS_2933] (ENZYMES_STB_BOOK)
+Q: Which ions or salts are given as examples of activators that accelerate enzyme activity?
+Options: Mn, Mg, Cl- | Na+, K+, Ca2+ | Fe3+, Cu+, Zn+ | H+, OH-, NH4+
+Answer: Mn, Mg, Cl-
+Explanation: Enzyme activity can be accelerated by ions or salts called activators such as Mn, Mg, and Cl-.
+
+----------------------------------------
+
+[DUHS_2934] (ENZYMES_STB_BOOK)
+Q: Which statement accurately describes enzymes during and after a chemical reaction?
+Options: They remain chemically unchanged during and after the reaction | They are permanently converted into products | They lose all catalytic ability after one reaction | They alter the final reaction equilibrium
+Answer: They remain chemically unchanged during and after the reaction
+Explanation: Enzymes remain chemically unchanged during and after chemical reactions.
+
+----------------------------------------
+
+[DUHS_2935] (ENZYMES_STB_BOOK)
+Q: Structurally, enzymes are three-dimensional ______ proteins.
+Options: Globular | Fibrous | Sheet-like | Inorganic
+Answer: Globular
+Explanation: Enzymes are three-dimensional globular proteins.
+
+----------------------------------------
+
+[DUHS_2936] (ENZYMES_STB_BOOK)
+Q: The charge and shape of the active site of an enzyme are formed by:
+Options: Some amino acids present in the polypeptide chain | Free fatty acids floating in solution | Nucleic acid bases only | Inorganic salts alone
+Answer: Some amino acids present in the polypeptide chain
+Explanation: The charge and shape of the active site are formed by specific amino acids in the polypeptide chain.
+
+----------------------------------------
+
+[DUHS_2937] (ENZYMES_STB_BOOK)
+Q: Amino acids that do not form the active site coil and fold in a specific way to maintain:
+Options: A globular symmetry | A rigid crystalline lattice | A linear strand | A covalent inhibitor bond
+Answer: A globular symmetry
+Explanation: The amino acids outside the active site come close and arrange in a specific way to coil and fold into globular symmetry.
+
+----------------------------------------
+
+[DUHS_2938] (ENZYMES_STB_BOOK)
+Q: The active site of an enzyme consists of which two regions?
+Options: Binding site and catalytic site | Allosteric site and prosthetic site | Regulatory site and inhibitor site | Donor site and acceptor site
+Answer: Binding site and catalytic site
+Explanation: The active site has two regions: the binding site and the catalytic site.
+
+----------------------------------------
+
+[DUHS_2939] (ENZYMES_STB_BOOK)
+Q: Which region of the active site forms temporary bonds with the substrate?
+Options: Binding site | Catalytic site | Allosteric site | Inhibitory site
+Answer: Binding site
+Explanation: The binding site is the region of the active site whose amino acids make temporary bonds with the substrate.
+
+----------------------------------------
+
+[DUHS_2940] (ENZYMES_STB_BOOK)
+Q: Amino acids responsible for catalytic activity are located in the:
+Options: Catalytic site | Binding site | Allosteric site | Prosthetic group
+Answer: Catalytic site
+Explanation: Amino acids responsible for catalytic activity form the catalytic site.
+
+----------------------------------------
+
+[DUHS_2941] (ENZYMES_STB_BOOK)
+Q: Enzymes composed of both a protein part and a non-protein part are called:
+Options: Conjugated enzymes | Simple enzymes | Ribozymes | Uncompetitive enzymes
+Answer: Conjugated enzymes
+Explanation: Enzymes made up of a protein and a non-protein part are called conjugated enzymes.
+
+----------------------------------------
+
+[DUHS_2942] (ENZYMES_STB_BOOK)
+Q: The non-protein part of a conjugated enzyme is called a:
+Options: Co-factor | Apo-enzyme | Holoenzyme | Substrate
+Answer: Co-factor
+Explanation: The non-protein part of a conjugated enzyme is called a co-factor.
+
+----------------------------------------
+
+[DUHS_2943] (ENZYMES_STB_BOOK)
+Q: What is the role of the co-factor in a conjugated enzyme?
+Options: Attachment of substrate at the active site and performing catalytic activity | Permanent denaturation of the polypeptide chain | Blocking the active site with an extra peptide | Increasing activation energy
+Answer: Attachment of substrate at the active site and performing catalytic activity
+Explanation: The co-factor is responsible for substrate attachment at the active site and catalytic activity.
+
+----------------------------------------
+
+[DUHS_2944] (ENZYMES_STB_BOOK)
+Q: Inorganic co-factors are metallic ions that attach at the time of substrate binding and are:
+Options: Detachable | Covalently permanent | Vitamin derivatives | Always inhibitory
+Answer: Detachable
+Explanation: Inorganic co-factors are metallic ions that are detachable and attach at the time of substrate binding.
+
+----------------------------------------
+
+[DUHS_2945] (ENZYMES_STB_BOOK)
+Q: Co-enzymes are organic co-factors derived from vitamins, such as:
+Options: Nicotine in NAD and Flavin in FAD | Mg-containing porphyrin in chlorophyll | Mn and Cl- ions | HCl and pepsinogen
+Answer: Nicotine in NAD and Flavin in FAD
+Explanation: Co-enzymes are vitamin derivatives like nicotine in NAD and flavin in FAD.
+
+----------------------------------------
+
+[DUHS_2946] (ENZYMES_STB_BOOK)
+Q: Which organic co-factor is bonded covalently as a permanent part of the enzyme and does not detach?
+Options: Prosthetic group | Co-enzyme | Activator | Competitive inhibitor
+Answer: Prosthetic group
+Explanation: A prosthetic group is an organic co-factor bonded covalently as a permanent part of the enzyme.
+
+----------------------------------------
+
+[DUHS_2947] (ENZYMES_STB_BOOK)
+Q: Mg-containing porphyrin of chlorophyll is cited in the chapter as an example of a:
+Options: Prosthetic group | Co-enzyme | Apo-enzyme | Competitive inhibitor
+Answer: Prosthetic group
+Explanation: Mg-containing porphyrin of chlorophyll is given as an example of a prosthetic group.
+
+----------------------------------------
+
+[DUHS_2948] (ENZYMES_STB_BOOK)
+Q: A conjugated enzyme without its co-factor is called an ______, and the activated enzyme with its co-factor is called a ______.
+Options: Apo-enzyme; Holoenzyme | Holoenzyme; Apo-enzyme | Co-enzyme; Prosthetic group | Pepsin; Pepsinogen
+Answer: Apo-enzyme; Holoenzyme
+Explanation: Without its co-factor, a conjugated enzyme is an apo-enzyme (cannot work alone); with it, the active complex is a holoenzyme.
+
+----------------------------------------
+
+[DUHS_2949] (ENZYMES_STB_BOOK)
+Q: Pepsinogen secreted by gastric glands of the stomach is inactive because:
+Options: An additional polypeptide chain blocks its active site | It lacks a prosthetic group | It is bound to a non-competitive inhibitor | Its active site is permanently denatured
+Answer: An additional polypeptide chain blocks its active site
+Explanation: Pepsinogen is inactive due to the presence of an additional polypeptide chain blocking its active site.
+
+----------------------------------------
+
+[DUHS_2950] (ENZYMES_STB_BOOK)
+Q: When pepsinogen reacts with HCl, it becomes active pepsin because:
+Options: The additional polypeptide chain is removed | A co-enzyme is covalently attached | The substrate is converted into a cofactor | The pH rises to 8.5
+Answer: The additional polypeptide chain is removed
+Explanation: HCl removes the extra polypeptide chain from pepsinogen, converting it into active pepsin.
+
+----------------------------------------
+
+[DUHS_2951] (ENZYMES_STB_BOOK)
+Q: In enzyme catalysis, substrate (S) binds to enzyme (E) to form ES, converts to product (P) to form EP, and then releases product to give:
+Options: E + P | ES + EP | E + S | P + EP
+Answer: E + P
+Explanation: The reaction sequence is E + S -> ES -> EP -> E + P.
+
+----------------------------------------
+
+[DUHS_2952] (ENZYMES_STB_BOOK)
+Q: During a chemical reaction catalyzed by an enzyme, the quantity and shape of the enzyme:
+Options: Remain the same before and after the reaction | Double after each cycle | Change permanently after product release | Decrease to zero
+Answer: Remain the same before and after the reaction
+Explanation: The quantity and shape of the enzyme remain the same before and after the chemical reaction.
+
+----------------------------------------
+
+[DUHS_2953] (ENZYMES_STB_BOOK)
+Q: The Lock and Key model was proposed by ______ in ______.
+Options: Emil Fischer; 1898 | Daniel Koshland; 1959 | Friedrich Kuhn; 1878 | Sidney Altman; 1980
+Answer: Emil Fischer; 1898
+Explanation: Emil Fischer proposed the lock and key model in 1898.
+
+----------------------------------------
+
+[DUHS_2954] (ENZYMES_STB_BOOK)
+Q: In the Lock and Key model, the active site has a distinct ______ and distribution of charge complementary to its substrate.
+Options: Shape (Rigid) | Flexible shape | Covalent inhibitor | Variable pH
+Answer: Shape (Rigid)
+Explanation: The lock and key model describes a rigid active site with a distinct shape and charge distribution complementary to the substrate.
+
+----------------------------------------
+
+[DUHS_2955] (ENZYMES_STB_BOOK)
+Q: Enzymes described by the Lock and Key model work in ______ specificity, catalyzing only one substrate.
+Options: Absolute | Non-specific | Allosteric | Uncompetitive
+Answer: Absolute
+Explanation: Lock and key enzymes act with absolute specificity, catalyzing only one substrate while rejecting even fairly similar molecules.
+
+----------------------------------------
+
+[DUHS_2956] (ENZYMES_STB_BOOK)
+Q: Who proposed the Induced Fit model, and in which year?
+Options: Daniel Koshland; 1959 | Emil Fischer; 1898 | Friedrich Kuhn; 1878 | Thomas Cech; 1980
+Answer: Daniel Koshland; 1959
+Explanation: Koshland proposed the induced fit model in 1959.
+
+----------------------------------------
+
+[DUHS_2957] (ENZYMES_STB_BOOK)
+Q: According to the Induced Fit model, when a substrate combines with an enzyme, it:
+Options: Induces a change in enzyme structure that makes catalytic activity more efficient | Prevents any change in the active site | Destroys the enzyme immediately | Replaces the co-factor with water
+Answer: Induces a change in enzyme structure that makes catalytic activity more efficient
+Explanation: Binding of substrate induces a structural change in the enzyme that enables more efficient catalytic activity.
+
+----------------------------------------
+
+[DUHS_2958] (ENZYMES_STB_BOOK)
+Q: Activation energy is defined as the minimum quantity of energy required to:
+Options: Activate atoms or molecules to a condition where they can undergo chemical transformation | Denature all proteins in a cell | Shift reaction equilibrium toward substrates | Detach a prosthetic group
+Answer: Activate atoms or molecules to a condition where they can undergo chemical transformation
+Explanation: Activation energy is the minimum energy needed to activate atoms or molecules for chemical transformation.
+
+----------------------------------------
+
+[DUHS_2959] (ENZYMES_STB_BOOK)
+Q: Why can heat not simply be supplied in living systems to provide activation energy?
+Options: Biomolecules are sensitive to heat | Heat decreases molecular collisions | Heat increases pH above 10 | Heat converts substrates into co-enzymes
+Answer: Biomolecules are sensitive to heat
+Explanation: In living systems, high heat cannot be applied as activation energy because biomolecules are heat-sensitive.
+
+----------------------------------------
+
+[DUHS_2960] (ENZYMES_STB_BOOK)
+Q: Enzymes lower activation energy by:
+Options: Forming an intermediate complex with energy-rich and energy-poor molecules that has lower activation energy | Increasing the energy barrier between reactants and products | Changing the equilibrium constant of the reaction | Adding inorganic salts to the substrate
+Answer: Forming an intermediate complex with energy-rich and energy-poor molecules that has lower activation energy
+Explanation: Enzymes form an intermediate complex with lower activation energy so more molecules can react.
+
+----------------------------------------
+
+[DUHS_2961] (ENZYMES_STB_BOOK)
+Q: When an enzyme lowers activation energy, the reaction equilibrium (ratio of reactant and product concentration) is:
+Options: Not altered | Doubled | Halved | Reversed permanently
+Answer: Not altered
+Explanation: Lowering activation energy accelerates the rate without altering reaction equilibrium.
+
+----------------------------------------
+
+[DUHS_2962] (ENZYMES_STB_BOOK)
+Q: The rate of enzyme activity is measured as the quantity of substrate transformed into product in:
+Options: Unit time (1 second) | One hour | One reaction cycle | One degree Celsius
+Answer: Unit time (1 second)
+Explanation: The rate of enzyme activity is the quantity of substrate transformed into product per unit time (1 second).
+
+----------------------------------------
+
+[DUHS_2963] (ENZYMES_STB_BOOK)
+Q: Molecules that bind away from the active site and increase active site function are called:
+Options: Allosteric activators | Competitive inhibitors | Uncompetitive inhibitors | Prosthetic groups
+Answer: Allosteric activators
+Explanation: Molecules binding away from the active site that increase its function are called allosteric activators.
+
+----------------------------------------
+
+[DUHS_2964] (ENZYMES_STB_BOOK)
+Q: Allosteric activators do not bind covalently to enzymes, so their interactions are:
+Options: Reversible | Irreversible | Denaturing | Hydrolytic
+Answer: Reversible
+Explanation: Allosteric activators bind non-covalently, making their interactions reversible.
+
+----------------------------------------
+
+[DUHS_2965] (ENZYMES_STB_BOOK)
+Q: According to the chapter, an increase of 10°C in temperature generally:
+Options: Doubles the rate of reaction | Halves the rate of reaction | Denatures all enzymes immediately | Stops molecular motion
+Answer: Doubles the rate of reaction
+Explanation: An increase in 10°C of temperature is estimated to double the rate of reaction.
+
+----------------------------------------
+
+[DUHS_2966] (ENZYMES_STB_BOOK)
+Q: At 0°C, enzyme activity is reduced to a minimum, while the enzymes themselves:
+Options: Are not destroyed | Are completely denatured | Become covalent inhibitors | Convert into ribozymes
+Answer: Are not destroyed
+Explanation: At 0°C, enzyme activity is reduced to a minimum, but enzymes are not destroyed.
+
+----------------------------------------
+
+[DUHS_2967] (ENZYMES_STB_BOOK)
+Q: Human enzymes are highly active around ______, and all are completely denatured at ______.
+Options: 37°C; 100°C | 25°C; 60°C | 42°C; 70°C | 0°C; 50°C
+Answer: 37°C; 100°C
+Explanation: Human enzymes are highly active at about 37°C and are completely denatured at 100°C.
+
+----------------------------------------
+
+[DUHS_2968] (ENZYMES_STB_BOOK)
+Q: Most enzymes in higher organisms have an optimum temperature between:
+Options: 25°C to 42°C | 0°C to 20°C | 50°C to 80°C | 70°C to 100°C
+Answer: 25°C to 42°C
+Explanation: Most enzymes in higher organisms have an optimum temperature between 25°C and 42°C.
+
+----------------------------------------
+
+[DUHS_2969] (ENZYMES_STB_BOOK)
+Q: Thermophilic bacteria survive in hot springs because their optimum temperature is:
+Options: 70°C or higher | Exactly 37°C | Below 10°C | 25°C to 30°C
+Answer: 70°C or higher
+Explanation: Thermophilic bacteria in hot springs have an optimum temperature of 70°C or higher.
+
+----------------------------------------
+
+[DUHS_2970] (ENZYMES_STB_BOOK)
+Q: Enzymes from thermophilic bacteria are also used in:
+Options: Biological washing powder at high-temperature washing | Low-temperature ice cream making | Neutralizing gastric acid in vivo | Breaking cellulose into starch
+Answer: Biological washing powder at high-temperature washing
+Explanation: Thermophilic bacterial enzymes are used in biological washing powder for high-temperature washing.
+
+----------------------------------------
+
+[DUHS_2971] (ENZYMES_STB_BOOK)
+Q: A small change in pH causes ionization of amino acid side chains that form ______ structure of the enzyme, making it inactive.
+Options: Tertiary and quaternary | Primary peptide only | Inorganic metallic | Hydrocarbon
+Answer: Tertiary and quaternary
+Explanation: pH strongly affects charges on amino acid side chains forming tertiary and quaternary structure.
+
+----------------------------------------
+
+[DUHS_2972] (ENZYMES_STB_BOOK)
+Q: The majority of human digestive enzymes work in the pH range of:
+Options: 7 to 8 | 1.0 to 2.0 | 3.0 to 4.0 | 9.5 to 11.0
+Answer: 7 to 8
+Explanation: Most human digestive enzymes work in the pH range of 7 to 8.
+
+----------------------------------------
+
+[DUHS_2973] (ENZYMES_STB_BOOK)
+Q: Gastric pepsin works in a highly acidic environment with an optimum pH of ______ and an active range of ______.
+Options: 1.4; 1.5 to 2.5 | 8.5; 7.5 to 9.0 | 7.0; 6.0 to 8.0 | 5.0; 4.0 to 6.0
+Answer: 1.4; 1.5 to 2.5
+Explanation: Pepsin has an optimum pH of 1.4 and works in the range of 1.5 to 2.5.
+
+----------------------------------------
+
+[DUHS_2974] (ENZYMES_STB_BOOK)
+Q: Pancreatic amylase is cited in the chapter as working at a highly alkaline pH of:
+Options: 8.5 | 1.4 | 2.5 | 4.0
+Answer: 8.5
+Explanation: Amylase released from the pancreas works at a highly alkaline pH of 8.5.
+
+----------------------------------------
+
+[DUHS_2975] (ENZYMES_STB_BOOK)
+Q: If substrate concentration is unlimited, enzyme activity is ______ to enzyme concentration.
+Options: Directly proportional | Inversely proportional | Unrelated | Zero
+Answer: Directly proportional
+Explanation: When substrate is abundant, enzyme activity is directly proportional to enzyme concentration.
+
+----------------------------------------
+
+[DUHS_2976] (ENZYMES_STB_BOOK)
+Q: Under real conditions where substrate concentration is limited, increasing enzyme concentration causes enzyme activity to:
+Options: Increase initially and then remain constant after some time | Increase infinitely without limit | Drop to zero immediately | Reverse the direction of reaction
+Answer: Increase initially and then remain constant after some time
+Explanation: Because substrate is limited in real conditions, activity rises initially with enzyme concentration and then levels off.
+
+----------------------------------------
+
+[DUHS_2977] (ENZYMES_STB_BOOK)
+Q: When enzyme concentration is kept constant and substrate concentration increases, the rate of reaction increases until:
+Options: Available enzyme becomes saturated with substrate | Temperature reaches 100°C | The co-enzyme is destroyed | pH becomes 14
+Answer: Available enzyme becomes saturated with substrate
+Explanation: The reaction rate rises with substrate concentration until the available enzyme reaches saturation.
+
+----------------------------------------
+
+[DUHS_2978] (ENZYMES_STB_BOOK)
+Q: At a very high substrate concentration, the substrate exerts a(n) ______ effect upon enzyme action.
+Options: Inhibiting | Accelerating | Permanent activating | Neutral
+Answer: Inhibiting
+Explanation: At very high concentrations, substrate exerts an inhibiting effect on enzyme action.
+
+----------------------------------------
+
+[DUHS_2979] (ENZYMES_STB_BOOK)
+Q: After reaching maximum velocity, further increase in substrate concentration has no effect due to:
+Options: Higher quantity of substrate than enzyme and accumulation of end product | Complete absence of water | Conversion of enzyme into a zymogen | Drop in temperature to 0°C
+Answer: Higher quantity of substrate than enzyme and accumulation of end product
+Explanation: Page 35 states two reasons: (a) higher quantity of substrate than enzyme, and (b) accumulation of end product.
+
+----------------------------------------
+
+[DUHS_2980] (ENZYMES_STB_BOOK)
+Q: How can an inhibitor decrease enzyme activity according to Section 2.4.1?
+Options: By combining directly with enzymes or reacting with activators so activators are unavailable | By supplying extra HCl to zymogens | By lowering activation energy | By increasing substrate concentration
+Answer: By combining directly with enzymes or reacting with activators so activators are unavailable
+Explanation: Inhibitors act by binding directly to enzymes or reacting with activators so they cannot activate the enzyme.
+
+----------------------------------------
+
+[DUHS_2981] (ENZYMES_STB_BOOK)
+Q: Which three types of enzyme inhibition are presented in Section 2.4.1?
+Options: Competitive, non-competitive, and un-competitive (anticompetitive) | Reversible, irreversible, and thermal | Allosteric, zymogenic, and hydrolytic | Endogenous, exogenous, and catalytic
+Answer: Competitive, non-competitive, and un-competitive (anticompetitive)
+Explanation: The chapter lists three types of inhibition: competitive, non-competitive, and un-competitive (anticompetitive).
+
+----------------------------------------
+
+[DUHS_2982] (ENZYMES_STB_BOOK)
+Q: Competitive inhibition occurs when molecules very similar to the substrate bind to the ______ instead of the original substrate.
+Options: Active site | Allosteric site | Prosthetic group | Reaction product
+Answer: Active site
+Explanation: Competitive inhibitors resemble the substrate and bind to the active site.
+
+----------------------------------------
+
+[DUHS_2983] (ENZYMES_STB_BOOK)
+Q: Reversible competitive inhibition can be overcome by:
+Options: Increasing substrate concentration so more substrate molecules enter available active sites | Adding more competitive inhibitor | Heating the enzyme to 100°C | Removing the catalytic site
+Answer: Increasing substrate concentration so more substrate molecules enter available active sites
+Explanation: Increasing substrate concentration overcomes reversible competitive inhibition by outcompeting inhibitor molecules.
+
+----------------------------------------
+
+[DUHS_2984] (ENZYMES_STB_BOOK)
+Q: Penicillin acts as a competitive inhibitor by blocking the enzyme responsible for:
+Options: Constructing the bacterial cell wall | Digestion of lipids in the stomach | Converting glucose-6-phosphate to fructose-6-phosphate | DNA replication in humans
+Answer: Constructing the bacterial cell wall
+Explanation: Penicillin is a competitive inhibitor that blocks the enzyme responsible for bacterial cell-wall construction.
+
+----------------------------------------
+
+[DUHS_2985] (ENZYMES_STB_BOOK)
+Q: Binding sites away from the active site where non-competitive inhibitors bind are called:
+Options: Allosteric sites | Catalytic clefts | Substrate pockets | Peptide bonds
+Answer: Allosteric sites
+Explanation: Sites away from the active site are called allosteric sites (Allos = away).
+
+----------------------------------------
+
+[DUHS_2986] (ENZYMES_STB_BOOK)
+Q: Non-competitive binding at an allosteric site causes the enzyme to change shape, making the active site:
+Options: Unresponsive to the substrate or less effective at catalyzing conversion to product | Identical in shape to a co-enzyme | Able to bind two substrates at once | Immune to pH changes
+Answer: Unresponsive to the substrate or less effective at catalyzing conversion to product
+Explanation: Non-competitive binding alters enzyme shape so the active site becomes unresponsive or less effective.
+
+----------------------------------------
+
+[DUHS_2987] (ENZYMES_STB_BOOK)
+Q: Un-competitive (anticompetitive) inhibition occurs when an inhibitor binds:
+Options: Only to the enzyme-substrate complex (E-S-Complex) | Only to the free active site before substrate binds | To inorganic co-factors in solution | To the finished product only
+Answer: Only to the enzyme-substrate complex (E-S-Complex)
+Explanation: Un-competitive inhibition occurs when an inhibitor binds only to the E-S complex.
+
+----------------------------------------
+
+[DUHS_2988] (ENZYMES_STB_BOOK)
+Q: Un-competitive inhibition typically occurs in reactions involving:
+Options: Two or more substrates or products | A single substrate and no product | Thermophilic bacteria only | Purely inorganic catalysts
+Answer: Two or more substrates or products
+Explanation: Un-competitive inhibition typically occurs in reactions with two or more substrates or products.
+
+----------------------------------------
+
+[DUHS_2989] (ENZYMES_STB_BOOK)
+Q: Feedback inhibition is a biological control mechanism in which an enzyme's activity is inhibited by:
+Options: Its own product | A rise in pH to 12 | An allosteric activator | Complete loss of protoplasm
+Answer: Its own product
+Explanation: Feedback inhibition occurs when an enzyme is inhibited by its own product.
+
+----------------------------------------
+
+[DUHS_2990] (ENZYMES_STB_BOOK)
+Q: In most enzymatic pathways regulated by feedback inhibition, the end product of the pathway binds at an allosteric site on:
+Options: The first enzyme of the pathway, shutting down the pathway | The last enzyme only, speeding up product release | The substrate molecule | The cell membrane
+Answer: The first enzyme of the pathway, shutting down the pathway
+Explanation: The pathway end product binds to an allosteric site on the first enzyme of the pathway to shut it down.
+
+----------------------------------------
+
+[DUHS_2991] (ENZYMES_STB_BOOK)
+Q: Which of the following is listed as a significance of enzyme inhibition on Page 36?
+Options: Used as a strategy in drug discovery and biological control | Eliminates the need for metabolic pathways | Converts globular proteins into fibrous ones | Prevents all chemical reactions in cells
+Answer: Used as a strategy in drug discovery and biological control
+Explanation: Enzyme inhibition serves as a biological control mechanism and is used in drug discovery, pathway analysis, and disease screening.
+
+----------------------------------------
+
+[DUHS_2992] (ENZYMES_STB_BOOK)
+Q: Enzymes can be classified on two main bases:
+Options: Types of reactions they perform and substrate on which they act | Molecular weight and color | Optimum temperature and melting point | Presence or absence of a nucleus
+Answer: Types of reactions they perform and substrate on which they act
+Explanation: Enzymes are classified by the types of reactions they perform or the substrate on which they act.
+
+----------------------------------------
+
+[DUHS_2993] (ENZYMES_STB_BOOK)
+Q: Oxido reductases perform oxidation and reduction reactions by:
+Options: Removing and adding H+ respectively | Adding water across peptide bonds | Joining two molecules by condensation | Rearranging isomers without H+
+Answer: Removing and adding H+ respectively
+Explanation: Oxido reductases perform oxidation and reduction by removing and adding H+ respectively.
+
+----------------------------------------
+
+[DUHS_2994] (ENZYMES_STB_BOOK)
+Q: Ferredoxin reducing substance is given in the chapter as an example of an:
+Options: Oxido reductase | Hydrolase | Ligase | Isomerase
+Answer: Oxido reductase
+Explanation: Ferredoxin reducing substance is cited as an example of an oxido reductase.
+
+----------------------------------------
+
+[DUHS_2995] (ENZYMES_STB_BOOK)
+Q: Transfer of a phosphate group from ATP to hexose is an example of a reaction catalyzed by a:
+Options: Transferase | Hydrolase | Lyase | Isomerase
+Answer: Transferase
+Explanation: Transferases transfer a group from one substance to another, such as phosphate from ATP to hexose.
+
+----------------------------------------
+
+[DUHS_2996] (ENZYMES_STB_BOOK)
+Q: Hydrolases are digestive enzymes that break bonds using H2O to:
+Options: Convert oligomers into monomers | Synthesize polymers from single ions | Remove groups without water | Form isomers from glucose
+Answer: Convert oligomers into monomers
+Explanation: Hydrolases break bonds by hydrolysis (using H2O) to convert oligomers into monomers.
+
+----------------------------------------
+
+[DUHS_2997] (ENZYMES_STB_BOOK)
+Q: Which class of enzymes catalyzes the breakdown of specific covalent bonds and removal of groups without hydrolysis?
+Options: Lyase | Hydrolase | Transferase | Oxido reductase
+Answer: Lyase
+Explanation: Lyases catalyze the breakdown of specific covalent bonds and removal of groups without hydrolysis.
+
+----------------------------------------
+
+[DUHS_2998] (ENZYMES_STB_BOOK)
+Q: Conversion of glucose-6-phosphate into fructose-6-phosphate during glycolysis is catalyzed by:
+Options: Isomerase | Ligase | Hydrolase | Lyase
+Answer: Isomerase
+Explanation: Isomerases catalyze intramolecular rearrangement to form another isomer, such as glucose-6-phosphate to fructose-6-phosphate.
+
+----------------------------------------
+
+[DUHS_2999] (ENZYMES_STB_BOOK)
+Q: Ligases (synthetases) catalyze condensation reactions such as those involving:
+Options: DNA polymerase and RNA polymerase | Trypsin and pepsin | Lipase and maltase | Cellulase and sucrase
+Answer: DNA polymerase and RNA polymerase
+Explanation: Ligases (synthetases) catalyze condensation reactions such as DNA and RNA polymerases.
+
+----------------------------------------
+
+[DUHS_3000] (ENZYMES_STB_BOOK)
+Q: In classification based upon substrate, protease acts on proteins (e.g., trypsin, pepsin), while lipase performs hydrolysis of fats into:
+Options: Glycerol and fatty acids | Glucose and maltose | Nucleotides and ribose | Amino acids and ammonia
+Answer: Glycerol and fatty acids
+Explanation: Lipase performs hydrolysis of fats into glycerol and fatty acids.
+
+----------------------------------------
+
+[DUHS_3001] (ENZYMES_STB_BOOK)
+Q: Under glycosidase (acting on carbohydrates), amylase acts on ______ to convert it into ______.
+Options: Amylose; maltose | Cellulose; sucrose | Lactose; cellulose | Maltose; fats
+Answer: Amylose; maltose
+Explanation: Amylase acts on amylose to convert it into maltose.
+
+----------------------------------------
+
+[DUHS_3002] (ENZYMES_STB_BOOK)
+Q: Which set of enzymes all act on carbohydrate molecules under glycosidase in Section 2.5.1?
+Options: Cellulase, maltase, sucrase, lactase | Pepsin, trypsin, lipase, nuclease | RNAase, DNAase, ATPase, amylase | Hexokinase, isomerase, ligase, lyase
+Answer: Cellulase, maltase, sucrase, lactase
+Explanation: Cellulase (cellulose), maltase (maltose), sucrase (sucrose), and lactase (lactose) are carbohydrate-acting enzymes listed under glycosidase.
+
+----------------------------------------
+
+[DUHS_3003] (ENZYMES_STB_BOOK)
+Q: Nucleases act on different nucleic acids; examples listed in the chapter include:
+Options: RNAase, DNAase, ATPase | Amylase, cellulase, lactase | Pepsin, trypsin, lipase | NAD, FAD, Acetyl CoA
+Answer: RNAase, DNAase, ATPase
+Explanation: Nucleases act on nucleic acids, with examples listed as RNAase, DNAase, and ATPase.
+
+----------------------------------------
+
+[DUHS_3004] (ENZYMES_STB_BOOK)
+Q: In the Lock and Key model, what happens to molecules that are only fairly similar to the complementary substrate?
+Options: They are rejected by the enzyme | They bind covalently to the active site | They are converted into products twice as fast | They act as prosthetic groups
+Answer: They are rejected by the enzyme
+Explanation: Because the active site is rigid and complementary to a specific substrate, it rejects even fairly similar molecules.
+
+----------------------------------------
+
+[DUHS_3005] (ENZYMES_STB_BOOK)
+Q: Which statement correctly contrasts co-enzymes and prosthetic groups?
+Options: Co-enzymes attach during substrate binding and are detachable, whereas prosthetic groups are covalently bonded and permanent | Prosthetic groups are inorganic ions, whereas co-enzymes are covalently permanent | Co-enzymes are made of protein, whereas prosthetic groups are made of RNA | Neither co-enzymes nor prosthetic groups are organic
+Answer: Co-enzymes attach during substrate binding and are detachable, whereas prosthetic groups are covalently bonded and permanent
+Explanation: Co-enzymes are detachable organic co-factors, while prosthetic groups are covalently bonded permanent parts of the enzyme.
+
+----------------------------------------
+
+[DUHS_3006] (ENZYMES_STB_BOOK)
+Q: Why does an apo-enzyme fail to catalyze a reaction on its own?
+Options: It is a conjugated enzyme lacking its required co-factor | It has been heated to 100°C | It already has products permanently bound to its active site | It is a carbohydrate rather than a protein
+Answer: It is a conjugated enzyme lacking its required co-factor
+Explanation: An apo-enzyme is a conjugated enzyme without its co-factor and cannot work separately.
+
+----------------------------------------
+
+[DUHS_3007] (ENZYMES_STB_BOOK)
+Q: Which sequence of events occurs when substrate (S) enters an enzyme's active site according to Section 2.2?
+Options: S binds active site to form ES -> S converts to product while attached to form EP -> product releases from active site | Product binds active site to form EP -> substrate forms from product -> enzyme is consumed | Enzyme changes into substrate -> ES forms -> EP stays permanently attached | HCl removes polypeptide -> product forms -> enzyme denatures
+Answer: S binds active site to form ES -> S converts to product while attached to form EP -> product releases from active site
+Explanation: Substrate binds the active site forming ES, converts into product while attached forming EP, and then product is released.
+
+----------------------------------------
+
+[DUHS_3008] (ENZYMES_STB_BOOK)
+Q: In a non-living system, how is activation energy typically supplied to increase effective collisions?
+Options: By using heat | By using ribozymes | By using feedback inhibition | By using pepsinogen
+Answer: By using heat
+Explanation: In non-living systems, heat is used to increase effective collisions and supply activation energy.
+
+----------------------------------------
+
+[DUHS_3009] (ENZYMES_STB_BOOK)
+Q: Why does raising temperature above an enzyme's optimum temperature decrease the rate of reaction?
+Options: Because enzymes are sensitive to temperature due to their proteinaceous composition and denature | Because substrates stop moving completely at high heat | Because activation energy drops to zero | Because competitive inhibitors are destroyed
+Answer: Because enzymes are sensitive to temperature due to their proteinaceous composition and denature
+Explanation: Enzymes are sensitive to temperature due to their proteinaceous composition; above optimum temperature, activity drops and denaturation occurs.
+
+----------------------------------------
+
+[DUHS_3010] (ENZYMES_STB_BOOK)
+Q: Comparing pepsin and pancreatic amylase in Section 2.3.2, which statement is correct?
+Options: Pepsin works at highly acidic pH (optimum 1.4), whereas pancreatic amylase works at highly alkaline pH (8.5) | Pepsin works at pH 8.5, whereas pancreatic amylase works at pH 1.4 | Both work best at neutral pH 7.0 | Neither enzyme is affected by changes in pH
+Answer: Pepsin works at highly acidic pH (optimum 1.4), whereas pancreatic amylase works at highly alkaline pH (8.5)
+Explanation: Pepsin works in highly acidic conditions (optimum pH 1.4), whereas pancreatic amylase works at pH 8.5.
+
+----------------------------------------
+
+[DUHS_3011] (ENZYMES_STB_BOOK)
+Q: In feedback inhibition during a metabolic pathway, when does inhibition decrease so more product can be made?
+Options: Once the product is consumed | When more inhibitor is added | When the temperature reaches 100°C | When the active site is permanently removed
+Answer: Once the product is consumed
+Explanation: Once the product is consumed, feedback inhibition is reduced and more product is formed.
+
+----------------------------------------
+
+[DUHS_3012] (ENZYMES_STB_BOOK)
+Q: Feedback inhibition is classified in Section 2.4.1 as an example of:
+Options: Reversible non-competitive enzyme inhibition | Irreversible competitive inhibition | Un-competitive inhibition only | Inorganic activation
+Answer: Reversible non-competitive enzyme inhibition
+Explanation: Feedback inhibition is an example of reversible non-competitive enzyme inhibition.
+
+----------------------------------------
+
+[DUHS_3013] (ENZYMES_STB_BOOK)
+Q: Which enzyme group catalyzes intramolecular rearrangement of atoms within a molecule to form another isomer?
+Options: Isomerase | Transferase | Hydrolase | Oxido reductase
+Answer: Isomerase
+Explanation: Isomerases catalyze intramolecular rearrangement of atoms to form another isomer.
+
+----------------------------------------
+
+[DUHS_3014] (ENZYMES_STB_BOOK)
+Q: Which of the following is a digestive enzyme group that breaks bonds by adding H2O?
+Options: Hydrolase | Ligase | Isomerase | Lyase
+Answer: Hydrolase
+Explanation: Hydrolases are digestive enzymes responsible for breaking bonds by hydrolysis (H2O).
+
+----------------------------------------
+
+[DUHS_3015] (ENZYMES_STB_BOOK)
+Q: Which enzyme acts on proteins according to Section 2.5.1?
+Options: Protease (e.g., trypsin, pepsin) | Lipase | Cellulase | Lactase
+Answer: Protease (e.g., trypsin, pepsin)
+Explanation: Protease acts on proteins, with examples including trypsin and pepsin.
+
+----------------------------------------
+
+[DUHS_3016] (ENZYMES_STB_BOOK)
+Q: Cellulase acts specifically on:
+Options: Cellulose | Maltose | Sucrose | Lactose
+Answer: Cellulose
+Explanation: In Section 2.5.1, cellulase acts on cellulose.
+
+----------------------------------------
+
+[DUHS_3017] (ENZYMES_STB_BOOK)
+Q: Maltase, sucrase, and lactase act respectively on:
+Options: Maltose, sucrose, and lactose | Lactose, maltose, and sucrose | Amylose, cellulose, and starch | RNA, DNA, and ATP
+Answer: Maltose, sucrose, and lactose
+Explanation: Maltase acts on maltose, sucrase acts on sucrose, and lactase acts on lactose.
+
+----------------------------------------
+
+[DUHS_3018] (ENZYMES_STB_BOOK)
+Q: Allosteric activators may be influenced by which two factors mentioned on Page 33?
+Options: Thermal factor and concentration of substrates | Presence of HCl and bacterial cell walls | DNA and RNA polymerases | Prosthetic covalent bonds
+Answer: Thermal factor and concentration of substrates
+Explanation: Page 33 states that allosteric activators may be influenced by thermal factors and substrate concentration.
+
+----------------------------------------
+
+[DUHS_3019] (ENZYMES_STB_BOOK)
+Q: Life is described in the chapter introduction as a meshwork involving chemical reactions that:
+Options: Synthesize large molecules, cleave large molecules, and utilize or liberate energy | Only synthesize lipids at 100°C | Occur without cellular organization | Destroy enzymes during every step
+Answer: Synthesize large molecules, cleave large molecules, and utilize or liberate energy
+Explanation: Metabolic reactions synthesize large molecules, cleave large molecules, and utilize or liberate energy.
+
+----------------------------------------
+

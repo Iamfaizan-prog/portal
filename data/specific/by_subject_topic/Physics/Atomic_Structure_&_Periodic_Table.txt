@@ -1,0 +1,6 @@
+[DUHS_0163] (Physics -> Atomic Structure & Periodic Table)
+Q: Nucleus has which charge?
+Options: Positive | Negative | Neutral | Variable always
+Answer: Positive
+Explanation: Protons give the nucleus a positive charge.
+----------------------------------------

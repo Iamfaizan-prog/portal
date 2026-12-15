@@ -1,0 +1,288 @@
+[DUHS_0002] (Biology -> Genetics & Inheritance)
+Q: If a couple has AB and O blood groups, what blood group can their child have?
+Options: A or B | AB or O | Only AB | Only O
+Answer: A or B
+Explanation: AB parent gives A or B allele; O parent gives O allele, so offspring are AO (A) or BO (B).
+----------------------------------------
+[DUHS_0012] (Biology -> Genetics & Inheritance)
+Q: A recessive trait is expressed only when the individual is:
+Options: Homozygous recessive | Heterozygous | Homozygous dominant | Carrier always
+Answer: Homozygous recessive
+Explanation: Recessive alleles are masked by dominant alleles; expression requires two recessive alleles.
+----------------------------------------
+[DUHS_0367] (Biology -> Genetics & Inheritance)
+Q: Basic unit of genetic material is?
+Options: Genes | DNA | Chromosomes | All can be possible
+Answer: Genes
+Explanation: A gene is the basic unit of heredity/genetic material.
+----------------------------------------
+[DUHS_0368] (Biology -> Genetics & Inheritance)
+Q: All are present in DNA except?
+Options: Adenine | Guanine | Thiamine | Uracil
+Answer: Uracil
+Explanation: DNA contains thymine, not uracil; uracil is found in RNA.
+----------------------------------------
+[DUHS_0369] (Biology -> Genetics & Inheritance)
+Q: In sickle cell anemia, glutamic acid is replaced by?
+Options: Valine | Isoleucine | Leucine | Glycine
+Answer: Valine
+Explanation: In sickle cell hemoglobin, glutamic acid is replaced by valine at position 6 of beta-globin.
+----------------------------------------
+[DUHS_0375] (Biology -> Genetics & Inheritance)
+Q: Mendel performed his work on?
+Options: Pea plant | Sweet pea | Flame of the forest | Sundew
+Answer: Pea plant
+Explanation: Gregor Mendel used the garden pea plant for his inheritance experiments.
+----------------------------------------
+[DUHS_0376] (Biology -> Genetics & Inheritance)
+Q: Philosophie zoologique, a type of book, was written by?
+Options: Lamarck | Darwin | Weismann | Carolus Linnaeus
+Answer: Lamarck
+Explanation: Jean-Baptiste Lamarck wrote Philosophie zoologique.
+----------------------------------------
+[DUHS_0377] (Biology -> Genetics & Inheritance)
+Q: Germinal theory of continuity was given by?
+Options: Darwin | Lamarck | Weismann | All
+Answer: Weismann
+Explanation: August Weismann proposed the germ plasm theory of continuity.
+----------------------------------------
+[DUHS_0385] (Biology -> Genetics & Inheritance)
+Q: Liver and spleen expand and erosion of bones also occurs in which disease?
+Options: Tay-Sachs disease | Gaucher's disease | Krebs's disease | None
+Answer: Gaucher's disease
+Explanation: Gaucher's disease is a lysosomal storage disorder causing hepatosplenomegaly and bone erosion.
+----------------------------------------
+[DUHS_0444] (Biology -> Genetics & Inheritance)
+Q: Which part of DNA is not expressed?
+Options: Exon | Intron | Promoter | Enhancer
+Answer: Intron
+Explanation: Introns are non-coding sequences that are spliced out and are not expressed in the final mRNA.
+----------------------------------------
+[DUHS_0449] (Biology -> Genetics & Inheritance)
+Q: Which of the following is NOT an example of polygenic inheritance?
+Options: Height | Skin color | Intelligence | Sickle cell anemia
+Answer: Sickle cell anemia
+Explanation: Sickle cell anemia is typically inherited as a single-gene recessive trait, not polygenic.
+----------------------------------------
+[DUHS_0581] (Biology -> Genetics & Inheritance)
+Q: Basic unit of inheritance is:
+Options: Gametes | Chromosomes | Genes | Nucleus
+Answer: Genes
+Explanation: Genes are the basic units of inheritance.
+----------------------------------------
+[DUHS_0631] (Biology -> Genetics & Inheritance)
+Q: Which part of DNA is not expressed?
+Options: A) Exon | B) Intron | C) Promoter | D) Enhancer
+Answer: B) Intron
+Explanation: Introns are non-coding sections of an RNA transcript, or the DNA encoding it, that are spliced out before the RNA molecule is translated into a protein.
+----------------------------------------
+[DUHS_0636] (Biology -> Genetics & Inheritance)
+Q: Which of the following is NOT an example of polygenic inheritance?
+Options: A) Height | B) Skin color | C) Intelligence | D) Sickle cell anemia
+Answer: D) Sickle cell anemia
+Explanation: Sickle cell anemia is a monogenic (single-gene) autosomal recessive genetic disorder, unlike height, skin color, and intelligence which are polygenic.
+----------------------------------------
+[DUHS_0787] (Biology -> Genetics & Inheritance)
+Q: The molecule that carries genetic information from one generation to the next is:
+Options: RNA (Ribonucleic acid) | ATP (Adenosine triphosphate) | DNA (Deoxyribonucleic acid) | Protein
+Answer: DNA (Deoxyribonucleic acid)
+Explanation: DNA stores and transmits hereditary information.
+----------------------------------------
+[DUHS_0873] (Biology -> Genetics & Inheritance)
+Q: A segment of DNA that codes for a specific protein is a(n):
+Options: Chromosome | Gene | Allele | Trait
+Answer: Gene
+Explanation: A gene is a DNA segment coding for a product.
+----------------------------------------
+[DUHS_0874] (Biology -> Genetics & Inheritance)
+Q: Humans have ___ pairs of chromosomes.
+Options: 21 | 22 | 23 | 46
+Answer: 23
+Explanation: Human somatic cells have 23 pairs of chromosomes.
+----------------------------------------
+[DUHS_0875] (Biology -> Genetics & Inheritance)
+Q: If an individual has two identical alleles for a trait, they are said to be:
+Options: Heterozygous | Homozygous | Dominant | Recessive
+Answer: Homozygous
+Explanation: Homozygous means two identical alleles.
+----------------------------------------
+[DUHS_0876] (Biology -> Genetics & Inheritance)
+Q: The sex chromosomes for a female are:
+Options: XX | XY | YY | XO
+Answer: XX
+Explanation: Females typically have XX sex chromosomes.
+----------------------------------------
+[DUHS_0877] (Biology -> Genetics & Inheritance)
+Q: The physical expression of a genetic trait is the:
+Options: Genotype | Phenotype | Allele | Genome
+Answer: Phenotype
+Explanation: Phenotype is the observable expression of genotype.
+----------------------------------------
+[DUHS_0958] (Biology -> Genetics & Inheritance)
+Q: The genetic makeup of an individual is their:
+Options: Phenotype | Genotype | Heterozygous | Homozygous
+Answer: Genotype
+Explanation: Genotype is an individual's genetic constitution.
+----------------------------------------
+[DUHS_0959] (Biology -> Genetics & Inheritance)
+Q: A chart that shows the genetic relationships within a family is a:
+Options: Punnett Square | Pedigree | Karyotype | Phylogenetic Tree
+Answer: Pedigree
+Explanation: Pedigrees show inheritance patterns across generations.
+----------------------------------------
+[DUHS_0960] (Biology -> Genetics & Inheritance)
+Q: If a disease is X-linked recessive, it is more common in:
+Options: Females | Males | Both equally | Neither
+Answer: Males
+Explanation: Males have one X, so X-linked recessive traits are more common in males.
+----------------------------------------
+[DUHS_0961] (Biology -> Genetics & Inheritance)
+Q: Down syndrome is caused by:
+Options: A missing chromosome | An extra chromosome 21 | A point mutation | A viral infection
+Answer: An extra chromosome 21
+Explanation: Down syndrome is trisomy 21.
+----------------------------------------
+[DUHS_0962] (Biology -> Genetics & Inheritance)
+Q: The process of copying DNA is called:
+Options: Transcription | Translation | Replication | Mutation
+Answer: Replication
+Explanation: DNA replication copies DNA before cell division.
+----------------------------------------
+[DUHS_0990] (Biology -> Genetics & Inheritance)
+Q: If two alleles are the same (e.g., AA or aa), the genotype is:
+Options: Heterozygous | Homozygous | Dominant | Recessive
+Answer: Homozygous
+Explanation: Homozygous genotypes have identical alleles.
+----------------------------------------
+[DUHS_0991] (Biology -> Genetics & Inheritance)
+Q: In a Punnett Square for a heterozygous cross (Aa x Aa), the phenotypic ratio is:
+Options: 1:1 | 3:1 | 1:2:1 | 9:3:3:1
+Answer: 3:1
+Explanation: Aa x Aa gives a 3:1 dominant-to-recessive phenotype ratio.
+----------------------------------------
+[DUHS_0992] (Biology -> Genetics & Inheritance)
+Q: A person with one dominant and one recessive allele for a trait (Aa) is called a:
+Options: Carrier | Mutant | Purebred | Homolog
+Answer: Carrier
+Explanation: A carrier has one recessive allele without expressing the recessive trait.
+----------------------------------------
+[DUHS_0993] (Biology -> Genetics & Inheritance)
+Q: Blood type is an example of:
+Options: Sex-linked inheritance | Multiple alleles | Polygenic inheritance | Codominance
+Answer: Multiple alleles
+Explanation: ABO blood type is controlled by multiple alleles.
+----------------------------------------
+[DUHS_0994] (Biology -> Genetics & Inheritance)
+Q: The failure of chromosomes to separate properly during meiosis is called:
+Options: Translocation | Non-disjunction | Crossing over | Mutation
+Answer: Non-disjunction
+Explanation: Non-disjunction causes abnormal chromosome number.
+----------------------------------------
+[DUHS_0995] (Biology -> Genetics & Inheritance)
+Q: The process of making an RNA copy from a DNA template is:
+Options: Replication | Transcription | Translation | Transformation
+Answer: Transcription
+Explanation: Transcription makes RNA from DNA.
+----------------------------------------
+[DUHS_0996] (Biology -> Genetics & Inheritance)
+Q: The process of assembling a protein based on an mRNA sequence is:
+Options: Replication | Transcription | Translation | Transduction
+Answer: Translation
+Explanation: Translation assembles amino acids into protein at ribosomes.
+----------------------------------------
+[DUHS_0997] (Biology -> Genetics & Inheritance)
+Q: A three-base sequence on mRNA that codes for an amino acid is a:
+Options: Codon | Anticodon | Gene | Triplet
+Answer: Codon
+Explanation: A codon is a three-base mRNA unit coding for an amino acid.
+----------------------------------------
+[DUHS_0998] (Biology -> Genetics & Inheritance)
+Q: Where in the cell does translation occur?
+Options: Nucleus | Cytoplasm on ribosomes | Golgi apparatus | Mitochondrial matrix
+Answer: Cytoplasm on ribosomes
+Explanation: Translation occurs on ribosomes in the cytoplasm or on rough ER.
+----------------------------------------
+[DUHS_1091] (Biology -> Genetics & Inheritance)
+Q: The sugar found in DNA is:
+Options: Ribose | Deoxyribose | Glucose | Fructose
+Answer: Deoxyribose
+Explanation: DNA contains deoxyribose sugar.
+----------------------------------------
+[DUHS_1092] (Biology -> Genetics & Inheritance)
+Q: In DNA, adenine always pairs with:
+Options: Cytosine | Guanine | Thymine | Uracil
+Answer: Thymine
+Explanation: Adenine pairs with thymine in DNA.
+----------------------------------------
+[DUHS_1093] (Biology -> Genetics & Inheritance)
+Q: The structure of DNA is described as a:
+Options: Single helix | Double helix | Triple helix | Straight chain
+Answer: Double helix
+Explanation: DNA is a double helix.
+----------------------------------------
+[DUHS_1094] (Biology -> Genetics & Inheritance)
+Q: RNA differs from DNA in that it:
+Options: Is double-stranded | Contains thymine | Contains uracil | Has deoxyribose sugar
+Answer: Contains uracil
+Explanation: RNA contains uracil instead of thymine.
+----------------------------------------
+[DUHS_1095] (Biology -> Genetics & Inheritance)
+Q: The physical location of a gene on a chromosome is its:
+Options: Allele | Locus | Trait | Homolog
+Answer: Locus
+Explanation: A locus is a gene location on a chromosome.
+----------------------------------------
+[DUHS_1096] (Biology -> Genetics & Inheritance)
+Q: An individual's complete set of genetic information is their:
+Options: Genotype | Phenotype | Genome | Karyotype
+Answer: Genome
+Explanation: The genome is the complete genetic information set.
+----------------------------------------
+[DUHS_1097] (Biology -> Genetics & Inheritance)
+Q: A chart that shows all the chromosomes paired up is a:
+Options: Pedigree | Punnett Square | Karyotype | Phylogenetic Tree
+Answer: Karyotype
+Explanation: A karyotype displays paired chromosomes.
+----------------------------------------
+[DUHS_1098] (Biology -> Genetics & Inheritance)
+Q: Color blindness is an example of a(n):
+Options: Autosomal dominant disorder | Autosomal recessive disorder | X-linked recessive disorder | Y-linked disorder
+Answer: X-linked recessive disorder
+Explanation: Color blindness is commonly X-linked recessive.
+----------------------------------------
+[DUHS_1187] (Biology -> Genetics & Inheritance)
+Q: The female gamete is called:
+Options: Sperm | Ovum | Zygote | Embryo
+Answer: Ovum
+Explanation: The ovum is the female reproductive gamete.
+----------------------------------------
+[DUHS_1237] (Biology -> Genetics & Inheritance)
+Q: The molecule that brings amino acids to the ribosome is:
+Options: mRNA | tRNA | rRNA | DNA
+Answer: tRNA
+Explanation: Transfer RNA carries amino acids to the ribosome during translation.
+----------------------------------------
+[DUHS_1238] (Biology -> Genetics & Inheritance)
+Q: The number of chromosomes in a human gamete is:
+Options: 23 | 46 | 44 | 22
+Answer: 23
+Explanation: Human gametes are haploid and contain 23 chromosomes.
+----------------------------------------
+[DUHS_1268] (Biology -> Genetics & Inheritance)
+Q: The enzyme that synthesizes RNA from DNA is:
+Options: DNA polymerase | RNA polymerase | Helicase | Ligase
+Answer: RNA polymerase
+Explanation: RNA polymerase catalyzes transcription, synthesizing RNA from a DNA template.
+----------------------------------------
+[DUHS_1320] (Biology -> Genetics & Inheritance)
+Q: Mitochondria are passed to an animal only by:
+Options: Mother | Father | Sperm | Ovule
+Answer: Mother
+Explanation: Mitochondrial inheritance is maternal because the egg cell contributes mitochondria to the zygote.
+----------------------------------------
+[DUHS_2018] (Biology -> Genetics & Inheritance)
+Q: DNA stands for:
+Options: Deoxyribonucleic acid | Dioxyribonucleic acid | Deoxyribose acid | Dual nucleic acid
+Answer: Deoxyribonucleic acid
+Explanation: DNA stands for deoxyribonucleic acid, the molecule that carries genetic instructions.
+----------------------------------------

@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "bio_001",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The movement of substances against their concentration gradient using cellular energy is called:",
+    "options": ["Osmosis", "Simple diffusion", "Active transport", "Facilitated diffusion"],
+    "correct_answer": "Active transport",
+    "explanation": "Active transport moves substances against their concentration gradient using ATP energy, typically via carrier proteins like the sodium-potassium pump.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_002",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Which organelle modifies, sorts and packages proteins?",
+    "options": ["Nucleus", "Centrosome", "Golgi apparatus", "Ribosome"],
+    "correct_answer": "Golgi apparatus",
+    "explanation": "The Golgi apparatus modifies, sorts, and packages proteins received from the rough endoplasmic reticulum for secretion or delivery to other organelles.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_003",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The nitrogenous base guanine pairs with:",
+    "options": ["Cytosine", "Adenine", "Thymine", "Uracil"],
+    "correct_answer": "Cytosine",
+    "explanation": "In DNA, guanine (a purine) pairs with cytosine (a pyrimidine) via three hydrogen bonds. In RNA, guanine also pairs with cytosine.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_004",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The process of chewing food is called:",
+    "options": ["Deglutition", "Mastication", "Assimilation", "Egestion"],
+    "correct_answer": "Mastication",
+    "explanation": "Mastication is the mechanical process of chewing food, breaking it into smaller pieces to increase surface area for enzymatic action. Deglutition is swallowing.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_005",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which bacterium causes tetanus?",
+    "options": ["Clostridium tetani", "Vibrio cholerae", "Salmonella Typhi", "Rhizobium leguminosarum"],
+    "correct_answer": "Clostridium tetani",
+    "explanation": "Clostridium tetani is an obligate anaerobic, spore-forming bacterium that produces tetanospasmin toxin, causing tetanus (lockjaw).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_006",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Ultrafiltration in the nephron occurs primarily in the:",
+    "options": ["Glomerulus", "Loop of Henle", "Distal convoluted tubule", "Collecting duct"],
+    "correct_answer": "Glomerulus",
+    "explanation": "Ultrafiltration occurs in the glomerulus of the renal corpuscle, where high hydrostatic pressure forces water and small solutes through the filtration membrane into Bowman's capsule.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_007",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which scientist is particularly associated with experiments on sex-linked inheritance in fruit flies?",
+    "options": ["Thomas Hunt Morgan", "Gregor Mendel", "Charles Darwin", "Frederick Griffith"],
+    "correct_answer": "Thomas Hunt Morgan",
+    "explanation": "Thomas Hunt Morgan used Drosophila melanogaster (fruit flies) to demonstrate sex-linked inheritance, particularly the white-eye trait on the X chromosome.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_008",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The complete oxidation of one acetyl-CoA molecule in the Krebs cycle produces how many CO₂ molecules?",
+    "options": ["One", "Two", "Three", "Four"],
+    "correct_answer": "Two",
+    "explanation": "One acetyl-CoA (2 carbons) enters the Krebs cycle and produces two CO₂ molecules via the reactions catalyzed by isocitrate dehydrogenase and α-ketoglutarate dehydrogenase.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_009",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which of the following nitrogenous wastes is the least toxic and requires relatively little water for excretion?",
+    "options": ["Ammonia", "Uric acid", "Urea", "Carbon dioxide"],
+    "correct_answer": "Uric acid",
+    "explanation": "Uric acid is the least toxic nitrogenous waste and is excreted as a semi-solid paste, requiring very little water. It is the main excretory product of birds, reptiles, and insects.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_010",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Inflammation of the bronchi is known as:",
+    "options": ["Pneumonia", "Emphysema", "Tuberculosis", "Bronchitis"],
+    "correct_answer": "Bronchitis",
+    "explanation": "Bronchitis is the inflammation of the bronchial tubes (bronchi), causing cough and mucus production. Pneumonia affects alveoli, and emphysema involves alveolar wall destruction.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_011",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "DNA fingerprinting is primarily based on variations in:",
+    "options": ["Ribosomal proteins", "Mitochondrial enzymes", "Repetitive DNA sequences", "Amino acid concentrations"],
+    "correct_answer": "Repetitive DNA sequences",
+    "explanation": "DNA fingerprinting analyzes variable repetitive DNA sequences (such as STRs and VNTRs) that differ between individuals, except identical twins.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_012",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The wave-like muscular movements of the alimentary canal are called:",
+    "options": ["Peristalsis", "Mastication", "Assimilation", "Emulsification"],
+    "correct_answer": "Peristalsis",
+    "explanation": "Peristalsis is a series of wave-like muscle contractions that moves food through the digestive tract. It involves circular and longitudinal smooth muscle layers.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_013",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which blood component is primarily responsible for clot formation?",
+    "options": ["Erythrocytes", "Platelets", "Lymphocytes", "Monocytes"],
+    "correct_answer": "Platelets",
+    "explanation": "Platelets (thrombocytes) are cell fragments that adhere to damaged vessel walls, aggregate, and release clotting factors to form a platelet plug and initiate coagulation.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_014",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The hormone hCG helps maintain which structure during early pregnancy?",
+    "options": ["Graafian follicle", "Corpus callosum", "Corpus luteum", "Seminiferous tubule"],
+    "correct_answer": "Corpus luteum",
+    "explanation": "Human chorionic gonadotropin (hCG) from the developing embryo maintains the corpus luteum, which secretes progesterone to sustain the uterine lining during early pregnancy.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_015",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The region of an enzyme where the substrate binds is called the:",
+    "options": ["Prosthetic group", "Active site", "Peptide linkage", "Product site"],
+    "correct_answer": "Active site",
+    "explanation": "The active site is a specific region of an enzyme where the substrate binds, forming an enzyme-substrate complex. It has a complementary shape to the substrate.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_016",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "Organisms containing artificially introduced foreign genes are called:",
+    "options": ["Haploid organisms", "Diploid organisms", "Wild-type organisms", "Transgenic organisms"],
+    "correct_answer": "Transgenic organisms",
+    "explanation": "Transgenic organisms are those that contain foreign genes introduced through genetic engineering techniques such as recombinant DNA technology.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_017",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The production of therapeutic human proteins in genetically modified animals is known as:",
+    "options": ["DNA profiling", "Bioremediation", "Hybridization", "Pharming"],
+    "correct_answer": "Pharming",
+    "explanation": "Pharming is the production of pharmaceuticals (therapeutic proteins) in the milk or other tissues of genetically modified animals, such as goats producing human antithrombin.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_018",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which radioactive isotope was used to label bacteriophage proteins in the Hershey–Chase experiment?",
+    "options": ["³²P", "³⁵S", "¹⁵N", "¹⁸O"],
+    "correct_answer": "³⁵S",
+    "explanation": "Hershey and Chase used ³⁵S to label the protein coat (sulfur-containing amino acids) and ³²P to label DNA (phosphorus-containing). Only ³²P entered bacteria, proving DNA is the genetic material.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_019",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which blood vessels have walls consisting of a single endothelial cell layer?",
+    "options": ["Arteries", "Veins", "Capillaries", "Aorta"],
+    "correct_answer": "Capillaries",
+    "explanation": "Capillaries are the smallest blood vessels and have walls made of only a single layer of endothelial cells, allowing rapid exchange of gases, nutrients, and wastes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_020",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzymes accelerate biochemical reactions by:",
+    "options": ["Increasing activation energy", "Increasing product energy", "Lowering activation energy", "Changing the equilibrium constant"],
+    "correct_answer": "Lowering activation energy",
+    "explanation": "Enzymes lower the activation energy required for a reaction by stabilizing the transition state, thereby increasing reaction rate without altering the equilibrium constant.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_021",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The primary site of gaseous exchange in human lungs is:",
+    "options": ["Bronchi", "Trachea", "Larynx", "Alveoli"],
+    "correct_answer": "Alveoli",
+    "explanation": "Alveoli are tiny air sacs with thin walls (one cell thick) surrounded by capillaries, providing a large surface area for efficient diffusion of O₂ and CO₂.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_022",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Methane-producing prokaryotes are known as:",
+    "options": ["Cyanobacteria", "Halophiles", "Methanogens", "Nitrifying bacteria"],
+    "correct_answer": "Methanogens",
+    "explanation": "Methanogens are archaea that produce methane as a metabolic byproduct in anaerobic conditions. They are found in swamps, marshes, and the digestive tracts of ruminants.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_023",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The largest gland in the human body is the:",
+    "options": ["Pancreas", "Thyroid", "Liver", "Pituitary"],
+    "correct_answer": "Liver",
+    "explanation": "The liver is the largest gland in the human body, weighing about 1.5 kg. It performs over 500 functions including bile production, detoxification, and metabolism.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_024",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Animals that maintain internal osmotic concentration approximately equal to their surroundings are called:",
+    "options": ["Osmoregulators", "Thermoregulators", "Osmoconformers", "Endotherms"],
+    "correct_answer": "Osmoconformers",
+    "explanation": "Osmoconformers allow their internal osmolarity to match the surrounding environment, avoiding the need for active osmoregulation. Most marine invertebrates are osmoconformers.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_025",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Spermatozoa acquire functional maturity primarily in the:",
+    "options": ["Epididymis", "Prostate gland", "Urethra", "Seminal vesicle"],
+    "correct_answer": "Epididymis",
+    "explanation": "Sperm undergo maturation and acquire motility and fertilizing ability during their transit through the epididymis, which takes about 10–14 days.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_026",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "A test cross involves crossing an individual of unknown dominant genotype with a:",
+    "options": ["Homozygous dominant individual", "Homozygous recessive individual", "Heterozygous dominant individual", "Random individual"],
+    "correct_answer": "Homozygous recessive individual",
+    "explanation": "A test cross is performed by crossing an individual with an unknown genotype (showing dominant phenotype) with a homozygous recessive individual to determine whether the unknown is homozygous or heterozygous.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_027",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Rough endoplasmic reticulum appears rough due to the presence of:",
+    "options": ["Lysosomes", "Ribosomes", "Centrioles", "Chromosomes"],
+    "correct_answer": "Ribosomes",
+    "explanation": "Rough ER is studded with ribosomes on its cytoplasmic surface, giving it a rough appearance. These ribosomes synthesize proteins destined for secretion or membrane insertion.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_028",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which viral disease is primarily transmitted by Aedes mosquitoes?",
+    "options": ["Rabies", "Dengue fever", "Poliomyelitis", "Influenza"],
+    "correct_answer": "Dengue fever",
+    "explanation": "Dengue fever is transmitted by Aedes aegypti and Aedes albopictus mosquitoes. The virus is a flavivirus with four serotypes (DENV-1 to DENV-4).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_029",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The evolutionary process resulting in similar adaptations in unrelated organisms is called:",
+    "options": ["Divergent evolution", "Adaptive radiation", "Genetic drift", "Convergent evolution"],
+    "correct_answer": "Convergent evolution",
+    "explanation": "Convergent evolution occurs when unrelated species independently evolve similar traits due to similar environmental pressures, e.g., wings of bats and birds.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_030",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Saltatory conduction occurs in:",
+    "options": ["Non-myelinated nerve fibers only", "Myelinated nerve fibers", "Cardiac muscle fibers only", "Endocrine glands"],
+    "correct_answer": "Myelinated nerve fibers",
+    "explanation": "Saltatory conduction is the jumping of action potentials from one node of Ranvier to the next in myelinated nerve fibers, greatly increasing conduction velocity.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_031",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The body's temperature-regulating center is located in the:",
+    "options": ["Hypothalamus", "Cerebellum", "Thalamus", "Pons"],
+    "correct_answer": "Hypothalamus",
+    "explanation": "The hypothalamus contains the thermoregulatory center that maintains body temperature around 37°C by controlling heat production and heat loss mechanisms.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_032",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The protective ends of eukaryotic chromosomes are known as:",
+    "options": ["Telomeres", "Centromeres", "Centrosomes", "Introns"],
+    "correct_answer": "Telomeres",
+    "explanation": "Telomeres are repetitive DNA sequences at the ends of linear chromosomes that protect them from degradation and fusion, and are linked to cellular aging.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_033",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which instrument is used to measure blood pressure?",
+    "options": ["Sphygmomanometer", "Spirometer", "Thermometer", "Electrocardiograph"],
+    "correct_answer": "Sphygmomanometer",
+    "explanation": "A sphygmomanometer measures arterial blood pressure, typically recorded as systolic/diastolic pressure in mmHg. A spirometer measures lung volumes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_034",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which part of a neuron conducts impulses away from the cell body?",
+    "options": ["Dendrite", "Axon", "Nucleus", "Nissl granule"],
+    "correct_answer": "Axon",
+    "explanation": "The axon is a long projection that conducts nerve impulses away from the cell body toward other neurons, muscles, or glands. Dendrites conduct impulses toward the cell body.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_035",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Cushing syndrome is associated with excessive levels of:",
+    "options": ["Cortisol", "Insulin", "Melatonin", "Oxytocin"],
+    "correct_answer": "Cortisol",
+    "explanation": "Cushing syndrome results from chronic excess of cortisol (hypercortisolism), causing weight gain, moon face, hypertension, and hyperglycemia.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_036",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The outer connective tissue covering of a bone is called the:",
+    "options": ["Endosteum", "Sarcolemma", "Periosteum", "Pericardium"],
+    "correct_answer": "Periosteum",
+    "explanation": "The periosteum is the tough outer connective tissue membrane covering bones, containing osteoprogenitor cells, blood vessels, and nerves essential for bone growth and repair.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_037",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The experiments of Hershey and Chase established that the genetic material of T2 bacteriophages is:",
+    "options": ["Protein", "DNA", "Lipid", "Carbohydrate"],
+    "correct_answer": "DNA",
+    "explanation": "Hershey and Chase (1952) used radioactive isotopes ³²P and ³⁵S to show that only DNA (labeled with ³²P) enters bacterial cells during infection, confirming DNA as the genetic material.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_038",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The beta cells of the islets of Langerhans secrete:",
+    "options": ["Glucagon", "Insulin", "Adrenaline", "Cortisol"],
+    "correct_answer": "Insulin",
+    "explanation": "Beta cells of the pancreatic islets secrete insulin, which lowers blood glucose by promoting cellular uptake and glycogen synthesis. Alpha cells secrete glucagon.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_039",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "Genetically engineered human insulin was originally produced commercially using:",
+    "options": ["Escherichia coli", "Plasmodium", "Amoeba", "Rhizopus"],
+    "correct_answer": "Escherichia coli",
+    "explanation": "Human insulin (Humulin) was first produced commercially in 1982 by inserting the human insulin gene into Escherichia coli bacteria through recombinant DNA technology.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_040",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "A DNA molecule formed by combining DNA from different sources is called:",
+    "options": ["Recombinant DNA", "Messenger RNA", "Transfer RNA", "Ribosomal DNA only"],
+    "correct_answer": "Recombinant DNA",
+    "explanation": "Recombinant DNA (rDNA) is formed by joining DNA fragments from different sources, often using restriction enzymes and DNA ligase, enabling gene cloning and genetic engineering.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_041",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Finger-like projections in the small intestine that increase absorptive surface area are called:",
+    "options": ["Alveoli", "Villi", "Nephrons", "Cilia"],
+    "correct_answer": "Villi",
+    "explanation": "Villi are finger-like projections of the small intestinal mucosa that greatly increase surface area for nutrient absorption. Each villus contains capillaries and a lacteal.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_042",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The oxygen released during photosynthesis originates from:",
+    "options": ["Carbon dioxide", "Glucose", "Chlorophyll", "Water"],
+    "correct_answer": "Water",
+    "explanation": "The oxygen released during photosynthesis comes from the photolysis (splitting) of water molecules in photosystem II, not from CO₂.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_043",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which enzyme catalyzes transcription?",
+    "options": ["DNA ligase", "DNA helicase", "Restriction endonuclease", "RNA polymerase"],
+    "correct_answer": "RNA polymerase",
+    "explanation": "RNA polymerase catalyzes transcription by synthesizing RNA from a DNA template, adding ribonucleotides complementary to the DNA template strand.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_044",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which muscles contract to elevate the ribs during normal inspiration?",
+    "options": ["Internal intercostal muscles", "Abdominal muscles", "Cardiac muscles", "External intercostal muscles"],
+    "correct_answer": "External intercostal muscles",
+    "explanation": "External intercostal muscles contract during inspiration, elevating the ribs and expanding the thoracic cavity. Internal intercostals are used in forced expiration.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_045",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which of the following represents the correct pathway of electrical conduction through the heart?",
+    "options": [
+      "AV node → SA node → Purkinje fibers → Bundle of His",
+      "Purkinje fibers → SA node → AV node → Bundle of His",
+      "SA node → AV node → Bundle of His → Purkinje fibers",
+      "Bundle of His → SA node → AV node → Purkinje fibers"
+    ],
+    "correct_answer": "SA node → AV node → Bundle of His → Purkinje fibers",
+    "explanation": "The cardiac impulse originates at the SA node (pacemaker), travels to the AV node, then to the Bundle of His, and finally to the Purkinje fibers, causing ventricular contraction.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_046",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "PCR stands for:",
+    "options": ["Protein Chain Reaction", "Polymerase Coding Reaction", "Polymerase Chain Reaction", "Protein Cloning Reaction"],
+    "correct_answer": "Polymerase Chain Reaction",
+    "explanation": "PCR (Polymerase Chain Reaction) is a technique to amplify a specific DNA segment in vitro using Taq polymerase, primers, and thermal cycling.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_047",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Which property of water helps stabilize body temperature?",
+    "options": ["Low boiling point", "High specific heat capacity", "Low surface tension", "Low polarity"],
+    "correct_answer": "High specific heat capacity",
+    "explanation": "Water's high specific heat capacity (4.18 J/g°C) allows it to absorb or release large amounts of heat with minimal temperature change, stabilizing body temperature.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_048",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Photosystem II contains the reaction-center pigment:",
+    "options": ["P700", "P600", "P500", "P680"],
+    "correct_answer": "P680",
+    "explanation": "Photosystem II (PSII) has a reaction-center chlorophyll a molecule known as P680, which absorbs light optimally at 680 nm and drives water photolysis.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_049",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which division of the nervous system controls voluntary skeletal muscle movements?",
+    "options": ["Autonomic nervous system", "Sympathetic nervous system", "Somatic nervous system", "Parasympathetic nervous system"],
+    "correct_answer": "Somatic nervous system",
+    "explanation": "The somatic nervous system controls voluntary movements of skeletal muscles via motor neurons. The autonomic nervous system controls involuntary functions.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_050",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The chromosomal theory of inheritance was proposed by:",
+    "options": ["Sutton and Boveri", "Watson and Crick", "Darwin and Wallace", "Griffith and Avery"],
+    "correct_answer": "Sutton and Boveri",
+    "explanation": "Walter Sutton and Theodor Boveri independently proposed the chromosomal theory of inheritance in 1902–1903, stating that genes are located on chromosomes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_051",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which of the following hormones is a steroid hormone?",
+    "options": ["Insulin", "Cortisol", "Glucagon", "Prolactin"],
+    "correct_answer": "Cortisol",
+    "explanation": "Cortisol is a steroid hormone (glucocorticoid) secreted by the adrenal cortex. It is lipid-soluble and binds to intracellular receptors. Insulin, glucagon, and prolactin are peptide/protein hormones.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_052",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which hormone stimulates gallbladder contraction and pancreatic enzyme secretion?",
+    "options": ["Gastrin", "Secretin", "Cholecystokinin", "Glucagon"],
+    "correct_answer": "Cholecystokinin",
+    "explanation": "Cholecystokinin (CCK), released by the duodenum, stimulates gallbladder contraction (releasing bile) and pancreatic enzyme secretion. Secretin stimulates bicarbonate secretion.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_053",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Most carbon dioxide is transported in human blood in the form of:",
+    "options": ["Dissolved carbon dioxide", "Carbaminohaemoglobin", "Carbonic acid", "Bicarbonate ions"],
+    "correct_answer": "Bicarbonate ions",
+    "explanation": "About 70% of CO₂ is transported as bicarbonate ions (HCO₃⁻) in plasma, formed by carbonic anhydrase in RBCs. About 23% is carried as carbaminohaemoglobin.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_054",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The attraction between water molecules is known as:",
+    "options": ["Adhesion", "Cohesion", "Ionization", "Hydrolysis"],
+    "correct_answer": "Cohesion",
+    "explanation": "Cohesion is the attraction between water molecules due to hydrogen bonding, creating surface tension and enabling water transport in xylem. Adhesion is attraction to other surfaces.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_055",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which hormone promotes sodium reabsorption in the kidneys?",
+    "options": ["Insulin", "Calcitonin", "Aldosterone", "Thyroxine"],
+    "correct_answer": "Aldosterone",
+    "explanation": "Aldosterone, a mineralocorticoid from the adrenal cortex, promotes sodium reabsorption and potassium secretion in the distal tubule and collecting duct, regulating blood pressure.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_056",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The nucleolus is primarily involved in the formation of:",
+    "options": ["Lipids", "Ribosomal subunits", "Lysosomes", "Centrioles"],
+    "correct_answer": "Ribosomal subunits",
+    "explanation": "The nucleolus is a dense region within the nucleus where ribosomal RNA (rRNA) is transcribed and ribosomal subunits are assembled before export to the cytoplasm.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_057",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which pancreatic hormone inhibits the release of both insulin and glucagon?",
+    "options": ["Somatostatin", "Thyroxine", "Aldosterone", "Melatonin"],
+    "correct_answer": "Somatostatin",
+    "explanation": "Somatostatin (growth hormone-inhibiting hormone) from delta cells of pancreatic islets inhibits the secretion of both insulin and glucagon, as well as GH.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_058",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The breakdown of polymers into monomers by adding water is called:",
+    "options": ["Condensation", "Dehydration", "Polymerization", "Hydrolysis"],
+    "correct_answer": "Hydrolysis",
+    "explanation": "Hydrolysis is the cleavage of chemical bonds by the addition of water, breaking polymers (e.g., proteins, polysaccharides) into their monomer subunits.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_059",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The number of functional ova normally produced from one primary oocyte is:",
+    "options": ["Two", "Three", "Four", "One"],
+    "correct_answer": "One",
+    "explanation": "One primary oocyte undergoes meiosis to produce one functional ovum (secondary oocyte) and three polar bodies (which degenerate), conserving cytoplasm for the ovum.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_060",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "Restriction enzymes that produce staggered DNA cuts generate:",
+    "options": ["RNA primers", "Centromeres", "Sticky ends", "Ribosomes"],
+    "correct_answer": "Sticky ends",
+    "explanation": "Staggered cuts by restriction endonucleases produce sticky ends (overhanging single-stranded DNA), which can base-pair with complementary sticky ends for DNA ligation.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_061",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The splitting of water molecules during photosynthesis is known as:",
+    "options": ["Glycolysis", "Hydrolysis of ATP", "Photolysis", "Fermentation"],
+    "correct_answer": "Photolysis",
+    "explanation": "Photolysis is the light-driven splitting of water (2H₂O → 4H⁺ + 4e⁻ + O₂) in photosystem II, providing electrons for the photosynthetic electron transport chain.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_062",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The major function of the large intestine is the absorption of:",
+    "options": ["Proteins", "Starch", "Dietary triglycerides", "Water and electrolytes"],
+    "correct_answer": "Water and electrolytes",
+    "explanation": "The large intestine primarily absorbs water and electrolytes from indigestible food matter, forming solid feces. It also hosts beneficial gut bacteria.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_063",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The immediate source of energy for cross-bridge cycling during skeletal muscle contraction is:",
+    "options": ["Glucose", "Glycogen", "Creatine", "ATP"],
+    "correct_answer": "ATP",
+    "explanation": "ATP hydrolysis by the myosin head provides the immediate energy for cross-bridge cycling. Creatine phosphate regenerates ATP rapidly during intense exercise.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_064",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Haemophilia is generally inherited as a:",
+    "options": ["Y-linked trait", "X-linked recessive trait", "Autosomal dominant trait", "Mitochondrial trait"],
+    "correct_answer": "X-linked recessive trait",
+    "explanation": "Haemophilia is an X-linked recessive disorder caused by mutations in clotting factor genes (e.g., factor VIII or IX) on the X chromosome, primarily affecting males.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_065",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The association of two or more polypeptide chains forms the:",
+    "options": ["Primary structure of protein", "Secondary structure of protein", "Quaternary structure of protein", "Amino acid structure"],
+    "correct_answer": "Quaternary structure of protein",
+    "explanation": "Quaternary structure refers to the arrangement of multiple folded polypeptide subunits into a functional protein complex, e.g., haemoglobin with four subunits.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_066",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which part of the brain controls vital functions such as heartbeat and breathing?",
+    "options": ["Cerebellum", "Cerebrum", "Medulla oblongata", "Corpus callosum"],
+    "correct_answer": "Medulla oblongata",
+    "explanation": "The medulla oblongata contains vital centers controlling heartbeat, breathing, and blood pressure. Damage to this region is often fatal.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_067",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The individual protein subunits of a viral capsid are called:",
+    "options": ["Nucleosomes", "Centromeres", "Capsomeres", "Ribosomes"],
+    "correct_answer": "Capsomeres",
+    "explanation": "Capsomeres are the protein subunits that self-assemble to form the capsid (protein coat) of a virus. Their arrangement determines the virus's symmetry.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_068",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "A heterozygous individual with blood group A has the genotype:",
+    "options": ["IᴬIᴬ", "IᴬIᴮ", "ii", "Iᴬi"],
+    "correct_answer": "Iᴬi",
+    "explanation": "Blood group A can be homozygous (IᴬIᴬ) or heterozygous (Iᴬi). The heterozygous genotype Iᴬi produces A antigen because Iᴬ is dominant over i.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_069",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The fluid mosaic model of the plasma membrane was proposed by:",
+    "options": ["Watson and Crick", "Schleiden and Schwann", "Robert Hooke", "Singer and Nicolson"],
+    "correct_answer": "Singer and Nicolson",
+    "explanation": "The fluid mosaic model was proposed by SJ Singer and G Nicolson in 1972, describing the membrane as a fluid phospholipid bilayer with embedded proteins.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_070",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The adrenal medulla primarily secretes:",
+    "options": ["Aldosterone", "Adrenaline and noradrenaline", "Cortisol", "Thyroxine"],
+    "correct_answer": "Adrenaline and noradrenaline",
+    "explanation": "The adrenal medulla secretes catecholamines—adrenaline (epinephrine) and noradrenaline (norepinephrine)—during the fight-or-flight response. The cortex secretes steroids.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_071",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Which level of protein structure includes alpha helices and beta-pleated sheets?",
+    "options": ["Primary", "Secondary", "Tertiary", "Quaternary"],
+    "correct_answer": "Secondary",
+    "explanation": "Secondary structure refers to local folded structures stabilized by hydrogen bonds, including alpha helices and beta-pleated sheets. Primary is the amino acid sequence.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_072",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The process of releasing substances from a cell through vesicle fusion is called:",
+    "options": ["Exocytosis", "Endocytosis", "Phagocytosis", "Pinocytosis"],
+    "correct_answer": "Exocytosis",
+    "explanation": "Exocytosis is the fusion of secretory vesicles with the plasma membrane to release contents outside the cell, used for secretion of enzymes, hormones, and neurotransmitters.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_073",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The adrenal glands are located:",
+    "options": ["Below the urinary bladder", "Inside the thyroid gland", "Within the liver", "Above the kidneys"],
+    "correct_answer": "Above the kidneys",
+    "explanation": "The adrenal (suprarenal) glands sit on top of each kidney. Each gland has an outer cortex (steroid hormones) and inner medulla (catecholamines).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_074",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Urea is synthesized primarily in the:",
+    "options": ["Kidney", "Spleen", "Liver", "Pancreas"],
+    "correct_answer": "Liver",
+    "explanation": "Urea is synthesized in the liver through the urea cycle (ornithine cycle) from ammonia produced by amino acid deamination. The kidneys then excrete urea.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_075",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which enzyme converts trypsinogen into trypsin in the small intestine?",
+    "options": ["Pepsin", "Enteropeptidase", "Lactase", "Lipase"],
+    "correct_answer": "Enteropeptidase",
+    "explanation": "Enteropeptidase (enterokinase), secreted by the intestinal mucosa, cleaves trypsinogen to active trypsin, which then activates other pancreatic zymogens.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_076",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The net ATP yield of glycolysis per glucose molecule is:",
+    "options": ["4 ATP", "2 ATP", "6 ATP", "8 ATP"],
+    "correct_answer": "2 ATP",
+    "explanation": "Glycolysis produces 4 ATP but consumes 2 ATP in the preparatory phase, giving a net yield of 2 ATP per glucose, along with 2 NADH and 2 pyruvate.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_077",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The separation of DNA fragments according to their size is commonly achieved through:",
+    "options": ["Centrifugation", "Chromatography", "Gel electrophoresis", "Filtration"],
+    "correct_answer": "Gel electrophoresis",
+    "explanation": "Gel electrophoresis separates DNA fragments by size using an electric field; smaller fragments migrate faster through the agarose gel toward the positive electrode.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_078",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The linkage between adjacent nucleotides in a nucleic acid strand is a:",
+    "options": ["Phosphodiester bond", "Peptide bond", "Glycosidic bond", "Disulfide bond"],
+    "correct_answer": "Phosphodiester bond",
+    "explanation": "Nucleotides are linked by phosphodiester bonds between the 3'-OH of one sugar and the 5'-phosphate of the next, forming the sugar-phosphate backbone.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_079",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The genetic material of HIV consists of:",
+    "options": ["Two copies of single-stranded RNA", "Double-stranded DNA", "Single-stranded DNA", "Double-stranded RNA"],
+    "correct_answer": "Two copies of single-stranded RNA",
+    "explanation": "HIV is a retrovirus with two identical copies of positive-sense single-stranded RNA, which is reverse-transcribed into DNA by reverse transcriptase.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_080",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Two parents with blood group genotypes Iᴬi and Iᴮi can produce children with:",
+    "options": ["Blood groups A, B, AB and O", "Blood groups A and B only", "Blood group AB only", "Blood group O only"],
+    "correct_answer": "Blood groups A, B, AB and O",
+    "explanation": "Cross Iᴬi × Iᴮi yields IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B), and ii (O) — all four blood groups in equal 25% probability.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_081",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The temporary solid ball of cells formed during early embryonic cleavage is called the:",
+    "options": ["Morula", "Gastrula", "Zygote", "Placenta"],
+    "correct_answer": "Morula",
+    "explanation": "The morula is a solid ball of 16–32 cells formed by cleavage divisions of the zygote, before the blastocyst stage and implantation.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_082",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which type of neuron transmits impulses from the central nervous system to an effector?",
+    "options": ["Motor neuron", "Sensory neuron", "Receptor neuron", "Bipolar sensory neuron only"],
+    "correct_answer": "Motor neuron",
+    "explanation": "Motor (efferent) neurons carry impulses from the CNS to effectors (muscles or glands). Sensory (afferent) neurons carry impulses from receptors to the CNS.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_083",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The basic structural unit of compact bone is the:",
+    "options": ["Sarcomere", "Nephron", "Chondrocyte", "Osteon"],
+    "correct_answer": "Osteon",
+    "explanation": "The osteon (Haversian system) is the structural unit of compact bone, consisting of concentric lamellae around a central Haversian canal containing blood vessels and nerves.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_084",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "How many carbon dioxide molecules are required to synthesize one glucose molecule through photosynthesis?",
+    "options": ["Two", "Three", "Four", "Six"],
+    "correct_answer": "Six",
+    "explanation": "Six CO₂ molecules are fixed in the Calvin cycle (one per turn, six turns total) to produce one glucose molecule (C₆H₁₂O₆) during photosynthesis.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_085",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Pink flowers produced by crossing red and white four-o'clock plants demonstrate:",
+    "options": ["Incomplete dominance", "Complete dominance", "Sex linkage", "Polygenic inheritance"],
+    "correct_answer": "Incomplete dominance",
+    "explanation": "In incomplete dominance, the heterozygote shows an intermediate phenotype (pink) because neither allele is completely dominant, as in Mirabilis jalapa flower color.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_086",
+    "subject": "Biology",
+    "topic": "Cell Cycle & Cell Division",
+    "question": "Crossing over normally occurs during which stage of meiosis?",
+    "options": ["Metaphase II", "Pachytene of prophase I", "Anaphase II", "Telophase I"],
+    "correct_answer": "Pachytene of prophase I",
+    "explanation": "Crossing over occurs during the pachytene stage of prophase I of meiosis, where non-sister chromatids of homologous chromosomes exchange genetic material at chiasmata.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_087",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The introduction of a functional gene to correct a genetic defect is known as:",
+    "options": ["DNA sequencing", "Gel electrophoresis", "Gene therapy", "Selective breeding"],
+    "correct_answer": "Gene therapy",
+    "explanation": "Gene therapy involves introducing a functional copy of a defective gene into a patient's cells to treat or prevent a genetic disorder, using viral or non-viral vectors.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_088",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The volume of air inhaled or exhaled during normal breathing is called:",
+    "options": ["Vital capacity", "Residual volume", "Tidal volume", "Total lung capacity"],
+    "correct_answer": "Tidal volume",
+    "explanation": "Tidal volume is the volume of air moved into or out of the lungs during normal quiet breathing, approximately 500 mL in a resting adult.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_089",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which of the following is a termination codon?",
+    "options": ["AUG", "UGG", "GUG", "UAA"],
+    "correct_answer": "UAA",
+    "explanation": "UAA is one of the three stop (nonsense) codons, along with UAG and UGA. AUG is the start codon, UGG codes for tryptophan, and GUG codes for valine.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_090",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which radioactive isotope was used to label DNA in the Hershey–Chase experiment?",
+    "options": ["³⁵S", "³²P", "¹⁴C", "¹⁵N"],
+    "correct_answer": "³²P",
+    "explanation": "³²P was used to label DNA because phosphorus is abundant in DNA's sugar-phosphate backbone but absent in proteins. ³⁵S labeled proteins.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_091",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The duct carrying sperm from the epididymis toward the ejaculatory duct is called the:",
+    "options": ["Ureter", "Oviduct", "Seminiferous tubule", "Vas deferens"],
+    "correct_answer": "Vas deferens",
+    "explanation": "The vas deferens (ductus deferens) transports sperm from the epididymis to the ejaculatory duct during ejaculation. It is the site of vasectomy.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_092",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The term homeostasis was introduced by:",
+    "options": ["Robert Hooke", "Claude Bernard", "Walter B. Cannon", "William Harvey"],
+    "correct_answer": "Walter B. Cannon",
+    "explanation": "Walter B. Cannon coined the term homeostasis in 1926, building on Claude Bernard's concept of the milieu intérieur (internal environment).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_093",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Severe thyroid hormone deficiency during early development can cause:",
+    "options": ["Impaired physical and neurological development", "Acromegaly", "Diabetes mellitus", "Cushing syndrome"],
+    "correct_answer": "Impaired physical and neurological development",
+    "explanation": "Congenital hypothyroidism (cretinism) causes stunted physical growth and severe intellectual disability if not treated early. Thyroid hormones are critical for brain development.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_094",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "During lactic acid fermentation, pyruvate is converted into:",
+    "options": ["Lactate", "Ethanol", "Acetyl-CoA", "Citric acid"],
+    "correct_answer": "Lactate",
+    "explanation": "In lactic acid fermentation, pyruvate is reduced to lactate by lactate dehydrogenase, regenerating NAD⁺ for glycolysis. This occurs in muscles during intense exercise.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_095",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The largest artery in the human body is the:",
+    "options": ["Aorta", "Pulmonary artery", "Carotid artery", "Coronary artery"],
+    "correct_answer": "Aorta",
+    "explanation": "The aorta is the largest artery, carrying oxygenated blood from the left ventricle to the systemic circulation. It has a diameter of about 2.5–3.5 cm.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_096",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "At very high temperatures, most enzymes lose activity due to:",
+    "options": ["Increased substrate concentration", "Denaturation", "Increased activation energy of substrates only", "Formation of more active sites"],
+    "correct_answer": "Denaturation",
+    "explanation": "High temperatures break hydrogen bonds and other weak interactions, causing the enzyme's tertiary structure to denature and the active site to lose its shape.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_097",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The process of removing metabolic waste products from the body is called:",
+    "options": ["Egestion", "Digestion", "Assimilation", "Excretion"],
+    "correct_answer": "Excretion",
+    "explanation": "Excretion is the removal of metabolic wastes (e.g., urea, CO₂, bile pigments) produced by cellular metabolism. Egestion is the removal of undigested food.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_098",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The number of lumbar vertebrae in humans is:",
+    "options": ["Seven", "Twelve", "Five", "Nine"],
+    "correct_answer": "Five",
+    "explanation": "Humans have 5 lumbar vertebrae (L1–L5), which are the largest and strongest vertebrae, supporting the lower back. There are 7 cervical and 12 thoracic vertebrae.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_099",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The normal tidal volume of a resting adult is approximately:",
+    "options": ["100 mL", "1,500 mL", "3,000 mL", "500 mL"],
+    "correct_answer": "500 mL",
+    "explanation": "Tidal volume is about 500 mL per breath in a resting adult. Vital capacity is ~4,800 mL, and residual volume is ~1,200 mL.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_100",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "A plasmid carrying an inserted foreign gene is commonly introduced into bacterial cells through:",
+    "options": ["Transformation", "Translation", "Transcription", "Glycolysis"],
+    "correct_answer": "Transformation",
+    "explanation": "Transformation is the uptake of naked DNA (e.g., recombinant plasmid) by competent bacterial cells. It is widely used in genetic engineering to clone genes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_101",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which endocrine gland is commonly known as the master gland?",
+    "options": ["Pituitary gland", "Thyroid gland", "Adrenal gland", "Pineal gland"],
+    "correct_answer": "Pituitary gland",
+    "explanation": "The pituitary gland is called the master gland because it secretes hormones that regulate other endocrine glands (thyroid, adrenal, gonads) and body growth.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_102",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Alcoholic fermentation in yeast produces:",
+    "options": ["Lactic acid and oxygen", "Ethanol and carbon dioxide", "Glucose and water", "Acetyl-CoA and oxygen"],
+    "correct_answer": "Ethanol and carbon dioxide",
+    "explanation": "Alcoholic fermentation converts pyruvate to ethanol and CO₂ in yeast, regenerating NAD⁺. It is used in brewing and baking.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_103",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The genotypic ratio of a Mendelian monohybrid cross is:",
+    "options": ["1:2:1", "3:1", "9:3:3:1", "2:1"],
+    "correct_answer": "1:2:1",
+    "explanation": "A monohybrid cross (Aa × Aa) yields genotypic ratio 1 AA : 2 Aa : 1 aa, and phenotypic ratio 3:1 (dominant:recessive).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_104",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The largest part of the human brain is the:",
+    "options": ["Cerebellum", "Cerebrum", "Midbrain", "Medulla oblongata"],
+    "correct_answer": "Cerebrum",
+    "explanation": "The cerebrum is the largest part of the brain, responsible for higher functions such as conscious thought, memory, language, and voluntary movement.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_105",
+    "subject": "Biology",
+    "topic": "Cell Cycle & Cell Division",
+    "question": "The region of a chromosome where sister chromatids are joined is called the:",
+    "options": ["Telomere", "Nucleosome", "Gene locus", "Centromere"],
+    "correct_answer": "Centromere",
+    "explanation": "The centromere is the constricted region of a chromosome where sister chromatids are held together and where spindle fibers attach during cell division.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_106",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The process of determining the exact order of nucleotides in DNA is called:",
+    "options": ["Gene cloning", "Transformation", "DNA sequencing", "Translation"],
+    "correct_answer": "DNA sequencing",
+    "explanation": "DNA sequencing determines the precise order of nucleotides (A, T, G, C) in a DNA molecule. Sanger sequencing and next-generation sequencing are common methods.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_107",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Viroids are composed of:",
+    "options": ["Small RNA molecules without a protein coat", "DNA surrounded by a capsid", "Protein without nucleic acid", "Lipids and carbohydrates"],
+    "correct_answer": "Small RNA molecules without a protein coat",
+    "explanation": "Viroids are small, circular, single-stranded RNA molecules that lack a protein coat. They infect plants and cause diseases like potato spindle tuber disease.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_108",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "A triglyceride consists of:",
+    "options": ["Three glycerol molecules and one fatty acid", "One glycerol molecule and two fatty acids", "One glycerol molecule and three fatty acids", "Three amino acids and one glycerol molecule"],
+    "correct_answer": "One glycerol molecule and three fatty acids",
+    "explanation": "A triglyceride (neutral fat) is formed by ester bonds between one glycerol molecule and three fatty acid chains. It is the main storage form of fat.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_109",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The protein portion of a conjugated enzyme is called:",
+    "options": ["Coenzyme", "Holoenzyme", "Apoenzyme", "Prosthetic group"],
+    "correct_answer": "Apoenzyme",
+    "explanation": "The protein part of a conjugated enzyme is the apoenzyme. Together with its cofactor (coenzyme or prosthetic group), it forms the active holoenzyme.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_110",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The funnel-shaped region that collects urine before it enters the ureter is the:",
+    "options": ["Renal cortex", "Glomerulus", "Renal pelvis", "Bowman's capsule"],
+    "correct_answer": "Renal pelvis",
+    "explanation": "The renal pelvis is a funnel-shaped cavity in the kidney that collects urine from the collecting ducts and channels it into the ureter.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_111",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which bacterial structure is mainly responsible for locomotion?",
+    "options": ["Capsule", "Flagellum", "Plasmid", "Ribosome"],
+    "correct_answer": "Flagellum",
+    "explanation": "Flagella are long, whip-like appendages that rotate to propel bacteria through liquid environments (chemotaxis). Capsules protect, and plasmids carry extra genes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_112",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The process of growing plant cells or tissues on a sterile nutrient medium is called:",
+    "options": ["Hybridization", "Fermentation", "Tissue culture", "Transduction"],
+    "correct_answer": "Tissue culture",
+    "explanation": "Tissue culture (micropropagation) involves growing plant cells or tissues aseptically on a nutrient medium containing hormones to produce clones.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_113",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "An organic cofactor loosely associated with an enzyme is called a:",
+    "options": ["Substrate", "Coenzyme", "Zymogen", "Competitive inhibitor"],
+    "correct_answer": "Coenzyme",
+    "explanation": "Coenzymes are organic cofactors (e.g., NAD⁺, FAD, coenzyme A) that are loosely bound to enzymes and assist in catalysis, often carrying electrons or chemical groups.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_114",
+    "subject": "Biology",
+    "topic": "Cell Cycle & Cell Division",
+    "question": "The number of chromosomes in a normal human somatic cell is:",
+    "options": ["23", "46", "44", "48"],
+    "correct_answer": "46",
+    "explanation": "Human somatic (body) cells are diploid with 46 chromosomes (23 pairs), including 22 pairs of autosomes and one pair of sex chromosomes (XX or XY).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_115",
+    "subject": "Biology",
+    "topic": "Cell Cycle & Cell Division",
+    "question": "The failure of homologous chromosomes or sister chromatids to separate properly is called:",
+    "options": ["Translocation", "Nondisjunction", "Inversion", "Crossing over"],
+    "correct_answer": "Nondisjunction",
+    "explanation": "Nondisjunction is the failure of chromosomes or chromatids to separate during meiosis or mitosis, leading to aneuploidy (e.g., Down syndrome from trisomy 21).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_116",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The shortest functional pathway through which a reflex action occurs is called the:",
+    "options": ["Motor pathway", "Neural network", "Synaptic cleft", "Reflex arc"],
+    "correct_answer": "Reflex arc",
+    "explanation": "A reflex arc is the neural pathway mediating a reflex action, involving a sensory receptor, sensory neuron, integration center (spinal cord), motor neuron, and effector.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_117",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "Which enzyme joins DNA fragments during recombinant DNA technology?",
+    "options": ["DNA ligase", "Helicase", "Primase", "Amylase"],
+    "correct_answer": "DNA ligase",
+    "explanation": "DNA ligase seals nicks between adjacent nucleotides, joining DNA fragments (e.g., insert and vector) by forming phosphodiester bonds during recombinant DNA construction.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_118",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The right human lung consists of:",
+    "options": ["Two lobes", "Three lobes", "Four lobes", "Five lobes"],
+    "correct_answer": "Three lobes",
+    "explanation": "The right lung has three lobes (superior, middle, inferior), while the left lung has two lobes (superior and inferior) to accommodate the heart.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_119",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The number of bones in the appendicular skeleton is:",
+    "options": ["80", "126", "120", "106"],
+    "correct_answer": "126",
+    "explanation": "The appendicular skeleton consists of 126 bones (limbs and girdles). The axial skeleton has 80 bones (skull, vertebral column, rib cage), totaling 206.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_120",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which enzyme synthesizes RNA primers during DNA replication?",
+    "options": ["Primase", "Helicase", "Ligase", "Restriction endonuclease"],
+    "correct_answer": "Primase",
+    "explanation": "Primase synthesizes short RNA primers complementary to the DNA template, providing a 3'-OH end for DNA polymerase to begin synthesis.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_121",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Melatonin is secreted by the:",
+    "options": ["Thymus", "Pineal gland", "Thyroid gland", "Pancreas"],
+    "correct_answer": "Pineal gland",
+    "explanation": "The pineal gland secretes melatonin, which regulates circadian rhythms and the sleep-wake cycle. Secretion increases in darkness.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_122",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The independent development of the theory of natural selection is also credited to:",
+    "options": ["Robert Hooke", "Alfred Russel Wallace", "William Harvey", "Louis Pasteur"],
+    "correct_answer": "Alfred Russel Wallace",
+    "explanation": "Alfred Russel Wallace independently conceived the theory of natural selection while working in the Malay Archipelago, prompting Darwin to publish On the Origin of Species.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_123",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The maximum volume of air exhaled after maximum inspiration is called:",
+    "options": ["Vital capacity", "Tidal volume", "Residual volume", "Functional residual capacity"],
+    "correct_answer": "Vital capacity",
+    "explanation": "Vital capacity is the maximum amount of air a person can exhale after a maximum inhalation (~4,800 mL). It equals tidal volume + inspiratory reserve + expiratory reserve.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_124",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The major function of ADH is to:",
+    "options": ["Increase glucose excretion", "Increase urine volume", "Decrease water reabsorption", "Increase water reabsorption"],
+    "correct_answer": "Increase water reabsorption",
+    "explanation": "Antidiuretic hormone (ADH/vasopressin) increases the permeability of the collecting duct to water, promoting water reabsorption and producing concentrated urine.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_125",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The hormone that increases blood glucose by stimulating glycogen breakdown is:",
+    "options": ["Insulin", "Calcitonin", "Oxytocin", "Glucagon"],
+    "correct_answer": "Glucagon",
+    "explanation": "Glucagon, secreted by pancreatic alpha cells, raises blood glucose by stimulating glycogenolysis and gluconeogenesis in the liver.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_126",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The stacks of thylakoids in chloroplasts are called:",
+    "options": ["Cristae", "Cisternae", "Grana", "Matrix"],
+    "correct_answer": "Grana",
+    "explanation": "Grana are stacks of thylakoid discs in chloroplasts where the light-dependent reactions of photosynthesis occur. Stroma is the fluid surrounding the grana.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_127",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which hormone stimulates the adrenal cortex?",
+    "options": ["TSH", "LH", "ACTH", "ADH"],
+    "correct_answer": "ACTH",
+    "explanation": "Adrenocorticotropic hormone (ACTH) from the anterior pituitary stimulates the adrenal cortex to secrete glucocorticoids (especially cortisol) and androgens.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_128",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Enzymes that catalyze the rearrangement of atoms within a molecule are called:",
+    "options": ["Hydrolases", "Transferases", "Isomerases", "Ligases"],
+    "correct_answer": "Isomerases",
+    "explanation": "Isomerases catalyze the rearrangement of atoms within a molecule, converting one isomer into another (e.g., glucose-6-phosphate to fructose-6-phosphate).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_129",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which disorder results from insufficient insulin secretion or impaired insulin action?",
+    "options": ["Diabetes mellitus", "Diabetes insipidus", "Addison disease", "Acromegaly"],
+    "correct_answer": "Diabetes mellitus",
+    "explanation": "Diabetes mellitus is characterized by hyperglycemia due to insufficient insulin secretion (Type 1) or insulin resistance (Type 2). Diabetes insipidus involves ADH deficiency.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_130",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The trachea is prevented from collapsing by:",
+    "options": ["Elastic ligaments", "Bony plates", "C-shaped cartilage rings", "Tendons"],
+    "correct_answer": "C-shaped cartilage rings",
+    "explanation": "The trachea is supported by C-shaped rings of hyaline cartilage that prevent collapse while allowing flexibility and expansion of the esophagus behind it.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_131",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Red blood cells are primarily formed in adults in the:",
+    "options": ["Spleen", "Liver", "Red bone marrow", "Pancreas"],
+    "correct_answer": "Red bone marrow",
+    "explanation": "In adults, erythropoiesis occurs in the red bone marrow of flat bones (sternum, ribs, pelvis, vertebrae). The liver and spleen are sites in the fetus.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_132",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The middle lamella of plant cells is mainly composed of:",
+    "options": ["Calcium and magnesium pectates", "Glycogen", "Phospholipids", "Chitin"],
+    "correct_answer": "Calcium and magnesium pectates",
+    "explanation": "The middle lamella is a pectin-rich layer (calcium and magnesium pectates) that cements adjacent plant cell walls together.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_133",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which scientists demonstrated semiconservative DNA replication experimentally?",
+    "options": ["Hershey and Chase", "Watson and Crick", "Avery and MacLeod", "Meselson and Stahl"],
+    "correct_answer": "Meselson and Stahl",
+    "explanation": "Meselson and Stahl (1958) used ¹⁵N isotope labeling and density gradient centrifugation to prove that DNA replication is semiconservative in E. coli.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_134",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "During PCR, DNA strand extension by Taq polymerase commonly occurs at approximately:",
+    "options": ["37°C", "72°C", "95°C", "10°C"],
+    "correct_answer": "72°C",
+    "explanation": "Taq DNA polymerase extends primers at ~72°C (optimum). Denaturation occurs at 95°C, and primer annealing at 50–65°C.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_135",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "During depolarization of a neuron, which ions rapidly enter the cell?",
+    "options": ["Potassium ions", "Sodium ions", "Chloride ions", "Phosphate ions"],
+    "correct_answer": "Sodium ions",
+    "explanation": "Depolarization occurs when voltage-gated Na⁺ channels open, allowing Na⁺ to rush into the neuron, making the membrane potential less negative (approaching +30 mV).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_136",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which cells of the gastric glands secrete hydrochloric acid?",
+    "options": ["Chief cells", "Goblet cells", "Beta cells", "Parietal cells"],
+    "correct_answer": "Parietal cells",
+    "explanation": "Parietal (oxyntic) cells secrete hydrochloric acid (HCl) and intrinsic factor. Chief cells secrete pepsinogen, and goblet cells secrete mucus.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_137",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which bacterium is responsible for tuberculosis?",
+    "options": ["Streptococcus pneumoniae", "Vibrio cholerae", "Mycobacterium tuberculosis", "Salmonella Typhi"],
+    "correct_answer": "Mycobacterium tuberculosis",
+    "explanation": "Mycobacterium tuberculosis is an acid-fast, aerobic bacillus that primarily infects the lungs, causing tuberculosis. It is transmitted via airborne droplets.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_138",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The structural and functional unit of the human kidney is:",
+    "options": ["Neuron", "Alveolus", "Nephron", "Glomerulus"],
+    "correct_answer": "Nephron",
+    "explanation": "The nephron is the structural and functional unit of the kidney (~1 million per kidney), consisting of the renal corpuscle and renal tubule.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_139",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which hormone stimulates bicarbonate-rich pancreatic secretion?",
+    "options": ["Gastrin", "Insulin", "Secretin", "Thyroxine"],
+    "correct_answer": "Secretin",
+    "explanation": "Secretin, released by the duodenum in response to acidic chyme, stimulates the pancreas to secrete bicarbonate-rich fluid, neutralizing stomach acid.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_140",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The theory of inheritance of acquired characteristics was proposed by:",
+    "options": ["Jean-Baptiste Lamarck", "Charles Darwin", "August Weismann", "Alfred Wallace"],
+    "correct_answer": "Jean-Baptiste Lamarck",
+    "explanation": "Lamarck proposed that organisms can pass on traits acquired during their lifetime to offspring (e.g., giraffe neck stretching). This theory has been disproven.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_141",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which response helps conserve body heat during exposure to cold?",
+    "options": ["Sweating", "Cutaneous vasoconstriction", "Cutaneous vasodilation", "Decreased metabolic activity"],
+    "correct_answer": "Cutaneous vasoconstriction",
+    "explanation": "Cutaneous vasoconstriction narrows skin blood vessels, reducing heat loss from the skin surface and conserving core body heat in cold environments.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_142",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Amino acids are linked together through:",
+    "options": ["Glycosidic bonds", "Ester bonds", "Peptide bonds", "Phosphodiester bonds"],
+    "correct_answer": "Peptide bonds",
+    "explanation": "Amino acids are joined by peptide bonds formed between the carboxyl group of one amino acid and the amino group of the next, with the loss of water (condensation).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_143",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "During normal inspiration, the diaphragm:",
+    "options": ["Relaxes and moves upward", "Contracts and flattens", "Remains stationary", "Becomes more dome-shaped"],
+    "correct_answer": "Contracts and flattens",
+    "explanation": "During inspiration, the diaphragm contracts and flattens, increasing thoracic volume and decreasing intrapulmonary pressure, drawing air into the lungs.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_144",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The muscular middle layer of the uterus is known as the:",
+    "options": ["Endometrium", "Perimetrium", "Trophoblast", "Myometrium"],
+    "correct_answer": "Myometrium",
+    "explanation": "The myometrium is the thick muscular middle layer of the uterus responsible for powerful contractions during labor. The endometrium is the inner lining.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_145",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The largest and longest bone in the human body is the:",
+    "options": ["Tibia", "Femur", "Humerus", "Fibula"],
+    "correct_answer": "Femur",
+    "explanation": "The femur (thigh bone) is the longest and strongest bone in the human body, typically about 26% of a person's height.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_146",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The preserved remains or traces of ancient organisms are called:",
+    "options": ["Analogues", "Mutants", "Hybrids", "Fossils"],
+    "correct_answer": "Fossils",
+    "explanation": "Fossils are preserved remains, impressions, or traces of ancient organisms found in sedimentary rocks, providing evidence for evolution and extinct species.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_147",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The primary photosynthetic pigment in higher plants is:",
+    "options": ["Chlorophyll b", "Chlorophyll a", "Carotene", "Xanthophyll"],
+    "correct_answer": "Chlorophyll a",
+    "explanation": "Chlorophyll a is the primary photosynthetic pigment and reaction-center pigment in higher plants. Accessory pigments include chlorophyll b, carotenoids, and xanthophylls.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_148",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Kidney stones commonly contain crystals of:",
+    "options": ["Glucose", "Glycogen", "Haemoglobin", "Calcium oxalate"],
+    "correct_answer": "Calcium oxalate",
+    "explanation": "The most common type of kidney stone is calcium oxalate. Others include uric acid, struvite, and cystine stones. They form when urine becomes concentrated.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_149",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Bile is stored and concentrated in the:",
+    "options": ["Liver", "Gallbladder", "Pancreas", "Duodenum"],
+    "correct_answer": "Gallbladder",
+    "explanation": "Bile is produced by the liver and stored/concentrated in the gallbladder. It is released into the duodenum to emulsify fats when stimulated by CCK.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_150",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Homologous organs provide evidence of:",
+    "options": ["Convergent evolution", "Divergent evolution", "Artificial selection only", "Spontaneous generation"],
+    "correct_answer": "Divergent evolution",
+    "explanation": "Homologous organs (e.g., forelimbs of vertebrates) have similar structural origins but different functions, indicating divergent evolution from a common ancestor.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_151",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Cyclic photophosphorylation produces:",
+    "options": ["ATP only", "NADPH only", "ATP and oxygen", "ATP, NADPH and oxygen"],
+    "correct_answer": "ATP only",
+    "explanation": "Cyclic photophosphorylation involves only photosystem I and produces ATP only (no NADPH or O₂), as electrons cycle back to the reaction center.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_152",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Darwin studied finches during his visit to the:",
+    "options": ["Hawaiian Islands", "Galápagos Islands", "British Isles", "Canary Islands"],
+    "correct_answer": "Galápagos Islands",
+    "explanation": "Darwin observed diverse finch species with different beak shapes on the Galápagos Islands, which inspired his theory of natural selection and adaptive radiation.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_153",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which of the following viral infections is primarily spread through the fecal-oral route?",
+    "options": ["Rabies", "Hepatitis A", "HIV infection", "Hepatitis B"],
+    "correct_answer": "Hepatitis A",
+    "explanation": "Hepatitis A virus is primarily transmitted via the fecal-oral route through contaminated food or water. Hepatitis B and HIV spread through blood/body fluids.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_154",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The father of genetics is:",
+    "options": ["Gregor Mendel", "Charles Darwin", "Lamarck", "Thomas Hunt Morgan"],
+    "correct_answer": "Gregor Mendel",
+    "explanation": "Gregor Mendel, an Austrian monk, is called the father of genetics for his experiments with pea plants that established the laws of inheritance (segregation and independent assortment).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_155",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which of the following is essential for natural selection to produce evolutionary change?",
+    "options": ["Absence of reproduction", "Identical genetic constitution of all individuals", "Unlimited resources", "Heritable variation"],
+    "correct_answer": "Heritable variation",
+    "explanation": "Natural selection requires heritable variation among individuals so that advantageous traits can be passed to offspring and increase in frequency over generations.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_156",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which of the following is a DNA virus?",
+    "options": ["HIV", "Poliovirus", "Influenza virus", "Herpes simplex virus"],
+    "correct_answer": "Herpes simplex virus",
+    "explanation": "Herpes simplex virus is a double-stranded DNA virus. HIV is an RNA retrovirus, poliovirus is an RNA virus, and influenza is an RNA virus.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_157",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The modern synthetic theory of evolution combines natural selection with:",
+    "options": ["Spontaneous generation", "Special creation", "Mendelian genetics", "Use and disuse of organs only"],
+    "correct_answer": "Mendelian genetics",
+    "explanation": "The modern synthesis (neo-Darwinism) combines Darwin's natural selection with Mendelian genetics, population genetics, and mutation theory to explain evolutionary change.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_158",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The valve separating the right atrium from the right ventricle is the:",
+    "options": ["Mitral valve", "Aortic valve", "Pulmonary valve", "Tricuspid valve"],
+    "correct_answer": "Tricuspid valve",
+    "explanation": "The tricuspid valve (right atrioventricular valve) separates the right atrium from the right ventricle and prevents backflow during ventricular systole.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_159",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Which nitrogenous base is present in RNA but absent from DNA?",
+    "options": ["Adenine", "Guanine", "Uracil", "Cytosine"],
+    "correct_answer": "Uracil",
+    "explanation": "Uracil replaces thymine in RNA. RNA contains adenine, guanine, cytosine, and uracil, while DNA contains adenine, guanine, cytosine, and thymine.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_160",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The shaft of a long bone is known as the:",
+    "options": ["Epiphysis", "Diaphysis", "Metaphysis", "Periosteum"],
+    "correct_answer": "Diaphysis",
+    "explanation": "The diaphysis is the tubular shaft of a long bone, containing yellow marrow and surrounded by compact bone. Epiphyses are the ends of the bone.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_161",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which cells provide nutritional and structural support to developing sperm cells?",
+    "options": ["Sertoli cells", "Leydig cells", "Osteocytes", "Follicular cells"],
+    "correct_answer": "Sertoli cells",
+    "explanation": "Sertoli cells (nurse cells) in the seminiferous tubules provide nutrients and structural support to developing sperm cells and form the blood-testis barrier. Leydig cells secrete testosterone.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_162",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The universal energy currency of living cells is:",
+    "options": ["DNA", "NADH", "ATP", "RNA"],
+    "correct_answer": "ATP",
+    "explanation": "ATP (adenosine triphosphate) is the universal energy currency; its hydrolysis releases energy for cellular processes. NADH is an electron carrier.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_163",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "A carrier mother for an X-linked recessive disorder and an unaffected father have what probability of producing an affected son, considering male offspring only?",
+    "options": ["25%", "50%", "75%", "100%"],
+    "correct_answer": "50%",
+    "explanation": "A carrier mother (X^A X^a) and normal father (X^A Y) produce sons who are 50% affected (X^a Y) and 50% normal (X^A Y). Among male offspring only, the probability is 50%.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_164",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The ribosomes present in bacterial cells are:",
+    "options": ["70S", "80S", "60S", "90S"],
+    "correct_answer": "70S",
+    "explanation": "Bacterial (prokaryotic) ribosomes are 70S, consisting of 50S and 30S subunits. Eukaryotic ribosomes are 80S (60S + 40S).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_165",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Spherical bacteria are called:",
+    "options": ["Cocci", "Bacilli", "Vibrios", "Spirilla"],
+    "correct_answer": "Cocci",
+    "explanation": "Cocci are spherical bacteria (e.g., Streptococcus, Staphylococcus). Bacilli are rod-shaped, vibrios are comma-shaped, and spirilla are spiral-shaped.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_166",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "A non-competitive inhibitor typically binds to:",
+    "options": ["The substrate-binding site", "The substrate itself", "A site other than the active site", "The reaction product only"],
+    "correct_answer": "A site other than the active site",
+    "explanation": "A non-competitive inhibitor binds to an allosteric site (not the active site), changing the enzyme's conformation and reducing its activity. Increasing substrate cannot overcome it.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_167",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which blood vessel carries deoxygenated blood from the heart to the lungs?",
+    "options": ["Pulmonary vein", "Pulmonary artery", "Aorta", "Coronary artery"],
+    "correct_answer": "Pulmonary artery",
+    "explanation": "The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs. It is the only artery carrying deoxygenated blood.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_168",
+    "subject": "Biology",
+    "topic": "Biotechnology, Immunity & Plant Hormones",
+    "question": "HIV primarily attacks which cells of the immune system?",
+    "options": ["Erythrocytes", "Platelets", "CD4⁺ T-helper lymphocytes", "Basophils"],
+    "correct_answer": "CD4⁺ T-helper lymphocytes",
+    "explanation": "HIV binds to CD4 receptors on T-helper lymphocytes, using them to replicate and destroying them, leading to severe immunodeficiency (AIDS).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_169",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which hormone promotes water conservation by increasing collecting duct permeability to water?",
+    "options": ["ACTH", "FSH", "TSH", "ADH"],
+    "correct_answer": "ADH",
+    "explanation": "ADH (vasopressin) from the posterior pituitary increases water permeability of the collecting duct by inserting aquaporin channels, concentrating urine and conserving water.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_170",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Which of the following correctly distinguishes prokaryotic cells from eukaryotic cells?",
+    "options": [
+      "Prokaryotic cells lack genetic material.",
+      "Prokaryotic cells lack a membrane-bound nucleus.",
+      "Prokaryotic cells lack ribosomes.",
+      "Prokaryotic cells lack a plasma membrane."
+    ],
+    "correct_answer": "Prokaryotic cells lack a membrane-bound nucleus.",
+    "explanation": "Prokaryotic cells have no true nucleus enclosed by a nuclear membrane; their DNA is in the nucleoid region. They do have ribosomes, plasma membrane, and genetic material.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_171",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "The sugar present in DNA is:",
+    "options": ["Deoxyribose", "Ribose", "Glucose", "Fructose"],
+    "correct_answer": "Deoxyribose",
+    "explanation": "DNA contains deoxyribose, a pentose sugar lacking an OH group at the 2' carbon. RNA contains ribose.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_172",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "During repolarization of a neuron, which ions primarily move out of the cell?",
+    "options": ["Sodium ions", "Calcium ions", "Chloride ions", "Potassium ions"],
+    "correct_answer": "Potassium ions",
+    "explanation": "Repolarization occurs when voltage-gated K⁺ channels open, allowing K⁺ to efflux, restoring the negative resting membrane potential (~-70 mV).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_173",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The outer cellular layer of a blastocyst that contributes to the formation of the placenta is called the:",
+    "options": ["Trophoblast", "Endoderm", "Mesoderm", "Inner cell mass"],
+    "correct_answer": "Trophoblast",
+    "explanation": "The trophoblast is the outer layer of the blastocyst that implants in the endometrium and develops into the placenta and fetal membranes.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_174",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The largest bone of the lower jaw is the:",
+    "options": ["Maxilla", "Mandible", "Frontal bone", "Temporal bone"],
+    "correct_answer": "Mandible",
+    "explanation": "The mandible (lower jawbone) is the largest and strongest bone of the face and the only movable skull bone. The maxilla is the upper jaw.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_175",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The main storage sites of glycogen in humans are the:",
+    "options": ["Lungs and kidneys", "Liver and skeletal muscles", "Brain and skin", "Heart valves and blood plasma"],
+    "correct_answer": "Liver and skeletal muscles",
+    "explanation": "Glycogen is stored mainly in the liver (for blood glucose regulation) and skeletal muscles (for local energy during contraction).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_176",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "The causative agent of AIDS belongs to which group of viruses?",
+    "options": ["Adenoviruses", "Retroviruses", "Bacteriophages", "Papillomaviruses"],
+    "correct_answer": "Retroviruses",
+    "explanation": "HIV (Human Immunodeficiency Virus) is a retrovirus (lentivirus) that uses reverse transcriptase to convert its RNA genome into DNA, which integrates into the host genome.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_177",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Testosterone is primarily secreted by:",
+    "options": ["Sertoli cells", "Spermatogonia", "Prostate cells", "Leydig cells"],
+    "correct_answer": "Leydig cells",
+    "explanation": "Leydig (interstitial) cells in the testes secrete testosterone under LH stimulation, responsible for male secondary sexual characteristics and spermatogenesis.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_178",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "A competitive inhibitor usually binds to the:",
+    "options": ["Allosteric site", "Cofactor", "Active site", "Product"],
+    "correct_answer": "Active site",
+    "explanation": "A competitive inhibitor structurally resembles the substrate and binds reversibly to the active site, competing with the substrate. Increasing substrate concentration can overcome it.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_179",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The probability of a child having blood group O when both parents have genotype Iᴬi is:",
+    "options": ["25%", "50%", "75%", "0%"],
+    "correct_answer": "25%",
+    "explanation": "Cross Iᴬi × Iᴬi yields 25% IᴬIᴬ (A), 50% Iᴬi (A), and 25% ii (O). The probability of blood group O is 25%.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_180",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The probability of obtaining a homozygous recessive offspring from Aa × Aa is:",
+    "options": ["50%", "75%", "100%", "25%"],
+    "correct_answer": "25%",
+    "explanation": "Aa × Aa yields 1 AA : 2 Aa : 1 aa. The probability of homozygous recessive (aa) is 1/4 or 25%.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_181",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The hormone responsible for stimulating milk production is:",
+    "options": ["Oxytocin", "Estrogen", "Prolactin", "Testosterone"],
+    "correct_answer": "Prolactin",
+    "explanation": "Prolactin from the anterior pituitary stimulates milk production (lactogenesis). Oxytocin stimulates milk ejection (let-down reflex).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_182",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The first stable product of carbon fixation in the C₃ pathway is:",
+    "options": ["Pyruvic acid", "Oxaloacetic acid", "3-Phosphoglycerate", "Acetyl-CoA"],
+    "correct_answer": "3-Phosphoglycerate",
+    "explanation": "In the C₃ (Calvin) cycle, CO₂ is fixed to RuBP by RuBisCO, forming an unstable 6-carbon intermediate that immediately splits into two molecules of 3-phosphoglycerate (3-PGA).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_183",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The natural pacemaker of the human heart is:",
+    "options": ["Sinoatrial node", "Atrioventricular node", "Bundle of His", "Purkinje fibers"],
+    "correct_answer": "Sinoatrial node",
+    "explanation": "The sinoatrial (SA) node in the right atrium generates spontaneous action potentials, setting the heart rate (60–100 bpm) and acting as the natural pacemaker.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_184",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "Which organelle contains catalase and other oxidative enzymes?",
+    "options": ["Ribosome", "Nucleolus", "Centrosome", "Peroxisome"],
+    "correct_answer": "Peroxisome",
+    "explanation": "Peroxisomes contain catalase, which decomposes hydrogen peroxide (H₂O₂) into water and oxygen, and other enzymes involved in lipid metabolism.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_185",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which endocrine gland secretes thymosin?",
+    "options": ["Thyroid gland", "Thymus gland", "Pineal gland", "Adrenal gland"],
+    "correct_answer": "Thymus gland",
+    "explanation": "The thymus gland secretes thymosin and other hormones that stimulate T-lymphocyte maturation and development of cell-mediated immunity.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_186",
+    "subject": "Biology",
+    "topic": "Variety of Life & Microbiology",
+    "question": "Which bacterium causes cholera?",
+    "options": ["Vibrio cholerae", "Salmonella Typhi", "Escherichia coli", "Clostridium botulinum"],
+    "correct_answer": "Vibrio cholerae",
+    "explanation": "Vibrio cholerae is a comma-shaped, gram-negative bacterium that causes cholera, producing a toxin that leads to severe watery diarrhea and dehydration.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_187",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The resting membrane potential of a typical neuron is approximately:",
+    "options": ["+70 mV", "−70 mV", "+30 mV", "−120 mV"],
+    "correct_answer": "−70 mV",
+    "explanation": "The resting membrane potential of a typical neuron is about −70 mV (inside negative), maintained by the Na⁺/K⁺ ATPase pump and selective ion permeability.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_188",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Atherosclerosis is characterized by:",
+    "options": ["Destruction of alveolar walls", "Inflammation of the stomach", "Excessive production of lymphocytes", "Accumulation of fatty plaques in arterial walls"],
+    "correct_answer": "Accumulation of fatty plaques in arterial walls",
+    "explanation": "Atherosclerosis involves the buildup of fatty plaques (atheromas) in arterial walls, narrowing arteries and increasing the risk of heart attack and stroke.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_189",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Calcium ions required for skeletal muscle contraction are stored mainly in the:",
+    "options": ["Sarcolemma", "Sarcoplasmic reticulum", "Nucleus", "Golgi apparatus"],
+    "correct_answer": "Sarcoplasmic reticulum",
+    "explanation": "The sarcoplasmic reticulum stores Ca²⁺ ions; upon stimulation, Ca²⁺ is released into the sarcoplasm, binding troponin to initiate cross-bridge cycling and contraction.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_190",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "The end product of glycolysis under aerobic conditions is:",
+    "options": ["Acetyl-CoA", "Lactic acid", "Ethanol", "Pyruvate"],
+    "correct_answer": "Pyruvate",
+    "explanation": "Glycolysis ends with pyruvate under both aerobic and anaerobic conditions. Under aerobic conditions, pyruvate is converted to acetyl-CoA for the Krebs cycle.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_191",
+    "subject": "Biology",
+    "topic": "Biological Molecules & Enzymes",
+    "question": "Saturated fatty acids are characterized by the absence of:",
+    "options": ["Carboxyl groups", "Hydrogen atoms", "Carbon-carbon double bonds", "Carbon atoms"],
+    "correct_answer": "Carbon-carbon double bonds",
+    "explanation": "Saturated fatty acids have no carbon-carbon double bonds (all single bonds), so they are saturated with hydrogen. Unsaturated fatty acids contain one or more C=C double bonds.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_192",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The fusion of male and female gametes results in the formation of a:",
+    "options": ["Blastocyst", "Morula", "Zygote", "Gastrula"],
+    "correct_answer": "Zygote",
+    "explanation": "Fertilization—the fusion of a sperm and secondary oocyte—produces a diploid zygote, which then undergoes cleavage divisions to form the morula and blastocyst.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_193",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "Which of the following is an example of artificial selection?",
+    "options": [
+      "Development of antibiotic resistance without human breeding",
+      "Natural evolution of finches",
+      "Selective breeding of dairy cattle",
+      "Natural formation of fossils"
+    ],
+    "correct_answer": "Selective breeding of dairy cattle",
+    "explanation": "Artificial selection is human-directed breeding for desired traits, such as selecting high-milk-yielding dairy cattle. Natural selection occurs without human intervention.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_194",
+    "subject": "Biology",
+    "topic": "Cell Structure & Function",
+    "question": "The process by which a cell engulfs solid particles is called:",
+    "options": ["Pinocytosis", "Exocytosis", "Phagocytosis", "Osmosis"],
+    "correct_answer": "Phagocytosis",
+    "explanation": "Phagocytosis is 'cell eating'—engulfing large solid particles (e.g., bacteria) via pseudopodia. Pinocytosis is 'cell drinking' of fluids.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_195",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "Which structure connects the pharynx to the stomach?",
+    "options": ["Trachea", "Duodenum", "Larynx", "Esophagus"],
+    "correct_answer": "Esophagus",
+    "explanation": "The esophagus is a muscular tube that carries food from the pharynx to the stomach via peristaltic contractions. The trachea carries air to the lungs.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_196",
+    "subject": "Biology",
+    "topic": "Biotechnology",
+    "question": "The use of microorganisms to remove environmental pollutants is known as:",
+    "options": ["Bioremediation", "Biomagnification", "Bioaccumulation", "Hybridization"],
+    "correct_answer": "Bioremediation",
+    "explanation": "Bioremediation uses microorganisms (bacteria, fungi) to degrade or detoxify environmental pollutants (e.g., oil spills). Biomagnification is pollutant accumulation in food chains.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_197",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The number of alleles controlling the human ABO blood group system is:",
+    "options": ["Two", "Three", "Four", "Six"],
+    "correct_answer": "Three",
+    "explanation": "The ABO blood group is controlled by three alleles: Iᴬ, Iᴮ, and i. This is an example of multiple alleles (more than two alleles for a gene in a population).",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_198",
+    "subject": "Biology",
+    "topic": "Genetics & Inheritance",
+    "question": "The masking of the expression of one gene by another non-allelic gene is known as:",
+    "options": ["Codominance", "Epistasis", "Incomplete dominance", "Segregation"],
+    "correct_answer": "Epistasis",
+    "explanation": "Epistasis occurs when one gene (epistatic gene) masks or modifies the expression of another non-allelic gene (hypostatic gene), e.g., baldness masking hair color.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_199",
+    "subject": "Biology",
+    "topic": "Human Physiology",
+    "question": "The first part of the small intestine is the:",
+    "options": ["Jejunum", "Ileum", "Cecum", "Duodenum"],
+    "correct_answer": "Duodenum",
+    "explanation": "The duodenum is the first and shortest segment of the small intestine, receiving bile from the liver and pancreatic enzymes for digestion. The cecum is part of the large intestine.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  },
+  {
+    "id": "bio_200",
+    "subject": "Biology",
+    "topic": "Bioenergetics",
+    "question": "Which process produces the greatest proportion of ATP during aerobic cellular respiration?",
+    "options": ["Glycolysis", "Oxidative phosphorylation", "Link reaction", "Substrate-level phosphorylation in the Krebs cycle"],
+    "correct_answer": "Oxidative phosphorylation",
+    "explanation": "Oxidative phosphorylation (electron transport chain + chemiosmosis) produces about 26–28 of the ~30–32 ATP per glucose, making it the major ATP source in aerobic respiration.",
+    "source_pdf": "BIOLOGY – 600 HIGH-YIELD SOLVED MCQs BS Programs Entry Test prep.txt"
+  }
+]

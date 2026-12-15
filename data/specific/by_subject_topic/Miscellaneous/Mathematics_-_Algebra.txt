@@ -1,0 +1,24 @@
+[DUHS_1627] (Miscellaneous -> Mathematics / Algebra)
+Q: If x + 7 = 15, x =
+Options: 6 | 7 | 8 | 9
+Answer: 8
+Explanation: x = 15 - 7 = 8.
+----------------------------------------
+[DUHS_1728] (Miscellaneous -> Mathematics / Algebra)
+Q: The solution of x² = 25 is:
+Options: 5 | -5 | ±5 | 0
+Answer: ±5
+Explanation: Taking the square root of both sides gives x = +5 or x = -5.
+----------------------------------------
+[DUHS_1730] (Miscellaneous -> Mathematics / Algebra)
+Q: The value of 2³ × 2² is:
+Options: 16 | 32 | 64 | 128
+Answer: 32
+Explanation: By exponent rules, 2³ × 2² = 2^(3+2) = 2⁵ = 32.
+----------------------------------------
+[DUHS_1732] (Miscellaneous -> Mathematics / Algebra)
+Q: If a = 5, then a³ =
+Options: 15 | 25 | 125 | 250
+Answer: 125
+Explanation: 5³ = 5 × 5 × 5 = 125.
+----------------------------------------

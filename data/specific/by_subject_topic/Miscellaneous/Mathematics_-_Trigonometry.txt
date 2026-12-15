@@ -1,0 +1,12 @@
+[DUHS_1629] (Miscellaneous -> Mathematics / Trigonometry)
+Q: The value of cos 90° is:
+Options: 0 | 1 | -1 | 1/2
+Answer: 0
+Explanation: The cosine of 90 degrees is 0.
+----------------------------------------
+[DUHS_1726] (Miscellaneous -> Mathematics / Trigonometry)
+Q: The value of sin 0° is:
+Options: 0 | 1 | -1 | 1½
+Answer: 0
+Explanation: The sine of 0 degrees in trigonometry is equal to 0.
+----------------------------------------

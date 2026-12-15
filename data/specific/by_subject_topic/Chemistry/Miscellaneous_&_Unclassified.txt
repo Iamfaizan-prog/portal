@@ -1,0 +1,24 @@
+[DUHS_0477] (Chemistry -> Miscellaneous & Unclassified)
+Q: What is Aqua Regia?
+Options: Mixture of HCl and HNO3 | Mixture of H2O and HCl | Mixture of HNO3 and H2SO4 | Mixture of HCl and H2SO4
+Answer: Mixture of HCl and HNO3
+Explanation: Aqua regia is a 3:1 mixture of concentrated HCl and HNO3.
+----------------------------------------
+[DUHS_1243] (Chemistry -> Miscellaneous & Unclassified)
+Q: The concept of free energy was introduced by:
+Options: Clausius | Gibbs | Boltzmann | Maxwell
+Answer: Gibbs
+Explanation: Josiah Willard Gibbs introduced Gibbs free energy.
+----------------------------------------
+[DUHS_1266] (Chemistry -> Miscellaneous & Unclassified)
+Q: The equilibrium constant Kc is related to Kp by:
+Options: Kp = Kc(RT)^Δn | Kp = Kc/(RT)^Δn | Kp = Kc | Kp = RT/Kc
+Answer: Kp = Kc(RT)^Δn
+Explanation: The relation is Kp = Kc(RT)^Δn, where Δn is the change in gaseous moles.
+----------------------------------------
+[DUHS_1271] (Chemistry -> Miscellaneous & Unclassified)
+Q: The half-life of a zero-order reaction depends on:
+Options: Initial concentration | Rate constant | Both A and B | Neither
+Answer: Both A and B
+Explanation: For a zero-order reaction, t1/2 = [A]0/(2k), so it depends on both initial concentration and rate constant.
+----------------------------------------

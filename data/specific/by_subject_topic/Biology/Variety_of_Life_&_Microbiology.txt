@@ -1,0 +1,1032 @@
+[DUHS_0003] (Biology -> Variety of Life & Microbiology)
+Q: Thread-like structures in fungi are called:
+Options: Hyphae | Mycelium | Spores | Septa
+Answer: Hyphae
+Explanation: Hyphae are the thread-like filaments that make up the fungal body; a mass of hyphae is mycelium.
+----------------------------------------
+[DUHS_0036] (Biology -> Variety of Life & Microbiology)
+Q: The scientific name of peach is:
+Options: Prunus persica | Pyrus communis | Malus domestica | Citrus sinensis
+Answer: Prunus persica
+Explanation: Peach belongs to Prunus persica.
+----------------------------------------
+[DUHS_0051] (Biology -> Variety of Life & Microbiology)
+Q: Which virus causes mumps and measles?
+Options: Paramyxovirus | Rhabdovirus | Retrovirus | Picornavirus
+Answer: Paramyxovirus
+Explanation: Measles and mumps are caused by paramyxoviruses.
+----------------------------------------
+[DUHS_0052] (Biology -> Variety of Life & Microbiology)
+Q: Rabies virus is a:
+Options: Rhabdovirus | Paramyxovirus | Retrovirus | Bacteriophage
+Answer: Rhabdovirus
+Explanation: Rabies virus belongs to Rhabdoviridae.
+----------------------------------------
+[DUHS_0055] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is a pitcher plant?
+Options: Nepenthes | Rose | Mango | Fern
+Answer: Nepenthes
+Explanation: Nepenthes is a carnivorous pitcher plant.
+----------------------------------------
+[DUHS_0059] (Biology -> Variety of Life & Microbiology)
+Q: A virus is a:
+Options: Parasite | Free-living autotroph | Bacterium | Fungus
+Answer: Parasite
+Explanation: Viruses are obligate intracellular parasites.
+----------------------------------------
+[DUHS_0101] (Biology -> Variety of Life & Microbiology)
+Q: The growth of bacterial cells occurs by which process?
+Options: Binary fission | Budding | Conjugation | Multiple fission
+Answer: Binary fission
+Explanation: Most bacteria reproduce asexually by binary fission.
+----------------------------------------
+[DUHS_0132] (Biology -> Variety of Life & Microbiology)
+Q: Two or more populations living and sharing the same area make up a:
+Options: Community | Biosphere | Species | Habitat
+Answer: Community
+Explanation: A community consists of interacting populations in a given area.
+----------------------------------------
+[DUHS_0151] (Biology -> Variety of Life & Microbiology)
+Q: COVID-19 is caused by which type of virus?
+Options: RNA virus | DNA virus | Bacterium | Fungus
+Answer: RNA virus
+Explanation: SARS-CoV-2 is an RNA virus.
+----------------------------------------
+[DUHS_0152] (Biology -> Variety of Life & Microbiology)
+Q: Which organism lacks flagella?
+Options: Archaea (as per source option) | Bacteria with flagella | Euglena | Sperm cell
+Answer: Archaea (as per source option)
+Explanation: The source item likely refers to archaeal groups; many archaea lack flagella.
+----------------------------------------
+[DUHS_0155] (Biology -> Variety of Life & Microbiology)
+Q: Bryophyte example is:
+Options: Liverworts | Ferns | Mosses only | Gymnosperms
+Answer: Liverworts
+Explanation: Liverworts are bryophytes.
+----------------------------------------
+[DUHS_0173] (Biology -> Variety of Life & Microbiology)
+Q: Ascaris female produces how many eggs each day?
+Options: About 200,000 | About 20 | About 2,000 | About 2 million
+Answer: About 200,000
+Explanation: Ascaris lumbricoides females can produce roughly 200,000 eggs/day.
+----------------------------------------
+[DUHS_0175] (Biology -> Variety of Life & Microbiology)
+Q: Mushroom belongs to:
+Options: Basidiomycota | Zygomycota | Ascomycota | Oomycota
+Answer: Basidiomycota
+Explanation: Mushrooms are fruiting bodies of basidiomycetes.
+----------------------------------------
+[DUHS_0176] (Biology -> Variety of Life & Microbiology)
+Q: Plant-like protists are:
+Options: Algae | Protozoa | Slime molds | Fungi
+Answer: Algae
+Explanation: Algae are photosynthetic plant-like protists.
+----------------------------------------
+[DUHS_0187] (Biology -> Variety of Life & Microbiology)
+Q: The word _____ refers to the gradual development of something.
+Options: Ecology | Evolution | Cytology | None of them
+Answer: Evolution
+Explanation: Evolution is defined as the gradual development and change of organisms and systems over successive generations.
+----------------------------------------
+[DUHS_0199] (Biology -> Variety of Life & Microbiology)
+Q: Tuberculosis, typhoid, pneumonia and cholera are the examples of _____ diseases.
+Options: Bacterial | Fungal | Protozoal | Nutritional
+Answer: Bacterial
+Explanation: All four are caused by bacteria: Mycobacterium tuberculosis, Salmonella Typhi, Streptococcus pneumoniae, and Vibrio cholerae.
+----------------------------------------
+[DUHS_0211] (Biology -> Variety of Life & Microbiology)
+Q: Which Statement justifies the given diagram?
+Options: Organisms multicellular, Contain Cell wall, heterotroph | Multicellular eukaryotic cell, no cell wall, heterotrophy | Eukaryotic cell with cell wall, absorptive heterotroph | Multicellular eukaryotic cell with cell wall, Chlorophyllus
+Answer: Eukaryotic cell with cell wall, absorptive heterotroph
+Explanation: Fungi are classified as eukaryotic organisms possessing chitinous cell walls and exhibiting absorptive heterotrophy.
+----------------------------------------
+[DUHS_0213] (Biology -> Variety of Life & Microbiology)
+Q: The botanical name of touch-me-not is:
+Options: Acasia Nilotica | Mimosa Pudica | Acacia Catechu | Prosopis Glandulosa
+Answer: Mimosa Pudica
+Explanation: Mimosa pudica is the scientific botanical name for the sensitive touch-me-not plant, renowned for thigmonastic leaf movements.
+----------------------------------------
+[DUHS_0216] (Biology -> Variety of Life & Microbiology)
+Q: Cholera is caused by:
+Options: Tinea corporis | Vibrio cholera | Linea versicolor | None
+Answer: Vibrio cholera
+Explanation: Cholera is an acute diarrheal infection caused by ingestion of food or water contaminated with the bacterium Vibrio cholerae.
+----------------------------------------
+[DUHS_0219] (Biology -> Variety of Life & Microbiology)
+Q: Malaria and African sleeping sickness are the example of _____ diseases.
+Options: Bacterial | Fungal | Protozoal | Nutritional
+Answer: Protozoal
+Explanation: Malaria is caused by Plasmodium species and African sleeping sickness is caused by Trypanosoma brucei, both of which are parasitic protozoans.
+----------------------------------------
+[DUHS_0222] (Biology -> Variety of Life & Microbiology)
+Q: In earthworm bladder opens outside by a small pore on the skin called:
+Options: Nephrostome | Nephrediopore | Funnel | All of these
+Answer: Nephrediopore
+Explanation: In annelids like the earthworm, the nephridium excretes metabolic wastes externally through an opening called the nephridiopore.
+----------------------------------------
+[DUHS_0226] (Biology -> Variety of Life & Microbiology)
+Q: Molds and Yeast are classified as:
+Options: Bryophytes | Fungi | Ciliates | Flagellates
+Answer: Fungi
+Explanation: Molds (multicellular filamentous fungi) and yeasts (unicellular fungi) belong to Kingdom Fungi.
+----------------------------------------
+[DUHS_0295] (Biology -> Variety of Life & Microbiology)
+Q: Some bacteria have third outermost protective covering called:
+Options: Capsule | Slime | Glycocalyx | Mesosomes
+Answer: Capsule
+Explanation: The capsule is an outermost protective layer present in some bacteria outside the cell wall.
+----------------------------------------
+[DUHS_0301] (Biology -> Variety of Life & Microbiology)
+Q: The inner side of virus capsid contains another part known as:
+Options: Gene | DNA | Genome | mRNA
+Answer: Genome
+Explanation: The viral capsid encloses the viral genome, which may be DNA or RNA.
+----------------------------------------
+[DUHS_0305] (Biology -> Variety of Life & Microbiology)
+Q: Fungi body is made up of thread like structure called:
+Options: Hyphae | Mycelium | Heterotrophs | Chitin
+Answer: Hyphae
+Explanation: The fungal body is composed of thread-like filaments called hyphae; a mass of hyphae is mycelium.
+----------------------------------------
+[DUHS_0306] (Biology -> Variety of Life & Microbiology)
+Q: AIDS is caused by virus:
+Options: HIC | HII | HID | HIV
+Answer: HIV
+Explanation: AIDS is caused by the human immunodeficiency virus (HIV).
+----------------------------------------
+[DUHS_0310] (Biology -> Variety of Life & Microbiology)
+Q: ______ disease is transmitted through the air.
+Options: Hepatitis | Cancer | Polio | Measles
+Answer: Measles
+Explanation: Measles is a highly contagious airborne viral disease.
+----------------------------------------
+[DUHS_0313] (Biology -> Variety of Life & Microbiology)
+Q: ______ helps bacteria cell in locomotion.
+Options: Cilia | Pili | Cyst | Plasmid
+Answer: Pili
+Explanation: Pili are bacterial surface appendages; some types assist in twitching motility/attachment.
+----------------------------------------
+[DUHS_0388] (Biology -> Variety of Life & Microbiology)
+Q: Carnivorous plants have deficiency of which element?
+Options: Nitrogen | Oxygen | Sulphur | Magnesium
+Answer: Nitrogen
+Explanation: Carnivorous plants capture insects to obtain nitrogen in nitrogen-poor habitats.
+----------------------------------------
+[DUHS_0390] (Biology -> Variety of Life & Microbiology)
+Q: Sound-producing organ in birds is?
+Options: Larynx | Syrinx | Glottis | Trachea
+Answer: Syrinx
+Explanation: Birds produce sound using the syrinx.
+----------------------------------------
+[DUHS_0438] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is a protozoal disease?
+Options: Malaria | Tuberculosis | Cancer | Diabetes
+Answer: Malaria
+Explanation: Malaria is caused by Plasmodium, which is a protozoan parasite.
+----------------------------------------
+[DUHS_0439] (Biology -> Variety of Life & Microbiology)
+Q: What is the study of birds called?
+Options: Ornithology | Entomology | Botany | Zoology
+Answer: Ornithology
+Explanation: Ornithology is the branch of zoology that deals with the study of birds.
+----------------------------------------
+[DUHS_0446] (Biology -> Variety of Life & Microbiology)
+Q: Where is the haemocoel found?
+Options: Cockroach | Human | Plant | Bacteria
+Answer: Cockroach
+Explanation: Haemocoel is the body cavity of arthropods such as cockroaches, filled with haemolymph.
+----------------------------------------
+[DUHS_0459] (Biology -> Variety of Life & Microbiology)
+Q: What protects a bacterial cell?
+Options: Cell wall | Cell membrane | Capsule | Flagellum
+Answer: Capsule
+Explanation: The bacterial capsule is an outer protective layer that helps resist phagocytosis and environmental stress.
+----------------------------------------
+[DUHS_0471] (Biology -> Variety of Life & Microbiology)
+Q: What is rapid growth in bacteria called?
+Options: Log phase | Stationary phase | Lag phase | Exponential phase
+Answer: Log phase
+Explanation: The log phase is the rapid growth phase of bacteria; it is also called the exponential phase.
+----------------------------------------
+[DUHS_0479] (Biology -> Variety of Life & Microbiology)
+Q: How do bacteria reproduce asexually?
+Options: Binary fission | Multiple fission | Budding | Fragmentation
+Answer: Binary fission
+Explanation: Bacteria commonly reproduce asexually by binary fission.
+----------------------------------------
+[DUHS_0480] (Biology -> Variety of Life & Microbiology)
+Q: What is a bacteriophage?
+Options: Virus that attacks bacteria | Virus that attacks plants | Virus that attacks animals | Virus that attacks fungi
+Answer: Virus that attacks bacteria
+Explanation: Bacteriophages are viruses that infect and lyse bacteria.
+----------------------------------------
+[DUHS_0487] (Biology -> Variety of Life & Microbiology)
+Q: Measles and mumps are caused by?
+Options: Virus | Bacteria | Protozoa | Fungi
+Answer: Virus
+Explanation: Measles and mumps are both viral infections.
+----------------------------------------
+[DUHS_0490] (Biology -> Variety of Life & Microbiology)
+Q: Which one of the following is not a characteristic of gram-negative bacteria?
+Options: Cell wall is thick | Cell wall is thin | No teichoic acid | Porins are present
+Answer: Cell wall is thick
+Explanation: Gram-negative bacteria have a thin peptidoglycan wall, porins, and no teichoic acid; a thick wall is characteristic of gram-positive bacteria.
+----------------------------------------
+[DUHS_0491] (Biology -> Variety of Life & Microbiology)
+Q: Which one of the following protects bacteria from osmotic lysis?
+Options: Cell wall | Cell membrane | Capsule | All of them
+Answer: Cell wall
+Explanation: The bacterial cell wall prevents excessive water entry and protects against osmotic lysis.
+----------------------------------------
+[DUHS_0492] (Biology -> Variety of Life & Microbiology)
+Q: Which one of the following has a closed type circulatory system?
+Options: Annelida | Mollusca | Porifera | Cnidaria
+Answer: Annelida
+Explanation: Annelids have a closed circulatory system; poriferans and cnidarians lack a true circulatory system.
+----------------------------------------
+[DUHS_0507] (Biology -> Variety of Life & Microbiology)
+Q: Tetanus is a disease which is due to?
+Options: Bacteria | Calcium ions | Sodium ions | All of them
+Answer: Bacteria
+Explanation: Tetanus is caused by Clostridium tetani, a bacterium.
+----------------------------------------
+[DUHS_0510] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is a bacterial disease?
+Options: Measles | Rabies | Polio | Leprosy
+Answer: Leprosy
+Explanation: Leprosy is caused by Mycobacterium leprae; measles, rabies, and polio are viral.
+----------------------------------------
+[DUHS_0575] (Biology -> Variety of Life & Microbiology)
+Q: What does reproduction mean?
+Options: Producing new organs | Removing dead cells | Removing used blood cell | Producing an offspring
+Answer: Producing an offspring
+Explanation: Reproduction is the biological process by which organisms produce offspring.
+----------------------------------------
+[DUHS_0577] (Biology -> Variety of Life & Microbiology)
+Q: Invertebrates animals do not have:
+Options: Backbone | Skull | Blood | Heart
+Answer: Backbone
+Explanation: Invertebrates are animals without a vertebral column or backbone.
+----------------------------------------
+[DUHS_0578] (Biology -> Variety of Life & Microbiology)
+Q: Cold blooded animals those cannot bear the variation in temperature on land are called:
+Options: Human | Amphibia | Birds | Mammals
+Answer: Amphibia
+Explanation: Amphibians are ectothermic and are classically described as cold-blooded animals.
+----------------------------------------
+[DUHS_0582] (Biology -> Variety of Life & Microbiology)
+Q: The animal kingdom is formally classified into major groups are known as:
+Options: Families | Phyla | Sub phyla | Orders
+Answer: Phyla
+Explanation: Animal kingdoms are divided into major groups called phyla.
+----------------------------------------
+[DUHS_0585] (Biology -> Variety of Life & Microbiology)
+Q: The scientific study which deal with the classification of living organisms is called:
+Options: Physiology | Genetics | Taxonomy | Ecology
+Answer: Taxonomy
+Explanation: Taxonomy is the science of classifying living organisms.
+----------------------------------------
+[DUHS_0586] (Biology -> Variety of Life & Microbiology)
+Q: Snake poison is also called:
+Options: Venom | Mucous | Saliva | Toxin
+Answer: Venom
+Explanation: Snake poison is specifically called venom.
+----------------------------------------
+[DUHS_0625] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is a protozoal disease?
+Options: A) Malaria | B) Tuberculosis | C) Cancer | D) Diabetes
+Answer: A) Malaria
+Explanation: Malaria is caused by protozoan parasites of the genus Plasmodium.
+----------------------------------------
+[DUHS_0626] (Biology -> Variety of Life & Microbiology)
+Q: What is the study of birds called?
+Options: A) Ornithology | B) Entomology | C) Botany | D) Zoology
+Answer: A) Ornithology
+Explanation: Ornithology is the branch of zoology that concerns the study of birds.
+----------------------------------------
+[DUHS_0658] (Biology -> Variety of Life & Microbiology)
+Q: What is rapid exponential growth phase in bacteria called?
+Options: A) Lag phase | B) Stationary phase | C) Log phase | D) Death phase
+Answer: C) Log phase
+Explanation: The logarithmic (log) phase is a period characterized by cell doubling and exponential population growth in bacteria.
+----------------------------------------
+[DUHS_0666] (Biology -> Variety of Life & Microbiology)
+Q: How do bacteria primarily reproduce asexually?
+Options: A) Binary fission | B) Multiple fission | C) Budding | D) Fragmentation
+Answer: A) Binary fission
+Explanation: Bacteria reproduce asexually through binary fission, where a single cell divides into two identical daughter cells.
+----------------------------------------
+[DUHS_0667] (Biology -> Variety of Life & Microbiology)
+Q: What is a bacteriophage?
+Options: A) Virus that attacks bacteria | B) Virus that attacks plants | C) Virus that attacks animals | D) Virus that attacks fungi
+Answer: A) Virus that attacks bacteria
+Explanation: Bacteriophages are specialized viruses that infect and replicate within bacteria.
+----------------------------------------
+[DUHS_0692] (Biology -> Variety of Life & Microbiology)
+Q: Malaria is a disease which affects the
+Options: Heart | Lungs | Spleen | Kidneys
+Answer: Spleen
+Explanation: Malaria affects red blood cells and commonly involves the spleen due to blood destruction and immune response.
+----------------------------------------
+[DUHS_0693] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following diseases is caused by virus?
+Options: Small pox | Tuberculosis | Malaria | Cholera
+Answer: Small pox
+Explanation: Smallpox is caused by the variola virus; tuberculosis, malaria, and cholera are not viral.
+----------------------------------------
+[DUHS_0700] (Biology -> Variety of Life & Microbiology)
+Q: Typhoid and cholera are typical examples of
+Options: Infectious diseases | Air-borne disease | Water-borne disease | None of these
+Answer: Water-borne disease
+Explanation: Typhoid and cholera are classically transmitted through contaminated water and food.
+----------------------------------------
+[DUHS_0878] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is NOT a type of microorganism?
+Options: Bacteria | Virus | Fungus | Red Blood Cell
+Answer: Red Blood Cell
+Explanation: Red blood cells are human cells, not microorganisms.
+----------------------------------------
+[DUHS_0879] (Biology -> Variety of Life & Microbiology)
+Q: Bacteria that are spherical in shape are called:
+Options: Bacilli | Cocci | Spirilla | Vibrios
+Answer: Cocci
+Explanation: Cocci are spherical bacteria.
+----------------------------------------
+[DUHS_0881] (Biology -> Variety of Life & Microbiology)
+Q: Hand hygiene is the most effective way to prevent the spread of:
+Options: Genetic diseases | Degenerative diseases | Infectious diseases | Metabolic diseases
+Answer: Infectious diseases
+Explanation: Hand hygiene reduces transmission of infectious pathogens.
+----------------------------------------
+[DUHS_0882] (Biology -> Variety of Life & Microbiology)
+Q: An organism that causes disease is called a:
+Options: Symbiont | Pathogen | Commensal | Saprophyte
+Answer: Pathogen
+Explanation: A pathogen is a disease-causing organism.
+----------------------------------------
+[DUHS_0967] (Biology -> Variety of Life & Microbiology)
+Q: A prokaryotic, unicellular organism is a:
+Options: Virus | Bacterium | Fungus | Parasite
+Answer: Bacterium
+Explanation: Bacteria are prokaryotic unicellular organisms.
+----------------------------------------
+[DUHS_0968] (Biology -> Variety of Life & Microbiology)
+Q: An antibiotic is effective against:
+Options: Viruses | Bacteria | Both viruses and bacteria | Neither
+Answer: Bacteria
+Explanation: Antibiotics target bacteria, not viruses.
+----------------------------------------
+[DUHS_0969] (Biology -> Variety of Life & Microbiology)
+Q: Malaria is caused by a:
+Options: Bacterium | Virus | Fungus | Protozoan
+Answer: Protozoan
+Explanation: Malaria is caused by Plasmodium protozoans.
+----------------------------------------
+[DUHS_0971] (Biology -> Variety of Life & Microbiology)
+Q: Sterilization destroys:
+Options: All microorganisms, including spores | Only pathogenic bacteria | Only viruses | Only fungi
+Answer: All microorganisms, including spores
+Explanation: Sterilization kills all microbial life including spores.
+----------------------------------------
+[DUHS_0972] (Biology -> Variety of Life & Microbiology)
+Q: A healthcare-associated infection is called a(n):
+Options: Autoimmune disease | Nosocomial infection | Communicable disease | Pandemic
+Answer: Nosocomial infection
+Explanation: Nosocomial infections are acquired in healthcare settings.
+----------------------------------------
+[DUHS_1038] (Biology -> Variety of Life & Microbiology)
+Q: Which of the following is NOT a living organism?
+Options: Bacterium | Virus | Fungus | Protozoan
+Answer: Virus
+Explanation: Viruses are acellular and not considered living organisms.
+----------------------------------------
+[DUHS_1039] (Biology -> Variety of Life & Microbiology)
+Q: Spherical bacteria arranged in chains are called:
+Options: Staphylococcus | Streptococci | Bacilli | Spirilla
+Answer: Streptococci
+Explanation: Streptococci are spherical bacteria in chains.
+----------------------------------------
+[DUHS_1040] (Biology -> Variety of Life & Microbiology)
+Q: A healthcare worker who shows no symptoms but can spread a pathogen is a:
+Options: Vector | Fomite | Carrier | Host
+Answer: Carrier
+Explanation: A carrier harbors and transmits pathogens without symptoms.
+----------------------------------------
+[DUHS_1041] (Biology -> Variety of Life & Microbiology)
+Q: The most important practice to prevent the spread of infection is:
+Options: Wearing a gown | Hand hygiene | Wearing gloves | Isolation
+Answer: Hand hygiene
+Explanation: Hand hygiene is the single most important infection control measure.
+----------------------------------------
+[DUHS_1155] (Biology -> Variety of Life & Microbiology)
+Q: Rod-shaped bacteria are called:
+Options: Cocci | Bacilli | Spirilla | Vibrios
+Answer: Bacilli
+Explanation: Bacilli are rod-shaped bacteria.
+----------------------------------------
+[DUHS_1156] (Biology -> Variety of Life & Microbiology)
+Q: The type of microorganism that causes athlete's foot is a:
+Options: Bacterium | Virus | Fungus | Protozoan
+Answer: Fungus
+Explanation: Athlete's foot is a fungal infection.
+----------------------------------------
+[DUHS_1157] (Biology -> Variety of Life & Microbiology)
+Q: The method of transmission via contaminated objects is:
+Options: Direct contact | Indirect contact | Droplet | Airborne
+Answer: Indirect contact
+Explanation: Contaminated objects transmit infection indirectly.
+----------------------------------------
+[DUHS_1282] (Biology -> Variety of Life & Microbiology)
+Q: Malaria is caused by:
+Options: Virus | Bacteria | Fungi | Plasmodium
+Answer: Plasmodium
+Explanation: Malaria is a vector-borne infectious disease caused by parasitic protozoans of the genus Plasmodium.
+----------------------------------------
+[DUHS_1284] (Biology -> Variety of Life & Microbiology)
+Q: The branch of science dealing with the classification of life forms is called:
+Options: Genetics | Taxonomy | Archaeology | Palaeontology
+Answer: Taxonomy
+Explanation: Taxonomy is the branch of science concerned with classification, especially of organisms.
+----------------------------------------
+[DUHS_1285] (Biology -> Variety of Life & Microbiology)
+Q: The branch of science dealing with the fossil record is called:
+Options: Genetics | Taxonomy | Archaeology | Palaeontology
+Answer: Palaeontology
+Explanation: Paleontology is the study of history of life on Earth based on fossils.
+----------------------------------------
+[DUHS_1457] (Biology -> Variety of Life & Microbiology)
+Q: Cyanobacteria are:
+Options: Unicellular | Prokaryotes | Eukaryotes | Both A & B
+Answer: Both A & B
+Explanation: Cyanobacteria are photosynthetic prokaryotes that are often unicellular or colonial.
+----------------------------------------
+[DUHS_1464] (Biology -> Variety of Life & Microbiology)
+Q: Animals which consist of only one cell are called:
+Options: Unicellular | Multicellular | Acellular | Not
+Answer: Unicellular
+Explanation: Organisms consisting of a single cell are termed unicellular.
+----------------------------------------
+[DUHS_1507] (Biology -> Variety of Life & Microbiology)
+Q: Microorganisms that respire without oxygen undergo what type of respiration?
+Options: Aerobic | Anaerobic | Both | N.O.T
+Answer: Anaerobic
+Explanation: Anaerobic respiration occurs in the absence of molecular oxygen.
+----------------------------------------
+[DUHS_1509] (Biology -> Variety of Life & Microbiology)
+Q: Study of fungi is known as:
+Options: Phycology | Mycology | Biochemistry | N.O.T
+Answer: Mycology
+Explanation: Mycology is the scientific study of fungi.
+----------------------------------------
+[DUHS_1510] (Biology -> Variety of Life & Microbiology)
+Q: All fungi are non-chlorophyllous and multicellular except which organism?
+Options: Mushroom | Yeast | Penicillium | All
+Answer: Yeast
+Explanation: Yeast is a well-known single-celled (unicellular) fungus.
+----------------------------------------
+[DUHS_1511] (Biology -> Variety of Life & Microbiology)
+Q: Fungi are ..... heterotrophs:
+Options: Ingestive | Absorptive | Both | N.O.T
+Answer: Absorptive
+Explanation: Fungi secrete extracellular enzymes and absorb nutrients (absorptive heterotrophs).
+----------------------------------------
+[DUHS_1512] (Biology -> Variety of Life & Microbiology)
+Q: Fungi act as the best decomposers along with:
+Options: Bacteria | Algae | Virus | All
+Answer: Bacteria
+Explanation: Fungi and bacteria are the primary decomposers in ecosystems.
+----------------------------------------
+[DUHS_1513] (Biology -> Variety of Life & Microbiology)
+Q: The body of a fungus is called:
+Options: Parasite | Mycelium | Septate | N.O.T
+Answer: Mycelium
+Explanation: The vegetative body of a fungus is a thallus called a mycelium.
+----------------------------------------
+[DUHS_1514] (Biology -> Variety of Life & Microbiology)
+Q: The fungal mycelium is made up of thread-like structures called:
+Options: Hyphae | Chitin | Cellulase | N.O.T
+Answer: Hyphae
+Explanation: A mycelium consists of branching, thread-like filaments known as hyphae.
+----------------------------------------
+[DUHS_1515] (Biology -> Variety of Life & Microbiology)
+Q: Mutualistic symbiotic associations between fungi and roots of vascular plants are known as:
+Options: Mycorrhizae | Lichens | Bioindicators | N.O.T
+Answer: Mycorrhizae
+Explanation: Mycorrhizae are symbiotic associations between fungi and plant roots.
+----------------------------------------
+[DUHS_1516] (Biology -> Variety of Life & Microbiology)
+Q: In bacteria, which circular extrachromosomal DNA serves as a vector in genetic engineering?
+Options: Plasmid | Cell wall | Pili | Capsule
+Answer: Plasmid
+Explanation: Plasmids are widely used as vectors in recombinant DNA technology.
+----------------------------------------
+[DUHS_1517] (Biology -> Variety of Life & Microbiology)
+Q: In bacteria, pili are primarily used for:
+Options: Conjugation | Locomotion | Condensation | Detoxification
+Answer: Conjugation
+Explanation: Sex pili facilitate bacterial conjugation and DNA transfer.
+----------------------------------------
+[DUHS_1518] (Biology -> Variety of Life & Microbiology)
+Q: Amoeba histolytica causes:
+Options: Malaria | Pyrexia | Human dysentery | Constipation
+Answer: Human dysentery
+Explanation: Amebic dysentery is caused by the parasite Entamoeba histolytica.
+----------------------------------------
+[DUHS_1519] (Biology -> Variety of Life & Microbiology)
+Q: The time interval between entry of a pathogen and appearance of signs/symptoms is called:
+Options: Time period | Incubation period | Bioindicators | N.O.T
+Answer: Incubation period
+Explanation: Incubation period is the time between pathogen exposure and symptom onset.
+----------------------------------------
+[DUHS_1534] (Biology -> Variety of Life & Microbiology)
+Q: Tuberculosis (T.B) is what type of disease?
+Options: Viral | Fungal | Bacterial | N.O.T
+Answer: Bacterial
+Explanation: Tuberculosis is caused by the bacterium Mycobacterium tuberculosis.
+----------------------------------------
+[DUHS_2792] (Biology -> Variety of Life & Microbiology)
+Q: Bacteria and blue green algae are:
+Options: Prokaryotes | Eukaryotes | Fungi | Viruses
+Answer: Prokaryotes
+Explanation: Bacteria and blue green algae are prokaryotes.
+----------------------------------------
+[DUHS_2800] (Biology -> Variety of Life & Microbiology)
+Q: The DNA of bacteriophage is:
+Options: Double stranded | Single stranded | RNA only | Protein
+Answer: Double stranded
+Explanation: Bacteriophage DNA is double stranded.
+----------------------------------------
+[DUHS_2801] (Biology -> Variety of Life & Microbiology)
+Q: The head of a bacteriophage is described as:
+Options: Elongated pyramidal, hexagonal, prism shaped | Spherical and naked | Thin flexible spiral | Cube of eight cocci
+Answer: Elongated pyramidal, hexagonal, prism shaped
+Explanation: The phage head is elongated pyramidal, hexagonal and prism shaped.
+----------------------------------------
+[DUHS_2802] (Biology -> Variety of Life & Microbiology)
+Q: A temperate phage may exist as a:
+Options: Prophage | Capsule | Plasmid | Spore
+Answer: Prophage
+Explanation: Temperate phage may exist as prophage.
+----------------------------------------
+[DUHS_2803] (Biology -> Variety of Life & Microbiology)
+Q: About how many new bacteriophages are formed 25 minutes after infection?
+Options: 200 | 20 | 2000 | 2
+Answer: 200
+Explanation: About 200 new bacteriophages form after 25 minutes.
+----------------------------------------
+[DUHS_2804] (Biology -> Variety of Life & Microbiology)
+Q: The phage that causes lysis of the host cell is known as:
+Options: Lytic or virulent phage | Temperate phage | Prophage | Plasmid
+Answer: Lytic or virulent phage
+Explanation: Lytic or virulent phage lyses the host cell.
+----------------------------------------
+[DUHS_2805] (Biology -> Variety of Life & Microbiology)
+Q: When viral DNA becomes incorporated into the bacterial chromosome, the process is called:
+Options: Lysogeny | Induction | Lysis | Translation
+Answer: Lysogeny
+Explanation: Incorporation of viral DNA into bacterial chromosome is lysogeny.
+----------------------------------------
+[DUHS_2806] (Biology -> Variety of Life & Microbiology)
+Q: Detachment of viral DNA from the host chromosome to start the lytic cycle is called:
+Options: Induction | Lysogeny | Transcription | Conjugation
+Answer: Induction
+Explanation: Induction starts the lytic cycle by detachment.
+----------------------------------------
+[DUHS_2807] (Biology -> Variety of Life & Microbiology)
+Q: The phage that causes lysogeny is called:
+Options: Temperate or lysogenic phage | Virulent phage | Lytic phage | Oncovirus
+Answer: Temperate or lysogenic phage
+Explanation: Temperate phage causes lysogeny.
+----------------------------------------
+[DUHS_2808] (Biology -> Variety of Life & Microbiology)
+Q: The best known phages are T phages that infect:
+Options: E. coli | Humans | Frogs | Onion
+Answer: E. coli
+Explanation: T phages infect E. coli.
+----------------------------------------
+[DUHS_2809] (Biology -> Variety of Life & Microbiology)
+Q: The bacteriophage replicates only inside:
+Options: Bacterial cells | Plant cells | Animal cells | Fungal spores
+Answer: Bacterial cells
+Explanation: Bacteriophage replicates only inside bacterial cells.
+----------------------------------------
+[DUHS_2810] (Biology -> Variety of Life & Microbiology)
+Q: Small pox is caused by which type of virus?
+Options: DNA enveloped virus | RNA naked virus | Retrovirus | Bacteriophage
+Answer: DNA enveloped virus
+Explanation: Small pox is a DNA enveloped virus.
+----------------------------------------
+[DUHS_2811] (Biology -> Variety of Life & Microbiology)
+Q: Herpes simplex is a:
+Options: DNA virus | RNA virus | Bacterium | Fungus
+Answer: DNA virus
+Explanation: Herpes simplex is a DNA virus.
+----------------------------------------
+[DUHS_2812] (Biology -> Variety of Life & Microbiology)
+Q: Herpes simplex forms vascular lesions in epithelial layers of:
+Options: Ectodermal tissues | Endodermal tissues | Mesodermal tissues | Bone tissue
+Answer: Ectodermal tissues
+Explanation: Herpes simplex affects ectodermal epithelial layers.
+----------------------------------------
+[DUHS_2813] (Biology -> Variety of Life & Microbiology)
+Q: Mumps and measles belong to which virus group?
+Options: Paramyxoviruses | Retroviruses | Bacteriophages | Polioviruses
+Answer: Paramyxoviruses
+Explanation: Mumps and measles are paramyxoviruses.
+----------------------------------------
+[DUHS_2814] (Biology -> Variety of Life & Microbiology)
+Q: Polioviruses are the smallest known viruses and contain:
+Options: RNA in spherical capsid | DNA in helical capsid | RNA in complex capsid | DNA in polyhedral capsid
+Answer: RNA in spherical capsid
+Explanation: Polioviruses contain RNA in a spherical capsid.
+----------------------------------------
+[DUHS_2815] (Biology -> Variety of Life & Microbiology)
+Q: Retroviruses are also called:
+Options: Oncoviruses or RNA tumor viruses | Bacteriophages | Paramyxoviruses | Polioviruses
+Answer: Oncoviruses or RNA tumor viruses
+Explanation: Retroviruses are oncoviruses or RNA tumor viruses.
+----------------------------------------
+[DUHS_2816] (Biology -> Variety of Life & Microbiology)
+Q: Retroviruses cause diseases in which animals according to the notes?
+Options: Owl, rodents and cats | Frogs, fish and snakes | Cattle and goats only | Humans only
+Answer: Owl, rodents and cats
+Explanation: Notes list owl, rodents and cats as affected by retroviruses.
+----------------------------------------
+[DUHS_2819] (Biology -> Variety of Life & Microbiology)
+Q: Which cells of the central nervous system can also be infected by HIV?
+Options: CNS cells | Only red blood cells | Only muscle cells | Only skin cells
+Answer: CNS cells
+Explanation: Cells in the central nervous system can also be infected by HIV.
+----------------------------------------
+[DUHS_2820] (Biology -> Variety of Life & Microbiology)
+Q: HIV is described as:
+Options: Host specific | Non-specific | A bacterium | A fungus
+Answer: Host specific
+Explanation: HIV is host specific.
+----------------------------------------
+[DUHS_2821] (Biology -> Variety of Life & Microbiology)
+Q: HIV is which type of virus?
+Options: RNA enveloped virus | DNA enveloped virus | RNA naked virus | Bacteriophage
+Answer: RNA enveloped virus
+Explanation: HIV is an RNA enveloped virus.
+----------------------------------------
+[DUHS_2822] (Biology -> Variety of Life & Microbiology)
+Q: A tetrad is a square of how many cocci?
+Options: 4 | 8 | 2 | 16
+Answer: 4
+Explanation: Tetrad is a square of four cocci.
+----------------------------------------
+[DUHS_2823] (Biology -> Variety of Life & Microbiology)
+Q: Sarcina is a cube of how many cocci?
+Options: 8 | 4 | 2 | 16
+Answer: 8
+Explanation: Sarcina is a cube of eight cocci.
+----------------------------------------
+[DUHS_2824] (Biology -> Variety of Life & Microbiology)
+Q: Diplococcus pneumoniae is an example of:
+Options: Cocci | Bacilli | Spirillum | Spirochete
+Answer: Cocci
+Explanation: Diplococcus pneumoniae is a coccus.
+----------------------------------------
+[DUHS_2825] (Biology -> Variety of Life & Microbiology)
+Q: Staphylococcus aureus is an example of:
+Options: Cocci | Bacilli | Vibrio | Spirochete
+Answer: Cocci
+Explanation: Staphylococcus aureus is a coccus.
+----------------------------------------
+[DUHS_2826] (Biology -> Variety of Life & Microbiology)
+Q: Escherichia coli is an example of:
+Options: Bacilli | Cocci | Spirillum | Spirochete
+Answer: Bacilli
+Explanation: E. coli is a bacillus.
+----------------------------------------
+[DUHS_2827] (Biology -> Variety of Life & Microbiology)
+Q: Bacillus subtilis is an example of:
+Options: Bacilli | Cocci | Vibrio | Spirochete
+Answer: Bacilli
+Explanation: Bacillus subtilis is a bacillus.
+----------------------------------------
+[DUHS_2828] (Biology -> Variety of Life & Microbiology)
+Q: Vibrio is shaped like a:
+Options: Curved or comma-shaped rod | Thick rigid spiral | Thin flexible spiral | Cube of eight cocci
+Answer: Curved or comma-shaped rod
+Explanation: Vibrio is curved or comma shaped.
+----------------------------------------
+[DUHS_2829] (Biology -> Variety of Life & Microbiology)
+Q: Spirillum is described as a:
+Options: Thick, rigid spiral | Thin, flexible spiral | Curved rod | Square of four cocci
+Answer: Thick, rigid spiral
+Explanation: Spirillum is a thick rigid spiral.
+----------------------------------------
+[DUHS_2830] (Biology -> Variety of Life & Microbiology)
+Q: Spirochete is described as a:
+Options: Thin, flexible spiral | Thick, rigid spiral | Comma-shaped rod | Cube of eight cocci
+Answer: Thin, flexible spiral
+Explanation: Spirochete is a thin flexible spiral.
+----------------------------------------
+[DUHS_2832] (Biology -> Variety of Life & Microbiology)
+Q: Most bacilli and spiral-shaped bacteria have:
+Options: Flagella | Pili only | Capsules only | No appendages
+Answer: Flagella
+Explanation: Most bacilli and spirals have flagella.
+----------------------------------------
+[DUHS_2833] (Biology -> Variety of Life & Microbiology)
+Q: Cocci very rarely have:
+Options: Flagella | Cell walls | Ribosomes | DNA
+Answer: Flagella
+Explanation: Cocci rarely have flagella.
+----------------------------------------
+[DUHS_2836] (Biology -> Variety of Life & Microbiology)
+Q: The capsule gives sticky character to colonies because of its:
+Options: Thick gummy nature | Lipid bilayer | Ribosomes | Flagella
+Answer: Thick gummy nature
+Explanation: Capsule is thick and gummy, giving sticky colonies.
+----------------------------------------
+[DUHS_2837] (Biology -> Variety of Life & Microbiology)
+Q: Cell wall is absent only in:
+Options: Mycoplasmas | E. coli | Bacillus subtilis | Staphylococcus aureus
+Answer: Mycoplasmas
+Explanation: Mycoplasmas lack a cell wall.
+----------------------------------------
+[DUHS_2838] (Biology -> Variety of Life & Microbiology)
+Q: Gram positive bacteria are stained:
+Options: Purple | Pink | Green | Colourless
+Answer: Purple
+Explanation: Gram positive bacteria stain purple.
+----------------------------------------
+[DUHS_2839] (Biology -> Variety of Life & Microbiology)
+Q: Gram negative bacteria are stained:
+Options: Pink | Purple | Blue | Brown
+Answer: Pink
+Explanation: Gram negative bacteria stain pink.
+----------------------------------------
+[DUHS_2840] (Biology -> Variety of Life & Microbiology)
+Q: Cell walls of archaebacteria do not contain:
+Options: Peptidoglycan | Protein | Lipid | Carbohydrate
+Answer: Peptidoglycan
+Explanation: Archaebacterial walls lack peptidoglycan.
+----------------------------------------
+[DUHS_2843] (Biology -> Variety of Life & Microbiology)
+Q: Bacteria have a single chromosome, so they are:
+Options: Haploid | Diploid | Triploid | Tetraploid
+Answer: Haploid
+Explanation: Bacteria have one chromosome and are haploid.
+----------------------------------------
+[DUHS_2850] (Biology -> Variety of Life & Microbiology)
+Q: Bacteria store which of the following?
+Options: Glycogen, sulphur, fat and phosphate | Chlorophyll and hemoglobin | Keratin and collagen | Insulin and glucagon
+Answer: Glycogen, sulphur, fat and phosphate
+Explanation: Bacteria store glycogen, sulphur, fat and phosphate.
+----------------------------------------
+[DUHS_2851] (Biology -> Variety of Life & Microbiology)
+Q: Common waste materials of bacteria include alcohol, lactic acid and:
+Options: Acetic acid | Urea | Ammonia only | Cholesterol
+Answer: Acetic acid
+Explanation: Common bacterial wastes include alcohol, lactic acid and acetic acid.
+----------------------------------------
+[DUHS_2852] (Biology -> Variety of Life & Microbiology)
+Q: Spores are metabolically:
+Options: Dormant bodies | Active dividing cells | Reproductive gametes | Lytic phages
+Answer: Dormant bodies
+Explanation: Spores are metabolically dormant bodies.
+----------------------------------------
+[DUHS_2853] (Biology -> Variety of Life & Microbiology)
+Q: Spores are resistant to all EXCEPT:
+Options: All antibiotics equally | Light | High temperature | Desiccation
+Answer: All antibiotics equally
+Explanation: Notes list resistance to light, high temperature, desiccation, pH and chemicals, not all antibiotics equally.
+----------------------------------------
+[DUHS_2854] (Biology -> Variety of Life & Microbiology)
+Q: Cysts are dormant, thick-walled and resistant to:
+Options: Desiccation | Gravity | Light only | Motility
+Answer: Desiccation
+Explanation: Cysts are desiccation resistant.
+----------------------------------------
+[DUHS_2855] (Biology -> Variety of Life & Microbiology)
+Q: Most bacteria are:
+Options: Heterotrophic | Autotrophic | Photosynthetic only | Chemosynthetic only
+Answer: Heterotrophic
+Explanation: Mostly bacteria are heterotrophic.
+----------------------------------------
+[DUHS_2856] (Biology -> Variety of Life & Microbiology)
+Q: Chemosynthetic bacteria oxidize inorganic compounds to trap:
+Options: Energy for synthetic reactions | Light for vision | Water for osmosis | DNA for replication
+Answer: Energy for synthetic reactions
+Explanation: They trap energy released by oxidation for synthetic reactions.
+----------------------------------------
+[DUHS_2857] (Biology -> Variety of Life & Microbiology)
+Q: Nitrifying bacteria are:
+Options: Chemosynthetic | Photosynthetic | Heterotrophic | Parasitic
+Answer: Chemosynthetic
+Explanation: Nitrifying bacteria are chemosynthetic.
+----------------------------------------
+[DUHS_2858] (Biology -> Variety of Life & Microbiology)
+Q: Antibiotics are synthesized and secreted by certain bacteria, actinomycetes and:
+Options: Fungi | Viruses | Algae | Protozoa
+Answer: Fungi
+Explanation: Antibiotics are secreted by certain bacteria, actinomycetes and fungi.
+----------------------------------------
+[DUHS_2859] (Biology -> Variety of Life & Microbiology)
+Q: Penicillin can cause:
+Options: Allergic reactions | Deafness | Tooth discoloration | Blindness
+Answer: Allergic reactions
+Explanation: Penicillin can cause allergic reactions.
+----------------------------------------
+[DUHS_2860] (Biology -> Variety of Life & Microbiology)
+Q: Streptomycin can affect the auditory nerve and cause:
+Options: Deafness | Tooth discoloration | Allergy | Blindness
+Answer: Deafness
+Explanation: Streptomycin can damage the auditory nerve and cause deafness.
+----------------------------------------
+[DUHS_2861] (Biology -> Variety of Life & Microbiology)
+Q: Tetracycline can cause permanent discoloration of teeth in:
+Options: Young children | Elderly men | Pregnant women only | Adults only
+Answer: Young children
+Explanation: Tetracycline can permanently discolor teeth in young children.
+----------------------------------------
+[DUHS_2862] (Biology -> Variety of Life & Microbiology)
+Q: Black bread mold is:
+Options: Rhizopus | Penicillium | Neurospora | Aspergillus
+Answer: Rhizopus
+Explanation: Rhizopus is black bread mold.
+----------------------------------------
+[DUHS_2863] (Biology -> Variety of Life & Microbiology)
+Q: Blue green mold is:
+Options: Penicillium | Rhizopus | Neurospora | Aspergillus
+Answer: Penicillium
+Explanation: Penicillium is blue green mold.
+----------------------------------------
+[DUHS_2864] (Biology -> Variety of Life & Microbiology)
+Q: Pink bread mold is:
+Options: Neurospora | Rhizopus | Penicillium | Aspergillus
+Answer: Neurospora
+Explanation: Neurospora is pink bread mold.
+----------------------------------------
+[DUHS_2865] (Biology -> Variety of Life & Microbiology)
+Q: Brown molds are represented by:
+Options: Aspergillus | Rhizopus | Penicillium | Neurospora
+Answer: Aspergillus
+Explanation: Aspergillus is brown mold.
+----------------------------------------
+[DUHS_2866] (Biology -> Variety of Life & Microbiology)
+Q: Hyphae of Rhizopus are:
+Options: Aseptate and multinucleate | Septate and uninucleate | Non-coenocytic | Flagellated
+Answer: Aseptate and multinucleate
+Explanation: Rhizopus hyphae are aseptate and multinucleate.
+----------------------------------------
+[DUHS_2869] (Biology -> Variety of Life & Microbiology)
+Q: Penicillium reproduces asexually by means of naked spores called:
+Options: Conidia | Spores | Cysts | Basidiospores
+Answer: Conidia
+Explanation: Penicillium uses naked conidia for asexual reproduction.
+----------------------------------------
+[DUHS_2870] (Biology -> Variety of Life & Microbiology)
+Q: Ergotine is used to relieve which kind of headache?
+Options: Migraine | Tension headache | Sinus headache | Cluster headache
+Answer: Migraine
+Explanation: Ergotine relieves migraine.
+----------------------------------------
+[DUHS_2871] (Biology -> Variety of Life & Microbiology)
+Q: Poisonous material in ergot can cause all EXCEPT:
+Options: Improved memory | Nervous spasm | Convulsion | Gangrene
+Answer: Improved memory
+Explanation: Ergot poison causes nervous spasm, convulsion, psychotic delusion and gangrene, not improved memory.
+----------------------------------------
+[DUHS_2872] (Biology -> Variety of Life & Microbiology)
+Q: Cnidarians are:
+Options: Diploblastic animals | Triploblastic animals | Acoelomates only | Pseudocoelomates
+Answer: Diploblastic animals
+Explanation: Cnidarians are diploblastic.
+----------------------------------------
+[DUHS_2873] (Biology -> Variety of Life & Microbiology)
+Q: Corals are formed from secretions produced by specialized:
+Options: Polyps | Medusae | Sponges | Planulae
+Answer: Polyps
+Explanation: Corals form from secretions of specialized polyps.
+----------------------------------------
+[DUHS_2874] (Biology -> Variety of Life & Microbiology)
+Q: Coral reefs are mostly formed of:
+Options: Calcium carbonates | Silica | Chitin | Cellulose
+Answer: Calcium carbonates
+Explanation: Coral reefs are mostly calcium carbonate.
+----------------------------------------
+[DUHS_2875] (Biology -> Variety of Life & Microbiology)
+Q: Cnidarians show the property of:
+Options: Polymorphism | Acoelomate structure | Pseudocoelom | Metamerism
+Answer: Polymorphism
+Explanation: Cnidarians show polymorphism.
+----------------------------------------
+[DUHS_2876] (Biology -> Variety of Life & Microbiology)
+Q: Flatworms are:
+Options: Acoelomates | Pseudocoelomates | Coelomates | Diploblastic only
+Answer: Acoelomates
+Explanation: Flatworms are acoelomates.
+----------------------------------------
+[DUHS_2877] (Biology -> Variety of Life & Microbiology)
+Q: Animals of phylum Platyhelminthes are:
+Options: Triploblastic | Diploblastic | Pseudocoelomates | Coelomates
+Answer: Triploblastic
+Explanation: Platyhelminthes are triploblastic.
+----------------------------------------
+[DUHS_2878] (Biology -> Variety of Life & Microbiology)
+Q: Flatworms are mostly:
+Options: Endoparasites | Free-living predators | Ectoparasites only | Photosynthetic
+Answer: Endoparasites
+Explanation: Flatworms are mostly endoparasites.
+----------------------------------------
+[DUHS_2879] (Biology -> Variety of Life & Microbiology)
+Q: Taenia solium is commonly known as:
+Options: Tapeworm | Liver fluke | Blood fluke | Planaria
+Answer: Tapeworm
+Explanation: Taenia solium is the tapeworm.
+----------------------------------------
+[DUHS_2880] (Biology -> Variety of Life & Microbiology)
+Q: Fasciola hepatica is commonly known as:
+Options: Liver fluke | Tapeworm | Blood fluke | Pin worm
+Answer: Liver fluke
+Explanation: Fasciola hepatica is the liver fluke.
+----------------------------------------
+[DUHS_2881] (Biology -> Variety of Life & Microbiology)
+Q: Schistosoma is commonly known as:
+Options: Blood fluke | Liver fluke | Tapeworm | Planaria
+Answer: Blood fluke
+Explanation: Schistosoma is the blood fluke.
+----------------------------------------
+[DUHS_2882] (Biology -> Variety of Life & Microbiology)
+Q: Dugesia is commonly known as:
+Options: Planaria | Tapeworm | Liver fluke | Blood fluke
+Answer: Planaria
+Explanation: Dugesia is planaria.
+----------------------------------------
+[DUHS_2883] (Biology -> Variety of Life & Microbiology)
+Q: Fasciola is an endoparasite of the:
+Options: Bile duct | Small intestine | Blood vessels | Lungs
+Answer: Bile duct
+Explanation: Fasciola is an endoparasite of the bile duct.
+----------------------------------------
+[DUHS_2884] (Biology -> Variety of Life & Microbiology)
+Q: The embryo inside the tapeworm egg has how many chitinous hooks?
+Options: Six | Four | Eight | Two
+Answer: Six
+Explanation: Tapeworm embryo has six chitinous hooks.
+----------------------------------------
+[DUHS_2885] (Biology -> Variety of Life & Microbiology)
+Q: Round worms are:
+Options: Pseudocoelomates | Acoelomates | Coelomates | Diploblastic
+Answer: Pseudocoelomates
+Explanation: Round worms are pseudocoelomates.
+----------------------------------------
+[DUHS_2886] (Biology -> Variety of Life & Microbiology)
+Q: Ascaris lumbricoides is an intestinal parasite of:
+Options: Man | Cattle | Fish | Birds
+Answer: Man
+Explanation: Ascaris is an intestinal parasite of man.
+----------------------------------------
+[DUHS_2887] (Biology -> Variety of Life & Microbiology)
+Q: Enterobius vermicularis is commonly known as:
+Options: Pin worm | Hook worm | Tapeworm | Liver fluke
+Answer: Pin worm
+Explanation: Enterobius vermicularis is pin worm.
+----------------------------------------
+[DUHS_2888] (Biology -> Variety of Life & Microbiology)
+Q: Ancylostoma duodenale is commonly known as:
+Options: Hook worm | Pin worm | Tapeworm | Blood fluke
+Answer: Hook worm
+Explanation: Ancylostoma duodenale is hook worm.
+----------------------------------------
+[DUHS_2889] (Biology -> Variety of Life & Microbiology)
+Q: The most common arthropods on Earth are:
+Options: Insects | Crustaceans | Arachnids | Millipedes
+Answer: Insects
+Explanation: Insects are the most common arthropods.
+----------------------------------------
+[DUHS_2890] (Biology -> Variety of Life & Microbiology)
+Q: Anopheles transmits which organism that causes malaria?
+Options: Plasmodium | Trypanosoma | Entamoeba | Vibrio
+Answer: Plasmodium
+Explanation: Anopheles transmits Plasmodium.
+----------------------------------------
+[DUHS_2891] (Biology -> Variety of Life & Microbiology)
+Q: Tse-Tse fly transmits Trypanosoma, the cause of sleeping sickness and:
+Options: Skin diseases | Malaria | Cholera | Hepatitis
+Answer: Skin diseases
+Explanation: Tse-Tse fly transmits Trypanosoma causing sleeping sickness and skin diseases.
+----------------------------------------
+[DUHS_2892] (Biology -> Variety of Life & Microbiology)
+Q: House fly carries disease-causing organisms that contaminate food and cause cholera and:
+Options: Hepatitis | Malaria | Sleeping sickness | Ringworm
+Answer: Hepatitis
+Explanation: House fly can cause cholera and hepatitis.
+----------------------------------------
+[DUHS_2893] (Biology -> Variety of Life & Microbiology)
+Q: Some species of Trypanosoma cause diseases in:
+Options: Cattle | Onion | Frogs | Bacteria
+Answer: Cattle
+Explanation: Some Trypanosoma species cause cattle diseases.
+----------------------------------------
+[DUHS_2894] (Biology -> Variety of Life & Microbiology)
+Q: Insect larvae are a source of food for:
+Options: Fish | Cattle | Humans only | Fungi
+Answer: Fish
+Explanation: Insect larvae are food for fish.
+----------------------------------------

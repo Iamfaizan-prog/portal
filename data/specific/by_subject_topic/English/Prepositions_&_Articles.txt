@@ -1,0 +1,112 @@
+[DUHS_0174] (English -> Prepositions & Articles)
+Q: Our team won the match ____ ease.
+Options: with | by | an | under
+Answer: with
+Explanation: The idiom is 'with ease'.
+----------------------------------------
+[DUHS_0288] (English -> Prepositions & Articles)
+Q: I say good morning ______ father and mother.
+Options: off | to | too | up
+Answer: to
+Explanation: The correct preposition after 'say good morning' when addressing someone is 'to'.
+----------------------------------------
+[DUHS_0434] (English -> Prepositions & Articles)
+Q: ______ gold is precious metal.
+Options: a | an | the | None
+Answer: None
+Explanation: No article is used before 'gold' when referring to the metal in a general sense.
+----------------------------------------
+[DUHS_0435] (English -> Prepositions & Articles)
+Q: ______ computers are used in many offices.
+Options: a | an | the | None
+Answer: None
+Explanation: No article is needed before a plural noun used in a general sense.
+----------------------------------------
+[DUHS_1524] (English -> Prepositions & Articles)
+Q: Choose the correct preposition: Please abstain ..... smoking.
+Options: of | from | on | in
+Answer: from
+Explanation: The verb abstain is correctly followed by the preposition 'from'.
+----------------------------------------
+[DUHS_1525] (English -> Prepositions & Articles)
+Q: Choose the correct preposition: He was born ..... June.
+Options: in | on | of | at
+Answer: in
+Explanation: Months, years, and seasons take the preposition 'in'.
+----------------------------------------
+[DUHS_1542] (English -> Prepositions & Articles)
+Q: Choose the correct preposition: "He is senior ___ me."
+Options: than | to | from | of
+Answer: to
+Explanation: Latin comparative adjectives like senior, junior, superior, and inferior are followed by the preposition 'to' rather than 'than'.
+----------------------------------------
+[DUHS_1547] (English -> Prepositions & Articles)
+Q: Choose the correct article: "He is ___ honest man."
+Options: a | an | the | no article
+Answer: an
+Explanation: The word 'honest' begins with a silent 'h' sound (vowel sound), taking the indefinite article 'an'.
+----------------------------------------
+[DUHS_1643] (English -> Prepositions & Articles)
+Q: Choose the correct word: 'He was accused ____ theft.'
+Options: for | of | with | on
+Answer: of
+Explanation: The verb 'accuse' is standardly followed by the preposition 'of'.
+----------------------------------------
+[DUHS_1647] (English -> Prepositions & Articles)
+Q: Choose the correct article: 'He bought ____ umbrella.'
+Options: a | an | the | no article
+Answer: an
+Explanation: 'Umbrella' begins with a vowel sound (/ʌ/), so the indefinite article 'an' is required.
+----------------------------------------
+[DUHS_1651] (English -> Prepositions & Articles)
+Q: Choose the correct preposition: 'She is afraid ____ snakes.'
+Options: from | of | with | by
+Answer: of
+Explanation: The adjective 'afraid' takes the preposition 'of'.
+----------------------------------------
+[DUHS_1744] (English -> Prepositions & Articles)
+Q: Choose the correct form:
+"He is not accustomed ___ spicy food."
+Options: with | of | to | for
+Answer: to
+Explanation: The adjective 'accustomed' is correctly followed by the preposition 'to'.
+----------------------------------------
+[DUHS_1750] (English -> Prepositions & Articles)
+Q: Choose the correct article:
+"She is ___ MBA graduate."
+Options: a | an | the | no article
+Answer: an
+Explanation: The abbreviation 'MBA' is pronounced with a vowel sound at the beginning ('em-bee-ay'), so it requires the article 'an'.
+----------------------------------------
+[DUHS_1846] (English -> Prepositions & Articles)
+Q: Choose the correct preposition: "She has no affinity ___ music."
+Options: for | with | to | of
+Answer: for
+Explanation: The correct collocation is 'affinity for'.
+----------------------------------------
+[DUHS_1937] (English -> Prepositions & Articles)
+Q: Choose the correct preposition:
+"He is proficient ___ mathematics."
+Options: in | at | with | on
+Answer: in
+Explanation: The correct collocation is "proficient in" a subject or skill.
+----------------------------------------
+[DUHS_1941] (English -> Prepositions & Articles)
+Q: Choose the correct article:
+"He is ___ honorable man."
+Options: a | an | the | no article
+Answer: an
+Explanation: "Honorable" begins with a silent 'h', producing a vowel sound ('onorable'), requiring the article "an".
+----------------------------------------
+[DUHS_2522] (English -> Prepositions & Articles)
+Q: Hardly had I reached the station ___ the train came.
+Options: A. Than | B. When | C. Then | D. That
+Answer: B. When
+Explanation: The correlative conjunction pairing for 'hardly/scarcely' is 'when'.
+----------------------------------------
+[DUHS_2523] (English -> Prepositions & Articles)
+Q: Though she gave no sign, ___ I was sure she had recognized me.
+Options: A. But | B. Yet | C. Than | D. And
+Answer: B. Yet
+Explanation: 'Though' is correlatively followed by 'yet' (or nothing, but 'yet' is standard in this structure).
+----------------------------------------

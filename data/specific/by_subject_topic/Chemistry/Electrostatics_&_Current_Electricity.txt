@@ -1,0 +1,6 @@
+[DUHS_0145] (Chemistry -> Electrostatics & Current Electricity)
+Q: At the anode, which of the following is present/occurs?
+Options: Positive electrode and oxidation | Negative electrode and reduction | Neutral electrode | Only cations
+Answer: Positive electrode and oxidation
+Explanation: Anode is positive in electrolytic cells and oxidation occurs there.
+----------------------------------------

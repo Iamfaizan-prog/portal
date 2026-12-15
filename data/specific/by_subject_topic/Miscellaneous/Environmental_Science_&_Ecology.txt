@@ -1,0 +1,36 @@
+[DUHS_0188] (Miscellaneous -> Environmental Science & Ecology)
+Q: _____ are the resources that can be replenished by physical and biological means.
+Options: Renewable | Non renewable | Both | None
+Answer: Renewable
+Explanation: Renewable resources are natural resources that can be replenished naturally by physical, chemical, or biological cycles over time.
+----------------------------------------
+[DUHS_0189] (Miscellaneous -> Environmental Science & Ecology)
+Q: The highest level of biological organization is:
+Options: Species | Population | Community | Ecosystem
+Answer: Ecosystem
+Explanation: Among the given choices, an ecosystem is the highest level of organization as it encompasses biological communities interacting with their abiotic environment.
+----------------------------------------
+[DUHS_0190] (Miscellaneous -> Environmental Science & Ecology)
+Q: In an ecosystem, the _____ play important role in recycling of the materials.
+Options: Green plants | Decomposers | Herbivores | Carnivores
+Answer: Decomposers
+Explanation: Decomposers break down dead organic matter and waste products, recycling vital nutrients back into the ecosystem.
+----------------------------------------
+[DUHS_0209] (Miscellaneous -> Environmental Science & Ecology)
+Q: _____ % water is present in fresh water lakes, rivers and atmosphere.
+Options: 0.2 | 0.059 | 0.052 | 0.025
+Answer: 0.059
+Explanation: Surface freshwater lakes, inland rivers, and atmospheric water vapor account for approximately 0.059% of the total water distribution.
+----------------------------------------
+[DUHS_0210] (Miscellaneous -> Environmental Science & Ecology)
+Q: Fossil fuels like coal, oil, natural gas and metals are the examples of _____ resources.
+Options: Renewable | Non-renewable | Both | None
+Answer: Non-renewable
+Explanation: Non-renewable resources exist in finite quantities and cannot be replenished on a human timescale once depleted.
+----------------------------------------
+[DUHS_0217] (Miscellaneous -> Environmental Science & Ecology)
+Q: The process of contamination of water is called:
+Options: Air pollution | Green house | Water pollution | None
+Answer: Water pollution
+Explanation: Water pollution is the contamination of water bodies by harmful substances, rendering it hazardous to human health and ecosystems.
+----------------------------------------

@@ -1,0 +1,267 @@
+[DUHS_0170] (English -> Sentence structure & Subject-verb agreement)
+Q: One of my grandparents ____ born in South Africa.
+Options: was | were | are | is
+Answer: was
+Explanation: The subject 'one' is singular, so use 'was'.
+----------------------------------------
+[DUHS_0287] (English -> Sentence structure & Subject-verb agreement)
+Q: It is essential that all teachers ______ a minimum of a master's degree.
+Options: have | has | are | is
+Answer: have
+Explanation: The subjunctive construction 'It is essential that...' takes the base verb 'have' for all subjects.
+----------------------------------------
+[DUHS_0624] (English -> Sentence structure & Subject-verb agreement)
+Q: Select the correct Affirmative form of sentence: "He does not speak the truth."
+Options: He speak the truth. | He will speak the truth. | He speaks the truth. | He has spoken the truth.
+Answer: He speaks the truth.
+Explanation: In present simple affirmative with he, the verb takes -s: speaks.
+----------------------------------------
+[DUHS_1527] (English -> Sentence structure & Subject-verb agreement)
+Q: The comparative form of the word 'happy' is:
+Options: Happiest | Happier | Same happy | No any form
+Answer: Happier
+Explanation: The comparative degree of happy is happier.
+----------------------------------------
+[DUHS_1540] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence:
+Options: Neither of the answers are correct. | Neither of the answers is correct. | Neither answers are correct. | Neither answer is correct.
+Answer: Neither of the answers is correct.
+Explanation: 'Neither' is singular and takes a singular verb ('is'), and the object of the preposition is plural ('answers').
+----------------------------------------
+[DUHS_1549] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence:
+Options: He did not knew the answer. | He did not know the answer. | He does not knew the answer. | He had not knew the answer.
+Answer: He did not know the answer.
+Explanation: Auxiliary verb 'did' must be followed by the base form of the verb ('know').
+----------------------------------------
+[DUHS_1640] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: One of the students have failed. | One of the students has failed. | One of the student has failed. | One students has failed.
+Answer: One of the students has failed.
+Explanation: The phrase 'one of' takes a plural noun ('students') followed by a singular verb ('has').
+----------------------------------------
+[DUHS_1649] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: He is fond for music. | He is fond of music. | He is fond with music. | He is fond to music.
+Answer: He is fond of music.
+Explanation: The adjective 'fond' is fixedly followed by the preposition 'of'.
+----------------------------------------
+[DUHS_1740] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: Much informations were lost. | Much information was lost. | Many information was lost. | Much informations was lost.
+Answer: Much information was lost.
+Explanation: 'Information' is an uncountable noun and takes a singular verb ('was') without a plural form ('informations').
+----------------------------------------
+[DUHS_1748] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: He denied to steal the money. | He denied stealing the money. | He denied to have stolen the money. | He denied steal the money.
+Answer: He denied stealing the money.
+Explanation: The verb 'deny' is followed by a gerund (-ing form), making 'denied stealing' grammatically correct.
+----------------------------------------
+[DUHS_1840] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: Each of the players have been rewarded. | Each of the players has been rewarded. | Each players has been rewarded. | Each players have been rewarded.
+Answer: Each of the players has been rewarded.
+Explanation: The subject 'Each' is singular, so it takes the singular verb 'has'.
+----------------------------------------
+[DUHS_1847] (English -> Sentence structure & Subject-verb agreement)
+Q: Identify the type of clause: "He is the man who helped me."
+Options: Adverbial | Noun clause | Relative clause | Coordinate clause
+Answer: Relative clause
+Explanation: 'who helped me' modifies the noun 'man' and is a relative clause.
+----------------------------------------
+[DUHS_1848] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence.
+Options: He is senior than me. | He is senior to me. | He is senior from me. | He is senior of me.
+Answer: He is senior to me.
+Explanation: The adjective 'senior' is followed by the preposition 'to'.
+----------------------------------------
+[DUHS_1850] (English -> Sentence structure & Subject-verb agreement)
+Q: Select the correct form: "No sooner had he arrived ___ the meeting began."
+Options: when | then | than | while
+Answer: than
+Explanation: The correct correlative construction is 'No sooner ... than ...'.
+----------------------------------------
+[DUHS_1931] (English -> Sentence structure & Subject-verb agreement)
+Q: Identify the correct sentence.
+Options: Neither of the boys have completed their work. | Neither of the boys has completed his work. | Neither of the boys have completed his work. | Neither of the boys has completed their work.
+Answer: Neither of the boys has completed his work.
+Explanation: "Neither" is singular and takes a singular verb ("has") and singular pronoun ("his").
+----------------------------------------
+[DUHS_1936] (English -> Sentence structure & Subject-verb agreement)
+Q: Identify the correct sentence.
+Options: Scarcely had he entered than it started raining. | Scarcely he had entered when it started raining. | Scarcely had he entered when it started raining. | Scarcely he entered when it started raining.
+Answer: Scarcely had he entered when it started raining.
+Explanation: "Scarcely" is followed by inversion (had he entered) and paired with the conjunction "when".
+----------------------------------------
+[DUHS_1938] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct word:
+"She has a very ___ sense of humor."
+Options: childlike | childish | childly | childness
+Answer: childlike
+Explanation: "Childlike" has a positive connotation of innocence suitable for a sense of humor, unlike the negative "childish".
+----------------------------------------
+[DUHS_1942] (English -> Sentence structure & Subject-verb agreement)
+Q: Identify the type of sentence:
+"If you work hard, you will succeed."
+Options: Simple | Compound | Complex | Compound-complex
+Answer: Complex
+Explanation: A complex sentence contains an independent clause and at least one dependent clause (conditional clause).
+----------------------------------------
+[DUHS_1943] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct form:
+"Hardly had she arrived ___ the meeting started."
+Options: than | when | then | while
+Answer: when
+Explanation: "Hardly... when" is the correct correlative conjunction structure.
+----------------------------------------
+[DUHS_2342] (English -> Sentence structure & Subject-verb agreement)
+Q: What is the primary difference between a phrase and a clause regarding verbs?
+Options: A phrase has a finite verb, while a clause does not. | A clause has one finite verb, whereas a phrase has no finite verb. | Both phrases and clauses must have finite verbs. | Neither phrases nor clauses contain verbs.
+Answer: A clause has one finite verb, whereas a phrase has no finite verb.
+Explanation: Clauses contain a finite verb; phrases do not.
+----------------------------------------
+[DUHS_2343] (English -> Sentence structure & Subject-verb agreement)
+Q: Which of the following is a requirement for a collection of words to be considered a clause?
+Options: It must have incomplete meaning. | It must have either a subject or a predicate, but not both. | It must have both a subject and a predicate. | It must not contain a finite verb.
+Answer: It must have both a subject and a predicate.
+Explanation: A clause has subject and predicate.
+----------------------------------------
+[DUHS_2344] (English -> Sentence structure & Subject-verb agreement)
+Q: In the sentence, 'In the morning, on the grass runs a grasshopper,' what is the subject?
+Options: In the morning | On the grass | Runs | A grasshopper
+Answer: A grasshopper
+Explanation: The subject is 'a grasshopper'; the sentence is inverted.
+----------------------------------------
+[DUHS_2345] (English -> Sentence structure & Subject-verb agreement)
+Q: In the sentence, 'A very brilliant student of Intermediate topped the exam,' what part functions as the subject-word (SW)?
+Options: A very brilliant | Student | Of Intermediate | Topped
+Answer: Student
+Explanation: The head word of the subject is 'student'.
+----------------------------------------
+[DUHS_2346] (English -> Sentence structure & Subject-verb agreement)
+Q: Identify the indirect object in the sentence: 'They sent him a postcard.'
+Options: They | Sent | Him | A postcard
+Answer: Him
+Explanation: 'Him' is the indirect object receiving the postcard.
+----------------------------------------
+[DUHS_2347] (English -> Sentence structure & Subject-verb agreement)
+Q: An adverbial that expresses 'how' an action is done, such as 'bravely' or 'in a beautiful style,' is an:
+Options: Adverbial of place | Adverbial of manner | Adverbial of time | Adverbial of reason
+Answer: Adverbial of manner
+Explanation: Manner adverbials describe how an action is done.
+----------------------------------------
+[DUHS_2348] (English -> Sentence structure & Subject-verb agreement)
+Q: In the sentence, 'I used to work in a fire-hydrant factory,' the phrase 'in a fire-hydrant factory' is an:
+Options: Adverbial of time | Adverbial of manner | Adverbial of place | Object complement
+Answer: Adverbial of place
+Explanation: The phrase answers 'where'.
+----------------------------------------
+[DUHS_2349] (English -> Sentence structure & Subject-verb agreement)
+Q: In the sentence, 'They appointed him treasurer,' the word 'treasurer' is an example of:
+Options: A subject attribute | An adverbial of manner | An object complement | A direct object
+Answer: An object complement
+Explanation: 'Treasurer' complements the object 'him'.
+----------------------------------------
+[DUHS_2350] (English -> Sentence structure & Subject-verb agreement)
+Q: Which grammatical component follows a linking verb and qualifies the subject, as in 'The travellers became sleepy'?
+Options: Subject complement | Object complement | Verb complement | Indirect object
+Answer: Subject complement
+Explanation: 'Sleepy' is a subject complement after linking verb.
+----------------------------------------
+[DUHS_2524] (English -> Sentence structure & Subject-verb agreement)
+Q: Wages of sin ___ hell.
+Options: A. Is | B. Are | C. Were | D. Have been
+Answer: A. Is
+Explanation: When 'wages' implies consequences or abstract concepts like sin's reward, it can take a singular verb.
+----------------------------------------
+[DUHS_2525] (English -> Sentence structure & Subject-verb agreement)
+Q: The number of students ___ rising in the college.
+Options: A. Is | B. Are | C. Were | D. Have been
+Answer: A. Is
+Explanation: 'The number of' takes a singular verb, whereas 'a number of' takes a plural verb.
+----------------------------------------
+[DUHS_2526] (English -> Sentence structure & Subject-verb agreement)
+Q: I am only one of the residents who ___ against the policy.
+Options: A. Protests | B. Protest | C. Are protesting | D. Were protesting
+Answer: A. Protests (or B / C depending on antecedent; key says A)
+Explanation: Subject-verb agreement rule with 'one of those who...'.
+----------------------------------------
+[DUHS_2527] (English -> Sentence structure & Subject-verb agreement)
+Q: I, who ___, should not be ignored.
+Options: A. Is | B. Am | C. Are | D. Was
+Answer: B. Am
+Explanation: The verb in a relative clause agrees with the antecedent of the relative pronoun ('I' agrees with 'am').
+----------------------------------------
+[DUHS_2528] (English -> Sentence structure & Subject-verb agreement)
+Q: Fifty rupees ___ not a large amount.
+Options: A. Are | B. Were | C. Is | D. Have been
+Answer: C. Is
+Explanation: A specific sum of money considered as a single unit takes a singular verb.
+----------------------------------------
+[DUHS_2529] (English -> Sentence structure & Subject-verb agreement)
+Q: Neither Ahmed nor his parents ___ present.
+Options: A. Was | B. Were | C. Is | D. Has been
+Answer: B. Were
+Explanation: When subjects are connected by 'neither... nor', the verb agrees with the nearer subject ('parents', which is plural).
+----------------------------------------
+[DUHS_2530] (English -> Sentence structure & Subject-verb agreement)
+Q: Each boy and every girl ___ present in the class.
+Options: A. Are | B. Were | C. Is | D. Have been
+Answer: C. Is
+Explanation: When subjects are preceded by 'each' or 'every', they take a singular verb.
+----------------------------------------
+[DUHS_2702] (English -> Sentence structure & Subject-verb agreement)
+Q: Fill in the blank: 'The cattle __ grazing in the field.'
+Options: A. is | B. are | C. was | D. has
+Answer: A. is
+Explanation: According to the official mock answer key.
+----------------------------------------
+[DUHS_2703] (English -> Sentence structure & Subject-verb agreement)
+Q: Which sentence correctly uses the word 'scissors'?
+Options: A. Where is my scissors? | B. Where are my scissors? | C. This scissors is very sharp. | D. I need a scissors.
+Answer: B. Where are my scissors?
+Explanation: 'Scissors' is a plural noun and takes a plural verb.
+----------------------------------------
+[DUHS_2704] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence regarding the use of 'hair':
+Options: A. She found two black hair in her soup. | B. She has many beautiful hairs. | C. I found a hair on my sleeve. | D. Her hairs are turning grey.
+Answer: C. I found a hair on my sleeve.
+Explanation: 'Hair' is uncountable when referring to the mass of hair on the head, but individual hairs can be counted as 'a hair'.
+----------------------------------------
+[DUHS_2705] (English -> Sentence structure & Subject-verb agreement)
+Q: What is the correct plural form of the compound noun 'whiteboard'?
+Options: A. Whitesboard | B. Whiteboards | C. Whiteboardes | D. Whitesboards
+Answer: B. Whiteboards
+Explanation: The principal noun part is pluralized: whiteboards.
+----------------------------------------
+[DUHS_2706] (English -> Sentence structure & Subject-verb agreement)
+Q: Fill in the blank: 'He gave me two __ rupees.'
+Options: A. thousands | B. thousand | C. thousands of | D. thousand of
+Answer: B. thousand
+Explanation: Number words like thousand do not take an 's' when preceded by a specific number.
+----------------------------------------
+[DUHS_2707] (English -> Sentence structure & Subject-verb agreement)
+Q: Which of the following is correct regarding material nouns?
+Options: A. This house is made of bricks. | B. This house is made of brick. | C. This house is made of the brick. | D. This house is made of a brick.
+Answer: B. This house is made of brick.
+Explanation: Material nouns used generally as material do not take plural forms or indefinite articles.
+----------------------------------------
+[DUHS_2708] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence:
+Options: A. The police is investigating the case. | B. The police are investigating the case. | C. The police has investigating the case. | D. The police have investigates the case.
+Answer: B. The police are investigating the case.
+Explanation: 'Police' is a plural noun taking a plural verb.
+----------------------------------------
+[DUHS_2709] (English -> Sentence structure & Subject-verb agreement)
+Q: Which sentence is correct?
+Options: A. Each of the boys have done their work. | B. Each of the boys has done his work. | C. Each of the boys have done his work. | D. Each of the boys has done their works.
+Answer: B. Each of the boys has done his work.
+Explanation: 'Each' is singular and takes a singular verb and singular pronoun.
+----------------------------------------
+[DUHS_2710] (English -> Sentence structure & Subject-verb agreement)
+Q: Choose the correct sentence:
+Options: A. News are very interesting today. | B. News is very interesting today. | C. The news are interesting. | D. A news is interesting.
+Answer: B. News is very interesting today.
+Explanation: 'News' is singular in construction and takes a singular verb.
+----------------------------------------

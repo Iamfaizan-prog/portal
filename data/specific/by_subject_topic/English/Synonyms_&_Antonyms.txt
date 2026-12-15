@@ -1,0 +1,852 @@
+[DUHS_0007] (English -> Synonyms & Antonyms)
+Q: Choose the correct synonym of 'pious' and synonym of 'abstain' respectively.
+Options: Devout; refrain | Wicked; indulge | Silent; continue | Fluent; begin
+Answer: Devout; refrain
+Explanation: Pious means devout/religious; abstain means refrain from something.
+----------------------------------------
+[DUHS_0108] (English -> Synonyms & Antonyms)
+Q: What is the antonym of 'ancient'?
+Options: Modern | Old | Past | Antique
+Answer: Modern
+Explanation: Ancient means very old; modern is opposite.
+----------------------------------------
+[DUHS_0109] (English -> Synonyms & Antonyms)
+Q: What is the closest meaning of 'eloquent'?
+Options: Fluent | Silent | Rude | Slow
+Answer: Fluent
+Explanation: Eloquent means fluent and persuasive in speech/writing.
+----------------------------------------
+[DUHS_0168] (English -> Synonyms & Antonyms)
+Q: What is the antonym of 'bold'?
+Options: Timid | Brave | Fearless | Confident
+Answer: Timid
+Explanation: Bold means courageous; timid is opposite.
+----------------------------------------
+[DUHS_0291] (English -> Synonyms & Antonyms)
+Q: Unless new reserves are found soon, the world's supply of coal is being ______ in such a way that with demand continuing to grow at present rates reserves will be ______ by the year 2050.
+Options: consumed ... completed | depleted ... exhausted | reduced ... argument | burnt ... destroyed
+Answer: depleted ... exhausted
+Explanation: Coal supply is being 'depleted' and reserves will be 'exhausted' by 2050; these collocations fit the context.
+----------------------------------------
+[DUHS_0292] (English -> Synonyms & Antonyms)
+Q: DARK: LIGHT:
+Options: little: big | fat: heavy | small: tiny | modest: average
+Answer: little: big
+Explanation: DARK and LIGHT are opposites; similarly, little and big are opposites.
+----------------------------------------
+[DUHS_0436] (English -> Synonyms & Antonyms)
+Q: Synonym of the word 'BAD' is?
+Options: Good | Evil | Pleasant | Fine
+Answer: Evil
+Explanation: The OCR options were corrupted; 'evil' is the correct synonym of 'bad'.
+----------------------------------------
+[DUHS_0437] (English -> Synonyms & Antonyms)
+Q: Antonym of the word 'SPECIAL' is?
+Options: Ordinary | Unique | Rare | Exceptional
+Answer: Ordinary
+Explanation: The OCR options were corrupted; 'ordinary' is the correct antonym of 'special'.
+----------------------------------------
+[DUHS_1189] (English -> Synonyms & Antonyms)
+Q: The synonym of "Quick" is:
+Options: Slow | Fast | Lazy | Heavy
+Answer: Fast
+Explanation: Quick means fast or rapid.
+----------------------------------------
+[DUHS_1190] (English -> Synonyms & Antonyms)
+Q: The antonym of "Dark" is:
+Options: Bright | Dim | Dull | Heavy
+Answer: Bright
+Explanation: Bright is the opposite of dark.
+----------------------------------------
+[DUHS_1520] (English -> Synonyms & Antonyms)
+Q: Choose the word most similar in meaning to ASTONISH:
+Options: Punish | Control | Surprise | Please
+Answer: Surprise
+Explanation: Astonish means to surprise or amaze someone greatly.
+----------------------------------------
+[DUHS_1521] (English -> Synonyms & Antonyms)
+Q: Choose the word most similar in meaning to TEPID:
+Options: Cold | Warm | Rival | Friend
+Answer: Warm
+Explanation: Tepid means lukewarm or moderately warm.
+----------------------------------------
+[DUHS_1522] (English -> Synonyms & Antonyms)
+Q: Choose the word opposite in meaning to LOW:
+Options: High | More | Fellow | Colleague
+Answer: High
+Explanation: The antonym of low is high.
+----------------------------------------
+[DUHS_1523] (English -> Synonyms & Antonyms)
+Q: Choose the word opposite in meaning to HONEST:
+Options: Sincere | Open | Frank | Fraudulent
+Answer: Fraudulent
+Explanation: Fraudulent (dishonest) is opposite in meaning to honest.
+----------------------------------------
+[DUHS_1541] (English -> Synonyms & Antonyms)
+Q: The synonym of "meticulous" is:
+Options: Careless | Rough | Thorough | Lazy
+Answer: Thorough
+Explanation: Meticulous means showing great attention to detail; very careful and precise, synonymous with thorough.
+----------------------------------------
+[DUHS_1543] (English -> Synonyms & Antonyms)
+Q: The antonym of "vivid" is:
+Options: Bright | Clear | Dull | Colorful
+Answer: Dull
+Explanation: Vivid means brightly colored or producing powerful feelings; its antonym is dull.
+----------------------------------------
+[DUHS_1546] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of "lucid":
+Options: Confusing | Clear | Dark | Loud
+Answer: Clear
+Explanation: Lucid means expressed clearly; easy to understand.
+----------------------------------------
+[DUHS_1548] (English -> Synonyms & Antonyms)
+Q: The synonym of "brevity" is:
+Options: Length | Shortness | Width | Detail
+Answer: Shortness
+Explanation: Brevity means exact and concise use of words in writing or speech; shortness.
+----------------------------------------
+[DUHS_1550] (English -> Synonyms & Antonyms)
+Q: The antonym of "scarce" is:
+Options: Rare | Limited | Abundant | Small
+Answer: Abundant
+Explanation: Scarce means insufficient for the demand; abundant means existing or available in large quantities.
+----------------------------------------
+[DUHS_1553] (English -> Synonyms & Antonyms)
+Q: The phrase "by and large" means:
+Options: Rarely | Completely | Generally | Suddenly
+Answer: Generally
+Explanation: 'By and large' is an idiom meaning on the whole or generally speaking.
+----------------------------------------
+[DUHS_1641] (English -> Synonyms & Antonyms)
+Q: The antonym of "arduous" is:
+Options: Difficult | Laborious | Easy | Complicated
+Answer: Easy
+Explanation: 'Arduous' means requiring strenuous effort or difficult; 'easy' is its direct antonym.
+----------------------------------------
+[DUHS_1642] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of "alleviate".
+Options: To increase | To lessen | To delay | To prevent
+Answer: To lessen
+Explanation: 'Alleviate' means to make suffering, deficiency, or a problem less severe (to lessen).
+----------------------------------------
+[DUHS_1646] (English -> Synonyms & Antonyms)
+Q: The synonym of "prudent" is:
+Options: Careless | Wise | Rash | Foolish
+Answer: Wise
+Explanation: 'Prudent' means acting with or showing care for the future, making 'wise' the correct synonym.
+----------------------------------------
+[DUHS_1650] (English -> Synonyms & Antonyms)
+Q: The antonym of "hostile" is:
+Options: Aggressive | Friendly | Angry | Cruel
+Answer: Friendly
+Explanation: 'Hostile' means unfriendly or aggressive; 'friendly' is its antonym.
+----------------------------------------
+[DUHS_1653] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of "to put off".
+Options: To cancel permanently | To postpone | To accept | To reject
+Answer: To postpone
+Explanation: The phrasal verb 'to put off' means to delay or postpone an event or action.
+----------------------------------------
+[DUHS_1654] (English -> Synonyms & Antonyms)
+Q: The synonym of "obsolete" is:
+Options: Modern | Ancient | Outdated | Recent
+Answer: Outdated
+Explanation: 'Obsolete' means no longer produced or used, or out of date.
+----------------------------------------
+[DUHS_1741] (English -> Synonyms & Antonyms)
+Q: The word "obsequious" means:
+Options: Honest | Excessively obedient | Careless | Aggressive
+Answer: Excessively obedient
+Explanation: 'Obsequious' means obedient or attentive to an excessive or servile degree.
+----------------------------------------
+[DUHS_1742] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of "to prevaricate".
+Options: To speak boldly | To avoid the truth | To decide firmly | To praise excessively
+Answer: To avoid the truth
+Explanation: 'Prevaricate' means to speak or act in an evasive way, or to avoid telling the truth.
+----------------------------------------
+[DUHS_1745] (English -> Synonyms & Antonyms)
+Q: The antonym of "concise" is:
+Options: Brief | Precise | Verbose | Accurate
+Answer: Verbose
+Explanation: 'Concise' means brief and to the point; its antonym 'verbose' means using or containing a great and usually an excessive number of words.
+----------------------------------------
+[DUHS_1749] (English -> Synonyms & Antonyms)
+Q: The synonym of "resilient" is:
+Options: Weak | Flexible | Fragile | Rigid
+Answer: Flexible
+Explanation: 'Resilient' means able to withstand or recover quickly from difficult conditions, similar in meaning to flexible.
+----------------------------------------
+[DUHS_1752] (English -> Synonyms & Antonyms)
+Q: The word "candid" means:
+Options: Secretive | Frank | Polite | Careful
+Answer: Frank
+Explanation: 'Candid' means truthful and straightforward; frank.
+----------------------------------------
+[DUHS_1841] (English -> Synonyms & Antonyms)
+Q: The antonym of 'parsimonious' is:
+Options: Thrifty | Miserly | Generous | Stingy
+Answer: Generous
+Explanation: Parsimonious means very stingy or frugal; its antonym is generous.
+----------------------------------------
+[DUHS_1842] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of 'iconoclast'.
+Options: Image worshipper | Law breaker | Traditionalist | Critic of traditions
+Answer: Critic of traditions
+Explanation: An iconoclast attacks or criticizes established beliefs and traditions.
+----------------------------------------
+[DUHS_1845] (English -> Synonyms & Antonyms)
+Q: The synonym of 'capricious' is:
+Options: Stable | Predictable | Fickle | Calm
+Answer: Fickle
+Explanation: Capricious means given to sudden changes; fickle is the closest synonym.
+----------------------------------------
+[DUHS_1849] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of 'to run the gauntlet'.
+Options: To escape easily | To face severe criticism | To win a competition | To avoid danger
+Answer: To face severe criticism
+Explanation: To run the gauntlet means to endure a difficult or critical experience.
+----------------------------------------
+[DUHS_1851] (English -> Synonyms & Antonyms)
+Q: The antonym of 'oblivious' is:
+Options: Unaware | Conscious | Forgetful | Careless
+Answer: Conscious
+Explanation: Oblivious means unaware; its antonym is conscious/aware.
+----------------------------------------
+[DUHS_1854] (English -> Synonyms & Antonyms)
+Q: The word 'ubiquitous' means:
+Options: Rare | Powerful | Widespread | Hidden
+Answer: Widespread
+Explanation: Ubiquitous means present everywhere; widespread is the closest meaning.
+----------------------------------------
+[DUHS_1930] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of the idiom "to bell the cat".
+Options: To trap an enemy | To take a dangerous initiative | To warn others secretly | To create confusion
+Answer: To take a dangerous initiative
+Explanation: The idiom "to bell the cat" means to undertake a risky or dangerous task on behalf of others.
+----------------------------------------
+[DUHS_1932] (English -> Synonyms & Antonyms)
+Q: Choose the word closest in meaning to "obdurate".
+Options: Flexible | Stubborn | Cheerful | Weak
+Answer: Stubborn
+Explanation: "Obdurate" means stubbornly refusing to change one's opinion or course of action.
+----------------------------------------
+[DUHS_1935] (English -> Synonyms & Antonyms)
+Q: Select the correct antonym of "lucid".
+Options: Clear | Bright | Obscure | Rational
+Answer: Obscure
+Explanation: "Lucid" means clear and easy to understand, making "obscure" its antonym.
+----------------------------------------
+[DUHS_1940] (English -> Synonyms & Antonyms)
+Q: Choose the synonym of "ephemeral".
+Options: Permanent | Short-lived | Strong | Endless
+Answer: Short-lived
+Explanation: "Ephemeral" means lasting for a very short time.
+----------------------------------------
+[DUHS_1944] (English -> Synonyms & Antonyms)
+Q: Choose the correct meaning of "magnanimous".
+Options: Cruel | Narrow-minded | Generous | Proud
+Answer: Generous
+Explanation: "Magnanimous" means generous or forgiving, especially toward a rival or less powerful person.
+----------------------------------------
+[DUHS_2080] (English -> Synonyms & Antonyms)
+Q: Direct
+Options: A) Straight | B) Indirect | C) Honest | D) Clear
+Answer: B) Indirect
+Explanation: The antonym of 'Direct' is 'Indirect'.
+----------------------------------------
+[DUHS_2081] (English -> Synonyms & Antonyms)
+Q: Dirty
+Options: A) Clean | B) Messy | C) Filthy | D) Untidy
+Answer: A) Clean
+Explanation: The antonym of 'Dirty' is 'Clean'.
+----------------------------------------
+[DUHS_2082] (English -> Synonyms & Antonyms)
+Q: Disagree
+Options: A) Argue | B) Agree | C) Oppose | D) Reject
+Answer: B) Agree
+Explanation: The antonym of 'Disagree' is 'Agree'.
+----------------------------------------
+[DUHS_2083] (English -> Synonyms & Antonyms)
+Q: Disappear
+Options: A) Appear | B) Vanish | C) Hide | D) Escape
+Answer: A) Appear
+Explanation: The antonym of 'Disappear' is 'Appear'.
+----------------------------------------
+[DUHS_2084] (English -> Synonyms & Antonyms)
+Q: Distant
+Options: A) Far | B) Close | C) Remote | D) Away
+Answer: B) Close
+Explanation: The antonym of 'Distant' is 'Close'.
+----------------------------------------
+[DUHS_2085] (English -> Synonyms & Antonyms)
+Q: Divide
+Options: A) Separate | B) Join | C) Split | D) Share
+Answer: B) Join
+Explanation: The antonym of 'Divide' is 'Join'.
+----------------------------------------
+[DUHS_2086] (English -> Synonyms & Antonyms)
+Q: Domestic
+Options: A) National | B) Foreign | C) Local | D) Internal
+Answer: B) Foreign
+Explanation: The antonym of 'Domestic' is 'Foreign'.
+----------------------------------------
+[DUHS_2087] (English -> Synonyms & Antonyms)
+Q: Down
+Options: A) Up | B) Below | C) Lower | D) Under
+Answer: A) Up
+Explanation: The antonym of 'Down' is 'Up'.
+----------------------------------------
+[DUHS_2088] (English -> Synonyms & Antonyms)
+Q: Drunk
+Options: A) Sober | B) Tipsy | C) Inebriated | D) Intoxicated
+Answer: A) Sober
+Explanation: The antonym of 'Drunk' is 'Sober'.
+----------------------------------------
+[DUHS_2089] (English -> Synonyms & Antonyms)
+Q: Dry
+Options: A) Wet | B) Arid | C) Thirsty | D) Dull
+Answer: A) Wet
+Explanation: The antonym of 'Dry' is 'Wet'.
+----------------------------------------
+[DUHS_2090] (English -> Synonyms & Antonyms)
+Q: Early
+Options: A) Late | B) Prompt | C) Soon | D) First
+Answer: A) Late
+Explanation: The antonym of 'Early' is 'Late'.
+----------------------------------------
+[DUHS_2091] (English -> Synonyms & Antonyms)
+Q: East
+Options: A) West | B) South | C) North | D) Northeast
+Answer: A) West
+Explanation: The antonym of 'East' is 'West'.
+----------------------------------------
+[DUHS_2092] (English -> Synonyms & Antonyms)
+Q: Easy
+Options: A) Difficult | B) Simple | C) Soft | D) Plain
+Answer: A) Difficult
+Explanation: The antonym of 'Easy' is 'Difficult'.
+----------------------------------------
+[DUHS_2093] (English -> Synonyms & Antonyms)
+Q: Empty
+Options: A) Full | B) Hollow | C) Vacant | D) Blank
+Answer: A) Full
+Explanation: The antonym of 'Empty' is 'Full'.
+----------------------------------------
+[DUHS_2094] (English -> Synonyms & Antonyms)
+Q: End
+Options: A) Begin | B) Finish | C) Stop | D) Close
+Answer: A) Begin
+Explanation: The antonym of 'End' is 'Begin'.
+----------------------------------------
+[DUHS_2095] (English -> Synonyms & Antonyms)
+Q: Enter
+Options: A) Exit | B) Go in | C) Join | D) Arrive
+Answer: A) Exit
+Explanation: The antonym of 'Enter' is 'Exit'.
+----------------------------------------
+[DUHS_2096] (English -> Synonyms & Antonyms)
+Q: Even
+Options: A) Odd | B) Equal | C) Flat | D) Same
+Answer: A) Odd
+Explanation: The antonym of 'Even' is 'Odd'.
+----------------------------------------
+[DUHS_2097] (English -> Synonyms & Antonyms)
+Q: Everybody
+Options: A) Nobody | B) Someone | C) Anyone | D) People
+Answer: A) Nobody
+Explanation: The antonym of 'Everybody' is 'Nobody'.
+----------------------------------------
+[DUHS_2098] (English -> Synonyms & Antonyms)
+Q: Excited
+Options: A) Calm | B) Thrilled | C) Eager | D) Energetic
+Answer: A) Calm
+Explanation: The antonym of 'Excited' is 'Calm'.
+----------------------------------------
+[DUHS_2099] (English -> Synonyms & Antonyms)
+Q: Expand
+Options: A) Contract | B) Increase | C) Spread | D) Grow
+Answer: A) Contract
+Explanation: The antonym of 'Expand' is 'Contract'.
+----------------------------------------
+[DUHS_2100] (English -> Synonyms & Antonyms)
+Q: Export
+Options: A) Import | B) Send | C) Trade | D) Deliver
+Answer: A) Import
+Explanation: The antonym of 'Export' is 'Import'.
+----------------------------------------
+[DUHS_2101] (English -> Synonyms & Antonyms)
+Q: Exterior
+Options: A) Inside | B) Outer | C) External | D) Surface
+Answer: A) Inside
+Explanation: The antonym of 'Exterior' is 'Inside'.
+----------------------------------------
+[DUHS_2102] (English -> Synonyms & Antonyms)
+Q: Fail
+Options: A) Succeed | B) Lose | C) Miss | D) Fall
+Answer: A) Succeed
+Explanation: The antonym of 'Fail' is 'Succeed'.
+----------------------------------------
+[DUHS_2103] (English -> Synonyms & Antonyms)
+Q: False
+Options: A) True | B) Wrong | C) Fake | D) Lie
+Answer: A) True
+Explanation: The antonym of 'False' is 'True'.
+----------------------------------------
+[DUHS_2104] (English -> Synonyms & Antonyms)
+Q: Famous
+Options: A) Unknown | B) Popular | C) Noted | D) Well-known
+Answer: A) Unknown
+Explanation: The antonym of 'Famous' is 'Unknown'.
+----------------------------------------
+[DUHS_2105] (English -> Synonyms & Antonyms)
+Q: Fast
+Options: A) Quick | B) Slow | C) Rapid | D) Speedy
+Answer: B) Slow
+Explanation: The antonym of 'Fast' is 'Slow'.
+----------------------------------------
+[DUHS_2106] (English -> Synonyms & Antonyms)
+Q: Fat
+Options: A) Thin | B) Heavy | C) Big | D) Thick
+Answer: A) Thin
+Explanation: The antonym of 'Fat' is 'Thin'.
+----------------------------------------
+[DUHS_2107] (English -> Synonyms & Antonyms)
+Q: Fear
+Options: A) Courage | B) Worry | C) Danger | D) Afraid
+Answer: A) Courage
+Explanation: The antonym of 'Fear' is 'Courage'.
+----------------------------------------
+[DUHS_2108] (English -> Synonyms & Antonyms)
+Q: Few
+Options: A) Many | B) Less | C) Some | D) Couple
+Answer: A) Many
+Explanation: The antonym of 'Few' is 'Many'.
+----------------------------------------
+[DUHS_2109] (English -> Synonyms & Antonyms)
+Q: Final
+Options: A) First | B) Last | C) End | D) Closing
+Answer: A) First
+Explanation: The antonym of 'Final' is 'First'.
+----------------------------------------
+[DUHS_2110] (English -> Synonyms & Antonyms)
+Q: Find
+Options: A) Lose | B) Search | C) Seek | D) Discover
+Answer: A) Lose
+Explanation: The antonym of 'Find' is 'Lose'.
+----------------------------------------
+[DUHS_2111] (English -> Synonyms & Antonyms)
+Q: Finish
+Options: A) End | B) Begin | C) Stop | D) Close
+Answer: B) Begin
+Explanation: The antonym of 'Finish' is 'Begin'.
+----------------------------------------
+[DUHS_2112] (English -> Synonyms & Antonyms)
+Q: First
+Options: A) Last | B) Start | C) Head | D) Foremost
+Answer: A) Last
+Explanation: The antonym of 'First' is 'Last'.
+----------------------------------------
+[DUHS_2113] (English -> Synonyms & Antonyms)
+Q: Float
+Options: A) Sink | B) Swim | C) Glide | D) Drift
+Answer: A) Sink
+Explanation: The antonym of 'Float' is 'Sink'.
+----------------------------------------
+[DUHS_2114] (English -> Synonyms & Antonyms)
+Q: Floor
+Options: A) Ceiling | B) Ground | C) Base | D) Bottom
+Answer: A) Ceiling
+Explanation: The antonym of 'Floor' is 'Ceiling'.
+----------------------------------------
+[DUHS_2115] (English -> Synonyms & Antonyms)
+Q: Foolish
+Options: A) Wise | B) Clever | C) Smart | D) Intelligent
+Answer: A) Wise
+Explanation: The antonym of 'Foolish' is 'Wise'.
+----------------------------------------
+[DUHS_2116] (English -> Synonyms & Antonyms)
+Q: Forbid
+Options: A) Allow | B) Prevent | C) Stop | D) Ban
+Answer: A) Allow
+Explanation: The antonym of 'Forbid' is 'Allow'.
+----------------------------------------
+[DUHS_2117] (English -> Synonyms & Antonyms)
+Q: Foreign
+Options: A) Domestic | B) Overseas | C) External | D) Abroad
+Answer: A) Domestic
+Explanation: The antonym of 'Foreign' is 'Domestic'.
+----------------------------------------
+[DUHS_2118] (English -> Synonyms & Antonyms)
+Q: Forget
+Options: A) Remember | B) Ignore | C) Miss | D) Neglect
+Answer: A) Remember
+Explanation: The antonym of 'Forget' is 'Remember'.
+----------------------------------------
+[DUHS_2119] (English -> Synonyms & Antonyms)
+Q: Form
+Options: A) Shape | B) Destroy | C) Create | D) Build
+Answer: B) Destroy
+Explanation: The antonym of 'Form' is 'Destroy'.
+----------------------------------------
+[DUHS_2120] (English -> Synonyms & Antonyms)
+Q: Forward
+Options: A) Backward | B) Advance | C) Ahead | D) Forth
+Answer: A) Backward
+Explanation: The antonym of 'Forward' is 'Backward'.
+----------------------------------------
+[DUHS_2121] (English -> Synonyms & Antonyms)
+Q: Freeze
+Options: A) Melt | B) Cool | C) Chill | D) Solidify
+Answer: A) Melt
+Explanation: The antonym of 'Freeze' is 'Melt'.
+----------------------------------------
+[DUHS_2122] (English -> Synonyms & Antonyms)
+Q: Full
+Options: A) Empty | B) Filled | C) Packed | D) Loaded
+Answer: A) Empty
+Explanation: The antonym of 'Full' is 'Empty'.
+----------------------------------------
+[DUHS_2123] (English -> Synonyms & Antonyms)
+Q: Generous
+Options: A) Stingy | B) Giving | C) Kind | D) Helpful
+Answer: A) Stingy
+Explanation: The antonym of 'Generous' is 'Stingy'.
+----------------------------------------
+[DUHS_2124] (English -> Synonyms & Antonyms)
+Q: Gentle
+Options: A) Rough | B) Soft | C) Mild | D) Calm
+Answer: A) Rough
+Explanation: The antonym of 'Gentle' is 'Rough'.
+----------------------------------------
+[DUHS_2125] (English -> Synonyms & Antonyms)
+Q: Girl
+Options: A) Boy | B) Female | C) Lady | D) Woman
+Answer: A) Boy
+Explanation: The antonym of 'Girl' is 'Boy'.
+----------------------------------------
+[DUHS_2126] (English -> Synonyms & Antonyms)
+Q: Give
+Options: A) Take | B) Offer | C) Provide | D) Present
+Answer: A) Take
+Explanation: The antonym of 'Give' is 'Take'.
+----------------------------------------
+[DUHS_2127] (English -> Synonyms & Antonyms)
+Q: Go
+Options: A) Come | B) Leave | C) Depart | D) Move
+Answer: A) Come
+Explanation: The antonym of 'Go' is 'Come'.
+----------------------------------------
+[DUHS_2128] (English -> Synonyms & Antonyms)
+Q: Good
+Options: A) Bad | B) Nice | C) Fine | D) Great
+Answer: A) Bad
+Explanation: The antonym of 'Good' is 'Bad'.
+----------------------------------------
+[DUHS_2129] (English -> Synonyms & Antonyms)
+Q: Grand
+Options: A) Small | B) Huge | C) Great | D) Big
+Answer: A) Small
+Explanation: The antonym of 'Grand' is 'Small'.
+----------------------------------------
+[DUHS_2130] (English -> Synonyms & Antonyms)
+Q: Great
+Options: A) Tiny | B) Big | C) Huge | D) Large
+Answer: A) Tiny
+Explanation: The antonym of 'Great' is 'Tiny'.
+----------------------------------------
+[DUHS_2131] (English -> Synonyms & Antonyms)
+Q: Happy
+Options: A) Sad | B) Glad | C) Joyful | D) Cheerful
+Answer: A) Sad
+Explanation: The antonym of 'Happy' is 'Sad'.
+----------------------------------------
+[DUHS_2132] (English -> Synonyms & Antonyms)
+Q: Hard
+Options: A) Soft | B) Solid | C) Tough | D) Firm
+Answer: A) Soft
+Explanation: The antonym of 'Hard' is 'Soft'.
+----------------------------------------
+[DUHS_2133] (English -> Synonyms & Antonyms)
+Q: Hate
+Options: A) Love | B) Dislike | C) Loathe | D) Despise
+Answer: A) Love
+Explanation: The antonym of 'Hate' is 'Love'.
+----------------------------------------
+[DUHS_2134] (English -> Synonyms & Antonyms)
+Q: Heavy
+Options: A) Light | B) Strong | C) Huge | D) Massive
+Answer: A) Light
+Explanation: The antonym of 'Heavy' is 'Light'.
+----------------------------------------
+[DUHS_2135] (English -> Synonyms & Antonyms)
+Q: Help
+Options: A) Hinder | B) Assist | C) Support | D) Aid
+Answer: A) Hinder
+Explanation: The antonym of 'Help' is 'Hinder'.
+----------------------------------------
+[DUHS_2136] (English -> Synonyms & Antonyms)
+Q: High
+Options: A) Low | B) Tall | C) Upper | D) Elevated
+Answer: A) Low
+Explanation: The antonym of 'High' is 'Low'.
+----------------------------------------
+[DUHS_2137] (English -> Synonyms & Antonyms)
+Q: Honest
+Options: A) Dishonest | B) Truthful | C) Sincere | D) Upright
+Answer: A) Dishonest
+Explanation: The antonym of 'Honest' is 'Dishonest'.
+----------------------------------------
+[DUHS_2138] (English -> Synonyms & Antonyms)
+Q: Hot
+Options: A) Cold | B) Warm | C) Boiling | D) Heated
+Answer: A) Cold
+Explanation: The antonym of 'Hot' is 'Cold'.
+----------------------------------------
+[DUHS_2139] (English -> Synonyms & Antonyms)
+Q: Huge
+Options: A) Tiny | B) Large | C) Big | D) Massive
+Answer: A) Tiny
+Explanation: The antonym of 'Huge' is 'Tiny'.
+----------------------------------------
+[DUHS_2140] (English -> Synonyms & Antonyms)
+Q: Humble
+Options: A) Proud | B) Modest | C) Simple | D) Gentle
+Answer: A) Proud
+Explanation: The antonym of 'Humble' is 'Proud'.
+----------------------------------------
+[DUHS_2141] (English -> Synonyms & Antonyms)
+Q: In
+Options: A) Out | B) Inside | C) Within | D) Into
+Answer: A) Out
+Explanation: The antonym of 'In' is 'Out'.
+----------------------------------------
+[DUHS_2142] (English -> Synonyms & Antonyms)
+Q: Increase
+Options: A) Decrease | B) Raise | C) Grow | D) Expand
+Answer: A) Decrease
+Explanation: The antonym of 'Increase' is 'Decrease'.
+----------------------------------------
+[DUHS_2143] (English -> Synonyms & Antonyms)
+Q: Inner
+Options: A) Outer | B) Inside | C) Internal | D) Interior
+Answer: A) Outer
+Explanation: The antonym of 'Inner' is 'Outer'.
+----------------------------------------
+[DUHS_2144] (English -> Synonyms & Antonyms)
+Q: Innocent
+Options: A) Guilty | B) Pure | C) Honest | D) Naive
+Answer: A) Guilty
+Explanation: The antonym of 'Innocent' is 'Guilty'.
+----------------------------------------
+[DUHS_2145] (English -> Synonyms & Antonyms)
+Q: Inside
+Options: A) Outside | B) Within | C) Internal | D) Inner
+Answer: A) Outside
+Explanation: The antonym of 'Inside' is 'Outside'.
+----------------------------------------
+[DUHS_2146] (English -> Synonyms & Antonyms)
+Q: Interesting
+Options: A) Boring | B) Exciting | C) Amusing | D) Fascinating
+Answer: A) Boring
+Explanation: The antonym of 'Interesting' is 'Boring'.
+----------------------------------------
+[DUHS_2147] (English -> Synonyms & Antonyms)
+Q: Join
+Options: A) Separate | B) Connect | C) Unite | D) Attach
+Answer: A) Separate
+Explanation: The antonym of 'Join' is 'Separate'.
+----------------------------------------
+[DUHS_2148] (English -> Synonyms & Antonyms)
+Q: Junior
+Options: A) Senior | B) Younger | C) Lower | D) Subordinate
+Answer: A) Senior
+Explanation: The antonym of 'Junior' is 'Senior'.
+----------------------------------------
+[DUHS_2149] (English -> Synonyms & Antonyms)
+Q: Kind
+Options: A) Cruel | B) Gentle | C) Good | D) Nice
+Answer: A) Cruel
+Explanation: The antonym of 'Kind' is 'Cruel'.
+----------------------------------------
+[DUHS_2150] (English -> Synonyms & Antonyms)
+Q: Knowledge
+Options: A) Ignorance | B) Wisdom | C) Learning | D) Information
+Answer: A) Ignorance
+Explanation: The antonym of 'Knowledge' is 'Ignorance'.
+----------------------------------------
+[DUHS_2151] (English -> Synonyms & Antonyms)
+Q: Land
+Options: A) Sea | B) Ground | C) Earth | D) Soil
+Answer: A) Sea
+Explanation: The antonym/opposite of 'Land' in this context is 'Sea'.
+----------------------------------------
+[DUHS_2152] (English -> Synonyms & Antonyms)
+Q: Large
+Options: A) Small | B) Big | C) Huge | D) Great
+Answer: A) Small
+Explanation: The antonym of 'Large' is 'Small'.
+----------------------------------------
+[DUHS_2153] (English -> Synonyms & Antonyms)
+Q: Last
+Options: A) First | B) End | C) Final | D) Closing
+Answer: A) First
+Explanation: The antonym of 'Last' is 'First'.
+----------------------------------------
+[DUHS_2154] (English -> Synonyms & Antonyms)
+Q: Laugh
+Options: A) Cry | B) Smile | C) Giggle | D) Chuckle
+Answer: A) Cry
+Explanation: The antonym of 'Laugh' is 'Cry'.
+----------------------------------------
+[DUHS_2155] (English -> Synonyms & Antonyms)
+Q: Lazy
+Options: A) Active | B) Idle | C) Slow | D) Dull
+Answer: A) Active
+Explanation: The antonym of 'Lazy' is 'Active'.
+----------------------------------------
+[DUHS_2156] (English -> Synonyms & Antonyms)
+Q: Lead
+Options: A) Follow | B) Guide | C) Direct | D) Head
+Answer: A) Follow
+Explanation: The antonym of 'Lead' is 'Follow'.
+----------------------------------------
+[DUHS_2157] (English -> Synonyms & Antonyms)
+Q: Learn
+Options: A) Forget | B) Study | C) Know | D) Understand
+Answer: A) Forget
+Explanation: The antonym of 'Learn' is 'Forget'.
+----------------------------------------
+[DUHS_2158] (English -> Synonyms & Antonyms)
+Q: Left
+Options: A) Right | B) Side | C) Opposite | D) Turn
+Answer: A) Right
+Explanation: The antonym of 'Left' is 'Right'.
+----------------------------------------
+[DUHS_2159] (English -> Synonyms & Antonyms)
+Q: Less
+Options: A) More | B) Few | C) Small | D) Little
+Answer: A) More
+Explanation: The antonym of 'Less' is 'More'.
+----------------------------------------
+[DUHS_2160] (English -> Synonyms & Antonyms)
+Q: Light
+Options: A) Dark | B) Bright | C) Glow | D) Shine
+Answer: A) Dark
+Explanation: The antonym of 'Light' is 'Dark'.
+----------------------------------------
+[DUHS_2161] (English -> Synonyms & Antonyms)
+Q: Like
+Options: A) Dislike | B) Love | C) Enjoy | D) Prefer
+Answer: A) Dislike
+Explanation: The antonym of 'Like' is 'Dislike'.
+----------------------------------------
+[DUHS_2162] (English -> Synonyms & Antonyms)
+Q: Liquid
+Options: A) Solid | B) Fluid | C) Water | D) Wet
+Answer: A) Solid
+Explanation: The antonym of 'Liquid' is 'Solid'.
+----------------------------------------
+[DUHS_2163] (English -> Synonyms & Antonyms)
+Q: Little
+Options: A) Big | B) Small | C) Much | D) Tiny
+Answer: C) Much
+Explanation: The antonym of 'Little' in this context is 'Much'.
+----------------------------------------
+[DUHS_2164] (English -> Synonyms & Antonyms)
+Q: Long
+Options: A) Short | B) Tall | C) Lengthy | D) Big
+Answer: A) Short
+Explanation: The antonym of 'Long' is 'Short'.
+----------------------------------------
+[DUHS_2165] (English -> Synonyms & Antonyms)
+Q: Loose
+Options: A) Tight | B) Free | C) Open | D) Slack
+Answer: A) Tight
+Explanation: The antonym of 'Loose' is 'Tight'.
+----------------------------------------
+[DUHS_2166] (English -> Synonyms & Antonyms)
+Q: Loud
+Options: A) Quiet | B) Noisy | C) Shout | D) Sound
+Answer: A) Quiet
+Explanation: The antonym of 'Loud' is 'Quiet'.
+----------------------------------------
+[DUHS_2167] (English -> Synonyms & Antonyms)
+Q: Love
+Options: A) Hate | B) Like | C) Care | D) Enjoy
+Answer: A) Hate
+Explanation: The antonym of 'Love' is 'Hate'.
+----------------------------------------
+[DUHS_2168] (English -> Synonyms & Antonyms)
+Q: Low
+Options: A) High | B) Down | C) Bottom | D) Under
+Answer: A) High
+Explanation: The antonym of 'Low' is 'High'.
+----------------------------------------
+[DUHS_2169] (English -> Synonyms & Antonyms)
+Q: Major
+Options: A) Minor | B) Big | C) Important | D) Chief
+Answer: A) Minor
+Explanation: The antonym of 'Major' is 'Minor'.
+----------------------------------------
+[DUHS_2170] (English -> Synonyms & Antonyms)
+Q: Male
+Options: A) Female | B) Man | C) Boy | D) Gentleman
+Answer: A) Female
+Explanation: The antonym of 'Male' is 'Female'.
+----------------------------------------
+[DUHS_2171] (English -> Synonyms & Antonyms)
+Q: Man
+Options: A) Woman | B) Male | C) Gentleman | D) Boy
+Answer: A) Woman
+Explanation: The antonym of 'Man' is 'Woman'.
+----------------------------------------
+[DUHS_2172] (English -> Synonyms & Antonyms)
+Q: Many
+Options: A) Few | B) Much | C) Lot | D) Several
+Answer: A) Few
+Explanation: The antonym of 'Many' is 'Few'.
+----------------------------------------
+[DUHS_2173] (English -> Synonyms & Antonyms)
+Q: Marry
+Options: A) Divorce | B) Wedding | C) Unite | D) Join
+Answer: A) Divorce
+Explanation: The antonym of 'Marry' is 'Divorce'.
+----------------------------------------
+[DUHS_2174] (English -> Synonyms & Antonyms)
+Q: Master
+Options: A) Servant | B) Boss | C) Leader | D) Chief
+Answer: A) Servant
+Explanation: The antonym of 'Master' is 'Servant'.
+----------------------------------------
+[DUHS_2175] (English -> Synonyms & Antonyms)
+Q: Maximum
+Options: A) Minimum | B) Highest | C) Largest | D) Greatest
+Answer: A) Minimum
+Explanation: The antonym of 'Maximum' is 'Minimum'.
+----------------------------------------
+[DUHS_2176] (English -> Synonyms & Antonyms)
+Q: Melt
+Options: A) Freeze | B) Boil | C) Heat | D) Thaw
+Answer: A) Freeze
+Explanation: The antonym of 'Melt' is 'Freeze'.
+----------------------------------------
+[DUHS_2177] (English -> Synonyms & Antonyms)
+Q: Merry
+Options: A) Sad | B) Happy | C) Joyful | D) Cheerful
+Answer: A) Sad
+Explanation: The antonym of 'Merry' is 'Sad'.
+----------------------------------------
+[DUHS_2178] (English -> Synonyms & Antonyms)
+Q: Minor
+Options: A) Major | B) Small | C) Lesser | D) Tiny
+Answer: A) Major
+Explanation: The antonym of 'Minor' is 'Major'.
+----------------------------------------
+[DUHS_2179] (English -> Synonyms & Antonyms)
+Q: Miser
+Options: A) Spendthrift | B) Stingy | C) Thrifty | D) Economical
+Answer: A) Spendthrift
+Explanation: The antonym of 'Miser' is 'Spendthrift'.
+----------------------------------------

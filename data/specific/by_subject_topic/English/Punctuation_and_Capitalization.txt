@@ -1,0 +1,25 @@
+[DUHS_0110] (English -> Punctuation and Capitalization)
+Q: Complete the pattern: AZ, BY, CX, ____
+Options: DW | DX | EW | CW
+Answer: DW
+Explanation: First letters increase A,B,C,D; second letters decrease Z,Y,X,W.
+----------------------------------------
+[DUHS_1645] (English -> Punctuation and Capitalization)
+Q: Choose the correct spelling.
+Options: Embarras | Embarass | Embarrass | Embareass
+Answer: Embarrass
+Explanation: 'Embarrass' is spelled with double 'r' and double 's'.
+----------------------------------------
+[DUHS_1754] (English -> Punctuation and Capitalization)
+Q: Identify the sentence type:
+"What a beautiful view!"
+Options: Assertive | Interrogative | Exclamatory | Imperative
+Answer: Exclamatory
+Explanation: A sentence that expresses a strong emotion and ends with an exclamation mark is an exclamatory sentence.
+----------------------------------------
+[DUHS_1934] (English -> Punctuation and Capitalization)
+Q: Choose the correct spelling.
+Options: Accomodation | Acommodation | Accommodation | Accomadation
+Answer: Accommodation
+Explanation: The correct spelling contains double 'c' and double 'm'.
+----------------------------------------

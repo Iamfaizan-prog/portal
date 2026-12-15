@@ -1,0 +1,474 @@
+[DUHS_0005] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Ethene has which hybridization?
+Options: sp | sp2 | sp3 | sp3d
+Answer: sp2
+Explanation: Each carbon in ethene is sp2 hybridized with a C=C double bond.
+----------------------------------------
+[DUHS_0022] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Reduction of a ketone gives:
+Options: Secondary alcohol | Primary alcohol | Tertiary alcohol | Carboxylic acid
+Answer: Secondary alcohol
+Explanation: Ketones are reduced to secondary alcohols; aldehydes give primary alcohols.
+----------------------------------------
+[DUHS_0037] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Boiling point of phenol is approximately:
+Options: 181°C | 100°C | 78°C | 290°C
+Answer: 181°C
+Explanation: Phenol boils near 181–182°C due to hydrogen bonding.
+----------------------------------------
+[DUHS_0038] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: When toluene is oxidized, the product is:
+Options: Benzoic acid | Phenol | Benzene | Aniline
+Answer: Benzoic acid
+Explanation: Alkyl side chains on benzene are oxidized to carboxylic acid; toluene gives benzoic acid.
+----------------------------------------
+[DUHS_0039] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: 2-chloropropane reacts with sodium in dry ether to form 2,3-dimethylbutane. This is:
+Options: Wurtz reaction | Dehydrohalogenation | Hydration | Esterification
+Answer: Wurtz reaction
+Explanation: Wurtz coupling of 2-chloropropane gives 2,3-dimethylbutane.
+----------------------------------------
+[DUHS_0043] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which scientist isolated benzene from coal tar?
+Options: Hofmann | Dalton | Rutherford | Arrhenius
+Answer: Hofmann
+Explanation: As per the source MCQ, Hofmann is associated with isolation of benzene from coal tar.
+----------------------------------------
+[DUHS_0046] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: What is the mass ratio of hydrogen to carbon in benzene?
+Options: 1:12 | 1:3 | 1:6 | 1:1
+Answer: 1:12
+Explanation: C6H6 has H mass = 6 and C mass = 72, so H:C = 1:12.
+----------------------------------------
+[DUHS_0104] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Vegetable ghee is formed by which process?
+Options: Hydrogenation | Polymerization | Substitution | Esterification
+Answer: Hydrogenation
+Explanation: Unsaturated oils are hydrogenated to semi-solid ghee.
+----------------------------------------
+[DUHS_0106] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: When triglycerides react with NaOH, the process is called:
+Options: Saponification | Esterification | Hydration | Degradation
+Answer: Saponification
+Explanation: Triglycerides + NaOH gives soap and glycerol via saponification.
+----------------------------------------
+[DUHS_0127] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: When hydrogen is added to ethene, the reaction is:
+Options: Addition | Oxidation | Substitution | Neutralization
+Answer: Addition
+Explanation: Hydrogenation of ethene to ethane is an addition reaction.
+----------------------------------------
+[DUHS_0133] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Natural gas is mainly:
+Options: CH4 | C2H6 | CO2 | H2
+Answer: CH4
+Explanation: Natural gas is predominantly methane (CH4).
+----------------------------------------
+[DUHS_0171] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Water gas is produced by:
+Options: Passing steam over hot coke | Electrolysis of water | Burning methane | Distillation of coal tar
+Answer: Passing steam over hot coke
+Explanation: Water gas is CO + H2 formed by steam on red-hot coke.
+----------------------------------------
+[DUHS_0227] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Isomers of a compound must have same:
+Options: Molecular formula | Structural formula | Physical properties | Chemical properties
+Answer: Molecular formula
+Explanation: Isomers are defined as compounds that share the exact same molecular formula but possess different structural arrangements and properties.
+----------------------------------------
+[DUHS_0230] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Total number of possible isomers for hexane (C6H14) is:
+Options: 3 | 4 | 5 | 6
+Answer: 5
+Explanation: Hexane has 5 structural chain isomers: n-hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, and 2,3-dimethylbutane.
+----------------------------------------
+[DUHS_0231] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Position isomerism is not possible in:
+Options: Alkyl halides | Primary amines | Alcohols | Ethers
+Answer: Ethers
+Explanation: Alkyl halides, alcohols, and amines exhibit position isomerism by changing substituent locus along a carbon chain. Isomerism involving alkyl groups around a polyvalent ether oxygen is classified primarily as metamerism.
+----------------------------------------
+[DUHS_0232] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The two compounds CH3-CH2-OH & CH3-O-CH3 are.
+Options: Position isomers | Functional group | Chain isomers | Metamers
+Answer: Functional group
+Explanation: Ethanol (an alcohol) and dimethyl ether (an ether) share the molecular formula C2H6O but have different functional groups, making them functional group isomers.
+----------------------------------------
+[DUHS_0233] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Methane is commonly known as:
+Options: Methylene | Acetylene | Marsh gas | Ethylene
+Answer: Marsh gas
+Explanation: Methane is produced naturally by the anaerobic bacterial decomposition of plant matter in marshes and swamps, hence termed marsh gas.
+----------------------------------------
+[DUHS_0234] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Reaction of alkyl halide (R-X) with Na-metal in anhydrous ether solvent, to produce alkane is known as:
+Options: Williamson synthesis | Wurtz reaction | Wurtz-Fitting reaction | Elimination reaction
+Answer: Wurtz reaction
+Explanation: The Wurtz reaction involves coupling two alkyl halides via metallic sodium in dry ether to yield symmetrical higher alkanes.
+----------------------------------------
+[DUHS_0236] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Percentage of ethene in coal gas is:
+Options: 2% | 9% | 10% | 12%
+Answer: 2%
+Explanation: In standard coal gas composition, hydrogen comprises ~50%, methane ~35%, carbon monoxide ~8%, and unsaturated hydrocarbons like ethene comprise ~2-4%.
+----------------------------------------
+[DUHS_0237] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which of the following can be used as a test of unsaturation:
+Options: Bayer's reagent | Fehling's solution | Liq. Bromine | Both A & C
+Answer: Both A & C
+Explanation: Unsaturation (double/triple bonds) is detected by decolorization of cold alkaline KMnO4 (Baeyer's reagent) and bromine water/liquid bromine.
+----------------------------------------
+[DUHS_0238] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Raney nickel is an active form of nickel used as catalyst in:
+Options: Halogenation | Hydration | Hydrogenation | Hydrohalogenation
+Answer: Hydrogenation
+Explanation: Raney nickel is a finely divided, porous catalyst specifically employed in catalytic hydrogenation of unsaturated organic compounds.
+----------------------------------------
+[DUHS_0239] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which of the following compound can decolorize KMnO4 solution?
+Options: Ethane | Benzene | Cyclohexane | Ethene
+Answer: Ethene
+Explanation: Ethene is an unsaturated alkene that readily reacts with and decolorizes alkaline potassium permanganate (Baeyer's test) to form ethylene glycol.
+----------------------------------------
+[DUHS_0240] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Structure of benzene was given by:
+Options: Hoffman | Faraday | Kekule | Armstrong
+Answer: Kekule
+Explanation: August Kekulé proposed the cyclic ring structure of benzene with alternating double and single bonds in 1865.
+----------------------------------------
+[DUHS_0241] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which compound is used in processing of antipolio vaccine?
+Options: Acetone | Formaldehyde | Formalin | Methyl alcohol
+Answer: Formalin
+Explanation: Formalin (an aqueous solution of formaldehyde) is used to inactivate polioviruses during the preparation of the Salk antipolio vaccine.
+----------------------------------------
+[DUHS_0242] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Complete oxidation of ethyl alcohol using oxidizing mixture K2Cr2O7 & conc. H2SO4 produce:
+Options: Formaldehyde | Acetaldehyde | Acetic acid | Formic acid
+Answer: Acetic acid
+Explanation: Potassium dichromate in concentrated sulfuric acid is a strong oxidizing mixture that oxidizes ethanol first to ethanal and completely to acetic acid.
+----------------------------------------
+[DUHS_0243] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Cannizzaro's reaction is:
+Options: Addition reaction | Redox reaction | Elimination reaction | Self-Redox reaction
+Answer: Self-Redox reaction
+Explanation: Cannizzaro's reaction is a disproportionation or self-redox reaction where aldehydes without alpha-hydrogens simultaneously oxidize to a carboxylic salt and reduce to an alcohol.
+----------------------------------------
+[DUHS_0244] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Tollen's test is also known as:
+Options: Fehling's test | Benedict's test | Silver mirror test | Iodoform test
+Answer: Silver mirror test
+Explanation: Tollens' test reduces ammoniacal silver nitrate to metallic silver, depositing a shiny silver mirror on the tube walls.
+----------------------------------------
+[DUHS_0245] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Glacial acetic acid is:
+Options: Vinegar | Acetic anhydride | Aqueous acetic | Anhydrous acetic acid
+Answer: Anhydrous acetic acid
+Explanation: Glacial acetic acid refers to 100% pure, water-free (anhydrous) ethanoic acid, which solidifies into ice-like crystals below 16.6°C.
+----------------------------------------
+[DUHS_0246] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Decarboxylation of sodium acetate produce:
+Options: Methane | Acetic acid | Formicacid | Ethane
+Answer: Methane
+Explanation: Heating sodium acetate with soda lime (NaOH + CaO) removes CO2 as carbonate and yields methane: CH3COONa + NaOH -> CH4 + Na2CO3.
+----------------------------------------
+[DUHS_0247] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Ethyl acetate can be used to produce flavour of:
+Options: Strawberry | Pine apple | Raspberry | Banana
+Answer: Pine apple
+Explanation: Esters impart fruity odors; ethyl acetate contributes prominently to pineapple and general fruity flavors in confectionery and essences.
+----------------------------------------
+[DUHS_0248] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Pyroligneous acid obtained by destructive distillation of wood contains:
+Options: Methanol, acetone, Formaldehyde, acetic acid | Ethanol, acetic acid, phenol, formaldehyde | Acetone, ethyl acetate, methyl alcohol | Acetone, acetic acid, methyl acetate, methanol
+Answer: Acetone, acetic acid, methyl acetate, methanol
+Explanation: The aqueous fraction from the destructive distillation of wood contains ~10% acetic acid, ~2-3% methanol, ~0.5% acetone, and small amounts of methyl acetate.
+----------------------------------------
+[DUHS_0250] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: All of the following are electrophilic substitution reactions of benzene except:
+Options: Halogenations | Nitration | Sulphonation | hydrogenation
+Answer: hydrogenation
+Explanation: Halogenation, nitration, and sulfonation are electrophilic substitution reactions, whereas hydrogenation is an addition reaction that disrupts aromaticity to form cyclohexane.
+----------------------------------------
+[DUHS_0432] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: General formula of alkanes is?
+Options: CnH2n+2 | CnH2n-2 | CnH2n | None
+Answer: CnH2n+2
+Explanation: Alkanes are saturated hydrocarbons with formula CnH2n+2.
+----------------------------------------
+[DUHS_0433] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Natural gas contains how much percentage of methane?
+Options: 76% | 88% | 96% | None
+Answer: 96%
+Explanation: Natural gas is predominantly methane, about 95–96%.
+----------------------------------------
+[DUHS_0548] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: How many sigma electrons are present in benzene?
+Options: 12 | 24 | 48 | none of them
+Answer: 24
+Explanation: Benzene has 12 sigma bonds, and each sigma bond contains 2 electrons, giving 24 sigma electrons.
+----------------------------------------
+[DUHS_0550] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Pi bonds in benzene is?
+Options: 3 | 6 | 12 | 18
+Answer: 3
+Explanation: Benzene has three delocalized pi bonds.
+----------------------------------------
+[DUHS_0551] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which one of the following is used to form formalin?
+Options: Methyl alcohol | Ethyl alcohol | Phenol | Aldehyde
+Answer: Aldehyde
+Explanation: Formalin is an aqueous solution of formaldehyde, an aldehyde.
+----------------------------------------
+[DUHS_0560] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which of the following hydrocarbons contains a triple bond?
+Options: Ethane | Ethene | Ethyne | Methane
+Answer: Ethyne
+Explanation: Ethyne (acetylene) contains a carbon-carbon triple bond.
+----------------------------------------
+[DUHS_0640] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: What are compounds with the same molecular formula but different structural formulas called?
+Options: A) Structural isomers | B) Isotopes | C) Allotropes | D) Homologs
+Answer: A) Structural isomers
+Explanation: Structural isomers share the same molecular formula but have different arrangements of their atoms.
+----------------------------------------
+[DUHS_1191] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The IUPAC name of C2H6 is:
+Options: Methane | Ethane | Propane | Butane
+Answer: Ethane
+Explanation: C2H6 is the two-carbon alkane ethane.
+----------------------------------------
+[DUHS_1208] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The functional group of esters is:
+Options: -OH | -COOR | -COOH | -CHO
+Answer: -COOR
+Explanation: Esters contain the -COOR functional group.
+----------------------------------------
+[DUHS_1213] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The IUPAC name of CH3-CH2-CH2-OH is:
+Options: Propan-1-ol | Propan-2-ol | Butan-1-ol | Ethanol
+Answer: Propan-1-ol
+Explanation: A three-carbon chain with -OH on the first carbon is propan-1-ol.
+----------------------------------------
+[DUHS_1218] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of oxidation of a secondary alcohol is:
+Options: Aldehyde | Ketone | Carboxylic acid | Alkene
+Answer: Ketone
+Explanation: Oxidation of secondary alcohols yields ketones.
+----------------------------------------
+[DUHS_1221] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The reaction of phenol with bromine water gives:
+Options: Monobromophenol | Tribromophenol | Bromobenzene | Bromocyclohexane
+Answer: Tribromophenol
+Explanation: Phenol reacts with bromine water to form 2,4,6-tribromophenol.
+----------------------------------------
+[DUHS_1224] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of the reaction between benzene and chlorine in the presence of AlCl3 is:
+Options: Chlorobenzene | Hexachlorobenzene | Benzyl chloride | Chlorocyclohexane
+Answer: Chlorobenzene
+Explanation: Benzene undergoes electrophilic chlorination with Cl2/AlCl3 to give chlorobenzene.
+----------------------------------------
+[DUHS_1229] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The functional group of amides is:
+Options: -OH | -CONH₂ | -COOH | -NH₂
+Answer: -CONH₂
+Explanation: Amides contain the -CONH2 functional group.
+----------------------------------------
+[DUHS_1234] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The reaction of an alkene with water in the presence of acid is called:
+Options: Hydration | Hydrogenation | Halogenation | Polymerization
+Answer: Hydration
+Explanation: Acid-catalyzed addition of water to an alkene is hydration.
+----------------------------------------
+[DUHS_1236] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The monomer of PVC is:
+Options: Ethylene | Vinyl chloride | Propylene | Styrene
+Answer: Vinyl chloride
+Explanation: PVC is a polymer of vinyl chloride.
+----------------------------------------
+[DUHS_1239] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The reaction of a ketone with 2,4-DNP gives:
+Options: Silver mirror | Yellow/orange precipitate | Brick-red precipitate | White precipitate
+Answer: Yellow/orange precipitate
+Explanation: Ketones react with 2,4-dinitrophenylhydrazine to form a yellow/orange precipitate.
+----------------------------------------
+[DUHS_1242] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The functional group of acid chlorides is:
+Options: -OH | -COCl | -COOH | -CHO
+Answer: -COCl
+Explanation: Acid chlorides contain the -COCl functional group.
+----------------------------------------
+[DUHS_1246] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The IUPAC name of CH3-CO-CH3 is:
+Options: Propanal | Propanone | Acetone | Both B and C
+Answer: Both B and C
+Explanation: CH3COCH3 is propanone, commonly called acetone.
+----------------------------------------
+[DUHS_1249] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The monomer of nylon-66 is:
+Options: Ethylene glycol and terephthalic acid | Hexamethylenediamine and adipic acid | Vinyl chloride and vinyl acetate | Phenol and formaldehyde
+Answer: Hexamethylenediamine and adipic acid
+Explanation: Nylon-66 is formed from hexamethylenediamine and adipic acid.
+----------------------------------------
+[DUHS_1254] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of the reaction between methanoic acid and ethanol is:
+Options: Ethyl methanoate | Ethyl ethanoate | Methyl ethanoate | Methyl methanoate
+Answer: Ethyl methanoate
+Explanation: Methanoic acid and ethanol form ethyl methanoate via esterification.
+----------------------------------------
+[DUHS_1257] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The IUPAC name of CH3-CH2-COOH is:
+Options: Ethanoic acid | Propanoic acid | Butanoic acid | Methanoic acid
+Answer: Propanoic acid
+Explanation: A three-carbon carboxylic acid is propanoic acid.
+----------------------------------------
+[DUHS_1265] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The type of isomerism in which the position of a functional group differs is:
+Options: Chain isomerism | Position isomerism | Functional group isomerism | Geometrical isomerism
+Answer: Position isomerism
+Explanation: Position isomerism occurs when a functional group occupies different positions on the same carbon skeleton.
+----------------------------------------
+[DUHS_1267] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The structure of the benzene ring has ______ degrees of unsaturation.
+Options: 2 | 3 | 4 | 5
+Answer: 4
+Explanation: Benzene has four degrees of unsaturation: three double bonds and one ring.
+----------------------------------------
+[DUHS_1270] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of the reaction between phenol and chloroform in the presence of NaOH is:
+Options: Salicylic acid | Salicylaldehyde | Benzoic acid | Benzaldehyde
+Answer: Salicylaldehyde
+Explanation: Phenol with chloroform and NaOH undergoes the Reimer-Tiemann reaction to form salicylaldehyde.
+----------------------------------------
+[DUHS_1275] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of the reaction of an aldehyde with NH2OH is:
+Options: Cyanohydrin | Oxime | Hydrazone | Acetal
+Answer: Oxime
+Explanation: Aldehydes react with hydroxylamine (NH2OH) to form oximes.
+----------------------------------------
+[DUHS_1277] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The product of the reaction of acetic acid with ammonia is:
+Options: Acetyl chloride | Acetic anhydride | Acetamide | Ethyl acetate
+Answer: Acetamide
+Explanation: Acetic acid reacts with ammonia to form acetamide.
+----------------------------------------
+[DUHS_1373] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: A chemical reaction in which electrons are lost by an atom or group of atoms is called:
+Options: Oxidation | Reduction | Both | Not
+Answer: Oxidation
+Explanation: Loss of electrons is oxidation (OIL RIG: Oxidation Is Loss).
+----------------------------------------
+[DUHS_1389] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Carbon is ..... valent:
+Options: Monovalent | Bivalent | Trivalent | Tetravalent
+Answer: Tetravalent
+Explanation: Carbon has 4 valence electrons, making it tetravalent.
+----------------------------------------
+[DUHS_1394] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: In butane, the number of carbon atoms is:
+Options: 2 | 4 | 6 | 8
+Answer: 4
+Explanation: Butane is an alkane with 4 carbon atoms (C4H10).
+----------------------------------------
+[DUHS_1398] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The empirical formula of benzene is:
+Options: CHO | CH | C6H6 | not
+Answer: CH
+Explanation: Benzene's molecular formula is C6H6, so its simplest empirical formula is CH.
+----------------------------------------
+[DUHS_1401] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: PVC stands for:
+Options: Photo vinyl chloride | Polyvinyl chloride | Puyveric chloride | Not
+Answer: Polyvinyl chloride
+Explanation: PVC is a widely used synthetic plastic polymer known as polyvinyl chloride.
+----------------------------------------
+[DUHS_1402] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Valency of carbon atom is:
+Options: 4 | 2 | 12 | 16
+Answer: 4
+Explanation: Carbon forms 4 covalent bonds, giving it a valency of 4.
+----------------------------------------
+[DUHS_1409] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Chemical formula of urea is:
+Options: (NH2)2CO | NH2-CO-NH2 | KNO3 | Both a and b
+Answer: Both a and b
+Explanation: Urea is represented structurally as (NH2)2CO or NH2-CO-NH2.
+----------------------------------------
+[DUHS_1410] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which of the following is a man-made fiber?
+Options: Nylon | Rubber | Rayon | Plastics
+Answer: Nylon
+Explanation: Nylon is a synthetic thermoplastic linear polyamide fiber.
+----------------------------------------
+[DUHS_1414] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The general formula of carboxylic acids is:
+Options: R-COOR | COOH | R-COOH | R-OH
+Answer: R-COOH
+Explanation: Carboxylic acids contain the carboxyl functional group denoted by R-COOH.
+----------------------------------------
+[DUHS_1415] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: CH3COOH is the chemical formula of:
+Options: Formic acid | Acetic acid | Butyric acid | Valeric acid
+Answer: Acetic acid
+Explanation: CH3COOH is acetic acid (ethanoic acid), the main component of vinegar.
+----------------------------------------
+[DUHS_1416] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Chemical formula of phenol is:
+Options: OH | COOH | C6H5OH | R-OH
+Answer: C6H5OH
+Explanation: Phenol consists of a phenyl group bonded to a hydroxyl group (C6H5OH).
+----------------------------------------
+[DUHS_1417] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Chemical formula of ethanol (alcohol) is:
+Options: C6H5OH | COOH | C2H5OH | OH
+Answer: C2H5OH
+Explanation: Ethanol is a simple alcohol with the chemical formula C2H5OH.
+----------------------------------------
+[DUHS_1418] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Hydrocarbons which contain a triple bond are called:
+Options: Alkane | Alkene | Alkyne | Not
+Answer: Alkyne
+Explanation: Alkynes are unsaturated hydrocarbons containing at least one carbon-carbon triple bond.
+----------------------------------------
+[DUHS_1419] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Methane is also known as:
+Options: Marsh gas | Oil gas | Coal gas | All
+Answer: Marsh gas
+Explanation: Methane is commonly called marsh gas because it is found in marshlands.
+----------------------------------------
+[DUHS_1420] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Shape of benzene ring is:
+Options: Spherical | Round | Tetrahedral | Hexagonal
+Answer: Hexagonal
+Explanation: Benzene features a planar, hexagonal ring of six carbon atoms.
+----------------------------------------
+[DUHS_1440] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Chemical formula of benzene is:
+Options: CH | CH4 | C6H6 | CH3
+Answer: C6H6
+Explanation: Benzene is an aromatic hydrocarbon with the molecular formula C6H6.
+----------------------------------------
+[DUHS_1475] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: The first known organic compound synthesized in a laboratory is:
+Options: Salt | Urea | Uric acid | Ethane
+Answer: Urea
+Explanation: Friedrich Wöhler synthesized urea from inorganic starting materials in 1828.
+----------------------------------------
+[DUHS_1476] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Alkanes have the general formula:
+Options: CnH2n | CnH2n-2 | CnH2n+2 | Not
+Answer: CnH2n+2
+Explanation: Saturated acyclic hydrocarbons (alkanes) follow the general formula CnH2n+2.
+----------------------------------------
+[DUHS_1503] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which branch of chemistry deals with the study of compounds of living organisms?
+Options: Organic chemistry | Analytical chemistry | Environmental chemistry | Biochemistry
+Answer: Biochemistry
+Explanation: Biochemistry explores chemical processes within and relating to living organisms.
+----------------------------------------
+[DUHS_1504] (Chemistry -> Organic Chemistry Basics & Hydrocarbons)
+Q: Which of these scientists is historically known in Muslim heritage as a prominent early chemist?
+Options: Jabir-bin Haiyan | Al-beruni | Bu Ali Sina | Aristotle
+Answer: Jabir-bin Haiyan
+Explanation: Jabir ibn Hayyan (Geber) is considered a pioneer in early chemistry.
+----------------------------------------

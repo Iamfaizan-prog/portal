@@ -1,0 +1,6 @@
+[DUHS_1729] (Miscellaneous -> Mathematics / Statistics)
+Q: The mean of 2, 4, 6, 8 is:
+Options: 4 | 5 | 6 | 7
+Answer: 5
+Explanation: Mean = (2 + 4 + 6 + 8) / 4 = 20 / 4 = 5.
+----------------------------------------

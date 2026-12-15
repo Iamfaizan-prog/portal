@@ -1,0 +1,60 @@
+[DUHS_2180] (Miscellaneous -> Unclassified)
+Q: Cheating is easy. But the consequences are hard. I swear by ALLAH RAB UL KAREEM that I will not use any source of copy to do this test and I will be held accountable on the Day of Judgement.
+Options: YES | NO
+Answer: YES
+Explanation: Honor pledge acknowledging academic integrity.
+----------------------------------------
+[DUHS_2351] (Miscellaneous -> Unclassified)
+Q: 10, 12, 15, 20, 27, ?
+Options: 35 | 37 | 38 | 40
+Answer: 38
+Explanation: Differences 2,3,5,7,11 give 38.
+----------------------------------------
+[DUHS_2352] (Miscellaneous -> Unclassified)
+Q: 100, 95, 88, 79, 68, ?
+Options: 57 | 55 | 54 | 52
+Answer: 55
+Explanation: Subtract successive odd numbers 5,7,9,11,13 to get 55.
+----------------------------------------
+[DUHS_2353] (Miscellaneous -> Unclassified)
+Q: 3, 6, 18, 72, 360, ?
+Options: 1080 | 1800 | 2160 | 2520
+Answer: 2160
+Explanation: Multiply by 2,3,4,5,6; 360×6=2160.
+----------------------------------------
+[DUHS_2354] (Miscellaneous -> Unclassified)
+Q: 2, 5, 10, 17, 26, ?
+Options: 35 | 37 | 39 | 41
+Answer: 37
+Explanation: Add 3,5,7,9,11; 26+11=37.
+----------------------------------------
+[DUHS_2355] (Miscellaneous -> Unclassified)
+Q: 0, 7, 26, 63, 124, ?
+Options: 196 | 210 | 215 | 218
+Answer: 215
+Explanation: Pattern n³−1 gives 6³−1=215.
+----------------------------------------
+[DUHS_2356] (Miscellaneous -> Unclassified)
+Q: 12, 25, 14, 23, 16, 21, ?
+Options: 18 | 19 | 20 | 22
+Answer: 18
+Explanation: Odd positions increase by 2: 12,14,16,18.
+----------------------------------------
+[DUHS_2357] (Miscellaneous -> Unclassified)
+Q: 4, 5, 9, 14, 23, ?
+Options: 31 | 33 | 37 | 40
+Answer: 37
+Explanation: Each term is sum of previous two; 14+23=37.
+----------------------------------------
+[DUHS_2358] (Miscellaneous -> Unclassified)
+Q: 240, 120, 60, 30, 15, ?
+Options: 10 | 8.5 | 7.5 | 5
+Answer: 7.5
+Explanation: Divide by 2 each time; 15÷2=7.5.
+----------------------------------------
+[DUHS_2359] (Miscellaneous -> Unclassified)
+Q: 4, 9, 19, 39, 79, ?
+Options: 157 | 159 | 161 | 163
+Answer: 159
+Explanation: Pattern ×2+1; 79×2+1=159.
+----------------------------------------

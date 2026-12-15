@@ -1,0 +1,6 @@
+[DUHS_1631] (Miscellaneous -> Mathematics / Number Theory)
+Q: The smallest prime number is:
+Options: 0 | 1 | 2 | 3
+Answer: 2
+Explanation: 2 is the smallest and the only even prime number.
+----------------------------------------

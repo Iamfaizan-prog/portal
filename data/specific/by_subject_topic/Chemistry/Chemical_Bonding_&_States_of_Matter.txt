@@ -1,0 +1,732 @@
+[DUHS_0024] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Dipole moment of CO2 is:
+Options: Zero | 1.63 D | 2.0 D | 4.0 D
+Answer: Zero
+Explanation: CO2 is linear and symmetrical; bond dipoles cancel.
+----------------------------------------
+[DUHS_0040] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Bond angle between C-C-H and H-C-C in ethane is about:
+Options: 109.5° | 120° | 180° | 90°
+Answer: 109.5°
+Explanation: Ethane carbons are sp3 hybridized with tetrahedral geometry.
+----------------------------------------
+[DUHS_0041] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A molecule with formula AX3 and bond angles of 120° has which geometry?
+Options: Trigonal planar | Tetrahedral | Linear | Pyramidal
+Answer: Trigonal planar
+Explanation: Three bonding pairs separated by 120° indicate trigonal planar geometry.
+----------------------------------------
+[DUHS_0042] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Dipole moment of SO2 is:
+Options: Nonzero (about 1.63 D) | Zero | Exactly 4 D | Equal to CO2
+Answer: Nonzero (about 1.63 D)
+Explanation: SO2 is bent, so bond dipoles do not cancel and the molecule is polar.
+----------------------------------------
+[DUHS_0128] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Hydrogen bonding in water makes it have:
+Options: High surface tension | Low boiling point | Low density | Low viscosity
+Answer: High surface tension
+Explanation: Hydrogen bonds create strong intermolecular forces, raising surface tension and boiling point.
+----------------------------------------
+[DUHS_0129] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A falling drop of liquid is spherical due to:
+Options: Surface tension | Viscosity | Vapour pressure | Density
+Answer: Surface tension
+Explanation: Surface tension minimizes surface area, favoring spherical drops.
+----------------------------------------
+[DUHS_0130] (Chemistry -> Chemical Bonding & States of Matter)
+Q: When vapour pressure of a liquid becomes equal to atmospheric pressure, it is called:
+Options: Boiling point | Freezing point | Saturation point | Critical point
+Answer: Boiling point
+Explanation: Boiling occurs when vapor pressure equals external atmospheric pressure.
+----------------------------------------
+[DUHS_0131] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is an amorphous solid?
+Options: Glass | Diamond | Quartz | Graphite
+Answer: Glass
+Explanation: Glass lacks long-range order and is amorphous.
+----------------------------------------
+[DUHS_0162] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Chemical formula of sodium chloride is:
+Options: NaCl | Na2Cl | NaCl2 | Na2Cl2
+Answer: NaCl
+Explanation: Sodium chloride is NaCl.
+----------------------------------------
+[DUHS_0186] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is an amorphous solid?
+Options: Glass | Diamond | Quartz | Graphite
+Answer: Glass
+Explanation: Glass is amorphous; diamond, quartz, and graphite are crystalline.
+----------------------------------------
+[DUHS_0249] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Viscosity of liquids depends upon:
+Options: Temperature | Size of molecule | Shape of molecule | All of above
+Answer: All of above
+Explanation: Viscosity decreases with rising temperature and increases with larger molecular mass, complex irregular shapes, and stronger intermolecular forces.
+----------------------------------------
+[DUHS_0265] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The angular arrangement of the space position of the atom in a crystal is called.
+Options: Lattice array | Lattice constant | Unit cell | All of these
+Answer: Lattice array
+Explanation: The regular periodic three-dimensional arrangement of points/atoms in space representing a crystal structure is known as a space lattice or lattice array.
+----------------------------------------
+[DUHS_0320] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The attractive force between dissimilar molecules is called ______ force.
+Options: Cohesive | Specific heat | Adhesive | Hydrophobic
+Answer: Adhesive
+Explanation: Adhesion is attraction between unlike molecules; cohesion is attraction between like molecules.
+----------------------------------------
+[DUHS_0355] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following show trigonal pyramidal shape?
+Options: CH4 | H2O | NH3 → Ammonia | H2S
+Answer: NH3 → Ammonia
+Explanation: NH3 has a trigonal pyramidal molecular geometry due to one lone pair on nitrogen.
+----------------------------------------
+[DUHS_0356] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The concept of hybridization was introduced by:
+Options: Lewis | Faraday | Pauling and Slater | Hund
+Answer: Pauling and Slater
+Explanation: The concept of hybridization was introduced by Linus Pauling and John Slater.
+----------------------------------------
+[DUHS_0422] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Transfer of electrons occurs in which type of bonding?
+Options: Ionic bond | Covalent bond | Electrovalent | Both a and c
+Answer: Both a and c
+Explanation: Ionic bonding is also called electrovalent bonding and involves electron transfer.
+----------------------------------------
+[DUHS_0423] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Hydrogen bonding is indicated by?
+Options: Arrow | Single lines | Dotted lines | Both b and c
+Answer: Dotted lines
+Explanation: Hydrogen bonds are commonly represented by dotted lines.
+----------------------------------------
+[DUHS_0424] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Hydrogen bonding mostly affects?
+Options: Physical properties | Chemical properties | Both a and b | None of them
+Answer: Physical properties
+Explanation: Hydrogen bonding strongly affects physical properties such as boiling point and solubility.
+----------------------------------------
+[DUHS_0425] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Unit of enthalpy is?
+Options: Joule | Newton | Watt | Newton meter
+Answer: Joule
+Explanation: Enthalpy is a form of energy and is measured in joules.
+----------------------------------------
+[DUHS_0426] (Chemistry -> Chemical Bonding & States of Matter)
+Q: 1 calorie = ?
+Options: 0.239 joule | 4.38 joule | Both a and b | None
+Answer: 4.38 joule
+Explanation: 1 calorie ≈ 4.184 J; option b is the intended value despite the OCR typo.
+----------------------------------------
+[DUHS_0543] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Water has maximum density at which temperature?
+Options: 0°C | 4°C | 100°C | none of them
+Answer: 4°C
+Explanation: Water reaches maximum density at 4°C.
+----------------------------------------
+[DUHS_0545] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Polarity of a covalent bond depends upon?
+Options: Electronegativity | Electron affinity | Ionization potential | none of them
+Answer: Electronegativity
+Explanation: Bond polarity depends on the electronegativity difference between bonded atoms.
+----------------------------------------
+[DUHS_0546] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Water has a high boiling point because of?
+Options: Covalent bonding | Hydrogen bonding | Ionic bonding | All of them
+Answer: Hydrogen bonding
+Explanation: Strong intermolecular hydrogen bonding gives water an unusually high boiling point.
+----------------------------------------
+[DUHS_0547] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Concept of covalent bond was given by?
+Options: W. Kossel | G.N. Lewis | Herbert F. Complaien | none of them
+Answer: G.N. Lewis
+Explanation: G.N. Lewis proposed the shared-electron concept of covalent bonding.
+----------------------------------------
+[DUHS_0549] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Shape of ammonia is?
+Options: Pyramidal shape | Angular shape | Trigonal shape | none of them
+Answer: Pyramidal shape
+Explanation: NH3 has a trigonal pyramidal shape due to a lone pair on nitrogen.
+----------------------------------------
+[DUHS_0552] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which one of the following has no hydrogen bonding?
+Options: Ether | Phenol | Aldehyde | Water
+Answer: Ether
+Explanation: Ethers lack O-H bonds and do not form hydrogen bonds among themselves.
+----------------------------------------
+[DUHS_0553] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The heat evolved or absorbed during a chemical reaction depends upon?
+Options: Amount of substance | Temperature | Pressure and volume | All of them
+Answer: All of them
+Explanation: Heat of reaction depends on amount of substance and the temperature/pressure conditions.
+----------------------------------------
+[DUHS_0554] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The ionic character in hydrogen fluoride is?
+Options: 17% | 64% | 92% | none of them
+Answer: none of them
+Explanation: HF has appreciable ionic character (about 43%), which is not among the listed values.
+----------------------------------------
+[DUHS_0555] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Hess's law obeys?
+Options: First law of thermodynamics | Second law of thermodynamics | Third law of thermodynamics | Zeroth law of thermodynamics
+Answer: First law of thermodynamics
+Explanation: Hess's law is a consequence of the first law of thermodynamics and enthalpy being a state function.
+----------------------------------------
+[DUHS_0558] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which one of the following has high density?
+Options: Solids | Liquids | Gases | none of them
+Answer: Solids
+Explanation: Solids generally have the highest density because particles are closely packed.
+----------------------------------------
+[DUHS_0559] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Properties of solids depend upon?
+Options: Intermolecular forces | Temperature | Both a and b | none of them
+Answer: Both a and b
+Explanation: Solid properties depend on intermolecular forces and temperature.
+----------------------------------------
+[DUHS_0561] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Viscosity is expressed in?
+Options: Poise | Gram | Sone | All of them
+Answer: Poise
+Explanation: Poise is a unit of dynamic viscosity.
+----------------------------------------
+[DUHS_0579] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is a mixture?
+Options: Flower | Poison | Air | Water
+Answer: Air
+Explanation: Air is a mixture of gases; the source omitted the stem and answer, so this standard reconstruction is used.
+----------------------------------------
+[DUHS_0590] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Water gas is mixture of hydrogen and:
+Options: Carbon dioxide | Carbon monoxide | Carbon Chloride | Ammonia
+Answer: Carbon monoxide
+Explanation: Water gas is a mixture of carbon monoxide and hydrogen.
+----------------------------------------
+[DUHS_0596] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Diamonds are pure:
+Options: Iron | Glass | Carbon | Nitrogen
+Answer: Carbon
+Explanation: Diamond is an allotrope of pure carbon.
+----------------------------------------
+[DUHS_0597] (Chemistry -> Chemical Bonding & States of Matter)
+Q: What gas in the atmosphere protects us from harmful ultraviolet radiation?
+Options: Nitrogen | Carbon dioxide | Hydrogen | Ozone
+Answer: Ozone
+Explanation: The ozone layer absorbs harmful ultraviolet radiation.
+----------------------------------------
+[DUHS_0602] (Chemistry -> Chemical Bonding & States of Matter)
+Q: NaCl is the chemical formula of:
+Options: Glucose | Table salt | Alum | Sugar
+Answer: Table salt
+Explanation: NaCl is sodium chloride, commonly called table salt.
+----------------------------------------
+[DUHS_1186] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The process of converting liquid into gas is called:
+Options: Condensation | Evaporation | Sublimation | Deposition
+Answer: Evaporation
+Explanation: Evaporation is the change of a liquid into a gas below its boiling point.
+----------------------------------------
+[DUHS_1204] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The chemical formula of water is:
+Options: H2O | CO2 | NaCl | HCl
+Answer: H2O
+Explanation: Water consists of two hydrogen atoms bonded to one oxygen atom.
+----------------------------------------
+[DUHS_1209] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The bond angle in a trigonal planar molecule is:
+Options: 90° | 109.5° | 120° | 180°
+Answer: 120°
+Explanation: Trigonal planar geometry has bond angles of about 120°.
+----------------------------------------
+[DUHS_1251] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The product of the reaction between calcium and water is:
+Options: Calcium oxide + H2 | Calcium hydroxide + H2 | Calcium chloride + H2 | Calcium carbonate + H2
+Answer: Calcium hydroxide + H2
+Explanation: Calcium reacts with water to form calcium hydroxide and hydrogen gas.
+----------------------------------------
+[DUHS_1253] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The density of ice is ______ than water.
+Options: Greater | Less | Equal | Unrelated
+Answer: Less
+Explanation: Ice is less dense than liquid water, which is why it floats.
+----------------------------------------
+[DUHS_1272] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The bond order of O2^2- (peroxide ion) is:
+Options: 1 | 2 | 3 | 0.5
+Answer: 1
+Explanation: The peroxide ion has bond order 1.
+----------------------------------------
+[DUHS_1279] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The hybridization of carbon in graphite is:
+Options: sp | sp2 | sp3 | sp3d
+Answer: sp2
+Explanation: Each carbon in graphite is sp2 hybridized, forming planar hexagonal layers.
+----------------------------------------
+[DUHS_1380] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following has tetrahedral geometry with bond angle ~109.5° and sp^3 hybridization?
+Options: CH4 | CCl4 | CBr4 | All
+Answer: All
+Explanation: CH4, CCl4, and CBr4 are all sp^3 hybridized molecules with tetrahedral geometry and 109.5° bond angles.
+----------------------------------------
+[DUHS_1387] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Hydrogen gas (H2) is:
+Options: Monoatomic | Solid | Diatomic | Not
+Answer: Diatomic
+Explanation: Natural elemental hydrogen exists as diatomic molecules (H2).
+----------------------------------------
+[DUHS_1393] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Chemical formula of nitric acid is:
+Options: H2O2 | HNO3 | HCl | not
+Answer: HNO3
+Explanation: Nitric acid is a highly corrosive mineral acid with formula HNO3.
+----------------------------------------
+[DUHS_1400] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Brass is an alloy of:
+Options: Cu & Zn | Cu, Ni & Zn | Ni & Zn | Cu, Al & Zn
+Answer: Cu & Zn
+Explanation: Brass is a metal alloy composed of copper (Cu) and zinc (Zn).
+----------------------------------------
+[DUHS_1407] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Electronegativity across a period and down a group: down the group electronegativity:
+Options: Increase | Decrease | Same | Not
+Answer: Decrease
+Explanation: Electronegativity generally decreases down a group due to increasing atomic radius and shielding.
+----------------------------------------
+[DUHS_1424] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Formula of table salt is:
+Options: H2SO4 | CH4 | CHO | NaCl
+Answer: NaCl
+Explanation: Table salt is sodium chloride (NaCl).
+----------------------------------------
+[DUHS_1425] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Most electronegative element in periodic table is fluorine; its electronegativity value on Pauling scale is approximately:
+Options: 2 | 4 | 6 | 8
+Answer: 4
+Explanation: Fluorine is the most electronegative element with a value of ~4.0.
+----------------------------------------
+[DUHS_1426] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The minimum amount of energy required to remove the least strongly bound electron from a neutral gaseous atom is called:
+Options: Ionization energy | Ionization potential | Both | Not
+Answer: Ionization energy
+Explanation: Ionization energy is the energy required to remove an electron from a gaseous atom or ion.
+----------------------------------------
+[DUHS_1427] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The distance between two carbon atoms in diamond is:
+Options: 1.92 A° | 1.54 A° | 1.08 A° | 2.0 A°
+Answer: 1.54 A°
+Explanation: The C-C single bond length in diamond is 1.54 Å.
+----------------------------------------
+[DUHS_1429] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The energy required to break a bond between two atoms in a diatomic molecule is known as:
+Options: Ionization energy | Kinetic energy | Bond energy | Shell energy
+Answer: Bond energy
+Explanation: Bond energy is the measure of bond strength in a chemical bond.
+----------------------------------------
+[DUHS_1430] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A complete transference of one or more electrons from one atom to another is called:
+Options: Ionic bond | Covalent bond | Electrocovalent bond | Both a & c
+Answer: Both a & c
+Explanation: An ionic bond is also known as an electrocovalent bond formed by electron transfer.
+----------------------------------------
+[DUHS_1432] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Unit of dipole moment is:
+Options: Coulomb meter | Meter second | Coulomb | Not
+Answer: Coulomb meter
+Explanation: The SI unit of electric dipole moment is coulomb-meter (C·m).
+----------------------------------------
+[DUHS_1434] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is/are intensive properties?
+Options: Density | Volume | Pressure | Both a & c
+Answer: Both a & c
+Explanation: Density and pressure are intensive properties because they do not depend on the amount of substance.
+----------------------------------------
+[DUHS_1439] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The SI unit of volume is:
+Options: Newton | Pascal | m/s | m^3
+Answer: m^3
+Explanation: The SI derived unit for volume is cubic meters (m^3).
+----------------------------------------
+[DUHS_1441] (Chemistry -> Chemical Bonding & States of Matter)
+Q: In Charles's law, which parameter is kept constant?
+Options: Volume | Pressure | Temperature | All
+Answer: Pressure
+Explanation: Charles's law states that volume is directly proportional to temperature at constant pressure.
+----------------------------------------
+[DUHS_1442] (Chemistry -> Chemical Bonding & States of Matter)
+Q: General gas constant R value is:
+Options: 0.0821 dm^3 atm K^-1 mole^-1 | 0.0821 dm^3 atm K mole^-1 | 0.821 dm^3 atm K^3 mole^-2 | Not
+Answer: 0.0821 dm^3 atm K^-1 mole^-1
+Explanation: The ideal gas constant R equals 0.0821 (atm·dm^3)/(mol·K).
+----------------------------------------
+[DUHS_1443] (Chemistry -> Chemical Bonding & States of Matter)
+Q: "The total pressure of a mixture of gases is the sum of partial pressures of the gases in the mixture" is:
+Options: Boyle's law | Dalton's law of partial pressure | Avogadro's law | Not
+Answer: Dalton's law of partial pressure
+Explanation: This is Dalton's Law of Partial Pressures.
+----------------------------------------
+[DUHS_1444] (Chemistry -> Chemical Bonding & States of Matter)
+Q: In ..... each carbon atom is joined to three other carbon atoms:
+Options: Diamond | Graphite | Sugar | All
+Answer: Graphite
+Explanation: In graphite, each carbon atom is sp^2 hybridized and bonded to three other carbons in layers.
+----------------------------------------
+[DUHS_1446] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Compressibility is maximum in:
+Options: Solid | Liquid | Gas | All
+Answer: Gas
+Explanation: Gases have large intermolecular distances, making them highly compressible.
+----------------------------------------
+[DUHS_1451] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Characteristic features of GAS state include:
+Options: Free movement of atoms or ions | Compressibility | Both | Rigidity
+Answer: Both
+Explanation: Gases exhibit free particle movement and high compressibility.
+----------------------------------------
+[DUHS_1480] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which allotrope of carbon is a good conductor of heat and electricity?
+Options: Diamond | Coal | Graphite | Not
+Answer: Graphite
+Explanation: Graphite conducts electricity due to delocalized pi electrons in its layers.
+----------------------------------------
+[DUHS_1487] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Formula of heavy water is:
+Options: DO2 | D2O | H2O2 | not
+Answer: D2O
+Explanation: Heavy water is deuterium oxide (D2O).
+----------------------------------------
+[DUHS_1492] (Chemistry -> Chemical Bonding & States of Matter)
+Q: An uncommon or ionized state of matter at very high temperatures is:
+Options: Solid | Liquid | Gas | Plasma
+Answer: Plasma
+Explanation: Plasma is an ionized state of matter consisting of positive ions and free electrons.
+----------------------------------------
+[DUHS_1493] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The SI unit of pressure is:
+Options: Newton | Pascal | m/s | Not
+Answer: Pascal
+Explanation: Pressure is measured in Pascals (Pa) in the SI system.
+----------------------------------------
+[DUHS_1494] (Chemistry -> Chemical Bonding & States of Matter)
+Q: 1 atmosphere (1 atm) is equal to:
+Options: 760 torr | 860 torr | 960 torr | Not
+Answer: 760 torr
+Explanation: Standard atmospheric pressure is 760 mmHg or 760 torr.
+----------------------------------------
+[DUHS_1495] (Chemistry -> Chemical Bonding & States of Matter)
+Q: In Boyle's law, which parameter is kept constant?
+Options: Volume | Pressure | Temperature | All
+Answer: Temperature
+Explanation: Boyle's law relates pressure and volume at constant temperature.
+----------------------------------------
+[DUHS_1496] (Chemistry -> Chemical Bonding & States of Matter)
+Q: P1V1 = P2V2 is the mathematical expression of:
+Options: Boyle's law | Charles's law | Avogadro's law | Ideal gas equation
+Answer: Boyle's law
+Explanation: This formula represents Boyle's Law.
+----------------------------------------
+[DUHS_1497] (Chemistry -> Chemical Bonding & States of Matter)
+Q: PV = nRT is the mathematical equation for:
+Options: Boyle's law | Charles's law | Avogadro's law | Ideal gas equation
+Answer: Ideal gas equation
+Explanation: PV = nRT is the ideal gas law equation.
+----------------------------------------
+[DUHS_1498] (Chemistry -> Chemical Bonding & States of Matter)
+Q: In ..... each carbon atom is joined to four other carbon atoms in a tetrahedral crystal lattice:
+Options: Diamond | Graphite | Sugar | All
+Answer: Diamond
+Explanation: Diamond has a rigid network of sp^3 carbon atoms each bonded to four others.
+----------------------------------------
+[DUHS_1499] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A substance that can form more than one type of crystal under different conditions is known to exhibit:
+Options: Isomorphism | Polymorphism | Cleavage | NOT
+Answer: Polymorphism
+Explanation: Polymorphism is the ability of a solid substance to exist in multiple crystalline forms.
+----------------------------------------
+[DUHS_1500] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A process in which solids directly convert into vapour on heating without passing through a liquid phase is:
+Options: Combustion | Sublimation | Hydrolysis | Not
+Answer: Sublimation
+Explanation: Sublimation is the direct phase transition from solid to gas.
+----------------------------------------
+[DUHS_1501] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The breaking of a big crystal into smaller crystals of identical shape along specific planes is called:
+Options: Cleavage | Cleavage planes | Lysis | Not
+Answer: Cleavage
+Explanation: Crystalline cleavage refers to splitting along definite crystal planes.
+----------------------------------------
+[DUHS_1502] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is classified as an amorphous solid?
+Options: Glass | Rubber | Plastic | All
+Answer: All
+Explanation: Glass, rubber, and plastics lack long-range crystalline order and are amorphous solids.
+----------------------------------------
+[DUHS_2657] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Who derived the kinetic equation PV = 1/3 mNC^2 based on the postulates of the kinetic molecular theory?
+Options: A. Daniel Bernoulli | B. James Clerk Maxwell | C. Ludwig Boltzmann | D. Rudolf Clausius
+Answer: D. Rudolf Clausius
+Explanation: Rudolf Clausius (along with Kronig) derived the fundamental kinetic gas equation.
+----------------------------------------
+[DUHS_2658] (Chemistry -> Chemical Bonding & States of Matter)
+Q: According to the Kinetic Molecular Theory, which of the following statements is true regarding the volume of gas molecules?
+Options: A. Gas molecules occupy a significant portion of the total volume of the container. | B. Gas molecules occupy a negligible volume compared to the total volume of the container. | C. The volume of gas molecules changes depending on the external pressure. | D. The volume of ideal gas molecules is equal to the volume of the container.
+Answer: B. Gas molecules occupy a negligible volume compared to the total volume of the container.
+Explanation: A key postulate of KMT is that actual gas molecules have negligible volume compared to the container space.
+----------------------------------------
+[DUHS_2659] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The average distance covered by a gas molecule between successive collisions is referred to as:
+Options: A. Collision frequency | B. Mean free path | C. Root mean square distance | D. Random motion trajectory
+Answer: B. Mean free path
+Explanation: Mean free path is the average distance traveled between two successive collisions.
+----------------------------------------
+[DUHS_2660] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following is a true statement regarding the collision of ideal gas particles?
+Options: A. Collisions result in a net loss of kinetic energy over time. | B. The kinetic energy of particles increases after every collision. | C. Collisions are perfectly elastic, meaning there is no overall loss or gain of energy. | D. Particles stick together momentarily upon collision, decreasing container pressure.
+Answer: C. Collisions are perfectly elastic, meaning there is no overall loss or gain of energy.
+Explanation: Collisions of ideal gas molecules are perfectly elastic.
+----------------------------------------
+[DUHS_2661] (Chemistry -> Chemical Bonding & States of Matter)
+Q: According to the Kinetic Molecular Theory, what is the direct cause of the pressure exerted by a gas?
+Options: A. The gravitational pull on the gas molecules | B. The attractive forces between the gas molecules | C. The continuous collision of gas molecules with the walls of the container | D. The repulsion between gas molecules at high temperatures
+Answer: C. The continuous collision of gas molecules with the walls of the container
+Explanation: Gas pressure results from the force exerted by molecules colliding with container walls.
+----------------------------------------
+[DUHS_2662] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following best describes the relationship between the kinetic energy of gas molecules and temperature?
+Options: A. Average kinetic energy is inversely proportional to Celsius temperature. | B. Average kinetic energy is directly proportional to the square of absolute temperature. | C. Average kinetic energy is directly proportional to absolute temperature. | D. Average kinetic energy remains constant regardless of temperature changes.
+Answer: C. Average kinetic energy is directly proportional to absolute temperature.
+Explanation: Average kinetic energy is directly proportional to absolute (Kelvin) temperature (KE = 3/2 RT).
+----------------------------------------
+[DUHS_2663] (Chemistry -> Chemical Bonding & States of Matter)
+Q: In the kinetic equation PV = 1/3 mNC^2, the term C^2 represents:
+Options: A. The average velocity of the gas molecules | B. The velocity of the heaviest gas molecule | C. The square root of the average velocity | D. The average of the square of all possible velocities of the gas molecules
+Answer: D. The average of the square of all possible velocities of the gas molecules
+Explanation: C^2 is the mean square velocity of the gas molecules.
+----------------------------------------
+[DUHS_2664] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A technician needs to measure the pressure of a specific gas enclosed in a laboratory flask. Which instrument is most appropriate for this task?
+Options: A. Barometer | B. Manometer | C. Thermometer | D. Calorimeter
+Answer: B. Manometer
+Explanation: Manometers are used to measure the pressure of enclosed gas samples.
+----------------------------------------
+[DUHS_2665] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Atmospheric pressure decreases as altitude increases. Which of the following statements correctly explains this phenomenon?
+Options: A. Gas particles are pulled down by gravity, making the air denser near the Earth's surface, and the total atmospheric depth decreases at higher altitudes. | B. The temperature drops at higher altitudes, causing the gas molecules to contract and exert less pressure. | C. Intermolecular attractive forces between air molecules become stronger at higher altitudes. | D. The volume of the atmosphere expands at higher altitudes, reducing the collision frequency of gas particles.
+Answer: A. Gas particles are pulled down by gravity, making the air denser near the Earth's surface, and the total atmospheric depth decreases at higher altitudes.
+Explanation: Gravity concentrates air near the surface, leaving fewer overlying air molecules at high altitudes.
+----------------------------------------
+[DUHS_2666] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following represents the correct equivalent of one standard atmosphere of pressure?
+Options: A. 101.325 Pa | B. 14.7 Pa | C. 101325 Pa | D. 760 Pa
+Answer: C. 101325 Pa
+Explanation: 1 atm = 101,325 Pascals (or 760 torr).
+----------------------------------------
+[DUHS_2667] (Chemistry -> Chemical Bonding & States of Matter)
+Q: An automobile tyre is inflated to a pressure of 14.7 psi. What is this pressure equivalent to in torr?
+Options: A. 1 torr | B. 101325 torr | C. 760 torr | D. 14.7 torr
+Answer: C. 760 torr
+Explanation: 1 atm = 14.7 psi = 760 torr.
+----------------------------------------
+[DUHS_2668] (Chemistry -> Chemical Bonding & States of Matter)
+Q: If a gas exerts a force of 500 N over an area of 2 m^2, what is the pressure exerted by the gas in SI units?
+Options: A. 1000 Pa | B. 250 Pa | C. 500 Pa | D. 250 atm
+Answer: B. 250 Pa
+Explanation: Pressure P = F / A = 500 N / 2 m^2 = 250 Pa.
+----------------------------------------
+[DUHS_2669] (Chemistry -> Chemical Bonding & States of Matter)
+Q: According to Charles's Law, how will the volume of a gas behave if its absolute temperature is doubled while maintaining constant pressure?
+Options: A. The volume will decrease by half. | B. The volume will remain unchanged. | C. The volume will double. | D. The volume will increase by a factor of four.
+Answer: C. The volume will double.
+Explanation: Charles's law states V is directly proportional to T (Kelvin). Doubling temperature doubles volume.
+----------------------------------------
+[DUHS_2670] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The lowest possible theoretical temperature, at which the volume of an ideal gas becomes zero, is called absolute zero. What is the value of absolute zero on the Celsius scale?
+Options: A. 0 degrees C | B. -273 degrees C | C. -273.15 degrees C | D. -373.15 degrees C
+Answer: C. -273.15 degrees C
+Explanation: Absolute zero is -273.15 degrees C (0 K).
+----------------------------------------
+[DUHS_2671] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A gas sample has a volume of 100 cm^3 at 27 degrees C. If pressure is held constant, what temperature in Kelvin is required to increase the volume to 200 cm^3?
+Options: A. 54 K | B. 300 K | C. 600 K | D. 150 K
+Answer: C. 600 K
+Explanation: Initial T = 27 + 273 = 300 K. Since volume doubles (100 to 200), temperature must double: 300 K * 2 = 600 K.
+----------------------------------------
+[DUHS_2672] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which statement is false regarding absolute zero?
+Options: A. It corresponds to 0 on the Kelvin scale. | B. It is a theoretical temperature that no real gas can actually achieve. | C. At absolute zero, the real volume of all gases becomes exactly zero. | D. All real gases condense into liquids or solids before reaching absolute zero.
+Answer: C. At absolute zero, the real volume of all gases becomes exactly zero.
+Explanation: Real gases liquefy or solidify long before reaching absolute zero and do not have zero actual molecular volume.
+----------------------------------------
+[DUHS_2673] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Convert the temperature 110 degrees C to the Kelvin scale.
+Options: A. 163 K | B. 273 K | C. 383 K | D. -163 K
+Answer: C. 383 K
+Explanation: K = 110 + 273.15 = 383.15 K ~ 383 K.
+----------------------------------------
+[DUHS_2674] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Amedeo Avogadro established a relationship between the volume of a gas and the number of moles. Under what conditions does Avogadro's Law hold true?
+Options: A. Constant temperature and pressure | B. Constant temperature and volume | C. Constant pressure and mass | D. Variable temperature and pressure
+Answer: A. Constant temperature and pressure
+Explanation: Avogadro's law states that volume is directly proportional to moles at constant T and P.
+----------------------------------------
+[DUHS_2675] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Under standard conditions of temperature and pressure, one mole of any ideal gas occupies a molar volume of:
+Options: A. 1 dm^3 | B. 14.7 dm^3 | C. 22.4 dm^3 | D. 101.3 dm^3
+Answer: C. 22.4 dm^3
+Explanation: Molar volume of an ideal gas at STP is 22.4 dm^3 (or liters).
+----------------------------------------
+[DUHS_2676] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Two identical balloons are filled to the same volume, one with hydrogen gas and the other with oxygen gas, at 25 degrees C and 1 atm. Which statement is true?
+Options: A. The oxygen balloon contains more molecules because oxygen is heavier. | B. The hydrogen balloon contains more moles of gas. | C. Both balloons contain the exact same number of molecules. | D. The balloons have the same mass.
+Answer: C. Both balloons contain the exact same number of molecules.
+Explanation: According to Avogadro's law, equal volumes of gases at the same T and P contain equal numbers of molecules.
+----------------------------------------
+[DUHS_2677] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A container holds two moles of a gas and has a volume of 10 dm^3. If four more moles of the same gas are added while keeping temperature and pressure constant, what will be the new volume?
+Options: A. 20 dm^3 | B. 30 dm^3 | C. 40 dm^3 | D. 60 dm^3
+Answer: B. 30 dm^3
+Explanation: Total moles = 2 + 4 = 6 moles. Since volume is proportional to moles, V2 = (6 / 2) * 10 dm^3 = 30 dm^3.
+----------------------------------------
+[DUHS_2678] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The Ideal Gas Equation PV = nRT is a combination of three distinct gas laws. Which of the following correctly identifies these laws?
+Options: A. Boyle's Law, Charles's Law and Avogadro's Law | B. Boyle's Law, Graham's Law and Dalton's Law | C. Charles's Law, Dalton's Law and Avogadro's Law | D. Boyle's Law, Charles's Law and Clausius's Law
+Answer: A. Boyle's Law, Charles's Law and Avogadro's Law
+Explanation: The ideal gas law combines Boyle's, Charles's, and Avogadro's laws.
+----------------------------------------
+[DUHS_2679] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Based on the derivation of the ideal gas equation, volume is directly proportional to which of the following combined variables?
+Options: A. P / n T | B. n P / T | C. n T / P | D. P T / n
+Answer: C. n T / P
+Explanation: From PV = nRT, V = (R * nT) / P, so V is directly proportional to nT / P.
+----------------------------------------
+[DUHS_2680] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A gas occupies 5 dm^3 at 2 atm and 300 K. It is compressed to 2.5 dm^3 and its temperature is increased to 600 K. What is the final pressure of the gas?
+Options: A. 2 atm | B. 4 atm | C. 8 atm | D. 16 atm
+Answer: C. 8 atm
+Explanation: Using combined gas law: (P1 V1) / T1 = (P2 V2) / T2 => (2 * 5) / 300 = (P2 * 2.5) / 600 => 10 / 300 = P2 * 2.5 / 600 => P2 = 8 atm.
+----------------------------------------
+[DUHS_2681] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The numerical value of the general gas constant R depends on the units used for pressure and volume. What is the value of R when pressure is measured in atmospheres and volume in cubic decimetres?
+Options: A. 8.314 atm dm^3/mol K | B. 1.99 atm dm^3/mol K | C. 0.0821 atm dm^3/mol K | D. 101325 atm dm^3/mol K
+Answer: C. 0.0821 atm dm^3/mol K
+Explanation: R = 0.0821 atm dm^3 mol^-1 K^-1.
+----------------------------------------
+[DUHS_2682] (Chemistry -> Chemical Bonding & States of Matter)
+Q: When calculating the ideal gas constant R in SI units, pressure is measured in N/m^2 and volume in m^3. What is the resulting value and unit of R?
+Options: A. 0.0821 J/mol K | B. 8.31 J/mol K | C. 1.99 Nm/mol K | D. 101.3 J/mol K
+Answer: B. 8.31 J/mol K
+Explanation: In SI units (J mol^-1 K^-1), R = 8.314 J/mol K.
+----------------------------------------
+[DUHS_2683] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Given that one calorie equals 4.18 joules, what is the approximate value of the gas constant R expressed in calories?
+Options: A. 8.31 cal/mol K | B. 0.0821 cal/mol K | C. 1.99 cal/mol K | D. 4.18 cal/mol K
+Answer: C. 1.99 cal/mol K
+Explanation: R in calories is approximately 1.987 cal mol^-1 K^-1 (~1.99).
+----------------------------------------
+[DUHS_2684] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The ideal gas equation can be manipulated to calculate the molecular mass M of a gas. Which of the following formulas is correct?
+Options: A. M = PV / mRT | B. M = mRT / PV | C. M = dRT / P | D. M = PRT / mV
+Answer: B. M = mRT / PV
+Explanation: From PV = (m/M)RT, rearranging for M gives M = mRT / PV.
+----------------------------------------
+[DUHS_2685] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Using the ideal gas equation to find gas density, we arrive at the formula d = PM / RT. Based on this formula, which statement is true?
+Options: A. The density of a gas is directly proportional to its pressure and inversely proportional to its absolute temperature. | B. The density of a gas is directly proportional to its absolute temperature and inversely proportional to its pressure. | C. The density of a gas is directly proportional to the gas constant R. | D. The density of a gas is inversely proportional to its molecular mass.
+Answer: A. The density of a gas is directly proportional to its pressure and inversely proportional to its absolute temperature.
+Explanation: d = PM / RT shows density is proportional to P and inversely proportional to T.
+----------------------------------------
+[DUHS_2686] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A scientist is analysing a 10 g sample of an unknown gas that occupies a volume of 4.105 dm^3 at a pressure of 1 atm and a temperature of 300 K. What is the approximate molecular mass of this gas?
+Options: A. 30 g/mol | B. 60 g/mol | C. 45 g/mol | D. 120 g/mol
+Answer: B. 60 g/mol
+Explanation: M = mRT / PV = (10 * 0.0821 * 300) / (1 * 4.105) = 246.3 / 4.105 = 60 g/mol.
+----------------------------------------
+[DUHS_2687] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following defines a real gas?
+Options: A. A gas that exactly follows the ideal gas equation under all conditions | B. A gas that shows deviation from gas laws, particularly at high pressure and low temperature | C. A gas in which molecules have absolutely no intermolecular forces of attraction | D. A gas in which the molecules occupy zero volume
+Answer: B. A gas that shows deviation from gas laws, particularly at high pressure and low temperature
+Explanation: Real gases deviate from ideal gas behavior under high pressure and low temperature due to intermolecular forces and molecular volume.
+----------------------------------------
+[DUHS_2688] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Under which set of conditions do real gases behave most like ideal gases?
+Options: A. High pressure and low temperature | B. High pressure and high temperature | C. Low pressure and high temperature | D. Low pressure and low temperature
+Answer: C. Low pressure and high temperature
+Explanation: At low pressure and high temperature, molecules are far apart and move fast, minimizing intermolecular attraction and relative volume effects.
+----------------------------------------
+[DUHS_2689] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following represents a primary cause for the deviation of real gases from ideal behaviour at high pressures?
+Options: A. The kinetic energy of the molecules increases exponentially. | B. The number of moles of the gas decreases. | C. The actual volume of gas molecules becomes significant compared with the total compressed volume. | D. Intermolecular attractive forces are completely destroyed by the pressure.
+Answer: C. The actual volume of gas molecules becomes significant compared with the total compressed volume.
+Explanation: At high pressure, the volume occupied by gas molecules themselves is no longer negligible compared to container volume.
+----------------------------------------
+[DUHS_2690] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Why does a real gas deviate from ideal behaviour when the temperature is significantly lowered?
+Options: A. The volume of the container expands, decreasing the pressure. | B. The kinetic energy of the molecules decreases, allowing intermolecular attractive forces to become significant. | C. The gas molecules break apart into separate atoms. | D. The collisions between gas molecules become completely elastic.
+Answer: B. The kinetic energy of the molecules decreases, allowing intermolecular attractive forces to become significant.
+Explanation: Lower temperatures reduce kinetic energy, allowing intermolecular attractive forces to pull molecules closer, causing negative deviation.
+----------------------------------------
+[DUHS_2691] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The compressibility factor Z is used to understand the deviation of real gases graphically. What is the mathematical expression for Z?
+Options: A. Z = nRT / PV | B. Z = PV / nRT | C. Z = PVnRT | D. Z = PT / nRV
+Answer: B. Z = PV / nRT
+Explanation: Compressibility factor Z = PV / nRT.
+----------------------------------------
+[DUHS_2692] (Chemistry -> Chemical Bonding & States of Matter)
+Q: For a perfectly ideal gas, what is the value of the compressibility factor Z?
+Options: A. Z = 0 | B. Z = 1 | C. Z > 1 | D. Z < 1
+Answer: B. Z = 1
+Explanation: For an ideal gas, PV = nRT, so Z = 1.
+----------------------------------------
+[DUHS_2693] (Chemistry -> Chemical Bonding & States of Matter)
+Q: If a real gas exhibits a compressibility factor of Z < 1, what does this indicate?
+Options: A. The gas is showing a negative deviation from ideality and is more compressible than an ideal gas. | B. The gas is showing a positive deviation from ideality and is less compressible than an ideal gas. | C. The gas is behaving perfectly ideally. | D. The gas has reached absolute zero.
+Answer: A. The gas is showing a negative deviation from ideality and is more compressible than an ideal gas.
+Explanation: Z < 1 indicates attractive forces dominate, making the gas more compressible than ideal.
+----------------------------------------
+[DUHS_2694] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which of the following gases is a monoatomic gas according to the postulates of the Kinetic Molecular Theory?
+Options: A. O2 | B. N2 | C. CH4 | D. He
+Answer: D. He
+Explanation: Helium (He) is a noble gas and exists as monoatomic molecules.
+----------------------------------------
+[DUHS_2695] (Chemistry -> Chemical Bonding & States of Matter)
+Q: A researcher is studying a gas at a very high altitude where the atmospheric depth is minimal. What can safely be assumed about the pressure compared with sea level?
+Options: A. It will be significantly higher than 760 torr. | B. It will be exactly 101325 Pa. | C. It will be lower than 1 atm. | D. It will approach infinity.
+Answer: C. It will be lower than 1 atm.
+Explanation: At high altitudes, atmospheric pressure is less than 1 atm.
+----------------------------------------
+[DUHS_2696] (Chemistry -> Chemical Bonding & States of Matter)
+Q: Which law states that the volume of a given mass of gas is inversely proportional to its pressure at constant temperature?
+Options: A. Charles's Law | B. Boyle's Law | C. Avogadro's Law | D. Ideal Gas Law
+Answer: B. Boyle's Law
+Explanation: Boyle's law establishes inverse proportionality between pressure and volume at constant temperature.
+----------------------------------------
+[DUHS_2697] (Chemistry -> Chemical Bonding & States of Matter)
+Q: An engineer needs to determine the mass of O2 in a tank. The pressure, volume and temperature are known. Using m = M P V / R T, what additional information is required?
+Options: A. The atmospheric pressure outside the tank | B. The density of the gas | C. The molecular mass of O2 | D. The compressibility factor of the gas
+Answer: C. The molecular mass of O2
+Explanation: To calculate mass using m = MPV / RT, the molecular mass (M) of O2 is required.
+----------------------------------------
+[DUHS_2698] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The deviation of real gases from ideal gas laws led to an amendment of the general gas equation. Which factors largely determine the extent of this deviation?
+Options: A. Only the temperature of the gas | B. Only the pressure of the gas | C. Only the nature of the gas | D. The pressure, temperature and nature of the gas combined
+Answer: D. The pressure, temperature and nature of the gas combined
+Explanation: Pressure, temperature, and the specific chemical nature/polarity of the gas determine deviation extent.
+----------------------------------------
+[DUHS_2699] (Chemistry -> Chemical Bonding & States of Matter)
+Q: If 300 mL of a gas at 27 degrees C is cooled to 7 degrees C at constant pressure, its final volume will be:
+Options: A. 135 mL | B. 350 mL | C. 540 mL | D. 280 mL
+Answer: D. 280 mL
+Explanation: T1 = 300 K, T2 = 280 K. V2 = V1 * (T2 / T1) = 300 * (280 / 300) = 280 mL.
+----------------------------------------
+[DUHS_2700] (Chemistry -> Chemical Bonding & States of Matter)
+Q: The density of methane at 2.0 atm pressure and 27 degrees C is:
+Options: A. 0.13 g/L | B. 0.26 g/L | C. 1.30 g/L | D. 2.60 g/L
+Answer: C. 1.30 g/L
+Explanation: d = PM / RT = (2.0 * 16) / (0.0821 * 300) = 32 / 24.63 = 1.299 g/L ~ 1.30 g/L.
+----------------------------------------
+[DUHS_2701] (Chemistry -> Chemical Bonding & States of Matter)
+Q: According to Charles's Law, -273 degrees C is the lowest possible temperature because:
+Options: A. All gases get liquefied before reaching -273 degrees C | B. All gases get liquefied after reaching -273 degrees C | C. All gases have a critical temperature of -273 degrees C | D. None of the above
+Answer: B. All gases get liquefied after reaching -273 degrees C
+Explanation: Extrapolating Charles's law leads to zero volume at -273 degrees C, though gases liquefy beforehand.
+----------------------------------------

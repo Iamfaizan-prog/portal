@@ -1,0 +1,30 @@
+[DUHS_0440] (Biology -> Miscellaneous & Unclassified)
+Q: What is the name of the flowering part of a plant?
+Options: Inflorescence | Leaf | Stem | Root
+Answer: Inflorescence
+Explanation: Inflorescence refers to the arrangement and flowering part of a plant.
+----------------------------------------
+[DUHS_0466] (Biology -> Miscellaneous & Unclassified)
+Q: What are hydathodes?
+Options: Specialized roots for water absorption | Modified leaves for water secretion | Type of stomata for transpiration | Structure for photosynthesis
+Answer: Modified leaves for water secretion
+Explanation: Hydathodes are leaf structures involved in guttation and water secretion.
+----------------------------------------
+[DUHS_0469] (Biology -> Miscellaneous & Unclassified)
+Q: What is hibernation?
+Options: State of dormancy during winter | State of increased metabolic activity | State of reduced water intake | State of increased body temperature
+Answer: State of dormancy during winter
+Explanation: Hibernation is a winter dormancy state with reduced metabolism and body temperature.
+----------------------------------------
+[DUHS_0475] (Biology -> Miscellaneous & Unclassified)
+Q: Where are pollens formed?
+Options: Pistil | Stamen | Anther | Petal
+Answer: Anther
+Explanation: Pollen grains are formed in the anther, which is part of the stamen.
+----------------------------------------
+[DUHS_0478] (Biology -> Miscellaneous & Unclassified)
+Q: Where does double fertilization occur?
+Options: Gymnosperms | Angiosperms | Ferns | Mosses
+Answer: Angiosperms
+Explanation: Double fertilization is a characteristic feature of flowering plants (angiosperms).
+----------------------------------------

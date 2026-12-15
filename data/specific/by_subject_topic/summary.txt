@@ -1,0 +1,57 @@
+ 141  Biology / Bioenergetics  ->  specific/by_subject_topic/Biology/Bioenergetics.txt
+ 279  Biology / Biological Molecules & Enzymes  ->  specific/by_subject_topic/Biology/Biological_Molecules_&_Enzymes.txt
+  42  Biology / Biotechnology, Immunity & Plant Hormones  ->  specific/by_subject_topic/Biology/Biotechnology,_Immunity_&_Plant_Hormones.txt
+  32  Biology / Cell Cycle & Cell Division  ->  specific/by_subject_topic/Biology/Cell_Cycle_&_Cell_Division.txt
+ 117  Biology / Cell Structure & Function  ->  specific/by_subject_topic/Biology/Cell_Structure_&_Function.txt
+   7  Biology / Cell Structure & Function: Cell wall  ->  specific/by_subject_topic/Biology/Cell_Structure_&_Function-_Cell_wall.txt
+  46  Biology / Cell Structure & Function: Organelles  ->  specific/by_subject_topic/Biology/Cell_Structure_&_Function-_Organelles.txt
+ 100  Biology / ENZYMES_STB_BOOK  ->  specific/by_subject_topic/Biology/ENZYMES_STB_BOOK.txt
+  48  Biology / Genetics & Inheritance  ->  specific/by_subject_topic/Biology/Genetics_&_Inheritance.txt
+ 542  Biology / Human Physiology  ->  specific/by_subject_topic/Biology/Human_Physiology.txt
+   5  Biology / Miscellaneous & Unclassified  ->  specific/by_subject_topic/Biology/Miscellaneous_&_Unclassified.txt
+ 172  Biology / Variety of Life & Microbiology  ->  specific/by_subject_topic/Biology/Variety_of_Life_&_Microbiology.txt
+ 106  Chemistry / Atomic Structure & Periodic Table  ->  specific/by_subject_topic/Chemistry/Atomic_Structure_&_Periodic_Table.txt
+ 122  Chemistry / Chemical Bonding & States of Matter  ->  specific/by_subject_topic/Chemistry/Chemical_Bonding_&_States_of_Matter.txt
+   1  Chemistry / Electrostatics & Current Electricity  ->  specific/by_subject_topic/Chemistry/Electrostatics_&_Current_Electricity.txt
+   4  Chemistry / Heat & Thermodynamics  ->  specific/by_subject_topic/Chemistry/Heat_&_Thermodynamics.txt
+   4  Chemistry / Miscellaneous & Unclassified  ->  specific/by_subject_topic/Chemistry/Miscellaneous_&_Unclassified.txt
+  79  Chemistry / Organic Chemistry Basics & Hydrocarbons  ->  specific/by_subject_topic/Chemistry/Organic_Chemistry_Basics_&_Hydrocarbons.txt
+  25  Chemistry / Solutions, Concentrations, Acids, Bases & pH  ->  specific/by_subject_topic/Chemistry/Solutions,_Concentrations,_Acids,_Bases_&_pH.txt
+  62  Chemistry / Stoichiometry & Chemical Calculations  ->  specific/by_subject_topic/Chemistry/Stoichiometry_&_Chemical_Calculations.txt
+   6  English / Error detection and correction  ->  specific/by_subject_topic/English/Error_detection_and_correction.txt
+  18  English / Prepositions & Articles  ->  specific/by_subject_topic/English/Prepositions_&_Articles.txt
+   4  English / Punctuation and Capitalization  ->  specific/by_subject_topic/English/Punctuation_and_Capitalization.txt
+   3  English / Reading Passages  ->  specific/by_subject_topic/English/Reading_Passages.txt
+  44  English / Sentence structure & Subject-verb agreement  ->  specific/by_subject_topic/English/Sentence_structure_&_Subject-verb_agreement.txt
+ 142  English / Synonyms & Antonyms  ->  specific/by_subject_topic/English/Synonyms_&_Antonyms.txt
+  15  English / Tenses, Active/Passive voice, Direct/Indirect speech  ->  specific/by_subject_topic/English/Tenses,_Active-Passive_voice,_Direct-Indirect_speech.txt
+   1  English / Transitive verbs  ->  specific/by_subject_topic/English/Transitive_verbs.txt
+   1  Miscellaneous / Environmental Chemistry  ->  specific/by_subject_topic/Miscellaneous/Environmental_Chemistry.txt
+   6  Miscellaneous / Environmental Science & Ecology  ->  specific/by_subject_topic/Miscellaneous/Environmental_Science_&_Ecology.txt
+  10  Miscellaneous / Mathematics  ->  specific/by_subject_topic/Miscellaneous/Mathematics.txt
+   4  Miscellaneous / Mathematics / Algebra  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Algebra.txt
+   6  Miscellaneous / Mathematics / Arithmetic  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Arithmetic.txt
+   1  Miscellaneous / Mathematics / Coordinate Geometry  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Coordinate_Geometry.txt
+   4  Miscellaneous / Mathematics / Geometry  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Geometry.txt
+   1  Miscellaneous / Mathematics / Number Theory  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Number_Theory.txt
+   1  Miscellaneous / Mathematics / Quantitative Reasoning  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Quantitative_Reasoning.txt
+   1  Miscellaneous / Mathematics / Statistics  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Statistics.txt
+   2  Miscellaneous / Mathematics / Trigonometry  ->  specific/by_subject_topic/Miscellaneous/Mathematics_-_Trigonometry.txt
+  10  Miscellaneous / Miscellaneous  ->  specific/by_subject_topic/Miscellaneous/Miscellaneous.txt
+  32  Miscellaneous / Miscellaneous & Unclassified  ->  specific/by_subject_topic/Miscellaneous/Miscellaneous_&_Unclassified.txt
+   9  Miscellaneous / Reasoning & Series  ->  specific/by_subject_topic/Miscellaneous/Reasoning_&_Series.txt
+   1  Miscellaneous / Test Integrity  ->  specific/by_subject_topic/Miscellaneous/Test_Integrity.txt
+  10  Miscellaneous / Unclassified  ->  specific/by_subject_topic/Miscellaneous/Unclassified.txt
+   1  Physics / Atomic Structure & Periodic Table  ->  specific/by_subject_topic/Physics/Atomic_Structure_&_Periodic_Table.txt
+  36  Physics / Electrostatics & Current Electricity  ->  specific/by_subject_topic/Physics/Electrostatics_&_Current_Electricity.txt
+  13  Physics / Gravitation & Fluids  ->  specific/by_subject_topic/Physics/Gravitation_&_Fluids.txt
+  42  Physics / Heat & Thermodynamics  ->  specific/by_subject_topic/Physics/Heat_&_Thermodynamics.txt
+  23  Physics / Light & Optics  ->  specific/by_subject_topic/Physics/Light_&_Optics.txt
+  33  Physics / Magnetism & Electromagnetism  ->  specific/by_subject_topic/Physics/Magnetism_&_Electromagnetism.txt
+ 193  Physics / Mechanics  ->  specific/by_subject_topic/Physics/Mechanics.txt
+   6  Physics / Miscellaneous & Unclassified  ->  specific/by_subject_topic/Physics/Miscellaneous_&_Unclassified.txt
+  17  Physics / Oscillations, Waves & Sound  ->  specific/by_subject_topic/Physics/Oscillations,_Waves_&_Sound.txt
+   2  Physics / Stoichiometry & Chemical Calculations  ->  specific/by_subject_topic/Physics/Stoichiometry_&_Chemical_Calculations.txt
+ 152  Psychology & Communication Skills / General Knowledge & Pakistan Studies  ->  specific/by_subject_topic/Psychology_&_Communication_Skills/General_Knowledge_&_Pakistan_Studies.txt
+  46  Psychology & Communication Skills / Neuroanatomy  ->  specific/by_subject_topic/Psychology_&_Communication_Skills/Neuroanatomy.txt
+ 189  Psychology & Communication Skills / Psychology Foundations  ->  specific/by_subject_topic/Psychology_&_Communication_Skills/Psychology_Foundations.txt

@@ -1,0 +1,252 @@
+[DUHS_0030] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Which is a plant hormone?
+Options: Auxin | Insulin | Thyroxine | Adrenaline
+Answer: Auxin
+Explanation: Auxin is a plant growth hormone; the others are animal hormones.
+----------------------------------------
+[DUHS_0087] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: MMR vaccine is which type of vaccine?
+Options: Live attenuated vaccine | Inactivated vaccine | Toxoid vaccine | Subunit vaccine
+Answer: Live attenuated vaccine
+Explanation: MMR is a live attenuated vaccine.
+----------------------------------------
+[DUHS_0088] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: When the body fights infection on its own, which type of immunity is this?
+Options: Active immunity | Innate immunity | Passive immunity | Acquired immunity
+Answer: Active immunity
+Explanation: Active immunity develops when the body's own immune system responds to an antigen.
+----------------------------------------
+[DUHS_0201] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Moderate water availability is the demand of:
+Options: Hydrophytes | Xerophytes | Mesophytes | Halophytes
+Answer: Mesophytes
+Explanation: Mesophytes are terrestrial plants adapted to environments that have an average, moderate supply of water.
+----------------------------------------
+[DUHS_0203] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Xerophytes have the adaptations for reduced rate of:
+Options: Transduction | Transformation | Transmutation | Transpiration
+Answer: Transpiration
+Explanation: Xerophytes possess sunken stomata, thick cuticles, and reduced leaf areas specifically to minimize the rate of water loss via transpiration.
+----------------------------------------
+[DUHS_0212] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Fever or high temperature helps in stimulating the protective mechanisms against the:
+Options: Cold | Wind | Pathogens | Shivering
+Answer: Pathogens
+Explanation: Fever (pyrexia) inhibits pathogen replication, enhances phagocytosis, and accelerates immune defensive responses.
+----------------------------------------
+[DUHS_0224] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The movement in response to some chemicals is called:
+Options: Hydrotropism | Phototropism | Chemotropism | Thigmotropism
+Answer: Chemotropism
+Explanation: Chemotropism is directional plant growth movement in response to a chemical stimulus, such as pollen tube growth toward ovules.
+----------------------------------------
+[DUHS_0448] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Which hormone is responsible for flower production?
+Options: Auxin | Gibberellin | Cytokinin | Ethylene
+Answer: Gibberellin
+Explanation: Gibberellins promote flowering in many plants, along with stem elongation and seed germination.
+----------------------------------------
+[DUHS_0472] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: What is movement due to unequal growth of a plant called?
+Options: Tropism | Nastic movement | Phototropism | Geotropism
+Answer: Tropism
+Explanation: Tropism is a directional growth response caused by unequal growth due to a stimulus.
+----------------------------------------
+[DUHS_0501] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Which one of the following is active during viral attack?
+Options: Cell-mediated immunity | Cell humoral immunity | Both can be possible | none of them
+Answer: Cell-mediated immunity
+Explanation: Cell-mediated immunity, especially T cells, is important for defense against intracellular viruses.
+----------------------------------------
+[DUHS_0576] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The chemical substance that prevent the growth or kill the harmful micro-organisms in our body is:
+Options: Drug | Plant | Chemical | Antibiotic
+Answer: Antibiotic
+Explanation: Antibiotics inhibit or kill harmful microorganisms such as bacteria.
+----------------------------------------
+[DUHS_0627] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: What is the name of the flowering part of a plant?
+Options: A) Inflorescence | B) Leaf | C) Stem | D) Root
+Answer: A) Inflorescence
+Explanation: An inflorescence is a cluster of flowers arranged on a stem that is composed of a main branch or a complex arrangement of branches.
+----------------------------------------
+[DUHS_0635] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Which hormone is responsible for stem elongation and flower production in plants?
+Options: A) Auxin | B) Gibberellin | C) Cytokinin | D) Ethylene
+Answer: B) Gibberellin
+Explanation: Gibberellins are plant hormones that stimulate stem elongation, germination, and flowering.
+----------------------------------------
+[DUHS_0653] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: What are hydathodes?
+Options: A) Specialized roots for water absorption | B) Modified leaves for water secretion | C) Type of stomata for transpiration | D) Structure for photosynthesis
+Answer: B) Modified leaves for water secretion
+Explanation: Hydathodes are pores found in plants that secrete water droplets in a process called guttation.
+----------------------------------------
+[DUHS_0659] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: What is directional movement due to unequal growth of a plant called?
+Options: A) Tropism | B) Nastic movement | C) Turgor movement | D) Taxis
+Answer: A) Tropism
+Explanation: Tropism is a biological phenomenon indicating growth or turning movement of an organism in response to an environmental stimulus.
+----------------------------------------
+[DUHS_0662] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Where are pollens formed in a flower?
+Options: A) Pistil | B) Stamen | C) Anther | D) Petal
+Answer: C) Anther
+Explanation: Pollen grains are produced within the microsporangia located in the anther of the stamen.
+----------------------------------------
+[DUHS_0665] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Where does double fertilization occur?
+Options: A) Gymnosperms | B) Angiosperms | C) Ferns | D) Mosses
+Answer: B) Angiosperms
+Explanation: Double fertilization is a complex fertilization mechanism characteristic of flowering plants (angiosperms).
+----------------------------------------
+[DUHS_0848] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The type of immunity you are born with is called:
+Options: Adaptive immunity | Innate immunity | Humoral immunity | Cell-mediated immunity
+Answer: Innate immunity
+Explanation: Innate immunity is present at birth and nonspecific.
+----------------------------------------
+[DUHS_0849] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Cells that produce antibodies are called:
+Options: T-cells | B-cells (Plasma cells) | Macrophages | Neutrophils
+Answer: B-cells (Plasma cells)
+Explanation: Plasma cells derived from B cells secrete antibodies.
+----------------------------------------
+[DUHS_0880] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: A vaccine works by:
+Options: Killing the pathogen directly | Stimulating the immune system to produce memory cells | Providing antibiotics to the body | Lowering the body temperature
+Answer: Stimulating the immune system to produce memory cells
+Explanation: Vaccines induce immune memory against pathogens.
+----------------------------------------
+[DUHS_0933] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The process by which white blood cells engulf pathogens is called:
+Options: Phagocytosis | Pinocytosis | Diapedesis | Opsonization
+Answer: Phagocytosis
+Explanation: Phagocytosis is engulfment of pathogens by WBCs.
+----------------------------------------
+[DUHS_0935] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Which antibody is found in plasma and is a primary responder to infection?
+Options: IgG | IgM | IgA | IgD
+Answer: IgM
+Explanation: IgM is the first antibody produced in primary immune response.
+----------------------------------------
+[DUHS_0936] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: A fever is a systemic response to infection that:
+Options: Slows down metabolism | Enhances pathogen reproduction | Increases body temperature to inhibit pathogen growth | Decreases blood flow to the site of infection
+Answer: Increases body temperature to inhibit pathogen growth
+Explanation: Fever creates a less favorable environment for pathogens.
+----------------------------------------
+[DUHS_0937] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Vaccinations provide:
+Options: Innate Immunity | Artificial Active Immunity | Natural Passive Immunity | Artificial Passive Immunity
+Answer: Artificial Active Immunity
+Explanation: Vaccines stimulate active immunity artificially.
+----------------------------------------
+[DUHS_0970] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The first line of defense against pathogens is:
+Options: The inflammatory response | The immune system | Skin and mucous membranes | White blood cells
+Answer: Skin and mucous membranes
+Explanation: Intact skin and mucous membranes are first-line barriers.
+----------------------------------------
+[DUHS_1035] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: T-lymphocytes mature in the:
+Options: Bone Marrow | Spleen | Thymus | Lymph nodes
+Answer: Thymus
+Explanation: T cells mature in the thymus.
+----------------------------------------
+[DUHS_1036] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The type of immunity provided by antibodies is:
+Options: Cell-mediated Immunity | Humoral Immunity | Innate Immunity | Phagocytic Immunity
+Answer: Humoral Immunity
+Explanation: Humoral immunity is antibody-mediated.
+----------------------------------------
+[DUHS_1037] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: A substance that triggers an immune response is an:
+Options: Antibody | Antigen | Antibiotic | Allergen
+Answer: Antigen
+Explanation: Antigens are substances recognized by the immune system.
+----------------------------------------
+[DUHS_1126] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The type of immunity gained from receiving antibodies from another source is:
+Options: Active immunity | Passive immunity | Cellular immunity | Innate immunity
+Answer: Passive immunity
+Explanation: Passive immunity is acquired by receiving antibodies.
+----------------------------------------
+[DUHS_1127] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The chemical that dilates blood vessels and increases permeability during inflammation is:
+Options: Histamine | Heparin | Antibody | Complement
+Answer: Histamine
+Explanation: Histamine promotes vasodilation and increased permeability.
+----------------------------------------
+[DUHS_1128] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The condition where the body attacks its own tissues is:
+Options: Immunodeficiency | Autoimmune disease | Allergy | Anaphylaxis
+Answer: Autoimmune disease
+Explanation: Autoimmune disease is immune attack on self tissues.
+----------------------------------------
+[DUHS_1177] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The body's first line of defense against pathogens is:
+Options: Inflammation | Immune response | Skin and mucous membranes | Fever
+Answer: Skin and mucous membranes
+Explanation: Skin and mucous membranes are first-line barriers.
+----------------------------------------
+[DUHS_1178] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The type of immunity provided by vaccination is:
+Options: Natural active | Artificial active | Natural passive | Artificial passive
+Answer: Artificial active
+Explanation: Vaccination induces artificial active immunity.
+----------------------------------------
+[DUHS_1250] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The type of immunity that is inherited is:
+Options: Active immunity | Passive immunity | Innate immunity | Artificial immunity
+Answer: Innate immunity
+Explanation: Innate immunity is present from birth and genetically determined.
+----------------------------------------
+[DUHS_1283] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The AIDS stands for:
+Options: Acquired immunity declared syndrome | Acquired immune developed syndrome | Acquired immune deficiency syndrome | Acquired immune deference syndrome
+Answer: Acquired immune deficiency syndrome
+Explanation: AIDS stands for Acquired Immune Deficiency Syndrome, caused by the Human Immunodeficiency Virus (HIV).
+----------------------------------------
+[DUHS_1286] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The technique used for identification of criminals is called:
+Options: Cloning | DNA fingerprinting | Restriction analysis | Gene sequence
+Answer: DNA fingerprinting
+Explanation: DNA fingerprinting (profiling) is a technique used by forensic scientists to identify individuals by their respective DNA profiles.
+----------------------------------------
+[DUHS_1288] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: First vaccine introduced by:
+Options: Edward Jenner | Robert Hook | Robert Koch | None
+Answer: Edward Jenner
+Explanation: Edward Jenner introduced the first successful vaccine (smallpox vaccine) in 1796.
+----------------------------------------
+[DUHS_2817] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Reverse transcriptase converts single-stranded RNA genome into:
+Options: Double stranded viral DNA | Double stranded RNA | Protein | Plasmid
+Answer: Double stranded viral DNA
+Explanation: Reverse transcriptase makes double-stranded viral DNA from ssRNA.
+----------------------------------------
+[DUHS_2818] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: The major cell infected by HIV is:
+Options: Helper T-lymphocyte | Erythrocyte | Neuron | Platelet
+Answer: Helper T-lymphocyte
+Explanation: HIV mainly infects helper T-lymphocytes.
+----------------------------------------
+[DUHS_2845] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Plasmids are circular, double-stranded molecules of:
+Options: DNA | RNA | Protein | Lipid
+Answer: DNA
+Explanation: Plasmids are circular double-stranded DNA molecules.
+----------------------------------------
+[DUHS_2846] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Plasmids are self-replicating and often contain genes for:
+Options: Drug resistance | Chlorophyll | Hemoglobin | Keratin
+Answer: Drug resistance
+Explanation: Plasmids often carry drug resistance genes.
+----------------------------------------
+[DUHS_2847] (Biology -> Biotechnology, Immunity & Plant Hormones)
+Q: Plasmids may carry genes for resistance to all EXCEPT:
+Options: Chlorophyll production | Drugs | Heavy metals | Insects
+Answer: Chlorophyll production
+Explanation: Plasmids may carry drug, heavy metal, disease and insect resistance genes, not chlorophyll genes.
+----------------------------------------

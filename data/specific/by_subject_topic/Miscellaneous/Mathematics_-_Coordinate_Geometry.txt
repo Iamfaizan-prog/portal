@@ -1,0 +1,6 @@
+[DUHS_1734] (Miscellaneous -> Mathematics / Coordinate Geometry)
+Q: The graph of linear equation is a:
+Options: Curve | Circle | Straight line | Parabola
+Answer: Straight line
+Explanation: A linear equation in two variables always graphs as a straight line.
+----------------------------------------

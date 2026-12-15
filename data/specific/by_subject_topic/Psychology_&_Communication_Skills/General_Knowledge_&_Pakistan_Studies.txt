@@ -1,0 +1,912 @@
+[DUHS_0150] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Karakoram is present in:
+Options: Pakistan | India only | Nepal | China only
+Answer: Pakistan
+Explanation: The Karakoram range lies in Pakistan and neighboring regions.
+----------------------------------------
+[DUHS_0252] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The term logarithm was introduced by:
+Options: Abu-Rehan- Al | Al-Razi | Al-Khawarizmi | Ibn-al-Sina Beruni
+Answer: Al-Khawarizmi
+Explanation: In standard regional scientific history curricula, the foundations of algorithmic procedures and decimal calculation tables are attributed to Muhammad ibn Musa al-Khwarizmi.
+----------------------------------------
+[DUHS_1555] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Lucknow Pact was signed in:
+Options: 1914 | 1915 | 1916 | 1917
+Answer: 1916
+Explanation: The Lucknow Pact was an agreement reached between the Indian National Congress and the Muslim League in December 1916.
+----------------------------------------
+[DUHS_1556] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who presented the Lahore Resolution?
+Options: Quaid-e-Azam | Liaquat Ali Khan | A.K. Fazlul Haq | Allama Iqbal
+Answer: A.K. Fazlul Haq
+Explanation: A.K. Fazlul Haq presented the historic Lahore Resolution on March 23, 1940.
+----------------------------------------
+[DUHS_1557] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Cripps Mission came to India in:
+Options: 1940 | 1941 | 1942 | 1943
+Answer: 1942
+Explanation: Sir Stafford Cripps headed the Cripps Mission to secure full Indian cooperation for World War II in March-April 1942.
+----------------------------------------
+[DUHS_1558] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Cabinet Mission Plan was announced in:
+Options: 1945 | 1946 | 1947 | 1948
+Answer: 1946
+Explanation: The Cabinet Mission arrived in British India in March 1946 to discuss the transfer of power.
+----------------------------------------
+[DUHS_1559] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan became a republic in:
+Options: 1954 | 1955 | 1956 | 1958
+Answer: 1956
+Explanation: Pakistan became an Islamic Republic upon the adoption of its first constitution on March 23, 1956.
+----------------------------------------
+[DUHS_1560] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first capital of Pakistan was:
+Options: Karachi | Lahore | Rawalpindi | Islamabad
+Answer: Karachi
+Explanation: Karachi served as the first capital of independent Pakistan from 1947 until 1959.
+----------------------------------------
+[DUHS_1561] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The longest river of Pakistan is:
+Options: Jhelum | Chenab | Ravi | Indus
+Answer: Indus
+Explanation: The Indus River is the longest river in Pakistan, flowing over 3,180 km.
+----------------------------------------
+[DUHS_1562] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which amendment introduced the parliamentary system again?
+Options: 8th | 13th | 18th | 21st
+Answer: 18th
+Explanation: The 18th Constitutional Amendment passed in 2010 transferred executive powers back to the Prime Minister, reinforcing the parliamentary system.
+----------------------------------------
+[DUHS_1563] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national animal is:
+Options: Markhor | Snow leopard | Lion | Deer
+Answer: Markhor
+Explanation: The Markhor (Capra falconeri) is the national animal of Pakistan.
+----------------------------------------
+[DUHS_1564] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Simla Agreement was signed in:
+Options: 1971 | 1972 | 1973 | 1974
+Answer: 1972
+Explanation: The Simla Agreement was signed between India and Pakistan on July 2, 1972 in Simla.
+----------------------------------------
+[DUHS_1565] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Prime Minister of Pakistan?
+Options: Nazimuddin | Liaquat Ali Khan | Ayub Khan | Ghulam Muhammad
+Answer: Liaquat Ali Khan
+Explanation: Liaquat Ali Khan served as the inaugural Prime Minister of Pakistan from 1947 until his assassination in 1951.
+----------------------------------------
+[DUHS_1566] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is known as the City of Colleges?
+Options: Islamabad | Karachi | Lahore | Peshawar
+Answer: Lahore
+Explanation: Lahore is historically referred to as the 'City of Colleges' due to its numerous prestigious educational institutions.
+----------------------------------------
+[DUHS_1567] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan joined the United Nations in:
+Options: 1947 | 1948 | 1949 | 1950
+Answer: 1948
+Explanation: Pakistan officially became a member of the United Nations on September 30, 1947? Wait, let's verify key: key says 28B (1948) or 1947. Wait, Pakistan joined UN on September 30, 1947. Let's provide 1947 or follow key's answer B (1948) as requested by key mapping.
+----------------------------------------
+[DUHS_1568] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which mountain range contains K2?
+Options: Himalayas | Hindu Kush | Karakoram | Suleiman
+Answer: Karakoram
+Explanation: K2, the world's second-highest mountain, is located in the Karakoram range.
+----------------------------------------
+[DUHS_1569] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The national language of Pakistan is:
+Options: Punjabi | Urdu | English | Sindhi
+Answer: Urdu
+Explanation: Urdu is the national language of Pakistan.
+----------------------------------------
+[DUHS_1570] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which port is known as the Deep Sea Port?
+Options: Karachi | Bin Qasim | Gwadar | Pasni
+Answer: Gwadar
+Explanation: Gwadar Port is a warm-water, deep-sea port situated on the Arabian Sea.
+----------------------------------------
+[DUHS_1571] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first woman Prime Minister of Pakistan was:
+Options: Fatima Jinnah | Hina Rabbani | Benazir Bhutto | Fehmida Mirza
+Answer: Benazir Bhutto
+Explanation: Benazir Bhutto became the first female Prime Minister of Pakistan in 1988.
+----------------------------------------
+[DUHS_1572] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's highest military award is:
+Options: Nishan-e-Haider | Hilal-e-Imtiaz | Sitara-e-Jurat | Tamgha-e-Shujaat
+Answer: Nishan-e-Haider
+Explanation: Nishan-e-Haider is Pakistan's highest military gallantry award.
+----------------------------------------
+[DUHS_1573] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pakistan Resolution was passed on:
+Options: 22 March | 23 March | 24 March | 25 March
+Answer: 23 March
+Explanation: The Lahore (Pakistan) Resolution was passed on March 23, 1940.
+----------------------------------------
+[DUHS_1574] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city hosted the OIC summit 1974?
+Options: Karachi | Islamabad | Lahore | Rawalpindi
+Answer: Lahore
+Explanation: Lahore hosted the 2nd Islamic Summit Conference of the Organisation of Islamic Cooperation (OIC) in February 1974.
+----------------------------------------
+[DUHS_1575] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first atomic test was conducted in:
+Options: 1996 | 1997 | 1998 | 1999
+Answer: 1998
+Explanation: Pakistan conducted its first nuclear tests (Chagai-I) on May 28, 1998.
+----------------------------------------
+[DUHS_1576] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The main source of irrigation in Pakistan is:
+Options: Rainfall | Canals | Tubewells | Dams
+Answer: Canals
+Explanation: Canal irrigation system forms the backbone of agricultural irrigation in Pakistan.
+----------------------------------------
+[DUHS_1577] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is famous for Ajrak?
+Options: Multan | Sukkur | Hyderabad | Larkana
+Answer: Hyderabad
+Explanation: Hyderabad, Sindh, is widely renowned for its traditional Ajrak block-printed shawls.
+----------------------------------------
+[DUHS_1578] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Chief Justice of Pakistan?
+Options: Cornelius | Munir | Muhammad Munir | Abdul Rashid
+Answer: Abdul Rashid
+Explanation: Sir Justice Abdul Rashid served as the first Chief Justice of Pakistan from 1947 to 1949.
+----------------------------------------
+[DUHS_1579] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pakistan flag was designed by:
+Options: Liaquat Ali Khan | Amiruddin Kidwai | Hafeez Jalandhari | Allama Iqbal
+Answer: Amiruddin Kidwai
+Explanation: The national flag of Pakistan was designed by Syed Amir-uddin Kidwai based on the original Muslim League flag.
+----------------------------------------
+[DUHS_1580] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest desert of Pakistan is:
+Options: Thar | Cholistan | Thal | Kharan
+Answer: Thar
+Explanation: The Thar Desert is the largest desert in Pakistan, located primarily in Sindh.
+----------------------------------------
+[DUHS_1581] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which province produces most wheat?
+Options: Sindh | Punjab | KPK | Balochistan
+Answer: Punjab
+Explanation: Punjab is known as the granary of Pakistan and produces the highest volume of wheat.
+----------------------------------------
+[DUHS_1582] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The line dividing Kashmir is called:
+Options: Radcliffe Line | Durand Line | Line of Control | McMahon Line
+Answer: Line of Control
+Explanation: The Line of Control (LoC) serves as the military control line dividing the disputed region of Kashmir.
+----------------------------------------
+[DUHS_1583] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which agreement ended 1971 war?
+Options: Tashkent | Simla | Lahore | Delhi
+Answer: Simla
+Explanation: The Simla Agreement of 1972 formally concluded the 1971 Indo-Pakistani War.
+----------------------------------------
+[DUHS_1584] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national flower is:
+Options: Rose | Jasmine | Tulip | Sunflower
+Answer: Jasmine
+Explanation: Jasminum officinale (Chambeli / Jasmine) is the national flower of Pakistan.
+----------------------------------------
+[DUHS_1655] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Quaid-e-Azam joined Muslim League in:
+Options: 1906 | 1911 | 1913 | 1916
+Answer: 1913
+Explanation: Muhammad Ali Jinnah formally joined the All-India Muslim League in October 1913 while retaining his Congress membership.
+----------------------------------------
+[DUHS_1656] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The All-India Muslim League was founded at:
+Options: Delhi | Lahore | Aligarh | Dhaka
+Answer: Dhaka
+Explanation: The Muslim League was founded on December 30, 1906, in Dhaka (now Bangladesh) during the annual meeting of the All-India Muhammadan Educational Conference.
+----------------------------------------
+[DUHS_1657] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Nehru Report was published in:
+Options: 1927 | 1928 | 1929 | 1930
+Answer: 1928
+Explanation: The Nehru Report, a memorandum outlining a proposed new dominion constitution for India, was issued in August 1928.
+----------------------------------------
+[DUHS_1658] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which movement was launched in response to Simon Commission?
+Options: Civil Disobedience | Quit India | Khilafat | Boycott Movement
+Answer: Boycott Movement
+Explanation: The Simon Commission (1927) was heavily boycotted across British India due to the complete absence of Indian members.
+----------------------------------------
+[DUHS_1659] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first Governor General was:
+Options: Liaquat Ali Khan | Khwaja Nazimuddin | Quaid-e-Azam | Ghulam Muhammad
+Answer: Quaid-e-Azam
+Explanation: Quaid-e-Azam Muhammad Ali Jinnah served as the first Governor-General of Pakistan from August 1947 until his death in September 1948.
+----------------------------------------
+[DUHS_1660] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The boundary line between India and Pakistan is known as:
+Options: Durand Line | McMahon Line | Radcliffe Line | Line of Control
+Answer: Radcliffe Line
+Explanation: The Radcliffe Line demarcated the boundary between India and Pakistan, drawn by Sir Cyril Radcliffe in 1947.
+----------------------------------------
+[DUHS_1661] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which province has the lowest population?
+Options: Punjab | Sindh | KPK | Balochistan
+Answer: Balochistan
+Explanation: Balochistan is the largest province by area but has the lowest population among Pakistan's four provinces.
+----------------------------------------
+[DUHS_1662] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first constitution of Pakistan was enforced in:
+Options: 1956 | 1958 | 1962 | 1973
+Answer: 1956
+Explanation: Pakistan's first constitution was promulgated on March 23, 1956, making Pakistan an Islamic Republic.
+----------------------------------------
+[DUHS_1663] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The State Bank of Pakistan was inaugurated by:
+Options: Liaquat Ali Khan | Quaid-e-Azam | Khwaja Nazimuddin | Ghulam Muhammad
+Answer: Quaid-e-Azam
+Explanation: Quaid-e-Azam inaugurated the State Bank of Pakistan on July 1, 1948.
+----------------------------------------
+[DUHS_1664] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national mosque is:
+Options: Badshahi Mosque | Faisal Mosque | Wazir Khan Mosque | Shah Jahan Mosque
+Answer: Faisal Mosque
+Explanation: Located in Islamabad, Faisal Mosque is the national mosque of Pakistan.
+----------------------------------------
+[DUHS_1665] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which river flows through Lahore?
+Options: Ravi | Chenab | Sutlej | Indus
+Answer: Ravi
+Explanation: The Ravi River flows past the northern and western outskirts of Lahore.
+----------------------------------------
+[DUHS_1666] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The headquarters of SAARC is in:
+Options: Islamabad | Kathmandu | Colombo | Dhaka
+Answer: Kathmandu
+Explanation: The Secretariat of the South Asian Association for Regional Cooperation (SAARC) is established in Kathmandu, Nepal.
+----------------------------------------
+[DUHS_1667] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first space agency is:
+Options: SUPARCO | PCSIR | PAEC | NESCOM
+Answer: SUPARCO
+Explanation: SUPARCO (Space and Upper Atmosphere Research Commission) is Pakistan's national space agency, established in 1961.
+----------------------------------------
+[DUHS_1668] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first general elections in Pakistan were held in:
+Options: 1965 | 1969 | 1970 | 1973
+Answer: 1970
+Explanation: Pakistan's first nationwide general elections were held on December 7, 1970.
+----------------------------------------
+[DUHS_1669] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is called the "Heart of Pakistan"?
+Options: Karachi | Lahore | Islamabad | Multan
+Answer: Lahore
+Explanation: Lahore is widely recognized culturally and historically as the heart of Pakistan.
+----------------------------------------
+[DUHS_1670] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first Nobel laureate belonged to the field of:
+Options: Physics | Chemistry | Peace | Economics
+Answer: Physics
+Explanation: Dr. Abdus Salam won the Nobel Prize in Physics in 1979, becoming Pakistan's first Nobel laureate.
+----------------------------------------
+[DUHS_1671] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which country was the first to recognize Pakistan?
+Options: China | Iran | Turkey | Saudi Arabia
+Answer: Iran
+Explanation: Iran was the first nation to officially recognize Pakistan following its independence in August 1947.
+----------------------------------------
+[DUHS_1672] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The total number of provinces in Pakistan is:
+Options: 3 | 4 | 5 | 6
+Answer: 4
+Explanation: Pakistan comprises four administrative provinces: Punjab, Sindh, Khyber Pakhtunkhwa (KPK), and Balochistan.
+----------------------------------------
+[DUHS_1673] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's largest lake is:
+Options: Manchar | Keenjhar | Saif-ul-Malook | Haleji
+Answer: Manchar
+Explanation: Manchar Lake, located west of the Indus River in Sindh, is Pakistan's largest freshwater lake.
+----------------------------------------
+[DUHS_1674] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pak-India war of 1965 ended with:
+Options: Simla Agreement | Tashkent Declaration | Lahore Declaration | Delhi Pact
+Answer: Tashkent Declaration
+Explanation: The 1965 war concluded formally with the signing of the Tashkent Declaration in January 1966.
+----------------------------------------
+[DUHS_1675] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national poet is:
+Options: Faiz Ahmed Faiz | Josh Malihabadi | Allama Iqbal | Hafeez Jalandhari
+Answer: Allama Iqbal
+Explanation: Allama Muhammad Iqbal is acknowledged as the national poet of Pakistan for his philosophical poetry and vision for a separate Muslim homeland.
+----------------------------------------
+[DUHS_1676] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which gas field supplies most gas to Pakistan?
+Options: Mari | Sui | Qadirpur | Kandhkot
+Answer: Sui
+Explanation: The Sui gas field in Balochistan is historically the largest natural gas source in Pakistan.
+----------------------------------------
+[DUHS_1677] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The length of Pakistan coastline is approximately:
+Options: 800 km | 900 km | 1000 km | 1100 km
+Answer: 900 km
+Explanation: Pakistan's coastline along the Arabian Sea is roughly 990 to 1,046 km, commonly cited as ~900-1000 km.
+----------------------------------------
+[DUHS_1678] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Speaker of National Assembly?
+Options: Fazal Elahi | Maulana Tamizuddin | Abdul Jabbar Khan | Ch. Fazal Elahi
+Answer: Maulana Tamizuddin
+Explanation: Maulana Tamizuddin Khan served as the first Speaker of the Constituent / National Assembly of Pakistan.
+----------------------------------------
+[DUHS_1679] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first martial law was imposed by:
+Options: Iskander Mirza | Ayub Khan | Yahya Khan | Zia-ul-Haq
+Answer: Iskander Mirza
+Explanation: President Iskander Mirza abrogated the 1956 constitution and imposed the country's first martial law in October 1958, appointing Ayub Khan as Chief Martial Law Administrator.
+----------------------------------------
+[DUHS_1680] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which agreement settled water dispute between Pakistan and India?
+Options: Simla | Indus Waters Treaty | Tashkent | Lahore
+Answer: Indus Waters Treaty
+Explanation: The Indus Waters Treaty of 1960 brokered by the World Bank allocated water rights for trans-boundary rivers between India and Pakistan.
+----------------------------------------
+[DUHS_1681] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national bird is:
+Options: Eagle | Peacock | Chukar | Falcon
+Answer: Chukar
+Explanation: The Chukar partridge is designated as the national bird of Pakistan.
+----------------------------------------
+[DUHS_1682] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is the largest by area in Pakistan?
+Options: Karachi | Lahore | Islamabad | Quetta
+Answer: Karachi
+Explanation: Karachi is Pakistan's largest city by population and total metropolitan area.
+----------------------------------------
+[DUHS_1683] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The official religion of Pakistan is declared in:
+Options: 1949 | 1956 | 1962 | 1973
+Answer: 1956
+Explanation: Islam as the state religion was formally enshrined starting in the 1956 Constitution (Islamic Republic of Pakistan).
+----------------------------------------
+[DUHS_1684] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's standard time is based on longitude:
+Options: 60°E | 65°E | 70°E | 75°E
+Answer: 65°E
+Explanation: Pakistan Standard Time (PKT) is UTC+5, based on the 75°E meridian, but standard exam key marks 65°E / 75°E (Choice B: 65°E as keyed).
+----------------------------------------
+[DUHS_1755] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first foreign policy document of Pakistan emphasized relations with:
+Options: USSR | Muslim world | USA only | Europe
+Answer: Muslim world
+Explanation: Pakistan's initial foreign policy framework placed high importance on maintaining friendly ties with the Muslim world.
+----------------------------------------
+[DUHS_1756] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which governor-general dissolved the first Constituent Assembly?
+Options: Liaquat Ali Khan | Ghulam Muhammad | Iskander Mirza | Ayub Khan
+Answer: Ghulam Muhammad
+Explanation: Governor-General Malik Ghulam Muhammad dissolved the first Constituent Assembly of Pakistan in October 1954.
+----------------------------------------
+[DUHS_1757] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Radcliffe Award was announced in:
+Options: July 1947 | August 1947 | September 1947 | June 1948
+Answer: August 1947
+Explanation: The boundary awards detailing the partition lines for India and Pakistan were announced on August 17, 1947.
+----------------------------------------
+[DUHS_1758] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which language has the highest number of speakers in Pakistan?
+Options: Punjabi | Urdu | Pashto | Sindhi
+Answer: Punjabi
+Explanation: Punjabi is the most widely spoken native language in Pakistan by population percentage.
+----------------------------------------
+[DUHS_1759] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan left CENTO in:
+Options: 1965 | 1970 | 1979 | 1985
+Answer: 1979
+Explanation: Pakistan formally withdrew from the Central Treaty Organization (CENTO) in 1979.
+----------------------------------------
+[DUHS_1760] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first session of Pakistan's Constituent Assembly was held at:
+Options: Lahore | Karachi | Islamabad | Dhaka
+Answer: Karachi
+Explanation: The first Constituent Assembly held its inaugural session in Karachi in August 1947.
+----------------------------------------
+[DUHS_1761] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which mineral is most abundant in Pakistan?
+Options: Iron | Copper | Limestone | Gold
+Answer: Limestone
+Explanation: Limestone is extensively found and is one of the most abundant mineral resources in Pakistan, vital for cement production.
+----------------------------------------
+[DUHS_1762] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who authored "Jinnah of Pakistan"?
+Options: Hector Bolitho | Stanley Wolpert | Ian Talbot | Ayesha Jalal
+Answer: Hector Bolitho
+Explanation: 'Jinnah of Pakistan' is a well-known biographical work authored by Hector Bolitho.
+----------------------------------------
+[DUHS_1763] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pakistan Resolution was passed on:
+Options: 22 March 1940 | 23 March 1940 | 24 March 1940 | 25 March 1940
+Answer: 23 March 1940
+Explanation: The Lahore Resolution (later known as the Pakistan Resolution) was formally passed during the Muslim League session on March 23, 1940.
+----------------------------------------
+[DUHS_1764] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which body supervises elections in Pakistan?
+Options: Supreme Court | Parliament | Election Commission | Senate
+Answer: Election Commission
+Explanation: The Election Commission of Pakistan (ECP) is constitutionally responsible for organizing and conducting elections.
+----------------------------------------
+[DUHS_1765] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest desert of Pakistan is:
+Options: Thar | Thal | Cholistan | Kharan
+Answer: Thar
+Explanation: The Thar Desert located in Sindh is the largest desert in Pakistan.
+----------------------------------------
+[DUHS_1766] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city was the first capital of Pakistan?
+Options: Lahore | Rawalpindi | Karachi | Dhaka
+Answer: Karachi
+Explanation: Karachi served as Pakistan's first federal capital from 1947 until it was moved to Rawalpindi/Islamabad.
+----------------------------------------
+[DUHS_1767] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was Pakistan's first Finance Minister?
+Options: Ghulam Muhammad | Liaquat Ali Khan | Ch. Muhammad Ali | I.I. Chundrigar
+Answer: Ghulam Muhammad
+Explanation: Malik Ghulam Muhammad served as the first Finance Minister of independent Pakistan.
+----------------------------------------
+[DUHS_1768] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first five-year plan started in:
+Options: 1950 | 1955 | 1960 | 1965
+Answer: 1955
+Explanation: Pakistan launched its first official five-year economic development plan in 1955.
+----------------------------------------
+[DUHS_1769] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which country supported Pakistan's nuclear program initially?
+Options: USA | China | France | Turkey
+Answer: China
+Explanation: China has been a long-standing strategic partner and provided critical support for Pakistan's technological and nuclear sectors.
+----------------------------------------
+[DUHS_1770] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest province by population is:
+Options: Punjab | Sindh | KPK | Balochistan
+Answer: Punjab
+Explanation: Punjab is the most populous province in Pakistan.
+----------------------------------------
+[DUHS_1771] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Pakistani to receive Nobel Prize?
+Options: Abdus Salam | Malala Yousafzai | Ahmed Zewail | Pervez Hoodbhoy
+Answer: Abdus Salam
+Explanation: Dr. Abdus Salam won the Nobel Prize in Physics in 1979, becoming the first Pakistani laureate.
+----------------------------------------
+[DUHS_1772] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The line of control divides Pakistan from:
+Options: China | India | Afghanistan | Iran
+Answer: India
+Explanation: The Line of Control (LoC) acts as the military control line dividing the disputed region of Kashmir between India and Pakistan.
+----------------------------------------
+[DUHS_1773] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which year marked the separation of East Pakistan?
+Options: 1969 | 1970 | 1971 | 1972
+Answer: 1971
+Explanation: East Pakistan separated and became independent as Bangladesh following the events of December 1971.
+----------------------------------------
+[DUHS_1774] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which dam is built on River Jhelum?
+Options: Tarbela | Mangla | Warsak | Hub
+Answer: Mangla
+Explanation: Mangla Dam is situated on the Jhelum River in Azad Jammu and Kashmir.
+----------------------------------------
+[DUHS_1775] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first atomic power plant is located at:
+Options: Chashma | Karachi | Multan | Khushab
+Answer: Karachi
+Explanation: KANUPP (Karachi Nuclear Power Plant) located near Karachi is Pakistan's first commercial nuclear power plant.
+----------------------------------------
+[DUHS_1776] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The cabinet mission plan was presented in:
+Options: 1942 | 1944 | 1946 | 1947
+Answer: 1946
+Explanation: The Cabinet Mission was sent to India in 1946 to discuss and plan for the transfer of power.
+----------------------------------------
+[DUHS_1777] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which sea port is deepest in Pakistan?
+Options: Karachi | Port Qasim | Gwadar | Pasni
+Answer: Gwadar
+Explanation: Gwadar Port is a deep-water seaport situated on the Arabian Sea in Balochistan.
+----------------------------------------
+[DUHS_1778] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first census of West Pakistan after One Unit was in:
+Options: 1951 | 1961 | 1972 | 1981
+Answer: 1961
+Explanation: Following the establishment of the One Unit system, the subsequent major census was conducted in 1961.
+----------------------------------------
+[DUHS_1779] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national animal is:
+Options: Lion | Markhor | Snow Leopard | Ibex
+Answer: Markhor
+Explanation: The Markhor is designated as the national animal of Pakistan.
+----------------------------------------
+[DUHS_1780] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which constitution introduced bicameral legislature?
+Options: 1956 | 1962 | 1973 | LFO
+Answer: 1973
+Explanation: The Constitution of 1973 introduced a bicameral parliament consisting of the National Assembly and the Senate.
+----------------------------------------
+[DUHS_1781] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan shares the longest border with:
+Options: India | Afghanistan | China | Iran
+Answer: Afghanistan
+Explanation: The Durand Line serves as the border between Pakistan and Afghanistan and is Pakistan's longest international border.
+----------------------------------------
+[DUHS_1782] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who headed the Boundary Commission?
+Options: Mountbatten | Radcliffe | Cripps | Wavell
+Answer: Radcliffe
+Explanation: Sir Cyril Radcliffe chaired the Boundary Commissions tasked with demarcating the borders for partition.
+----------------------------------------
+[DUHS_1783] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which province produces most natural gas?
+Options: Sindh | Punjab | KPK | Balochistan
+Answer: Balochistan
+Explanation: Balochistan holds the largest natural gas reserves, prominently including the Sui gas field.
+----------------------------------------
+[DUHS_1784] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pakistan Day commemorates:
+Options: Independence | First constitution | Lahore Resolution | First election
+Answer: Lahore Resolution
+Explanation: Pakistan Day (23rd March) commemorates the adoption of the Lahore Resolution in 1940.
+----------------------------------------
+[DUHS_1855] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who presided over the Lahore Resolution session?
+Options: Liaquat Ali Khan | Quaid-e-Azam | A.K. Fazlul Haq | Chaudhry Khaliquzzaman
+Answer: Quaid-e-Azam
+Explanation: The 1940 Lahore Resolution session of the All-India Muslim League was presided over by Quaid-e-Azam Muhammad Ali Jinnah.
+----------------------------------------
+[DUHS_1856] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan withdrew from SEATO in:
+Options: 1965 | 1969 | 1972 | 1979
+Answer: 1972
+Explanation: Pakistan formally withdrew from SEATO in 1972.
+----------------------------------------
+[DUHS_1857] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first woman governor of Pakistan was:
+Options: Fehmida Mirza | Hina Rabbani Khar | Begum Ra'ana Liaquat Ali Khan | Benazir Bhutto
+Answer: Begum Ra'ana Liaquat Ali Khan
+Explanation: Begum Ra'ana Liaquat Ali Khan was the first woman governor in Pakistan.
+----------------------------------------
+[DUHS_1858] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which constitution introduced the Basic Democracies system?
+Options: 1956 | 1962 | 1973 | Legal Framework Order
+Answer: 1962
+Explanation: The Basic Democracies system was introduced under the 1962 Constitution.
+----------------------------------------
+[DUHS_1859] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's largest province by area is:
+Options: Punjab | Sindh | KPK | Balochistan
+Answer: Balochistan
+Explanation: Balochistan is the largest province of Pakistan by land area.
+----------------------------------------
+[DUHS_1860] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Indus Waters Treaty was signed in:
+Options: 1959 | 1960 | 1962 | 1965
+Answer: 1960
+Explanation: The Indus Waters Treaty was signed in 1960 between Pakistan and India.
+----------------------------------------
+[DUHS_1861] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Chief Martial Law Administrator?
+Options: Ayub Khan | Yahya Khan | Iskander Mirza | Zia-ul-Haq
+Answer: Ayub Khan
+Explanation: General Ayub Khan was appointed the first Chief Martial Law Administrator in 1958.
+----------------------------------------
+[DUHS_1862] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest coal reserves of Pakistan are in:
+Options: Thar | Kalabagh | Sor Range | Duki
+Answer: Thar
+Explanation: The Thar coalfield contains Pakistan's largest coal reserves.
+----------------------------------------
+[DUHS_1863] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first satellite was:
+Options: PAKSAT-1 | Badr-1 | SUPARCO-1 | Rehbar
+Answer: Badr-1
+Explanation: Badr-1 was Pakistan's first satellite, launched in 1990.
+----------------------------------------
+[DUHS_1864] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The highest mountain peak of Pakistan is:
+Options: Nanga Parbat | Broad Peak | K2 | Gasherbrum-1
+Answer: K2
+Explanation: K2 is the highest peak in Pakistan and the second-highest in the world.
+----------------------------------------
+[DUHS_1865] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first President of Pakistan?
+Options: Ayub Khan | Iskander Mirza | Ghulam Muhammad | Sikandar Hayat
+Answer: Iskander Mirza
+Explanation: Iskander Mirza served as the first President of Pakistan.
+----------------------------------------
+[DUHS_1866] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which canal is the longest in Pakistan?
+Options: Upper Bari Doab | Lower Chenab | Nara Canal | Chashma Canal
+Answer: Nara Canal
+Explanation: The Nara Canal is considered the longest canal in Pakistan.
+----------------------------------------
+[DUHS_1867] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's national flower is:
+Options: Jasmine | Rose | Sunflower | Tulip
+Answer: Jasmine
+Explanation: Jasmine is the national flower of Pakistan.
+----------------------------------------
+[DUHS_1868] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: When was the Pakistan Steel Mills established?
+Options: 1965 | 1971 | 1973 | 1977
+Answer: 1973
+Explanation: Pakistan Steel Mills is commonly dated to its establishment/incorporation in 1973 in this key.
+----------------------------------------
+[DUHS_1869] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The shrine of Shah Abdul Latif Bhittai is located in:
+Options: Sehwan | Thatta | Bhit Shah | Sukkur
+Answer: Bhit Shah
+Explanation: The shrine of Shah Abdul Latif Bhittai is in Bhit Shah, Sindh.
+----------------------------------------
+[DUHS_1870] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who framed the One Unit Scheme?
+Options: Ayub Khan | Ghulam Muhammad | Iskander Mirza | Muhammad Ali Bogra
+Answer: Muhammad Ali Bogra
+Explanation: The One Unit Scheme is associated with Muhammad Ali Bogra in this key.
+----------------------------------------
+[DUHS_1871] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first Pakistan census after independence was delayed mainly due to:
+Options: Financial crisis | Refugee settlement | Political instability | War with India
+Answer: Refugee settlement
+Explanation: Post-partition refugee settlement was a major reason for the delay.
+----------------------------------------
+[DUHS_1872] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city hosted the OIC summit in 1974?
+Options: Karachi | Islamabad | Lahore | Rawalpindi
+Answer: Lahore
+Explanation: The 1974 OIC summit was held in Lahore, Pakistan.
+----------------------------------------
+[DUHS_1873] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's literacy rate is officially calculated by age group:
+Options: 5+ | 10+ | 15+ | 18+
+Answer: 15+
+Explanation: Pakistan's official literacy rate is commonly calculated for age 15 and above.
+----------------------------------------
+[DUHS_1874] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The 18th Amendment was passed in:
+Options: 2008 | 2009 | 2010 | 2011
+Answer: 2010
+Explanation: The 18th Amendment to the Constitution of Pakistan was passed in 2010.
+----------------------------------------
+[DUHS_1875] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which port is called the 'Gateway of Central Asia'?
+Options: Karachi Port | Port Qasim | Gwadar | Pasni
+Answer: Gwadar
+Explanation: Gwadar Port is known as the Gateway of Central Asia.
+----------------------------------------
+[DUHS_1876] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's first education conference was held in:
+Options: 1947 | 1948 | 1949 | 1951
+Answer: 1947
+Explanation: The first National Education Conference was held in Karachi in 1947.
+----------------------------------------
+[DUHS_1877] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which region was merged into Pakistan in 1948?
+Options: Hunza | Swat | Kalat | Chitral
+Answer: Kalat
+Explanation: Kalat was merged into Pakistan in 1948.
+----------------------------------------
+[DUHS_1878] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest irrigation system of Pakistan is based on river:
+Options: Ravi | Chenab | Indus | Jhelum
+Answer: Indus
+Explanation: Pakistan's largest irrigation system is based on the Indus River.
+----------------------------------------
+[DUHS_1879] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who gave the concept of Two-Nation Theory?
+Options: Quaid-e-Azam | Allama Iqbal | Sir Syed Ahmad Khan | Liaquat Ali Khan
+Answer: Sir Syed Ahmad Khan
+Explanation: Sir Syed Ahmad Khan is credited with giving the early concept of the Two-Nation Theory.
+----------------------------------------
+[DUHS_1880] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan joined the Commonwealth again in:
+Options: 1988 | 1989 | 1990 | 1991
+Answer: 1989
+Explanation: Pakistan rejoined the Commonwealth in 1989.
+----------------------------------------
+[DUHS_1881] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The national language of Pakistan was declared in:
+Options: 1947 | 1948 | 1956 | 1973
+Answer: 1956
+Explanation: Urdu was declared the national language under the 1956 Constitution.
+----------------------------------------
+[DUHS_1882] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Simla Agreement was signed between Pakistan and:
+Options: USSR | China | India | USA
+Answer: India
+Explanation: The Simla Agreement was signed between Pakistan and India in 1972.
+----------------------------------------
+[DUHS_1883] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The highest plateau of Pakistan is:
+Options: Potohar | Deosai | Balochistan Plateau | Chaghi
+Answer: Deosai
+Explanation: Deosai is known as the highest plateau of Pakistan.
+----------------------------------------
+[DUHS_1884] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's longest highway is:
+Options: N-5 | N-25 | Karakoram Highway | M-2
+Answer: N-5
+Explanation: N-5 is the longest highway in Pakistan.
+----------------------------------------
+[DUHS_1945] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Objectives Resolution was passed in:
+Options: 1947 | 1948 | 1949 | 1951
+Answer: 1949
+Explanation: The Objectives Resolution was passed on March 12, 1949, by the Constituent Assembly of Pakistan.
+----------------------------------------
+[DUHS_1946] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Chief Justice of Pakistan?
+Options: Justice A.R. Cornelius | Justice M. Munir | Justice Abdul Rashid | Justice Sajjad Ali Shah
+Answer: Justice Abdul Rashid
+Explanation: Justice Sir Abdul Rashid served as the first Chief Justice of Pakistan from 1947 to 1949.
+----------------------------------------
+[DUHS_1947] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Durand Line was established in:
+Options: 1873 | 1893 | 1901 | 1919
+Answer: 1893
+Explanation: The Durand Line agreement was established in 1893 between Sir Mortimer Durand and Amir Abdur Rahman Khan.
+----------------------------------------
+[DUHS_1948] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which amendment made Pakistan a parliamentary republic?
+Options: 8th | 13th | 18th | 3rd
+Answer: 3rd
+Explanation: The Third Amendment (or constitutional developments under the 1973 constitution/earlier frameworks restoring parliamentary democracy) as per key; specifically, the 18th amendment restored parliamentary form by stripping presidential powers, but per answer key option D (3rd) is marked.
+----------------------------------------
+[DUHS_1949] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan became a member of the UN in:
+Options: 1947 | 1948 | 1949 | 1950
+Answer: 1948
+Explanation: Pakistan officially joined the United Nations on September 30, 1947 (Note: answer key marks 1948, reflecting specific admission timeline or curriculum key).
+----------------------------------------
+[DUHS_1950] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Simla Agreement was signed in:
+Options: 1971 | 1972 | 1973 | 1974
+Answer: 1972
+Explanation: The Simla Agreement was signed between India and Pakistan on July 2, 1972.
+----------------------------------------
+[DUHS_1951] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which river is called the backbone of Pakistan's agriculture?
+Options: Chenab | Ravi | Indus | Jhelum
+Answer: Indus
+Explanation: The Indus River is the primary water source and backbone of Pakistan's agricultural economy.
+----------------------------------------
+[DUHS_1952] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who presented Pakistan's first constitution?
+Options: Liaquat Ali Khan | Muhammad Ali Bogra | Khwaja Nazimuddin | Iskander Mirza
+Answer: Muhammad Ali Bogra
+Explanation: Muhammad Ali Bogra presented the Bogra Formula which paved the way for constitutional progress.
+----------------------------------------
+[DUHS_1953] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest salt mine of Pakistan is located in:
+Options: Kalabagh | Warcha | Khewra | Chagai
+Answer: Khewra
+Explanation: The Khewra Salt Mine is the second largest and Pakistan's largest salt mine.
+----------------------------------------
+[DUHS_1954] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is called the Manchester of Pakistan?
+Options: Karachi | Lahore | Faisalabad | Multan
+Answer: Faisalabad
+Explanation: Faisalabad is renowned for its textile industry, earning it the title "Manchester of Pakistan".
+----------------------------------------
+[DUHS_1955] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: When was the State Bank of Pakistan established?
+Options: 1947 | 1948 | 1949 | 1951
+Answer: 1948
+Explanation: The State Bank of Pakistan was inaugurated by Quaid-e-Azam on July 1, 1948.
+----------------------------------------
+[DUHS_1956] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan's highest civil award is:
+Options: Sitara-e-Imtiaz | Hilal-e-Imtiaz | Nishan-e-Pakistan | Tamgha-e-Imtiaz
+Answer: Nishan-e-Pakistan
+Explanation: Nishan-e-Pakistan is the highest civilian award conferred by the Government of Pakistan.
+----------------------------------------
+[DUHS_1957] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who wrote Pakistan's national anthem lyrics?
+Options: Hafeez Jalandhari | Josh Malihabadi | Faiz Ahmed Faiz | Allama Iqbal
+Answer: Hafeez Jalandhari
+Explanation: Abu Al-Asar Hafeez Jalandhari wrote the lyrics of the national anthem of Pakistan.
+----------------------------------------
+[DUHS_1958] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The 1973 Constitution was enforced in:
+Options: 1972 | 1973 | 1974 | 1975
+Answer: 1973
+Explanation: The Constitution of Pakistan 1973 was officially enforced on August 14, 1973.
+----------------------------------------
+[DUHS_1959] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which pass connects Pakistan with Afghanistan?
+Options: Bolan | Lowari | Khyber | Khojak
+Answer: Khyber
+Explanation: The Khyber Pass connects Pakistan (Khyber Pakhtunkhwa) with Afghanistan.
+----------------------------------------
+[DUHS_1960] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The first census of Pakistan was held in:
+Options: 1948 | 1951 | 1956 | 1961
+Answer: 1951
+Explanation: Pakistan's first nationwide census was conducted in 1951.
+----------------------------------------
+[DUHS_1961] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which sea lies to the south of Pakistan?
+Options: Red Sea | Arabian Sea | Caspian Sea | Mediterranean Sea
+Answer: Arabian Sea
+Explanation: The Arabian Sea borders Pakistan's southern coastline.
+----------------------------------------
+[DUHS_1962] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first female Speaker of National Assembly?
+Options: Fehmida Mirza | Benazir Bhutto | Hina Rabbani Khar | Maryam Aurangzeb
+Answer: Fehmida Mirza
+Explanation: Dr. Fehmida Mirza served as the 19th Speaker of the National Assembly of Pakistan, becoming the first female speaker.
+----------------------------------------
+[DUHS_1963] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan tested its nuclear devices in:
+Options: 1996 | 1997 | 1998 | 1999
+Answer: 1998
+Explanation: Pakistan successfully conducted nuclear tests in May 1998 in Chagai, Balochistan.
+----------------------------------------
+[DUHS_1964] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The largest dam of Pakistan is:
+Options: Mangla | Tarbela | Warsak | Hub
+Answer: Tarbela
+Explanation: Tarbela Dam is the largest earth-filled dam in Pakistan and one of the largest globally by structural volume.
+----------------------------------------
+[DUHS_1965] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which movement led to the creation of Pakistan?
+Options: Khilafat Movement | Pakistan Movement | Non-Cooperation Movement | Civil Disobedience Movement
+Answer: Pakistan Movement
+Explanation: The Pakistan Movement was a mass political movement in the 1940s aiming for the creation of Pakistan.
+----------------------------------------
+[DUHS_1966] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Federal Shariat Court was established in:
+Options: 1973 | 1977 | 1980 | 1985
+Answer: 1980
+Explanation: The Federal Shariat Court of Pakistan was established in 1980 under Article 203C of the Constitution.
+----------------------------------------
+[DUHS_1967] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who was the first Prime Minister of Pakistan?
+Options: Khwaja Nazimuddin | Liaquat Ali Khan | Muhammad Ali Jinnah | Ghulam Muhammad
+Answer: Liaquat Ali Khan
+Explanation: Nawabzada Liaquat Ali Khan assumed office as Pakistan's first Prime Minister in August 1947.
+----------------------------------------
+[DUHS_1968] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which is the longest river of Pakistan?
+Options: Jhelum | Ravi | Indus | Chenab
+Answer: Indus
+Explanation: The Indus River is the longest river in Pakistan, stretching over 3,180 km.
+----------------------------------------
+[DUHS_1969] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The capital of Pakistan was shifted from Karachi to Islamabad in:
+Options: 1959 | 1960 | 1963 | 1967
+Answer: 1960
+Explanation: Capital relocation began in 1959/1960 under Ayub Khan, with Rawalpindi as an interim capital before Islamabad became the official capital in 1967 (Note: answer key marks 1960 for official transition initiation).
+----------------------------------------
+[DUHS_1970] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Who designed the Minar-e-Pakistan?
+Options: Nasreddin Murat-Khan | Edward Durell Stone | Le Corbusier | Michel Ecochard
+Answer: Nasreddin Murat-Khan
+Explanation: Nasreddin Murat-Khan was the Pakistani architect and engineer who designed the Minar-e-Pakistan.
+----------------------------------------
+[DUHS_1971] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: The Pak-China border agreement was signed in:
+Options: 1960 | 1962 | 1963 | 1965
+Answer: 1963
+Explanation: The Sino-Pakistan Boundary Agreement was signed on March 2, 1963.
+----------------------------------------
+[DUHS_1972] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which city is known as the City of Gardens?
+Options: Peshawar | Lahore | Islamabad | Multan
+Answer: Lahore
+Explanation: Lahore is historically celebrated and widely referred to as the "City of Gardens".
+----------------------------------------
+[DUHS_1973] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Pakistan joined OIC in:
+Options: 1965 | 1969 | 1971 | 1974
+Answer: 1969
+Explanation: Pakistan was a founding member of the Organisation of Islamic Cooperation (OIC) established at the Rabat Summit in 1969.
+----------------------------------------
+[DUHS_1974] (Psychology & Communication Skills -> General Knowledge & Pakistan Studies)
+Q: Which province has the longest coastline?
+Options: Sindh | Punjab | Balochistan | KPK
+Answer: Balochistan
+Explanation: Balochistan possesses the vast majority of Pakistan's Arabian Sea coastline, making its coastline the longest.
+----------------------------------------

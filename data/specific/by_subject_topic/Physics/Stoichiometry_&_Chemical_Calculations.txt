@@ -1,0 +1,12 @@
+[DUHS_1537] (Physics -> Stoichiometry & Chemical Calculations)
+Q: 10^6 shows the metric prefix:
+Options: Mega | Giga | Kilo | Peta
+Answer: Mega
+Explanation: The prefix mega denotes 10^6 (one million).
+----------------------------------------
+[DUHS_1539] (Physics -> Stoichiometry & Chemical Calculations)
+Q: 10^-6 second is known as:
+Options: Millisecond | Microsecond | Nanosecond | Picosecond
+Answer: Microsecond
+Explanation: 10^-6 seconds represents one microsecond.
+----------------------------------------

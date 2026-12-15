@@ -1,0 +1,19 @@
+[DUHS_1526] (English -> Reading Passages)
+Q: Tommy is a happy tiger who loves to run fast in the jungle... Tommy is the name of a:
+Options: Dog | Cat | Tiger | Jungle
+Answer: Tiger
+Explanation: The passage explicitly states 'Tommy is a happy tiger'.
+----------------------------------------
+[DUHS_1747] (English -> Reading Passages)
+Q: Identify the figure of speech:
+"The wind whispered through the trees."
+Options: Metaphor | Simile | Personification | Hyperbole
+Answer: Personification
+Explanation: Giving human qualities (whispering) to a non-human entity (the wind) is personification.
+----------------------------------------
+[DUHS_1751] (English -> Reading Passages)
+Q: Choose the correct meaning of "to toe the line".
+Options: To rebel | To follow rules | To hesitate | To delay
+Answer: To follow rules
+Explanation: The idiom 'to toe the line' means to accept authority, obey rules, or conform to a standard.
+----------------------------------------

@@ -1,0 +1,60 @@
+[DUHS_2005] (Miscellaneous -> Mathematics)
+Q: If $\log_{10}x=2$, then x equals:
+Options: 10 | 100 | 20 | 200
+Answer: 100
+Explanation: If $\log_{10}x = 2$, then $x = 10^2 = 100$.
+----------------------------------------
+[DUHS_2006] (Miscellaneous -> Mathematics)
+Q: The value of $\sin^{2}30^{\circ}+\cos^{2}30^{\circ}$ is:
+Options: 0 | 1 | $\frac{1}{2}$ | 2
+Answer: 1
+Explanation: By the Pythagorean trigonometric identity, $\sin^2\theta + \cos^2\theta = 1$ for any angle $\theta$.
+----------------------------------------
+[DUHS_2007] (Miscellaneous -> Mathematics)
+Q: If $x^{2}=16$, x equals:
+Options: 4 | -4 | \pm 4 | 8
+Answer: \pm 4
+Explanation: Solving $x^2 = 16$ gives $x = \pm\sqrt{16} = \pm 4$.
+----------------------------------------
+[DUHS_2008] (Miscellaneous -> Mathematics)
+Q: The derivative of $x^{3}$ is:
+Options: $x^{2}$ | 3x | $3x^{2}$ | $x^{3}$
+Answer: $3x^{2}$
+Explanation: Using the power rule for differentiation, $\frac{d}{dx}(x^n) = nx^{n-1}$, so $\frac{d}{dx}(x^3) = 3x^2$.
+----------------------------------------
+[DUHS_2009] (Miscellaneous -> Mathematics)
+Q: The sum of angles of a triangle is:
+Options: $90^{\circ}$ | $180^{\circ}$ | $270^{\circ}$ | $360^{\circ}$
+Answer: $180^{\circ}$
+Explanation: The interior angles of any Euclidean triangle always sum up to $180^{\circ}$.
+----------------------------------------
+[DUHS_2010] (Miscellaneous -> Mathematics)
+Q: If $a=2$ and $b=3$, then $a^{2}+b^{2}=$
+Options: 13 | 10 | 12 | 9
+Answer: 13
+Explanation: $2^2 + 3^2 = 4 + 9 = 13$.
+----------------------------------------
+[DUHS_2011] (Miscellaneous -> Mathematics)
+Q: The value of $\sqrt{81}$ is:
+Options: -9 | 9 | \pm 9 | 8
+Answer: 9
+Explanation: The principal square root of 81 is 9.
+----------------------------------------
+[DUHS_2012] (Miscellaneous -> Mathematics)
+Q: The slope of $y=3x+5$ is:
+Options: 5 | 3 | -3 | 0
+Answer: 3
+Explanation: In slope-intercept form $y = mx + b$, the coefficient of $x$ ($m$) represents the slope, which is 3.
+----------------------------------------
+[DUHS_2013] (Miscellaneous -> Mathematics)
+Q: The reciprocal of $5/7$ is:
+Options: $7/5$ | $5/7$ | $-7/5$ | 1
+Answer: $7/5$
+Explanation: The reciprocal of a fraction $a/b$ is $b/a$, so the reciprocal of $5/7$ is $7/5$.
+----------------------------------------
+[DUHS_2014] (Miscellaneous -> Mathematics)
+Q: If $2x=10$, x equals:
+Options: 10 | 2 | 5 | 20
+Answer: 5
+Explanation: Dividing both sides by 2 yields $x = 10 / 2 = 5$.
+----------------------------------------

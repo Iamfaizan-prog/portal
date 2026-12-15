@@ -1,0 +1,3252 @@
+[DUHS_0027] (Biology -> Human Physiology)
+Q: Which leukocyte is second most abundant in normal blood?
+Options: Lymphocytes | Neutrophils | Basophils | Eosinophils
+Answer: Lymphocytes
+Explanation: Neutrophils are most abundant; lymphocytes are second.
+----------------------------------------
+[DUHS_0028] (Biology -> Human Physiology)
+Q: The ABO blood group system was discovered in:
+Options: 1900 | 1920 | 1950 | 1970
+Answer: 1900
+Explanation: Karl Landsteiner described the ABO blood groups around 1900–1901.
+----------------------------------------
+[DUHS_0033] (Biology -> Human Physiology)
+Q: Erythroblastosis fetalis occurs when:
+Options: Rh-negative mother carries Rh-positive fetus | Rh-positive mother carries Rh-negative fetus | Both parents are Rh-negative | Both parents are AB
+Answer: Rh-negative mother carries Rh-positive fetus
+Explanation: Maternal anti-Rh antibodies can hemolyze fetal Rh-positive RBCs.
+----------------------------------------
+[DUHS_0035] (Biology -> Human Physiology)
+Q: Which hormone stimulates uterine muscle contraction during childbirth?
+Options: Oxytocin | Prolactin | Estrogen | LH
+Answer: Oxytocin
+Explanation: Oxytocin promotes uterine contractions during labor and milk ejection.
+----------------------------------------
+[DUHS_0056] (Biology -> Human Physiology)
+Q: Osteoporosis is which type of disease?
+Options: Nutritional deficiency | Infectious | Genetic only | Autoimmune
+Answer: Nutritional deficiency
+Explanation: Osteoporosis is associated with calcium/vitamin D deficiency and bone loss.
+----------------------------------------
+[DUHS_0089] (Biology -> Human Physiology)
+Q: Which is not part of the forebrain?
+Options: Cerebellum | Cerebrum | Pituitary gland | Hypothalamus
+Answer: Cerebellum
+Explanation: Cerebellum is part of the hindbrain.
+----------------------------------------
+[DUHS_0092] (Biology -> Human Physiology)
+Q: Which hormone regulates metabolism in humans?
+Options: Thyroxine | Adrenaline | Progesterone | Epinephrine
+Answer: Thyroxine
+Explanation: Thyroxine from the thyroid gland regulates basal metabolic rate.
+----------------------------------------
+[DUHS_0095] (Biology -> Human Physiology)
+Q: The liver produces bile and also:
+Options: Fibrinogen | Insulin | Glucagon | Pepsin
+Answer: Fibrinogen
+Explanation: The liver synthesizes clotting factors including fibrinogen.
+----------------------------------------
+[DUHS_0097] (Biology -> Human Physiology)
+Q: Which enzyme mainly digests proteins in the stomach?
+Options: Pepsin | Lactase | Lipase | Amylase
+Answer: Pepsin
+Explanation: Pepsin is a gastric protease active in acidic pH.
+----------------------------------------
+[DUHS_0102] (Biology -> Human Physiology)
+Q: Contraction of the right ventricle pumps blood to the:
+Options: Pulmonary artery | Aorta | Coronary artery | Pulmonary vein
+Answer: Pulmonary artery
+Explanation: Right ventricle sends deoxygenated blood to lungs via pulmonary artery.
+----------------------------------------
+[DUHS_0103] (Biology -> Human Physiology)
+Q: Vitamin D deficiency causes:
+Options: Osteomalacia | Beriberi | Scurvy | Arthritis
+Answer: Osteomalacia
+Explanation: Vitamin D deficiency causes bone softening: rickets in children, osteomalacia in adults.
+----------------------------------------
+[DUHS_0113] (Biology -> Human Physiology)
+Q: Blood group O is identified by:
+Options: Absence of antigen A and B | Presence of antigen A and B | Presence of Rh only | Presence of antigen A only
+Answer: Absence of antigen A and B
+Explanation: Group O RBCs lack A and B antigens.
+----------------------------------------
+[DUHS_0118] (Biology -> Human Physiology)
+Q: Ejection of milk from the mammary gland is stimulated by:
+Options: Oxytocin | Prolactin | Estrogen | LH
+Answer: Oxytocin
+Explanation: Oxytocin causes milk ejection; prolactin promotes milk production.
+----------------------------------------
+[DUHS_0119] (Biology -> Human Physiology)
+Q: By which process do plants release extra water?
+Options: Transpiration | Translocation | Respiration | Photosynthesis
+Answer: Transpiration
+Explanation: Transpiration is water loss as vapor from plant surfaces.
+----------------------------------------
+[DUHS_0136] (Biology -> Human Physiology)
+Q: Thirst is controlled by which brain region?
+Options: Hypothalamus | Cerebellum | Medulla | Pons
+Answer: Hypothalamus
+Explanation: The hypothalamus regulates thirst and water balance.
+----------------------------------------
+[DUHS_0137] (Biology -> Human Physiology)
+Q: Balance and posture are controlled by:
+Options: Cerebellum | Cerebrum | Hypothalamus | Medulla
+Answer: Cerebellum
+Explanation: Cerebellum coordinates balance, posture, and motor coordination.
+----------------------------------------
+[DUHS_0138] (Biology -> Human Physiology)
+Q: The master gland of the body is:
+Options: Pituitary gland | Thyroid gland | Adrenal gland | Pancreas
+Answer: Pituitary gland
+Explanation: Pituitary controls many other endocrine glands.
+----------------------------------------
+[DUHS_0139] (Biology -> Human Physiology)
+Q: The gland above the kidney is:
+Options: Adrenal gland | Pituitary gland | Thyroid gland | Parathyroid gland
+Answer: Adrenal gland
+Explanation: Adrenal glands sit atop the kidneys.
+----------------------------------------
+[DUHS_0141] (Biology -> Human Physiology)
+Q: How many ovaries does a female have?
+Options: Two | One | Three | Four
+Answer: Two
+Explanation: Human females normally have two ovaries.
+----------------------------------------
+[DUHS_0142] (Biology -> Human Physiology)
+Q: Ovaries secrete which hormone?
+Options: Estrogen | Testosterone | Insulin | Thyroxine
+Answer: Estrogen
+Explanation: Ovaries secrete estrogen and progesterone.
+----------------------------------------
+[DUHS_0143] (Biology -> Human Physiology)
+Q: Secondary male sexual characters are controlled by:
+Options: Testosterone | Estrogen | Prolactin | Oxytocin
+Answer: Testosterone
+Explanation: Testosterone drives male secondary sexual characteristics.
+----------------------------------------
+[DUHS_0157] (Biology -> Human Physiology)
+Q: Deficiency of ADH causes:
+Options: Diabetes insipidus | Edema | Scurvy | Rickets
+Answer: Diabetes insipidus
+Explanation: ADH deficiency causes excessive dilute urine (diabetes insipidus).
+----------------------------------------
+[DUHS_0158] (Biology -> Human Physiology)
+Q: Deficiency of vitamin C causes:
+Options: Scurvy | Rickets | Beriberi | Night blindness
+Answer: Scurvy
+Explanation: Vitamin C deficiency causes scurvy.
+----------------------------------------
+[DUHS_0159] (Biology -> Human Physiology)
+Q: The respiratory pigment in humans is:
+Options: Hemoglobin | Alveoli | Chlorophyll | Hemocyanin
+Answer: Hemoglobin
+Explanation: Hemoglobin in RBCs transports oxygen.
+----------------------------------------
+[DUHS_0160] (Biology -> Human Physiology)
+Q: Which epithelial tissue is present in alveoli?
+Options: Squamous epithelium | Cuboidal epithelium | Columnar epithelium | Ciliated epithelium
+Answer: Squamous epithelium
+Explanation: Alveoli are lined by thin squamous epithelium for gas exchange.
+----------------------------------------
+[DUHS_0164] (Biology -> Human Physiology)
+Q: Pesticides DDT and parathion mainly affect which system?
+Options: Nervous system | Circulatory system | Excretory system | Digestive system
+Answer: Nervous system
+Explanation: DDT and parathion are neurotoxic pesticides.
+----------------------------------------
+[DUHS_0166] (Biology -> Human Physiology)
+Q: Normal temperature of most active organisms is about:
+Options: 37°C | 0°C | 100°C | 60°C
+Answer: 37°C
+Explanation: Many active homeotherms maintain body temperature near 37°C.
+----------------------------------------
+[DUHS_0177] (Biology -> Human Physiology)
+Q: Duration of ventricular systole and diastole respectively is about:
+Options: 0.3 s and 0.5 s | 0.5 s and 0.3 s | 0.1 s and 0.7 s | 0.8 s and 0.8 s
+Answer: 0.3 s and 0.5 s
+Explanation: In a 0.8 s cardiac cycle, ventricular systole is about 0.3 s and diastole about 0.5 s.
+----------------------------------------
+[DUHS_0179] (Biology -> Human Physiology)
+Q: Which of the following is not a part of the forebrain?
+Options: Cerebellum | Cerebrum | Hypothalamus | Thalamus
+Answer: Cerebellum
+Explanation: Cerebellum is part of the hindbrain.
+----------------------------------------
+[DUHS_0191] (Biology -> Human Physiology)
+Q: Deficiency of iron causes _____.
+Options: Anemia | Prolong bleeding | Tooth decay | Goiter
+Answer: Anemia
+Explanation: Iron is an essential constituent of hemoglobin; its deficiency impairs hemoglobin synthesis, leading to iron-deficiency anemia.
+----------------------------------------
+[DUHS_0192] (Biology -> Human Physiology)
+Q: The mechanism in which internal conditions of the body are properly maintained and regulated is called:
+Options: Homeostasis | Osmoregulation | Excretion | Thermo regulation
+Answer: Homeostasis
+Explanation: Homeostasis is the maintenance of a relatively constant internal physical and chemical environment within an organism.
+----------------------------------------
+[DUHS_0193] (Biology -> Human Physiology)
+Q: A pair of kidneys consists of millions of functional units:
+Options: Nephrons | Neurons | Dendrons | Flatirons
+Answer: Nephrons
+Explanation: The nephron is the microscopic structural and functional unit of the kidney responsible for filtering blood and forming urine.
+----------------------------------------
+[DUHS_0194] (Biology -> Human Physiology)
+Q: Which of the following is the centre of metabolism:
+Options: Kidneys | Liver | Heart | All of these
+Answer: Liver
+Explanation: The liver is the central metabolic organ of the human body, coordinating carbohydrate, lipid, and protein metabolism and detoxification.
+----------------------------------------
+[DUHS_0195] (Biology -> Human Physiology)
+Q: Which of the following organs receive change in the internal environment?
+Options: Sensory organ | Receptors | Effectors | Both A & C
+Answer: Receptors
+Explanation: Receptors detect stimuli or changes in the internal and external environment and initiate nerve impulses toward the control center.
+----------------------------------------
+[DUHS_0196] (Biology -> Human Physiology)
+Q: From control system the message is transferred to a particular organ by:
+Options: Effectors | Motor nerve | Sensory nerve | Receptor
+Answer: Motor nerve
+Explanation: Motor (efferent) neurons transmit signals away from the central control system to effectors (muscles or glands) to produce a response.
+----------------------------------------
+[DUHS_0198] (Biology -> Human Physiology)
+Q: Urine is collected in a central cavity of the kidney:
+Options: Cortex | Medulla | Ureter | Pelvis
+Answer: Pelvis
+Explanation: The renal pelvis is the funnel-shaped central dilated cavity of the kidney that collects urine before passing it to the ureter.
+----------------------------------------
+[DUHS_0200] (Biology -> Human Physiology)
+Q: Urine leaves the body, during urination, from the bladder though a tube called the:
+Options: Urethra | Ureter | Urinal | both A & B
+Answer: Urethra
+Explanation: The urethra is the fibromuscular duct that conveys urine from the urinary bladder to the outside of the body during urination.
+----------------------------------------
+[DUHS_0202] (Biology -> Human Physiology)
+Q: One of the following refers to the water and solute contents of cells:
+Options: Osmoregulation | Homeostasis | Feedback | None
+Answer: Osmoregulation
+Explanation: Osmoregulation is the active regulation of the osmotic pressure of body fluids and cells to maintain water and solute homeostasis.
+----------------------------------------
+[DUHS_0204] (Biology -> Human Physiology)
+Q: Which hormone is produced at the time of dehydration?
+Options: ADH | AH | PTH | ACTH
+Answer: ADH
+Explanation: Antidiuretic hormone (ADH/vasopressin) is released by the posterior pituitary during dehydration to increase water reabsorption in the collecting ducts.
+----------------------------------------
+[DUHS_0205] (Biology -> Human Physiology)
+Q: The vertebral column consists of: _____ vertebrae:
+Options: 22 | 33 | 26 | B & C
+Answer: B & C
+Explanation: The human vertebral column consists of 33 vertebrae during development/infancy, which fuse into 26 distinct vertebrae in adults.
+----------------------------------------
+[DUHS_0206] (Biology -> Human Physiology)
+Q: Each myosin filament is surrounded by _____ actin filaments:
+Options: Twelve | Six | Three | Nine
+Answer: Six
+Explanation: In striated muscle myofibrils, cross-sectional architecture demonstrates that each thick filament (myosin) is surrounded hexagonally by six thin filaments (actin).
+----------------------------------------
+[DUHS_0207] (Biology -> Human Physiology)
+Q: Humerus forms ball and socket joint with:
+Options: Coracoid | Scapula | Hip bone | Clavicle
+Answer: Scapula
+Explanation: The head of the humerus articulates with the glenoid cavity of the scapula to form the shoulder ball-and-socket joint.
+----------------------------------------
+[DUHS_0208] (Biology -> Human Physiology)
+Q: The myofibrils consist of smaller contractile units called:
+Options: Myomere | Sarcomere | Blastomere | Gastromere
+Answer: Sarcomere
+Explanation: The sarcomere is the structural and functional repeating contractile unit of striated muscle, bounded by adjacent Z-lines.
+----------------------------------------
+[DUHS_0214] (Biology -> Human Physiology)
+Q: Deficiency of Iodine causes:
+Options: Anemia | Prolong bleeding | Tooth decay | Goiter
+Answer: Goiter
+Explanation: Iodine is required for thyroid hormone (T3 and T4) synthesis. Deficiency causes enlargement of the thyroid gland, termed goiter.
+----------------------------------------
+[DUHS_0223] (Biology -> Human Physiology)
+Q: The axial skeleton includes the:
+Options: Skull | Vertebrae | Ribs & Sternum | All A, B, C
+Answer: All A, B, C
+Explanation: The human axial skeleton consists of the skull, vertebral column, ribs, and sternum along the central axis of the body.
+----------------------------------------
+[DUHS_0225] (Biology -> Human Physiology)
+Q: The skeleton is tough and rigid framework of the body of animals which provides:
+Options: Protection | Shape | Support | All A, B, C
+Answer: All A, B, C
+Explanation: The skeletal system provides internal structural support, maintains organismal shape, and shields vital internal organs.
+----------------------------------------
+[DUHS_0296] (Biology -> Human Physiology)
+Q: Animals that produce and excrete uric acid are called:
+Options: Ureotelic | Ureterine | Uricotelic | Ammonia
+Answer: Uricotelic
+Explanation: Animals that excrete nitrogenous waste mainly as uric acid are called uricotelic.
+----------------------------------------
+[DUHS_0307] (Biology -> Human Physiology)
+Q: Human skeleton comprises of:
+Options: Bones, tissues | Tissues, cartilage | Bones, cartilage | Cartilage, Tagmen
+Answer: Bones, cartilage
+Explanation: The human skeleton is made mainly of bones and cartilage.
+----------------------------------------
+[DUHS_0308] (Biology -> Human Physiology)
+Q: Bone is a type of:
+Options: Nervous | Epithelial | Connective | Permanent
+Answer: Connective
+Explanation: Bone is a specialized connective tissue with a mineralized matrix.
+----------------------------------------
+[DUHS_0309] (Biology -> Human Physiology)
+Q: ______ is a process of removal of metabolic waste produced during biochemical reactions in body.
+Options: Urea | Excretion | Removal | Osmoregulation
+Answer: Excretion
+Explanation: Excretion is the removal of metabolic wastes produced by biochemical reactions.
+----------------------------------------
+[DUHS_0311] (Biology -> Human Physiology)
+Q: The outer layer of human skin is made up of ______ tissue.
+Options: Epithelial | Connective | Muscular | Nervous
+Answer: Epithelial
+Explanation: The epidermis, the outer skin layer, is made of epithelial tissue.
+----------------------------------------
+[DUHS_0312] (Biology -> Human Physiology)
+Q: In human beings, arthritis affects ______.
+Options: Skull | Vertebrae | Joints | Vertebral disc
+Answer: Joints
+Explanation: Arthritis is inflammation of one or more joints.
+----------------------------------------
+[DUHS_0318] (Biology -> Human Physiology)
+Q: Increase level of calcium in urine is called ______.
+Options: Hypercalciuria | Urolithiasis | Hyperoxaluria | Hypertoncalium
+Answer: Hypercalciuria
+Explanation: Hypercalciuria means increased calcium excretion in urine.
+----------------------------------------
+[DUHS_0319] (Biology -> Human Physiology)
+Q: ______ hormone plays role in maintaining proper level of calcium in blood.
+Options: Cretinism | Thyroxin | Calcitonin | Oxytocin
+Answer: Calcitonin
+Explanation: Calcitonin lowers blood calcium levels and helps maintain calcium balance.
+----------------------------------------
+[DUHS_0323] (Biology -> Human Physiology)
+Q: The ______ is the largest gland in human body.
+Options: Bile | Pancreas | Pituitary | Liver
+Answer: Liver
+Explanation: The liver is the largest gland in the human body.
+----------------------------------------
+[DUHS_0324] (Biology -> Human Physiology)
+Q: In human beings, there are ______ pair of spinal nerves.
+Options: 12 | 25 | 22 | 31
+Answer: 31
+Explanation: Humans have 31 pairs of spinal nerves.
+----------------------------------------
+[DUHS_0360] (Biology -> Human Physiology)
+Q: The maintenance of the internal environment of the body is called?
+Options: Hematopoiesis | Homeostasis | Osmoregulation | Thermoregulation
+Answer: Homeostasis
+Explanation: Homeostasis is the maintenance of a stable internal environment.
+----------------------------------------
+[DUHS_0361] (Biology -> Human Physiology)
+Q: Which tissue connects bones with each other?
+Options: Ligament | Tendon | Sprain | None
+Answer: Ligament
+Explanation: Ligaments connect bone to bone, while tendons connect muscle to bone.
+----------------------------------------
+[DUHS_0362] (Biology -> Human Physiology)
+Q: They are non-striated and involuntary in action?
+Options: Smooth muscles | Skeletal muscles | Cardiac muscles | Both a and c
+Answer: Smooth muscles
+Explanation: Smooth muscles are non-striated and involuntary.
+----------------------------------------
+[DUHS_0363] (Biology -> Human Physiology)
+Q: Largest part of the brain is?
+Options: Cerebrum | Cerebellum | Medulla oblongata | Pons
+Answer: Cerebrum
+Explanation: The cerebrum is the largest part of the human brain.
+----------------------------------------
+[DUHS_0364] (Biology -> Human Physiology)
+Q: Which part of the brain is used in long-term memory?
+Options: Hypothalamus | Hippocampus | Mid brain | Hind brain
+Answer: Hippocampus
+Explanation: The hippocampus is important for memory consolidation, including long-term memory.
+----------------------------------------
+[DUHS_0365] (Biology -> Human Physiology)
+Q: Ovulation is caused by which hormone?
+Options: FSH | LH | ACTH | All
+Answer: LH
+Explanation: The LH surge triggers ovulation.
+----------------------------------------
+[DUHS_0366] (Biology -> Human Physiology)
+Q: Fertilization occurs in which part of the female reproductive organ?
+Options: Ovary | Oviduct | Cervix | Vagina
+Answer: Oviduct
+Explanation: Fertilization normally occurs in the fallopian tube/oviduct.
+----------------------------------------
+[DUHS_0389] (Biology -> Human Physiology)
+Q: Man is an example of?
+Options: Extracellular digestion | Intracellular digestion | Both a and b | None
+Answer: Extracellular digestion
+Explanation: Human digestion occurs mainly in the gastrointestinal tract, outside cells.
+----------------------------------------
+[DUHS_0391] (Biology -> Human Physiology)
+Q: Main cause of asthma is?
+Options: Hereditary disorder | Smoking | Animal fur | All of them
+Answer: All of them
+Explanation: Asthma may involve genetic predisposition and environmental triggers such as smoking and animal fur.
+----------------------------------------
+[DUHS_0392] (Biology -> Human Physiology)
+Q: Heart is made up of?
+Options: Cardiac muscles | Smooth muscles | Skeletal muscles | None
+Answer: Cardiac muscles
+Explanation: The heart wall is composed of cardiac muscle tissue.
+----------------------------------------
+[DUHS_0393] (Biology -> Human Physiology)
+Q: Which part of the heart contains oxygenated blood?
+Options: Left | Right | Lower | Upper
+Answer: Left
+Explanation: The left side of the heart contains oxygenated blood.
+----------------------------------------
+[DUHS_0429] (Biology -> Human Physiology)
+Q: Deficiency of vitamin C causes?
+Options: Beriberi | Scurvy | Blindness | Loss of appetite
+Answer: Scurvy
+Explanation: Vitamin C deficiency causes scurvy.
+----------------------------------------
+[DUHS_0430] (Biology -> Human Physiology)
+Q: Loss of appetite is due to deficiency of which vitamin?
+Options: D | B | C | E
+Answer: B
+Explanation: B-vitamin deficiency can cause loss of appetite.
+----------------------------------------
+[DUHS_0431] (Biology -> Human Physiology)
+Q: Rickets is caused by deficiency of which vitamin?
+Options: E | A | D | B
+Answer: D
+Explanation: Vitamin D deficiency causes rickets.
+----------------------------------------
+[DUHS_0447] (Biology -> Human Physiology)
+Q: What happens when milk is not digested?
+Options: Lactose intolerance | Diabetes | Cancer | Tuberculosis
+Answer: Lactose intolerance
+Explanation: Lactose intolerance results from deficiency of lactase, causing poor digestion of milk sugar.
+----------------------------------------
+[DUHS_0450] (Biology -> Human Physiology)
+Q: Where is chymotrypsin secreted?
+Options: Pancreas | Liver | Kidney | Stomach
+Answer: Pancreas
+Explanation: Chymotrypsin is a pancreatic protease secreted by the pancreas as chymotrypsinogen.
+----------------------------------------
+[DUHS_0451] (Biology -> Human Physiology)
+Q: Which GIT disorder is Anorexia Nervosa?
+Options: Anorexia Nervosa | Bulimia Nervosa | Gastroenteritis | Peptic Ulcer
+Answer: Anorexia Nervosa
+Explanation: Anorexia nervosa is an eating disorder; the option itself is the named disorder.
+----------------------------------------
+[DUHS_0452] (Biology -> Human Physiology)
+Q: Night blindness is caused by a deficiency of which vitamin?
+Options: Vitamin A | Vitamin B | Vitamin C | Vitamin D
+Answer: Vitamin A
+Explanation: Vitamin A is required for rhodopsin formation; deficiency causes night blindness.
+----------------------------------------
+[DUHS_0456] (Biology -> Human Physiology)
+Q: What is the best source of 80-90% of vitamin D?
+Options: Sunlight | Diet | Supplements | Fortified foods
+Answer: Sunlight
+Explanation: Most vitamin D is synthesized in skin after exposure to sunlight.
+----------------------------------------
+[DUHS_0457] (Biology -> Human Physiology)
+Q: What is a primary source of protein?
+Options: Carbohydrates | Fats | Nuts and legumes | Fruits and vegetables
+Answer: Nuts and legumes
+Explanation: Nuts and legumes are plant-based protein-rich foods.
+----------------------------------------
+[DUHS_0462] (Biology -> Human Physiology)
+Q: Extreme thinness of bones is due to:
+Options: Osteoporosis | Osteopenia | Rickets | Osteogenesis
+Answer: Osteoporosis
+Explanation: Osteoporosis is characterized by reduced bone mass and extreme bone thinning/fragility.
+----------------------------------------
+[DUHS_0464] (Biology -> Human Physiology)
+Q: Obesity is primarily caused by:
+Options: Large intake of calories | Sedentary lifestyle | Genetic factors | Hormonal imbalance
+Answer: Large intake of calories
+Explanation: Obesity primarily results from a positive energy balance due to excessive calorie intake.
+----------------------------------------
+[DUHS_0465] (Biology -> Human Physiology)
+Q: Pro-vitamins are:
+Options: Active vitamins | Inactive vitamins | Vitamin precursors | Vitamin antagonists
+Answer: Vitamin precursors
+Explanation: Provitamins are inactive precursors that the body converts into active vitamins.
+----------------------------------------
+[DUHS_0467] (Biology -> Human Physiology)
+Q: Which of the following have a separate ventricle and contain four chambers of the heart?
+Options: Fish | Amphibians | Reptiles | Mammals
+Answer: Mammals
+Explanation: Mammals have a four-chambered heart with two separate ventricles.
+----------------------------------------
+[DUHS_0470] (Biology -> Human Physiology)
+Q: Which vitamins are fat-soluble?
+Options: Vitamin A and K | Vitamin C and D | Vitamin B and E | Vitamin F and G
+Answer: Vitamin A and K
+Explanation: Vitamins A, D, E, and K are fat-soluble; option A correctly lists A and K.
+----------------------------------------
+[DUHS_0473] (Biology -> Human Physiology)
+Q: In process of inspiration ............ and ............ are involved.
+Options: Intercostal muscles...diaphragm | Deltoid muscles...diaphragm | Biceps and Triceps | None of above
+Answer: Intercostal muscles...diaphragm
+Explanation: Inspiration involves contraction of the diaphragm and external intercostal muscles.
+----------------------------------------
+[DUHS_0476] (Biology -> Human Physiology)
+Q: What is bilirubin?
+Options: Waste product of RBC | Protein in blood | Hormone in liver | Enzyme in stomach
+Answer: Waste product of RBC
+Explanation: Bilirubin is a yellow waste product formed from hemoglobin breakdown in red blood cells.
+----------------------------------------
+[DUHS_0497] (Biology -> Human Physiology)
+Q: Digestion of food is completed in?
+Options: Duodenum | Jejunum | Ileum | none of them
+Answer: Ileum
+Explanation: Most final digestion and absorption are completed in the ileum of the small intestine.
+----------------------------------------
+[DUHS_0498] (Biology -> Human Physiology)
+Q: Erythropoietin is a hormone used to produce RBCs. Erythropoietin is produced by?
+Options: Kidney | Liver | Stomach | Bones
+Answer: Kidney
+Explanation: Erythropoietin is mainly produced by the kidneys in response to hypoxia.
+----------------------------------------
+[DUHS_0499] (Biology -> Human Physiology)
+Q: Which of the following carries oxygenated blood from lungs to heart?
+Options: Pulmonary vein | Pulmonary artery | Superior vena cava | Inferior vena cava
+Answer: Pulmonary vein
+Explanation: Pulmonary veins carry oxygenated blood from the lungs to the left atrium.
+----------------------------------------
+[DUHS_0500] (Biology -> Human Physiology)
+Q: Which one of the following is the largest artery?
+Options: Aorta | Pulmonary artery | Umbilical artery | Both a and c
+Answer: Aorta
+Explanation: The aorta is the largest artery in the human body.
+----------------------------------------
+[DUHS_0502] (Biology -> Human Physiology)
+Q: Which one of the following is the sound-producing organ in human beings?
+Options: Larynx | Syrinx | Trachea | All of them
+Answer: Larynx
+Explanation: The larynx contains the vocal cords and is the sound-producing organ in humans.
+----------------------------------------
+[DUHS_0503] (Biology -> Human Physiology)
+Q: Which of the following is not the function of the liver?
+Options: Detoxification | Thermoregulation | Storage | All are functions of liver
+Answer: All are functions of liver
+Explanation: The liver performs detoxification, storage, and contributes to thermoregulation; all listed are liver functions.
+----------------------------------------
+[DUHS_0504] (Biology -> Human Physiology)
+Q: Ball and socket joint is present at?
+Options: Hip | Shoulders | Both a and b | Elbow
+Answer: Both a and b
+Explanation: Ball-and-socket joints occur at the hip and shoulder.
+----------------------------------------
+[DUHS_0505] (Biology -> Human Physiology)
+Q: The stationary point of muscle is?
+Options: Origin | Insertion | Belly | none of them
+Answer: Origin
+Explanation: The origin is the fixed or stationary attachment of a muscle.
+----------------------------------------
+[DUHS_0506] (Biology -> Human Physiology)
+Q: Which of the following connects muscles and bones to each other?
+Options: Tendon | Ligament | Belly | Cartilage
+Answer: Tendon
+Explanation: Tendons attach muscle to bone; ligaments attach bone to bone.
+----------------------------------------
+[DUHS_0508] (Biology -> Human Physiology)
+Q: Estrogen has negative feedback on?
+Options: Follicle stimulating hormone | Luteinizing hormone | Progesterone hormone | none of them
+Answer: Follicle stimulating hormone
+Explanation: Estrogen exerts negative feedback on FSH secretion during the menstrual cycle.
+----------------------------------------
+[DUHS_0509] (Biology -> Human Physiology)
+Q: Which hormone is primarily secreted by the corpus luteum?
+Options: Progesterone | Estrogen | Follicle stimulating hormone | All of them
+Answer: Progesterone
+Explanation: The corpus luteum primarily secretes progesterone to support the endometrium.
+----------------------------------------
+[DUHS_0511] (Biology -> Human Physiology)
+Q: Labor contractions are caused by?
+Options: Oxytocin | Progesterone | Prolactin | All of them
+Answer: Oxytocin
+Explanation: Oxytocin stimulates uterine smooth muscle contractions during labor.
+----------------------------------------
+[DUHS_0512] (Biology -> Human Physiology)
+Q: Milk is produced by ____ in females after birth of baby?
+Options: Oxytocin | Prolactin | Progesterone | none of them
+Answer: Prolactin
+Explanation: Prolactin stimulates mammary glands to produce milk.
+----------------------------------------
+[DUHS_0513] (Biology -> Human Physiology)
+Q: ____ has a seat of all conscious activities?
+Options: Cerebellum | Cerebrum | Medulla oblongata | Spinal cord
+Answer: Cerebrum
+Explanation: The cerebrum is responsible for conscious thought, sensation, and voluntary activity.
+----------------------------------------
+[DUHS_0514] (Biology -> Human Physiology)
+Q: Largest part of brain is?
+Options: Telencephalon | Diencephalon | Cerebrum | Spinal cord
+Answer: Cerebrum
+Explanation: The cerebrum is the largest part of the human brain.
+----------------------------------------
+[DUHS_0515] (Biology -> Human Physiology)
+Q: Which part of the brain controls breathing?
+Options: Medulla oblongata | Spinal cord | Cerebrum | Hippocampus
+Answer: Medulla oblongata
+Explanation: The medulla oblongata contains respiratory centers controlling breathing.
+----------------------------------------
+[DUHS_0516] (Biology -> Human Physiology)
+Q: It contains deoxygenated blood?
+Options: Artery | Vein | Capillary | none of them
+Answer: Vein
+Explanation: Most veins carry deoxygenated blood toward the heart, except pulmonary veins.
+----------------------------------------
+[DUHS_0517] (Biology -> Human Physiology)
+Q: Parathyroid gland has negative feedback on?
+Options: Calcitonin | Pineal gland | Gonads | none of them
+Answer: Calcitonin
+Explanation: Parathyroid hormone and calcitonin have antagonistic roles in calcium homeostasis.
+----------------------------------------
+[DUHS_0518] (Biology -> Human Physiology)
+Q: pH of saliva is approximately?
+Options: 6.8 | 2.8 | 3.8 | 4.2
+Answer: 6.8
+Explanation: Saliva is normally slightly acidic to neutral, around pH 6.8.
+----------------------------------------
+[DUHS_0519] (Biology -> Human Physiology)
+Q: Inactive pepsinogen is converted into active pepsin by?
+Options: HCl | Chymotrypsin | Enterokinase | none of them
+Answer: HCl
+Explanation: Gastric HCl converts pepsinogen into active pepsin.
+----------------------------------------
+[DUHS_0520] (Biology -> Human Physiology)
+Q: Main function of stomach is?
+Options: To store food | Helps in mechanical digestion | Helps in chemical digestion | All of them
+Answer: All of them
+Explanation: The stomach stores food and contributes to both mechanical and chemical digestion.
+----------------------------------------
+[DUHS_0521] (Biology -> Human Physiology)
+Q: Insulin has negative feedback on?
+Options: Glucagon | Glycogen | Glycolysis | none of them
+Answer: Glucagon
+Explanation: Insulin inhibits glucagon secretion from pancreatic alpha cells.
+----------------------------------------
+[DUHS_0522] (Biology -> Human Physiology)
+Q: Insulin is produced by?
+Options: Alpha cells of pancreas | Beta cells of pancreas | Both a and b | none of them
+Answer: Beta cells of pancreas
+Explanation: Insulin is secreted by beta cells of the pancreatic islets.
+----------------------------------------
+[DUHS_0572] (Biology -> Human Physiology)
+Q: In human body A, B, AB and O are the groups of:
+Options: Bones | Blood | Muscles | Fingers
+Answer: Blood
+Explanation: A, B, AB, and O are the main ABO blood groups.
+----------------------------------------
+[DUHS_0573] (Biology -> Human Physiology)
+Q: The tubes that carry blood back to the heart are called:
+Options: Veins | Arteries | Aorta | Vena cava
+Answer: Veins
+Explanation: Veins return blood toward the heart; the vena cava is a large vein but the general term is veins.
+----------------------------------------
+[DUHS_0574] (Biology -> Human Physiology)
+Q: The largest organ of human body is:
+Options: Liver | Lung | Skin | Heart
+Answer: Skin
+Explanation: The skin is the largest organ of the human body.
+----------------------------------------
+[DUHS_0583] (Biology -> Human Physiology)
+Q: Typhoid is a disease of:
+Options: Kidney | Lungs | Liver | Intestine
+Answer: Intestine
+Explanation: Typhoid fever primarily affects the intestinal tract.
+----------------------------------------
+[DUHS_0592] (Biology -> Human Physiology)
+Q: Which of the following is known as the gland of emergency?
+Options: Parathyroid gland | Thyroid gland | Pancreas | Adrenal gland
+Answer: Adrenal gland
+Explanation: The adrenal gland releases emergency hormones such as adrenaline.
+----------------------------------------
+[DUHS_0593] (Biology -> Human Physiology)
+Q: Alveoli are found in the ______ system:
+Options: Digestive system | Nervous system | Respiratory system | Circulatory system
+Answer: Respiratory system
+Explanation: Alveoli are tiny air sacs in the respiratory system.
+----------------------------------------
+[DUHS_0628] (Biology -> Human Physiology)
+Q: What is the formula/abbreviation for hemoglobin?
+Options: A) Hb (Hemoglobin) | B) Hgb | C) Hm | D) He
+Answer: A) Hb (Hemoglobin)
+Explanation: Hb is the standard biochemical abbreviation for hemoglobin, the iron-containing oxygen-transport protein in red blood cells.
+----------------------------------------
+[DUHS_0633] (Biology -> Human Physiology)
+Q: Where is the haemocoel found?
+Options: A) Cockroach | B) Human | C) Plant | D) Bacteria
+Answer: A) Cockroach
+Explanation: Arthropods like cockroaches possess an open circulatory system where blood flows through a body cavity called the haemocoel.
+----------------------------------------
+[DUHS_0634] (Biology -> Human Physiology)
+Q: What condition occurs when milk sugar is not properly digested due to enzyme deficiency?
+Options: A) Lactose intolerance | B) Galactosemia | C) Celiac disease | D) Tuberculosis
+Answer: A) Lactose intolerance
+Explanation: Lactose intolerance is caused by a deficiency of the enzyme lactase, which breaks down lactose in milk.
+----------------------------------------
+[DUHS_0637] (Biology -> Human Physiology)
+Q: Where is chymotrypsin secreted?
+Options: A) Pancreas | B) Liver | C) Kidney | D) Stomach
+Answer: A) Pancreas
+Explanation: Chymotrypsin is a digestive enzyme secreted by the pancreas in an inactive form (chymotrypsinogen) into the small intestine.
+----------------------------------------
+[DUHS_0638] (Biology -> Human Physiology)
+Q: Which eating disorder is characterized by self-starvation and excessive weight loss?
+Options: A) Anorexia Nervosa | B) Bulimia Nervosa | C) Gastroenteritis | D) Peptic Ulcer
+Answer: A) Anorexia Nervosa
+Explanation: Anorexia nervosa is a psychological gastrointestinal/eating disorder characterized by an abnormally low body weight and intense fear of gaining weight.
+----------------------------------------
+[DUHS_0641] (Biology -> Human Physiology)
+Q: Where is glycogen primarily stored in the human body?
+Options: A) Liver | B) Muscles | C) Brain | D) Kidneys
+Answer: A) Liver
+Explanation: Glycogen is primarily stored in the liver and skeletal muscles as a secondary energy storage form.
+----------------------------------------
+[DUHS_0649] (Biology -> Human Physiology)
+Q: Extreme thinness and brittleness of bones is due to:
+Options: A) Osteoporosis | B) Osteopenia | C) Rickets | D) Osteogenesis
+Answer: A) Osteoporosis
+Explanation: Osteoporosis is a systemic skeletal disease characterized by low bone mass and micro-architectural deterioration of bone tissue.
+----------------------------------------
+[DUHS_0651] (Biology -> Human Physiology)
+Q: Obesity is primarily caused by:
+Options: A) Large intake of calories | B) Sedentary lifestyle | C) Genetic factors | D) All of the above
+Answer: A) Large intake of calories
+Explanation: Obesity primarily results from an energy imbalance where calorie intake exceeds calorie expenditure.
+----------------------------------------
+[DUHS_0654] (Biology -> Human Physiology)
+Q: Which of the following groups have a separated ventricle and contain a four-chambered heart?
+Options: A) Fish | B) Amphibians | C) Reptiles | D) Mammals
+Answer: D) Mammals
+Explanation: Mammals (and birds) possess a completely divided four-chambered heart with two atria and two ventricles.
+----------------------------------------
+[DUHS_0656] (Biology -> Human Physiology)
+Q: What is hibernation?
+Options: A) State of dormancy during winter | B) State of increased metabolic activity | C) State of reduced water intake | D) State of increased body temperature
+Answer: A) State of dormancy during winter
+Explanation: Hibernation is a state of metabolic depression and dormancy in animals during winter.
+----------------------------------------
+[DUHS_0660] (Biology -> Human Physiology)
+Q: In the process of inspiration, which muscles are primarily involved?
+Options: A) Intercostal muscles and diaphragm | B) Deltoid muscles and diaphragm | C) Biceps and triceps | D) Abdominal muscles only
+Answer: A) Intercostal muscles and diaphragm
+Explanation: Inspiration is active and involves the contraction of the diaphragm and external intercostal muscles.
+----------------------------------------
+[DUHS_0663] (Biology -> Human Physiology)
+Q: What is bilirubin?
+Options: A) Waste product of RBC breakdown | B) Protein in blood plasma | C) Respiratory pigment | D) Hormone in liver
+Answer: A) Waste product of RBC breakdown
+Explanation: Bilirubin is a yellowish compound formed in the liver from the breakdown of hemoglobin when red blood cells are destroyed.
+----------------------------------------
+[DUHS_0670] (Biology -> Human Physiology)
+Q: What is the body temperature of a normal man?
+Options: 81.1°C | 36.9°C | 98.6°C | 21.7°C
+Answer: 36.9°C
+Explanation: Normal human core body temperature is approximately 36.9°C (about 98.6°F).
+----------------------------------------
+[DUHS_0671] (Biology -> Human Physiology)
+Q: Which of the following helps in clotting of blood?
+Options: Vitamin B1 | Vitamin B2 | Vitamin D | Vitamin K
+Answer: Vitamin K
+Explanation: Vitamin K is essential for the synthesis of several clotting factors in the liver.
+----------------------------------------
+[DUHS_0672] (Biology -> Human Physiology)
+Q: Total volume of blood in a normal adult human being is
+Options: 5-6 liters | 3-4 liters | 8-10 liters | 10-12 liters
+Answer: 5-6 liters
+Explanation: An average adult has about 5 to 6 liters of blood.
+----------------------------------------
+[DUHS_0673] (Biology -> Human Physiology)
+Q: Red blood corpuscles are formed in the
+Options: Liver | Bone marrow | Kidneys | Heart
+Answer: Bone marrow
+Explanation: Red blood cells are produced in the red bone marrow through erythropoiesis.
+----------------------------------------
+[DUHS_0674] (Biology -> Human Physiology)
+Q: How many bones are there in an adult human being?
+Options: 210 | 260 | 206 | 300
+Answer: 206
+Explanation: The adult human skeleton typically contains 206 bones.
+----------------------------------------
+[DUHS_0675] (Biology -> Human Physiology)
+Q: The pancreas secretes
+Options: Insulin | Bile juice | Peptic juice | None of these
+Answer: Insulin
+Explanation: The endocrine pancreas secretes insulin from beta cells of the islets of Langerhans.
+----------------------------------------
+[DUHS_0676] (Biology -> Human Physiology)
+Q: Tibia is a bone found in the
+Options: Skull | Arm | Leg | Face
+Answer: Leg
+Explanation: The tibia is the shinbone and is located in the leg.
+----------------------------------------
+[DUHS_0677] (Biology -> Human Physiology)
+Q: The largest part of the human brain is the
+Options: Medulla oblongata | Cerebellum | Cerebrum | None of these
+Answer: Cerebrum
+Explanation: The cerebrum is the largest region of the human brain.
+----------------------------------------
+[DUHS_0678] (Biology -> Human Physiology)
+Q: What is the main component of bones and teeth?
+Options: Calcium carbonate | Calcium phosphate | Calcium sulphate | Calcium nitrate
+Answer: Calcium phosphate
+Explanation: Bones and teeth are mainly composed of calcium phosphate in the form of hydroxyapatite.
+----------------------------------------
+[DUHS_0679] (Biology -> Human Physiology)
+Q: The main constituent of hemoglobin is
+Options: Chlorine | Iron | Calcium | None of these
+Answer: Iron
+Explanation: Hemoglobin contains iron in its heme group, which allows oxygen binding.
+----------------------------------------
+[DUHS_0680] (Biology -> Human Physiology)
+Q: The main function of the kidney is
+Options: To control blood pressure | To control body temperature | To remove waste product from the body | To regulate blood glucose
+Answer: To remove waste product from the body
+Explanation: The kidneys filter blood and remove metabolic waste products such as urea.
+----------------------------------------
+[DUHS_0681] (Biology -> Human Physiology)
+Q: The function of hemoglobin is
+Options: Transportation of oxygen | Destruction of bacteria | Prevention of anemia | Utilization of energy
+Answer: Transportation of oxygen
+Explanation: Hemoglobin binds oxygen in the lungs and transports it to tissues.
+----------------------------------------
+[DUHS_0682] (Biology -> Human Physiology)
+Q: Which of the following glands secrete tears?
+Options: Lachrymal | Pituitary | Thyroid | Pancreas
+Answer: Lachrymal
+Explanation: Lachrymal glands secrete tears to lubricate and protect the eyes.
+----------------------------------------
+[DUHS_0683] (Biology -> Human Physiology)
+Q: Which is the largest gland in the human body?
+Options: Thyroid | Liver | Pancreas | None of these
+Answer: Liver
+Explanation: The liver is the largest gland in the human body.
+----------------------------------------
+[DUHS_0684] (Biology -> Human Physiology)
+Q: Which is the largest organ in the human body?
+Options: Liver | Heart | Skin | Kidney
+Answer: Skin
+Explanation: The skin is the largest organ by surface area and weight.
+----------------------------------------
+[DUHS_0685] (Biology -> Human Physiology)
+Q: A person of which of the following blood groups is called a universal donor?
+Options: O | AB | A | B
+Answer: O
+Explanation: O-negative blood is commonly called the universal donor because it lacks A, B, and Rh antigens.
+----------------------------------------
+[DUHS_0686] (Biology -> Human Physiology)
+Q: Which gland in the human body is called the master gland?
+Options: Pancreas | Thyroid | Pituitary | Adrenal gland
+Answer: Pituitary
+Explanation: The pituitary gland controls many other endocrine glands and is called the master gland.
+----------------------------------------
+[DUHS_0687] (Biology -> Human Physiology)
+Q: How many bones are there in a newly born infant?
+Options: 206 | 230 | 280 | 300
+Answer: 300
+Explanation: A newborn has about 300 bones, many of which fuse later to form the adult count of 206.
+----------------------------------------
+[DUHS_0690] (Biology -> Human Physiology)
+Q: The average heartbeat per minute in a normal man is
+Options: 50 | 70 | 80 | 100
+Answer: 70
+Explanation: A normal adult resting heart rate is typically about 60-100 beats per minute, with 70 as the average option.
+----------------------------------------
+[DUHS_0691] (Biology -> Human Physiology)
+Q: A person with which of the following blood groups can receive blood of any group?
+Options: A | AB | B | O
+Answer: AB
+Explanation: AB-positive individuals are universal recipients because they have both A and B antigens and usually Rh antigen.
+----------------------------------------
+[DUHS_0694] (Biology -> Human Physiology)
+Q: Medulla oblongata is a part of human
+Options: Heart | Brain | Liver | Sex organ
+Answer: Brain
+Explanation: The medulla oblongata is the lower part of the brainstem and controls vital autonomic functions.
+----------------------------------------
+[DUHS_0695] (Biology -> Human Physiology)
+Q: Myopia is a disease connected with
+Options: Ears | Eyes | Lungs | Brain
+Answer: Eyes
+Explanation: Myopia, or short-sightedness, is a refractive error of the eye.
+----------------------------------------
+[DUHS_0696] (Biology -> Human Physiology)
+Q: Leukemia is a disease of the
+Options: Lungs | Blood | Skin | Nerves
+Answer: Blood
+Explanation: Leukemia is a cancer of blood-forming tissues, especially bone marrow and blood cells.
+----------------------------------------
+[DUHS_0697] (Biology -> Human Physiology)
+Q: Short-sightedness can be corrected by using
+Options: Convex lens | Concave lens | Convex-concave lens | Concave-convex lens
+Answer: Concave lens
+Explanation: Myopia is corrected with a concave (diverging) lens that moves the image back onto the retina.
+----------------------------------------
+[DUHS_0698] (Biology -> Human Physiology)
+Q: Trachoma is a disease of the
+Options: Liver | Eyes | Lungs | Kidneys
+Answer: Eyes
+Explanation: Trachoma is an infectious eye disease caused by Chlamydia trachomatis.
+----------------------------------------
+[DUHS_0701] (Biology -> Human Physiology)
+Q: Pyrrhea is a disease of the
+Options: Nose | Gums | Heart | Lungs
+Answer: Gums
+Explanation: Pyorrhea is an inflammatory disease affecting the gums and periodontal tissues.
+----------------------------------------
+[DUHS_0702] (Biology -> Human Physiology)
+Q: Lack of what causes diabetes?
+Options: Sugar | Insulin | Calcium | Sodium
+Answer: Insulin
+Explanation: Diabetes mellitus is caused by insufficient insulin action, often due to reduced insulin secretion or resistance.
+----------------------------------------
+[DUHS_0760] (Biology -> Human Physiology)
+Q: What are micronutrients also known as?
+Options: Hidden hunger | Irreversible damage | Building block of brain | Essential nutrients
+Answer: Hidden hunger
+Explanation: Micronutrient deficiency is commonly referred to as hidden hunger.
+----------------------------------------
+[DUHS_0762] (Biology -> Human Physiology)
+Q: What should individuals with high blood pressure reduce?
+Options: Sodium | Potassium | Calcium | Magnesium
+Answer: Sodium
+Explanation: Reducing sodium intake helps control high blood pressure.
+----------------------------------------
+[DUHS_0763] (Biology -> Human Physiology)
+Q: Which vitamin, in excess, harms bones?
+Options: Vitamin A | Vitamin B | Vitamin C | Vitamin D
+Answer: Vitamin D
+Explanation: Excess vitamin D can disturb calcium balance and harm bones.
+----------------------------------------
+[DUHS_0765] (Biology -> Human Physiology)
+Q: What should half of your diet consist of?
+Options: Grains and vegetables | Fruits and milk | Milk and cheese | Fats and sugars
+Answer: Grains and vegetables
+Explanation: The answer key identifies grains and vegetables as half of the diet.
+----------------------------------------
+[DUHS_0766] (Biology -> Human Physiology)
+Q: Which food group provides energy?
+Options: Meat group | Fats, oils, and sweets | Breads and cereals | Milk and cheese
+Answer: Breads and cereals
+Explanation: Breads and cereals are carbohydrate-rich energy foods.
+----------------------------------------
+[DUHS_0769] (Biology -> Human Physiology)
+Q: Which vitamin requires daily intake?
+Options: Vitamin D | Vitamin C | Vitamin K | Vitamin A
+Answer: Vitamin C
+Explanation: Vitamin C is water-soluble and requires regular daily intake.
+----------------------------------------
+[DUHS_0770] (Biology -> Human Physiology)
+Q: What is Sweetex's energy content?
+Options: 5 calories | 10 calories | 100 calories | 0 calories
+Answer: 0 calories
+Explanation: According to the key, Sweetex has negligible/0 calories.
+----------------------------------------
+[DUHS_0771] (Biology -> Human Physiology)
+Q: Which food is rich in iron?
+Options: Rice | Apple | Pulses | Orange
+Answer: Pulses
+Explanation: Pulses are a good dietary source of iron.
+----------------------------------------
+[DUHS_0772] (Biology -> Human Physiology)
+Q: Which food constituent is not digested?
+Options: Vitamins | Minerals | Proteins | Fiber
+Answer: Fiber
+Explanation: Dietary fiber is largely indigestible in the human gut.
+----------------------------------------
+[DUHS_0773] (Biology -> Human Physiology)
+Q: Why do we need vitamins and minerals?
+Options: They provide energy | They aid metabolic reactions | They insulate organs | They regulate body temperature
+Answer: They aid metabolic reactions
+Explanation: Vitamins and minerals act as cofactors and aid metabolic reactions.
+----------------------------------------
+[DUHS_0775] (Biology -> Human Physiology)
+Q: What are fruits and vegetables good sources of?
+Options: Protein | Vitamins and minerals | Unsaturated fats | Scallion
+Answer: Vitamins and minerals
+Explanation: Fruits and vegetables are rich sources of vitamins and minerals.
+----------------------------------------
+[DUHS_0777] (Biology -> Human Physiology)
+Q: What is necessary for vitamin B12 absorption?
+Options: Intrinsic factor | Extrinsic factor | Folic acid | Both A and C
+Answer: Intrinsic factor
+Explanation: Intrinsic factor is required for vitamin B12 absorption.
+----------------------------------------
+[DUHS_0778] (Biology -> Human Physiology)
+Q: Which food has the highest vitamin C levels?
+Options: Parsley | Broccoli | Black currants | Orange juice
+Answer: Black currants
+Explanation: According to the key, black currants have the highest vitamin C levels.
+----------------------------------------
+[DUHS_0779] (Biology -> Human Physiology)
+Q: Which vitamin deficiency causes Beriberi?
+Options: Vitamin B1 | Vitamin B2 | Vitamin B6 | Vitamin B12
+Answer: Vitamin B1
+Explanation: Beriberi is caused by thiamine, or vitamin B1, deficiency.
+----------------------------------------
+[DUHS_0780] (Biology -> Human Physiology)
+Q: Which vitamin serves as a hormone precursor?
+Options: Vitamin A | Vitamin C | Vitamin D | Vitamin K
+Answer: Vitamin D
+Explanation: Vitamin D is a precursor of the hormone calcitriol.
+----------------------------------------
+[DUHS_0781] (Biology -> Human Physiology)
+Q: What is the total food consumed called?
+Options: Food | Diet | Nutrition | Both A and B
+Answer: Diet
+Explanation: Diet refers to the total food consumed by an individual.
+----------------------------------------
+[DUHS_0782] (Biology -> Human Physiology)
+Q: What is nutrient imbalance referred to as?
+Options: Wasting | Over-nutrition | Malnutrition | Under-nutrition | Both B and D
+Answer: Malnutrition
+Explanation: Malnutrition is the general term for nutrient imbalance.
+----------------------------------------
+[DUHS_0792] (Biology -> Human Physiology)
+Q: Which vitamin is essential for blood clotting?
+Options: Vitamin A | Vitamin C | Vitamin D | Vitamin K
+Answer: Vitamin K
+Explanation: Vitamin K is required for synthesis of clotting factors.
+----------------------------------------
+[DUHS_0793] (Biology -> Human Physiology)
+Q: Which type of tissue covers body surfaces and lines body cavities?
+Options: Muscle tissue | Nervous tissue | Epithelial tissue | Connective tissue
+Answer: Epithelial tissue
+Explanation: Epithelium covers and lines surfaces and cavities.
+----------------------------------------
+[DUHS_0794] (Biology -> Human Physiology)
+Q: The most abundant type of tissue in the human body is:
+Options: Nervous tissue | Muscle tissue | Epithelial tissue | Connective tissue
+Answer: Connective tissue
+Explanation: Connective tissue is the most abundant and widespread tissue type.
+----------------------------------------
+[DUHS_0795] (Biology -> Human Physiology)
+Q: The outer layer of the skin is called the:
+Options: Dermis | Hypodermis | Epidermis | Subcutaneous layer
+Answer: Epidermis
+Explanation: The epidermis is the superficial epithelial layer of skin.
+----------------------------------------
+[DUHS_0796] (Biology -> Human Physiology)
+Q: Sweat glands are an example of which type of gland?
+Options: Endocrine gland | Exocrine gland | Sebaceous gland | Mucous gland
+Answer: Exocrine gland
+Explanation: Sweat glands secrete through ducts to the skin surface.
+----------------------------------------
+[DUHS_0797] (Biology -> Human Physiology)
+Q: Which connective tissue stores fat for insulation and energy?
+Options: Bone | Blood | Adipose tissue | Cartilage
+Answer: Adipose tissue
+Explanation: Adipose tissue stores fat for energy and insulation.
+----------------------------------------
+[DUHS_0798] (Biology -> Human Physiology)
+Q: The protein that gives skin its strength and waterproofing is:
+Options: Melanin | Keratin | Collagen | Elastin
+Answer: Keratin
+Explanation: Keratin strengthens and waterproofs the epidermis.
+----------------------------------------
+[DUHS_0799] (Biology -> Human Physiology)
+Q: Which type of muscle tissue is under voluntary control?
+Options: Skeletal muscle | Cardiac muscle | Smooth muscle | Both a and b
+Answer: Skeletal muscle
+Explanation: Skeletal muscle is voluntarily controlled via somatic motor neurons.
+----------------------------------------
+[DUHS_0800] (Biology -> Human Physiology)
+Q: The pigment responsible for skin color is:
+Options: Keratin | Hemoglobin | Melanin | Carotene
+Answer: Melanin
+Explanation: Melanin is the main pigment determining skin color.
+----------------------------------------
+[DUHS_0801] (Biology -> Human Physiology)
+Q: Which type of epithelial tissue is found in the lining of the urinary bladder?
+Options: Simple squamous | Stratified squamous | Transitional epithelium | Simple columnar
+Answer: Transitional epithelium
+Explanation: Transitional epithelium stretches in the urinary bladder.
+----------------------------------------
+[DUHS_0802] (Biology -> Human Physiology)
+Q: Bone is a type of:
+Options: Epithelial tissue | Muscle tissue | Nervous tissue | Connective tissue
+Answer: Connective tissue
+Explanation: Bone is a specialized connective tissue with mineralized matrix.
+----------------------------------------
+[DUHS_0803] (Biology -> Human Physiology)
+Q: The total number of bones in the adult human skeleton is approximately:
+Options: 106 | 206 | 306 | 406
+Answer: 206
+Explanation: The adult human skeleton typically has 206 bones.
+----------------------------------------
+[DUHS_0804] (Biology -> Human Physiology)
+Q: The shaft of a long bone is called the:
+Options: Epiphysis | Diaphysis | Metaphysis | Periosteum
+Answer: Diaphysis
+Explanation: The diaphysis is the long central shaft of a long bone.
+----------------------------------------
+[DUHS_0805] (Biology -> Human Physiology)
+Q: The vertebrae are part of which division of the skeleton?
+Options: Appendicular skeleton | Axial skeleton | Thoracic skeleton | Pelvic skeleton
+Answer: Axial skeleton
+Explanation: Vertebrae form part of the axial skeleton.
+----------------------------------------
+[DUHS_0806] (Biology -> Human Physiology)
+Q: The point where two or more bones meet is called a(n):
+Options: Ligament | Tendon | Joint | Cartilage
+Answer: Joint
+Explanation: A joint is an articulation between bones.
+----------------------------------------
+[DUHS_0807] (Biology -> Human Physiology)
+Q: Which of these is a function of the skeletal system?
+Options: Support and protection | Movement | Blood cell production | All of the above
+Answer: All of the above
+Explanation: The skeleton supports, protects, enables movement, and produces blood cells.
+----------------------------------------
+[DUHS_0808] (Biology -> Human Physiology)
+Q: Red blood cells are produced in the:
+Options: Yellow bone marrow | Red bone marrow | Periosteum | Cartilage
+Answer: Red bone marrow
+Explanation: Red bone marrow is the site of hematopoiesis.
+----------------------------------------
+[DUHS_0809] (Biology -> Human Physiology)
+Q: The cranium protects the:
+Options: Heart | Lungs | Brain | Spinal cord
+Answer: Brain
+Explanation: The cranial bones enclose and protect the brain.
+----------------------------------------
+[DUHS_0810] (Biology -> Human Physiology)
+Q: Which of the following is a freely movable joint?
+Options: Suture | Symphysis | Synovial joint | Gomphosis
+Answer: Synovial joint
+Explanation: Synovial joints are freely movable diarthroses.
+----------------------------------------
+[DUHS_0811] (Biology -> Human Physiology)
+Q: The collar bone is known as the:
+Options: Scapula | Sternum | Clavicle | Humerus
+Answer: Clavicle
+Explanation: The clavicle is the collar bone.
+----------------------------------------
+[DUHS_0812] (Biology -> Human Physiology)
+Q: A condition characterized by a decrease in bone density is:
+Options: Arthritis | Osteoporosis | Scoliosis | Rickets
+Answer: Osteoporosis
+Explanation: Osteoporosis is loss of bone mass and density.
+----------------------------------------
+[DUHS_0813] (Biology -> Human Physiology)
+Q: The functional unit of a muscle fiber is the:
+Options: Myofibril | Sarcomere | Sarcolemma | Sarcoplasm
+Answer: Sarcomere
+Explanation: The sarcomere is the contractile unit of a muscle fiber.
+----------------------------------------
+[DUHS_0814] (Biology -> Human Physiology)
+Q: Which protein is primarily found in thick filaments?
+Options: Actin | Myosin | Troponin | Tropomyosin
+Answer: Myosin
+Explanation: Thick filaments are made mainly of myosin.
+----------------------------------------
+[DUHS_0815] (Biology -> Human Physiology)
+Q: The neurotransmitter released at the neuromuscular junction is:
+Options: Dopamine | Acetylcholine | Serotonin | GABA
+Answer: Acetylcholine
+Explanation: Acetylcholine triggers muscle fiber depolarization at the NMJ.
+----------------------------------------
+[DUHS_0816] (Biology -> Human Physiology)
+Q: The state of partial contraction in a muscle is known as:
+Options: Fatigue | Tetany | Muscle tone | Summation
+Answer: Muscle tone
+Explanation: Muscle tone is sustained partial contraction at rest.
+----------------------------------------
+[DUHS_0817] (Biology -> Human Physiology)
+Q: Which type of muscle is found in the walls of blood vessels?
+Options: Skeletal muscle | Cardiac muscle | Smooth muscle | Voluntary muscle
+Answer: Smooth muscle
+Explanation: Blood vessel walls contain involuntary smooth muscle.
+----------------------------------------
+[DUHS_0818] (Biology -> Human Physiology)
+Q: The basic structural and functional unit of the nervous system is the:
+Options: Nephron | Neuron | Neuroglia | Nerve
+Answer: Neuron
+Explanation: The neuron is the functional cell of the nervous system.
+----------------------------------------
+[DUHS_0819] (Biology -> Human Physiology)
+Q: The part of the neuron that receives impulses is the:
+Options: Axon | Cell body | Dendrite | Myelin sheath
+Answer: Dendrite
+Explanation: Dendrites receive signals toward the cell body.
+----------------------------------------
+[DUHS_0820] (Biology -> Human Physiology)
+Q: The gap between two neurons is called a:
+Options: Node of Ranvier | Synapse | Ganglion | Nucleus
+Answer: Synapse
+Explanation: A synapse is the junction between neurons.
+----------------------------------------
+[DUHS_0821] (Biology -> Human Physiology)
+Q: The part of the brain responsible for coordinating voluntary movements is the:
+Options: Cerebrum | Cerebellum | Medulla oblongata | Thalamus
+Answer: Cerebellum
+Explanation: The cerebellum coordinates voluntary movement and balance.
+----------------------------------------
+[DUHS_0822] (Biology -> Human Physiology)
+Q: The fight or flight response is primarily associated with the:
+Options: Central nervous system | Somatic nervous system | Sympathetic nervous system | Parasympathetic nervous system
+Answer: Sympathetic nervous system
+Explanation: The sympathetic division mediates fight or flight.
+----------------------------------------
+[DUHS_0823] (Biology -> Human Physiology)
+Q: The medulla oblongata controls vital functions such as:
+Options: Breathing, heart rate, and blood pressure | Reasoning and memory | Vision and hearing | Voluntary movement
+Answer: Breathing, heart rate, and blood pressure
+Explanation: The medulla contains vital autonomic centers.
+----------------------------------------
+[DUHS_0824] (Biology -> Human Physiology)
+Q: Cerebrospinal fluid (CSF) is found in the:
+Options: Ventricles of the brain | Central canal of the spinal cord | Subarachnoid space | All of the above
+Answer: All of the above
+Explanation: CSF fills brain ventricles, the central canal, and subarachnoid space.
+----------------------------------------
+[DUHS_0825] (Biology -> Human Physiology)
+Q: A bundle of axons in the peripheral nervous system is called a:
+Options: Tract | Nerve | Nucleus | Ganglion
+Answer: Nerve
+Explanation: A nerve is a bundle of axons in the PNS.
+----------------------------------------
+[DUHS_0826] (Biology -> Human Physiology)
+Q: Which lobe of the cerebrum is primarily responsible for vision?
+Options: Frontal lobe | Parietal lobe | Temporal lobe | Occipital lobe
+Answer: Occipital lobe
+Explanation: The occipital lobe contains the primary visual cortex.
+----------------------------------------
+[DUHS_0827] (Biology -> Human Physiology)
+Q: The resting potential of a neuron is primarily maintained by:
+Options: The sodium-potassium pump | The calcium pump | Diffusion of chloride ions | Action potentials
+Answer: The sodium-potassium pump
+Explanation: The Na+/K+ pump maintains resting ion gradients and potential.
+----------------------------------------
+[DUHS_0828] (Biology -> Human Physiology)
+Q: Chemical messengers secreted by endocrine glands are called:
+Options: Enzymes | Hormones | Neurotransmitters | Antigens
+Answer: Hormones
+Explanation: Hormones are endocrine chemical messengers.
+----------------------------------------
+[DUHS_0829] (Biology -> Human Physiology)
+Q: Which gland is known as the master gland?
+Options: Thyroid gland | Adrenal gland | Pituitary gland | Pancreas
+Answer: Pituitary gland
+Explanation: The pituitary controls many other endocrine glands.
+----------------------------------------
+[DUHS_0830] (Biology -> Human Physiology)
+Q: Insulin is produced by the:
+Options: Liver | Pancreas | Adrenal gland | Thyroid gland
+Answer: Pancreas
+Explanation: Pancreatic beta cells secrete insulin.
+----------------------------------------
+[DUHS_0831] (Biology -> Human Physiology)
+Q: The hormone responsible for the regulation of calcium levels in the blood is:
+Options: Insulin | Thyroxine | Parathyroid hormone (PTH) | Aldosterone
+Answer: Parathyroid hormone (PTH)
+Explanation: PTH raises blood calcium by acting on bone, kidney, and intestine.
+----------------------------------------
+[DUHS_0832] (Biology -> Human Physiology)
+Q: The fight or flight hormone, epinephrine, is secreted by the:
+Options: Adrenal medulla | Adrenal cortex | Pituitary gland | Pancreas
+Answer: Adrenal medulla
+Explanation: The adrenal medulla secretes epinephrine and norepinephrine.
+----------------------------------------
+[DUHS_0833] (Biology -> Human Physiology)
+Q: A goiter is often associated with a deficiency of:
+Options: Iron | Iodine | Calcium | Vitamin C
+Answer: Iodine
+Explanation: Iodine deficiency impairs thyroid hormone synthesis and can cause goiter.
+----------------------------------------
+[DUHS_0834] (Biology -> Human Physiology)
+Q: Which hormone is responsible for lowering blood glucose levels?
+Options: Glucagon | Insulin | Cortisol | Growth Hormone
+Answer: Insulin
+Explanation: Insulin promotes glucose uptake and lowers blood glucose.
+----------------------------------------
+[DUHS_0835] (Biology -> Human Physiology)
+Q: The primary target for Antidiuretic Hormone (ADH) is the:
+Options: Liver | Kidney | Heart | Bone
+Answer: Kidney
+Explanation: ADH increases water reabsorption in kidney collecting ducts.
+----------------------------------------
+[DUHS_0836] (Biology -> Human Physiology)
+Q: The chamber of the heart that receives oxygenated blood from the lungs is the:
+Options: Right atrium | Right ventricle | Left atrium | Left ventricle
+Answer: Left atrium
+Explanation: Pulmonary veins deliver oxygenated blood to the left atrium.
+----------------------------------------
+[DUHS_0837] (Biology -> Human Physiology)
+Q: The pumping chambers of the heart are the:
+Options: Atria | Ventricles | Auricles | Septa
+Answer: Ventricles
+Explanation: Ventricles pump blood out of the heart.
+----------------------------------------
+[DUHS_0838] (Biology -> Human Physiology)
+Q: The blood vessels that carry blood away from the heart are:
+Options: Veins | Arteries | Capillaries | Venules
+Answer: Arteries
+Explanation: Arteries carry blood away from the heart.
+----------------------------------------
+[DUHS_0839] (Biology -> Human Physiology)
+Q: The liquid matrix of blood is called:
+Options: Serum | Plasma | Lymph | Cytosol
+Answer: Plasma
+Explanation: Plasma is the liquid extracellular matrix of blood.
+----------------------------------------
+[DUHS_0840] (Biology -> Human Physiology)
+Q: The function of red blood cells (RBCs) is to:
+Options: Fight infection | Carry oxygen | Initiate clotting | Produce antibodies
+Answer: Carry oxygen
+Explanation: RBCs transport oxygen bound to hemoglobin.
+----------------------------------------
+[DUHS_0841] (Biology -> Human Physiology)
+Q: The universal donor blood type is:
+Options: A | B | AB | O
+Answer: O
+Explanation: Type O blood lacks A and B antigens and is the universal donor.
+----------------------------------------
+[DUHS_0842] (Biology -> Human Physiology)
+Q: The valve between the left atrium and left ventricle is the:
+Options: Tricuspid valve | Pulmonary valve | Aortic valve | Bicuspid (Mitral) valve
+Answer: Bicuspid (Mitral) valve
+Explanation: The mitral or bicuspid valve separates left atrium and ventricle.
+----------------------------------------
+[DUHS_0843] (Biology -> Human Physiology)
+Q: The pacemaker of the heart is the:
+Options: AV node | SA node | Bundle of His | Purkinje fibers
+Answer: SA node
+Explanation: The SA node initiates normal cardiac impulses.
+----------------------------------------
+[DUHS_0844] (Biology -> Human Physiology)
+Q: High blood pressure is medically known as:
+Options: Hypotension | Hypertension | Tachycardia | Atherosclerosis
+Answer: Hypertension
+Explanation: Hypertension means elevated arterial blood pressure.
+----------------------------------------
+[DUHS_0845] (Biology -> Human Physiology)
+Q: Which blood cell is responsible for fighting infections?
+Options: Erythrocyte | Leukocyte | Thrombocyte | Platelet
+Answer: Leukocyte
+Explanation: Leukocytes are white blood cells involved in immunity.
+----------------------------------------
+[DUHS_0846] (Biology -> Human Physiology)
+Q: The primary function of the lymphatic system is:
+Options: Pumping blood | Gas exchange | Fluid balance and immunity | Hormone production
+Answer: Fluid balance and immunity
+Explanation: The lymphatic system returns fluid and supports immune defense.
+----------------------------------------
+[DUHS_0847] (Biology -> Human Physiology)
+Q: Lymph nodes act as filters for:
+Options: Blood | Lymph | Urine | Bile
+Answer: Lymph
+Explanation: Lymph nodes filter lymph and expose pathogens to immune cells.
+----------------------------------------
+[DUHS_0850] (Biology -> Human Physiology)
+Q: The largest lymphatic organ in the body is the:
+Options: Thymus | Spleen | Liver | Tonsil
+Answer: Spleen
+Explanation: The spleen is the largest lymphatic organ.
+----------------------------------------
+[DUHS_0851] (Biology -> Human Physiology)
+Q: The primary organs of respiration are the:
+Options: Bronchi | Alveoli | Lungs | Trachea
+Answer: Lungs
+Explanation: The lungs are the primary respiratory organs.
+----------------------------------------
+[DUHS_0852] (Biology -> Human Physiology)
+Q: The process of breathing in is called:
+Options: Exhalation | Inhalation | Respiration | Expiration
+Answer: Inhalation
+Explanation: Inhalation is movement of air into the lungs.
+----------------------------------------
+[DUHS_0853] (Biology -> Human Physiology)
+Q: Gas exchange between the lungs and the blood occurs in the:
+Options: Bronchioles | Alveoli | Trachea | Pleura
+Answer: Alveoli
+Explanation: Alveoli are the site of pulmonary gas exchange.
+----------------------------------------
+[DUHS_0854] (Biology -> Human Physiology)
+Q: The dome-shaped muscle that controls breathing is the:
+Options: Intercostal muscle | Abdominal muscle | Diaphragm | Pectoralis major
+Answer: Diaphragm
+Explanation: The diaphragm is the main muscle of inspiration.
+----------------------------------------
+[DUHS_0855] (Biology -> Human Physiology)
+Q: The vocal cords are located in the:
+Options: Nasopharynx | Oropharynx | Larynx | Trachea
+Answer: Larynx
+Explanation: Vocal folds are in the larynx.
+----------------------------------------
+[DUHS_0856] (Biology -> Human Physiology)
+Q: Oxygen is primarily transported in the blood bound to:
+Options: Plasma | Hemoglobin | Platelets | Bicarbonate
+Answer: Hemoglobin
+Explanation: Most oxygen is carried bound to hemoglobin in RBCs.
+----------------------------------------
+[DUHS_0857] (Biology -> Human Physiology)
+Q: The process of breaking down food into smaller molecules is called:
+Options: Absorption | Digestion | Ejection | Assimilation
+Answer: Digestion
+Explanation: Digestion breaks food into absorbable molecules.
+----------------------------------------
+[DUHS_0858] (Biology -> Human Physiology)
+Q: The enzyme in saliva that begins the digestion of starch is:
+Options: Pepsin | Amylase | Lipase | Trypsin
+Answer: Amylase
+Explanation: Salivary amylase begins starch digestion.
+----------------------------------------
+[DUHS_0859] (Biology -> Human Physiology)
+Q: The stomach's contents are highly:
+Options: Alkaline | Acidic | Neutral | Salty
+Answer: Acidic
+Explanation: Gastric HCl makes stomach contents highly acidic.
+----------------------------------------
+[DUHS_0860] (Biology -> Human Physiology)
+Q: The primary site for nutrient absorption in the digestive system is the:
+Options: Stomach | Small intestine | Large intestine | Esophagus
+Answer: Small intestine
+Explanation: Most nutrient absorption occurs in the small intestine.
+----------------------------------------
+[DUHS_0861] (Biology -> Human Physiology)
+Q: The liver produces ___ which is stored in the gallbladder.
+Options: Insulin | Pepsin | Bile | Amylase
+Answer: Bile
+Explanation: The liver produces bile; the gallbladder stores it.
+----------------------------------------
+[DUHS_0862] (Biology -> Human Physiology)
+Q: The main function of the large intestine is to:
+Options: Digest proteins | Absorb nutrients | Absorb water and electrolytes | Produce bile
+Answer: Absorb water and electrolytes
+Explanation: The large intestine absorbs water and electrolytes and forms feces.
+----------------------------------------
+[DUHS_0863] (Biology -> Human Physiology)
+Q: The functional unit of the kidney is the:
+Options: Neuron | Nephron | Alveolus | Hepatocyte
+Answer: Nephron
+Explanation: The nephron is the kidney's functional filtering unit.
+----------------------------------------
+[DUHS_0864] (Biology -> Human Physiology)
+Q: The process of filtering blood in the kidney occurs in the:
+Options: Renal pelvis | Glomerulus | Loop of Henle | Collecting duct
+Answer: Glomerulus
+Explanation: Glomerular filtration begins in the renal corpuscle.
+----------------------------------------
+[DUHS_0865] (Biology -> Human Physiology)
+Q: The tube that carries urine from the bladder to the outside of the body is the:
+Options: Ureter | Urethra | Collecting duct | Vas deferens
+Answer: Urethra
+Explanation: The urethra carries urine from bladder to exterior.
+----------------------------------------
+[DUHS_0866] (Biology -> Human Physiology)
+Q: The main waste product excreted by the kidneys is:
+Options: Carbon Dioxide | Urea | Bile | Feces
+Answer: Urea
+Explanation: Urea is the main nitrogenous waste excreted in urine.
+----------------------------------------
+[DUHS_0867] (Biology -> Human Physiology)
+Q: The hormone that regulates water reabsorption in the kidneys is:
+Options: Insulin | Aldosterone | Antidiuretic Hormone (ADH) | Thyroxine
+Answer: Antidiuretic Hormone (ADH)
+Explanation: ADH increases water reabsorption in collecting ducts.
+----------------------------------------
+[DUHS_0868] (Biology -> Human Physiology)
+Q: The male gamete is the:
+Options: Ovum | Sperm | Zygote | Embryo
+Answer: Sperm
+Explanation: Sperm is the male gamete.
+----------------------------------------
+[DUHS_0869] (Biology -> Human Physiology)
+Q: Fertilization of an egg by a sperm typically occurs in the:
+Options: Ovary | Uterus | Fallopian tube | Cervix
+Answer: Fallopian tube
+Explanation: Fertilization usually occurs in the fallopian tube.
+----------------------------------------
+[DUHS_0870] (Biology -> Human Physiology)
+Q: The organ where a fetus develops during pregnancy is the:
+Options: Ovary | Vagina | Uterus | Cervix
+Answer: Uterus
+Explanation: The uterus supports fetal development.
+----------------------------------------
+[DUHS_0871] (Biology -> Human Physiology)
+Q: The hormone that prepares the uterus for pregnancy is:
+Options: Estrogen | Progesterone | Testosterone | Follicle-Stimulating Hormone (FSH)
+Answer: Progesterone
+Explanation: Progesterone prepares and maintains the uterine lining.
+----------------------------------------
+[DUHS_0872] (Biology -> Human Physiology)
+Q: Sperm are produced in the:
+Options: Testes | Epididymis | Vas deferens | Prostate
+Answer: Testes
+Explanation: Sperm are produced in seminiferous tubules of the testes.
+----------------------------------------
+[DUHS_0899] (Biology -> Human Physiology)
+Q: Which type of muscle tissue is uninucleated and has intercalated discs?
+Options: Skeletal Muscle | Cardiac Muscle | Smooth Muscle | Voluntary Muscle
+Answer: Cardiac Muscle
+Explanation: Cardiac muscle has intercalated discs and is uninucleated.
+----------------------------------------
+[DUHS_0900] (Biology -> Human Physiology)
+Q: The tissue that forms a cushion around organs is:
+Options: Areolar Connective Tissue | Adipose Tissue | Blood | Bone
+Answer: Areolar Connective Tissue
+Explanation: Areolar connective tissue cushions and binds organs.
+----------------------------------------
+[DUHS_0901] (Biology -> Human Physiology)
+Q: Neurons are to nervous tissue as osteocytes are to:
+Options: Blood | Cartilage | Bone | Fat
+Answer: Bone
+Explanation: Osteocytes are bone cells.
+----------------------------------------
+[DUHS_0902] (Biology -> Human Physiology)
+Q: The type of epithelium found in the lining of the small intestine is:
+Options: Simple Squamous | Stratified Squamous | Simple Columnar | Transitional
+Answer: Simple Columnar
+Explanation: Simple columnar epithelium lines the small intestine.
+----------------------------------------
+[DUHS_0903] (Biology -> Human Physiology)
+Q: The bones of the wrist are classified as:
+Options: Long Bones | Short Bones | Flat Bones | Irregular Bones
+Answer: Short Bones
+Explanation: Carpal bones are short bones.
+----------------------------------------
+[DUHS_0904] (Biology -> Human Physiology)
+Q: The breastbone is called the:
+Options: Scapula | Sternum | Clavicle | Patella
+Answer: Sternum
+Explanation: The sternum is the breastbone.
+----------------------------------------
+[DUHS_0905] (Biology -> Human Physiology)
+Q: Which of these is a function of the vertebral column?
+Options: Protects the spinal cord | Produces red blood cells | Stores vitamin D | All of the above
+Answer: Protects the spinal cord
+Explanation: The vertebral column primarily protects the spinal cord.
+----------------------------------------
+[DUHS_0906] (Biology -> Human Physiology)
+Q: The foramen magnum is a large opening in the ___ bone.
+Options: Frontal | Parietal | Occipital | Temporal
+Answer: Occipital
+Explanation: The foramen magnum is in the occipital bone.
+----------------------------------------
+[DUHS_0907] (Biology -> Human Physiology)
+Q: The joint between the femur and the pelvis is a:
+Options: Hinge Joint | Pivot Joint | Ball-and-Socket Joint | Gliding Joint
+Answer: Ball-and-Socket Joint
+Explanation: The hip joint is a ball-and-socket joint.
+----------------------------------------
+[DUHS_0908] (Biology -> Human Physiology)
+Q: The protein that forms the thin filaments in a sarcomere is:
+Options: Myosin | Actin | Troponin | Titin
+Answer: Actin
+Explanation: Thin filaments are mainly actin.
+----------------------------------------
+[DUHS_0909] (Biology -> Human Physiology)
+Q: The state of sustained muscle contraction is called:
+Options: Tetanus | Treppe | Fatigue | Tone
+Answer: Tetanus
+Explanation: Tetanus is sustained contraction from rapid stimulation.
+----------------------------------------
+[DUHS_0910] (Biology -> Human Physiology)
+Q: The point of muscle attachment to a stationary bone is the:
+Options: Insertion | Origin | Belly | Tendon
+Answer: Origin
+Explanation: The origin is the fixed attachment of a muscle.
+----------------------------------------
+[DUHS_0911] (Biology -> Human Physiology)
+Q: The muscle that opposes the action of a prime mover is the:
+Options: Agonist | Antagonist | Synergist | Fixator
+Answer: Antagonist
+Explanation: An antagonist opposes the prime mover.
+----------------------------------------
+[DUHS_0913] (Biology -> Human Physiology)
+Q: The part of the brain responsible for thought, memory, and reasoning is the:
+Options: Cerebellum | Cerebrum | Brainstem | Diencephalon
+Answer: Cerebrum
+Explanation: The cerebrum controls higher mental functions.
+----------------------------------------
+[DUHS_0914] (Biology -> Human Physiology)
+Q: The meninges are:
+Options: Protective coverings of the brain and spinal cord | Fluid-filled spaces in the brain | The functional cells of the nervous system | The chemical messengers
+Answer: Protective coverings of the brain and spinal cord
+Explanation: Meninges are three protective membranes around CNS.
+----------------------------------------
+[DUHS_0915] (Biology -> Human Physiology)
+Q: A simple, automatic response to a stimulus is a:
+Options: Reflex Arc | Reflex | Action Potential | Synapse
+Answer: Reflex
+Explanation: A reflex is an automatic response; the reflex arc is its pathway.
+----------------------------------------
+[DUHS_0916] (Biology -> Human Physiology)
+Q: The division of the nervous system that controls involuntary functions is the:
+Options: Somatic Nervous System | Autonomic Nervous System | Central Nervous System | Peripheral Nervous System
+Answer: Autonomic Nervous System
+Explanation: The autonomic nervous system controls involuntary functions.
+----------------------------------------
+[DUHS_0917] (Biology -> Human Physiology)
+Q: The neuroglia cells that form the myelin sheath in the CNS are:
+Options: Schwann Cells | Oligodendrocytes | Astrocytes | Microglia
+Answer: Oligodendrocytes
+Explanation: Oligodendrocytes myelinate CNS axons.
+----------------------------------------
+[DUHS_0918] (Biology -> Human Physiology)
+Q: The receptors for vision are the:
+Options: Rods and Cones | Hair Cells | Taste Buds | Olfactory Receptors
+Answer: Rods and Cones
+Explanation: Rods and cones are photoreceptors in the retina.
+----------------------------------------
+[DUHS_0919] (Biology -> Human Physiology)
+Q: The transparent front part of the eye is the:
+Options: Cornea | Lens | Iris | Pupil
+Answer: Cornea
+Explanation: The cornea is the transparent anterior eye structure.
+----------------------------------------
+[DUHS_0920] (Biology -> Human Physiology)
+Q: The structures responsible for the sense of balance are located in the:
+Options: Cochlea | Semicircular Canals | Tympanic Membrane | Pinna
+Answer: Semicircular Canals
+Explanation: Semicircular canals detect rotational equilibrium.
+----------------------------------------
+[DUHS_0921] (Biology -> Human Physiology)
+Q: The taste sensation sweet is detected primarily on the:
+Options: Tip of the tongue | Sides of the tongue | Back of the tongue | Roof of the mouth
+Answer: Tip of the tongue
+Explanation: Sweet is most strongly detected at the tongue tip.
+----------------------------------------
+[DUHS_0922] (Biology -> Human Physiology)
+Q: The malleus, incus, and stapes are found in the:
+Options: Inner Ear | Middle Ear | Outer Ear | Cochlea
+Answer: Middle Ear
+Explanation: These are the auditory ossicles of the middle ear.
+----------------------------------------
+[DUHS_0923] (Biology -> Human Physiology)
+Q: The hormone that stimulates uterine contractions during childbirth is:
+Options: Prolactin | Oxytocin | Estrogen | Progesterone
+Answer: Oxytocin
+Explanation: Oxytocin stimulates uterine contractions in labor.
+----------------------------------------
+[DUHS_0924] (Biology -> Human Physiology)
+Q: The stress hormone produced by the adrenal cortex is:
+Options: Epinephrine | Norepinephrine | Cortisol | Aldosterone
+Answer: Cortisol
+Explanation: Cortisol is the main adrenal cortex stress hormone.
+----------------------------------------
+[DUHS_0925] (Biology -> Human Physiology)
+Q: Graves' disease is related to the overactivity of the:
+Options: Pituitary Gland | Adrenal Gland | Thyroid Gland | Pancreas
+Answer: Thyroid Gland
+Explanation: Graves' disease is autoimmune hyperthyroidism.
+----------------------------------------
+[DUHS_0926] (Biology -> Human Physiology)
+Q: The hormone that regulates the sleep-wake cycle is:
+Options: Insulin | Melatonin | Serotonin | Dopamine
+Answer: Melatonin
+Explanation: Melatonin from the pineal gland regulates sleep-wake timing.
+----------------------------------------
+[DUHS_0927] (Biology -> Human Physiology)
+Q: The islets of Langerhans are found in the:
+Options: Liver | Kidney | Pancreas | Spleen
+Answer: Pancreas
+Explanation: Pancreatic islets secrete insulin and glucagon.
+----------------------------------------
+[DUHS_0928] (Biology -> Human Physiology)
+Q: The blood vessel that carries deoxygenated blood from the heart to the lungs is the:
+Options: Aorta | Pulmonary Artery | Pulmonary Vein | Vena Cava
+Answer: Pulmonary Artery
+Explanation: The pulmonary artery carries deoxygenated blood to lungs.
+----------------------------------------
+[DUHS_0929] (Biology -> Human Physiology)
+Q: The contraction phase of the cardiac cycle is called:
+Options: Diastole | Systole | Fibrillation | Repolarization
+Answer: Systole
+Explanation: Systole is cardiac contraction.
+----------------------------------------
+[DUHS_0930] (Biology -> Human Physiology)
+Q: The average human heart has ___ chambers.
+Options: 2 | 3 | 4 | 5
+Answer: 4
+Explanation: The human heart has two atria and two ventricles.
+----------------------------------------
+[DUHS_0931] (Biology -> Human Physiology)
+Q: The component of blood responsible for clotting is:
+Options: Red Blood Cells | White Blood Cells | Plasma | Platelets
+Answer: Platelets
+Explanation: Platelets are essential for hemostasis.
+----------------------------------------
+[DUHS_0932] (Biology -> Human Physiology)
+Q: A person with blood type AB can receive blood from:
+Options: Type A only | Type B only | Type O only | All blood types (Universal Recipient)
+Answer: All blood types (Universal Recipient)
+Explanation: AB individuals lack anti-A and anti-B antibodies.
+----------------------------------------
+[DUHS_0934] (Biology -> Human Physiology)
+Q: The universal recipient blood type is:
+Options: O | A | B | AB
+Answer: AB
+Explanation: AB blood has no anti-A or anti-B antibodies.
+----------------------------------------
+[DUHS_0938] (Biology -> Human Physiology)
+Q: The windpipe is properly known as the:
+Options: Larynx | Pharynx | Trachea | Bronchus
+Answer: Trachea
+Explanation: The trachea is the windpipe.
+----------------------------------------
+[DUHS_0939] (Biology -> Human Physiology)
+Q: The exchange of oxygen and carbon dioxide between blood and body tissues is:
+Options: Pulmonary Ventilation | External Respiration | Internal Respiration | Cellular Respiration
+Answer: Internal Respiration
+Explanation: Internal respiration is gas exchange between blood and tissues.
+----------------------------------------
+[DUHS_0940] (Biology -> Human Physiology)
+Q: The volume of air inhaled or exhaled during normal breathing is the:
+Options: Vital Capacity | Tidal Volume | Inspiratory Reserve Volume | Expiratory Reserve Volume
+Answer: Tidal Volume
+Explanation: Tidal volume is air moved in normal quiet breathing.
+----------------------------------------
+[DUHS_0941] (Biology -> Human Physiology)
+Q: The respiratory center is located in the:
+Options: Cerebrum | Cerebellum | Medulla Oblongata | Spinal Cord
+Answer: Medulla Oblongata
+Explanation: Respiratory rhythm centers are in the medulla oblongata.
+----------------------------------------
+[DUHS_0942] (Biology -> Human Physiology)
+Q: The condition characterized by the destruction of alveolar walls is:
+Options: Asthma | Bronchitis | Emphysema | Pneumonia
+Answer: Emphysema
+Explanation: Emphysema destroys alveolar walls and reduces gas exchange.
+----------------------------------------
+[DUHS_0943] (Biology -> Human Physiology)
+Q: The wave-like contractions that move food through the digestive tract are called:
+Options: Churning | Peristalsis | Segmentation | Emulsification
+Answer: Peristalsis
+Explanation: Peristalsis propels food through the digestive tract.
+----------------------------------------
+[DUHS_0944] (Biology -> Human Physiology)
+Q: Hydrochloric acid (HCl) is secreted in the:
+Options: Mouth | Stomach | Small Intestine | Large Intestine
+Answer: Stomach
+Explanation: Parietal cells of the stomach secrete HCl.
+----------------------------------------
+[DUHS_0945] (Biology -> Human Physiology)
+Q: Bile is important for the digestion and absorption of:
+Options: Carbohydrates | Proteins | Fats | Nucleic Acids
+Answer: Fats
+Explanation: Bile emulsifies fats for digestion and absorption.
+----------------------------------------
+[DUHS_0946] (Biology -> Human Physiology)
+Q: The finger-like projections in the small intestine that increase surface area for absorption are:
+Options: Villi | Microvilli | Haustra | Rugae
+Answer: Villi
+Explanation: Villi are finger-like folds of small intestinal mucosa.
+----------------------------------------
+[DUHS_0947] (Biology -> Human Physiology)
+Q: The first part of the small intestine is the:
+Options: Jejunum | Ileum | Duodenum | Cecum
+Answer: Duodenum
+Explanation: The duodenum is the first small intestinal segment.
+----------------------------------------
+[DUHS_0948] (Biology -> Human Physiology)
+Q: The triangular regions in the medulla of the kidney are called:
+Options: Calyces | Pyramids | Pelvises | Nephrons
+Answer: Pyramids
+Explanation: Renal pyramids are triangular medullary structures.
+----------------------------------------
+[DUHS_0949] (Biology -> Human Physiology)
+Q: The process of urination is also known as:
+Options: Filtration | Reabsorption | Secretion | Micturition
+Answer: Micturition
+Explanation: Micturition is emptying the urinary bladder.
+----------------------------------------
+[DUHS_0950] (Biology -> Human Physiology)
+Q: The tube that carries urine from the kidney to the bladder is the:
+Options: Urethra | Ureter | Collecting Duct | Renal Pelvis
+Answer: Ureter
+Explanation: Ureters transport urine from kidneys to bladder.
+----------------------------------------
+[DUHS_0951] (Biology -> Human Physiology)
+Q: Glucose in the urine is a sign of potential problems with:
+Options: Filtration | Reabsorption | Secretion | All of the above
+Answer: Reabsorption
+Explanation: Glucose appears in urine when tubular reabsorption is inadequate or blood glucose is very high.
+----------------------------------------
+[DUHS_0952] (Biology -> Human Physiology)
+Q: The hormone aldosterone regulates the reabsorption of:
+Options: Water | Sodium | Potassium | Urea
+Answer: Sodium
+Explanation: Aldosterone promotes sodium reabsorption in the kidneys.
+----------------------------------------
+[DUHS_0953] (Biology -> Human Physiology)
+Q: The female gonad is the:
+Options: Uterus | Ovary | Fallopian Tube | Vagina
+Answer: Ovary
+Explanation: The ovaries are female gonads producing eggs and hormones.
+----------------------------------------
+[DUHS_0954] (Biology -> Human Physiology)
+Q: The male sex hormone is:
+Options: Estrogen | Progesterone | Testosterone | Prolactin
+Answer: Testosterone
+Explanation: Testosterone is the main male sex hormone.
+----------------------------------------
+[DUHS_0955] (Biology -> Human Physiology)
+Q: Sperm maturation and storage occurs in the:
+Options: Testes | Vas Deferens | Epididymis | Seminal Vesicle
+Answer: Epididymis
+Explanation: The epididymis matures and stores sperm.
+----------------------------------------
+[DUHS_0956] (Biology -> Human Physiology)
+Q: The release of a mature egg from the ovary is called:
+Options: Fertilization | Ovulation | Implantation | Menstruation
+Answer: Ovulation
+Explanation: Ovulation releases a mature oocyte from the ovary.
+----------------------------------------
+[DUHS_0957] (Biology -> Human Physiology)
+Q: The structure that connects the placenta to the embryo is the:
+Options: Amnion | Umbilical Cord | Cervix | Yolk Sac
+Answer: Umbilical Cord
+Explanation: The umbilical cord connects fetus to placenta.
+----------------------------------------
+[DUHS_0964] (Biology -> Human Physiology)
+Q: The maintenance of a stable internal environment is:
+Options: Hemostasis | Homeostasis | Metastasis | Metabolism
+Answer: Homeostasis
+Explanation: Homeostasis maintains stable internal conditions.
+----------------------------------------
+[DUHS_0965] (Biology -> Human Physiology)
+Q: A negative feedback loop:
+Options: Accelerates a process | Reverses a change | Is rare in the human body | Is involved in childbirth
+Answer: Reverses a change
+Explanation: Negative feedback reverses deviations from a set point.
+----------------------------------------
+[DUHS_0966] (Biology -> Human Physiology)
+Q: Shivering to generate heat when cold is an example of:
+Options: Positive Feedback | Negative Feedback | Feed-forward control | Neutral feedback
+Answer: Negative Feedback
+Explanation: Shivering opposes a drop in body temperature.
+----------------------------------------
+[DUHS_0973] (Biology -> Human Physiology)
+Q: The term anterior means:
+Options: Back | Front | Side | Bottom
+Answer: Front
+Explanation: Anterior means toward the front.
+----------------------------------------
+[DUHS_0974] (Biology -> Human Physiology)
+Q: The spleen is part of the ___ system.
+Options: Lymphatic | Digestive | Respiratory | Endocrine
+Answer: Lymphatic
+Explanation: The spleen is a lymphatic organ.
+----------------------------------------
+[DUHS_0975] (Biology -> Human Physiology)
+Q: The study of the structure of the body is:
+Options: Physiology | Anatomy | Pathology | Histology
+Answer: Anatomy
+Explanation: Anatomy studies body structure.
+----------------------------------------
+[DUHS_0976] (Biology -> Human Physiology)
+Q: The plane that divides the body into superior and inferior parts is the:
+Options: Sagittal Plane | Frontal Plane | Transverse Plane | Coronal Plane
+Answer: Transverse Plane
+Explanation: A transverse plane divides superior and inferior.
+----------------------------------------
+[DUHS_0977] (Biology -> Human Physiology)
+Q: The gallbladder is located in the:
+Options: Cranial Cavity | Thoracic Cavity | Abdominal Cavity | Pelvic Cavity
+Answer: Abdominal Cavity
+Explanation: The gallbladder lies in the abdominal cavity.
+----------------------------------------
+[DUHS_0978] (Biology -> Human Physiology)
+Q: The body's ability to sense and respond to changes is:
+Options: Reproduction | Respiration | Responsiveness | Metabolism
+Answer: Responsiveness
+Explanation: Responsiveness is the ability to detect and react to stimuli.
+----------------------------------------
+[DUHS_0979] (Biology -> Human Physiology)
+Q: The process of forming new blood cells is:
+Options: Hemostasis | Hematopoiesis | Hemolysis | Hematuria
+Answer: Hematopoiesis
+Explanation: Hematopoiesis is blood cell formation.
+----------------------------------------
+[DUHS_0980] (Biology -> Human Physiology)
+Q: The medical term for a heart attack is:
+Options: Myocardial Infarction | Cerebrovascular Accident | Angina Pectoris | Atherosclerosis
+Answer: Myocardial Infarction
+Explanation: Myocardial infarction is death of heart muscle from ischemia.
+----------------------------------------
+[DUHS_0981] (Biology -> Human Physiology)
+Q: The buildup of fatty plaques in arteries is:
+Options: Hypertension | Arteriosclerosis | Atherosclerosis | Aneurysm
+Answer: Atherosclerosis
+Explanation: Atherosclerosis is fatty plaque buildup in arteries.
+----------------------------------------
+[DUHS_0982] (Biology -> Human Physiology)
+Q: The primary function of the kidneys is to:
+Options: Regulate blood pH | Regulate blood volume | Remove nitrogenous wastes | All of the above
+Answer: All of the above
+Explanation: Kidneys regulate pH, volume, and excrete nitrogenous wastes.
+----------------------------------------
+[DUHS_1002] (Biology -> Human Physiology)
+Q: Sweat glands help to regulate body temperature through:
+Options: Protection | Absorption | Thermoregulation | Vitamin D synthesis
+Answer: Thermoregulation
+Explanation: Sweat evaporation cools the body.
+----------------------------------------
+[DUHS_1003] (Biology -> Human Physiology)
+Q: The layer of skin that contains blood vessels, nerves, and hair follicles is the:
+Options: Epidermis | Dermis | Hypodermis | Stratum corneum
+Answer: Dermis
+Explanation: The dermis contains vessels, nerves, and hair follicles.
+----------------------------------------
+[DUHS_1004] (Biology -> Human Physiology)
+Q: The function of sebum is to:
+Options: Produce sweat | Cool the skin | Lubricate the skin and hair | Protect from UV rays
+Answer: Lubricate the skin and hair
+Explanation: Sebum lubricates skin and hair and helps waterproof.
+----------------------------------------
+[DUHS_1005] (Biology -> Human Physiology)
+Q: The inner lining of the heart chambers is called the:
+Options: Myocardium | Pericardium | Endocardium | Epicardium
+Answer: Endocardium
+Explanation: The endocardium lines heart chambers.
+----------------------------------------
+[DUHS_1006] (Biology -> Human Physiology)
+Q: The vessel that brings deoxygenated blood from the upper body to the right atrium is the:
+Options: Inferior Vena Cava | Superior Vena Cava | Pulmonary Artery | Aorta
+Answer: Superior Vena Cava
+Explanation: The superior vena cava drains upper body into right atrium.
+----------------------------------------
+[DUHS_1007] (Biology -> Human Physiology)
+Q: The QRS complex on an ECG represents:
+Options: Atrial depolarization | Ventricular depolarization | Atrial repolarization | Ventricular repolarization
+Answer: Ventricular depolarization
+Explanation: The QRS complex reflects ventricular depolarization.
+----------------------------------------
+[DUHS_1008] (Biology -> Human Physiology)
+Q: A heart rate below 60 beats per minute is termed:
+Options: Tachycardia | Bradycardia | Arrhythmia | Fibrillation
+Answer: Bradycardia
+Explanation: Bradycardia is a resting heart rate below 60 bpm.
+----------------------------------------
+[DUHS_1009] (Biology -> Human Physiology)
+Q: The scientific study of the heart and heart diseases is:
+Options: Cardiology | Hematology | Physiology | Pathology
+Answer: Cardiology
+Explanation: Cardiology is the study of the heart and its diseases.
+----------------------------------------
+[DUHS_1010] (Biology -> Human Physiology)
+Q: The flaps of tissue that prevent food from entering the larynx are the:
+Options: Alveoli | Bronchioles | Epiglottis | Vocal cords
+Answer: Epiglottis
+Explanation: The epiglottis closes the larynx during swallowing.
+----------------------------------------
+[DUHS_1011] (Biology -> Human Physiology)
+Q: The membrane that encloses the lungs is the:
+Options: Peritoneum | Meninges | Pleura | Pericardium
+Answer: Pleura
+Explanation: The pleura encloses the lungs.
+----------------------------------------
+[DUHS_1012] (Biology -> Human Physiology)
+Q: The majority of oxygen in the blood is transported:
+Options: Dissolved in plasma | As bicarbonate ions | Bound to hemoglobin | Bound to platelets
+Answer: Bound to hemoglobin
+Explanation: Most oxygen travels bound to hemoglobin.
+----------------------------------------
+[DUHS_1013] (Biology -> Human Physiology)
+Q: Carbon dioxide is primarily transported in the blood as:
+Options: Dissolved in plasma | Bicarbonate ions | Bound to hemoglobin | Bound to platelets
+Answer: Bicarbonate ions
+Explanation: Most CO2 is transported as bicarbonate ions.
+----------------------------------------
+[DUHS_1014] (Biology -> Human Physiology)
+Q: The rhythmic, localized contractions of the intestine that mix food are called:
+Options: Peristalsis | Segmentation | Emulsification | Mastication
+Answer: Segmentation
+Explanation: Segmentation mixes chyme in the intestine.
+----------------------------------------
+[DUHS_1015] (Biology -> Human Physiology)
+Q: The enzyme pepsin, which digests proteins, is active in the:
+Options: Mouth | Stomach | Small Intestine | Large Intestine
+Answer: Stomach
+Explanation: Pepsin is active in the acidic stomach.
+----------------------------------------
+[DUHS_1016] (Biology -> Human Physiology)
+Q: The main function of the large intestine is to:
+Options: Digest proteins | Absorb most nutrients | Absorb water and electrolytes | Produce bile
+Answer: Absorb water and electrolytes
+Explanation: The large intestine absorbs water and electrolytes.
+----------------------------------------
+[DUHS_1017] (Biology -> Human Physiology)
+Q: The pouch that forms the first part of the large intestine is the:
+Options: Duodenum | Jejunum | Ileum | Cecum
+Answer: Cecum
+Explanation: The cecum is the first part of the large intestine.
+----------------------------------------
+[DUHS_1018] (Biology -> Human Physiology)
+Q: The capillary network where blood filtration begins in the kidney is the:
+Options: Loop of Henle | Collecting Duct | Glomerulus | Renal Pelvis
+Answer: Glomerulus
+Explanation: The glomerulus is the filtration capillary tuft.
+----------------------------------------
+[DUHS_1019] (Biology -> Human Physiology)
+Q: The process of moving substances from the blood into the nephron tubule is called:
+Options: Filtration | Reabsorption | Secretion | Excretion
+Answer: Secretion
+Explanation: Tubular secretion moves substances from blood into filtrate.
+----------------------------------------
+[DUHS_1020] (Biology -> Human Physiology)
+Q: Glucose is normally completely reabsorbed in the:
+Options: Glomerulus | Proximal Convoluted Tubule | Loop of Henle | Distal Convoluted Tubule
+Answer: Proximal Convoluted Tubule
+Explanation: Glucose is reabsorbed in the proximal convoluted tubule.
+----------------------------------------
+[DUHS_1021] (Biology -> Human Physiology)
+Q: The presence of protein in the urine (proteinuria) can indicate a problem with the:
+Options: Bladder | Urethra | Glomerular filter | Loop of Henle
+Answer: Glomerular filter
+Explanation: Proteinuria often reflects glomerular filtration barrier damage.
+----------------------------------------
+[DUHS_1022] (Biology -> Human Physiology)
+Q: The gland that controls the body's metabolic rate is the:
+Options: Pituitary | Thyroid | Adrenal | Pancreas
+Answer: Thyroid
+Explanation: Thyroid hormones regulate basal metabolic rate.
+----------------------------------------
+[DUHS_1023] (Biology -> Human Physiology)
+Q: The hormone that stimulates milk production is:
+Options: Oxytocin | Prolactin | Estrogen | Progesterone
+Answer: Prolactin
+Explanation: Prolactin stimulates mammary milk production.
+----------------------------------------
+[DUHS_1024] (Biology -> Human Physiology)
+Q: The hormone that raises blood calcium levels by breaking down bone is:
+Options: Calcitonin | Parathyroid Hormone (PTH) | Thyroxine | Growth Hormone
+Answer: Parathyroid Hormone (PTH)
+Explanation: PTH increases blood calcium partly by bone resorption.
+----------------------------------------
+[DUHS_1025] (Biology -> Human Physiology)
+Q: The cells in the pancreas that secrete glucagon are the:
+Options: Alpha cells | Beta cells | Delta cells | Acinar cells
+Answer: Alpha cells
+Explanation: Pancreatic alpha cells secrete glucagon.
+----------------------------------------
+[DUHS_1026] (Biology -> Human Physiology)
+Q: The gap in the myelin sheath that allows for rapid signal conduction is the:
+Options: Synapse | Node of Ranvier | Ganglion | Dendrite
+Answer: Node of Ranvier
+Explanation: Nodes of Ranvier enable saltatory conduction.
+----------------------------------------
+[DUHS_1027] (Biology -> Human Physiology)
+Q: The part of the brain that acts as a relay station for sensory impulses is the:
+Options: Hypothalamus | Thalamus | Cerebellum | Medulla
+Answer: Thalamus
+Explanation: The thalamus relays sensory impulses to the cerebrum.
+----------------------------------------
+[DUHS_1028] (Biology -> Human Physiology)
+Q: The neurotransmitter associated with mood, appetite, and sleep is:
+Options: Acetylcholine | Dopamine | Serotonin | GABA
+Answer: Serotonin
+Explanation: Serotonin influences mood, appetite, and sleep.
+----------------------------------------
+[DUHS_1029] (Biology -> Human Physiology)
+Q: The cranial nerve responsible for the sense of smell is the:
+Options: Optic nerve (II) | Trigeminal nerve (V) | Vagus nerve (X) | Olfactory nerve (I)
+Answer: Olfactory nerve (I)
+Explanation: CN I is the olfactory nerve for smell.
+----------------------------------------
+[DUHS_1030] (Biology -> Human Physiology)
+Q: The site of testosterone production is the:
+Options: Seminal Vesicles | Prostate Gland | Testes (Leydig cells) | Epididymis
+Answer: Testes (Leydig cells)
+Explanation: Leydig cells in testes produce testosterone.
+----------------------------------------
+[DUHS_1031] (Biology -> Human Physiology)
+Q: The muscular tube that receives the penis during intercourse and serves as the birth canal is the:
+Options: Uterus | Cervix | Vagina | Fallopian Tube
+Answer: Vagina
+Explanation: The vagina is the copulatory canal and birth canal.
+----------------------------------------
+[DUHS_1032] (Biology -> Human Physiology)
+Q: The hormone that maintains the uterine lining during pregnancy is:
+Options: Estrogen | Progesterone | Luteinizing Hormone (LH) | Follicle-Stimulating Hormone (FSH)
+Answer: Progesterone
+Explanation: Progesterone maintains the endometrium during pregnancy.
+----------------------------------------
+[DUHS_1033] (Biology -> Human Physiology)
+Q: Fertilization normally occurs in the:
+Options: Ovary | Uterus | Vagina | Fallopian Tube
+Answer: Fallopian Tube
+Explanation: Fertilization usually occurs in the fallopian tube.
+----------------------------------------
+[DUHS_1034] (Biology -> Human Physiology)
+Q: The fluid that circulates in the lymphatic system is called:
+Options: Blood | Plasma | Lymph | Interstitial Fluid
+Answer: Lymph
+Explanation: Lymph is the fluid carried by lymphatic vessels.
+----------------------------------------
+[DUHS_1042] (Biology -> Human Physiology)
+Q: The control center for body temperature is located in the:
+Options: Skin | Hypothalamus | Pituitary Gland | Adrenal Gland
+Answer: Hypothalamus
+Explanation: The hypothalamus regulates body temperature.
+----------------------------------------
+[DUHS_1043] (Biology -> Human Physiology)
+Q: A fever is an example of the body trying to:
+Options: Fight infection by creating a less favorable environment for pathogens | Lower metabolic rate | Increase pathogen growth | Reduce blood flow
+Answer: Fight infection by creating a less favorable environment for pathogens
+Explanation: Fever helps inhibit pathogen growth and enhance defenses.
+----------------------------------------
+[DUHS_1044] (Biology -> Human Physiology)
+Q: The process of blood clotting is an example of:
+Options: Negative Feedback | Positive Feedback | Static Equilibrium | Dynamic Equilibrium
+Answer: Positive Feedback
+Explanation: Clotting is positive feedback that amplifies until clot forms.
+----------------------------------------
+[DUHS_1045] (Biology -> Human Physiology)
+Q: The term superior means:
+Options: Toward the head | Toward the feet | Toward the front | Toward the back
+Answer: Toward the head
+Explanation: Superior means toward the head or upper body.
+----------------------------------------
+[DUHS_1046] (Biology -> Human Physiology)
+Q: The elbow is ___ to the wrist.
+Options: Distal | Proximal | Lateral | Medial
+Answer: Proximal
+Explanation: The elbow is closer to the trunk than the wrist.
+----------------------------------------
+[DUHS_1047] (Biology -> Human Physiology)
+Q: The lungs are located in the ___ cavity.
+Options: Cranial | Thoracic | Abdominal | Pelvic
+Answer: Thoracic
+Explanation: The lungs lie in the thoracic cavity.
+----------------------------------------
+[DUHS_1048] (Biology -> Human Physiology)
+Q: The liver is primarily located in the ___ quadrant of the abdomen.
+Options: Right Upper | Left Upper | Right Lower | Left Lower
+Answer: Right Upper
+Explanation: The liver lies mainly in the right upper quadrant.
+----------------------------------------
+[DUHS_1051] (Biology -> Human Physiology)
+Q: A deficiency in iron can lead to:
+Options: Scurvy | Rickets | Anemia | Goiter
+Answer: Anemia
+Explanation: Iron deficiency causes microcytic anemia.
+----------------------------------------
+[DUHS_1052] (Biology -> Human Physiology)
+Q: The most abundant cation in extracellular fluid is:
+Options: Potassium (K+) | Calcium (Ca2+) | Sodium (Na+) | Magnesium (Mg2+)
+Answer: Sodium (Na+)
+Explanation: Sodium is the main extracellular cation.
+----------------------------------------
+[DUHS_1053] (Biology -> Human Physiology)
+Q: The most abundant cation in intracellular fluid is:
+Options: Sodium (Na+) | Potassium (K+) | Chloride (Cl-) | Calcium (Ca2+)
+Answer: Potassium (K+)
+Explanation: Potassium is the main intracellular cation.
+----------------------------------------
+[DUHS_1054] (Biology -> Human Physiology)
+Q: Edema is the accumulation of excess fluid in:
+Options: The bloodstream | The interstitial spaces | The cells | The lymphatic vessels
+Answer: The interstitial spaces
+Explanation: Edema is excess interstitial fluid.
+----------------------------------------
+[DUHS_1055] (Biology -> Human Physiology)
+Q: A pH of 7.35 in the blood indicates:
+Options: Alkalosis | Normal range | Acidosis | Neutrality
+Answer: Normal range
+Explanation: Blood pH 7.35-7.45 is normal; 7.35 is lower normal.
+----------------------------------------
+[DUHS_1056] (Biology -> Human Physiology)
+Q: The primary buffer system in the blood is the:
+Options: Phosphate buffer system | Protein buffer system | Bicarbonate buffer system | Hemoglobin buffer system
+Answer: Bicarbonate buffer system
+Explanation: The bicarbonate system is the main blood buffer.
+----------------------------------------
+[DUHS_1057] (Biology -> Human Physiology)
+Q: Hyperventilation can lead to respiratory:
+Options: Acidosis | Alkalosis | Compensation | Equilibrium
+Answer: Alkalosis
+Explanation: Hyperventilation blows off CO2 and causes respiratory alkalosis.
+----------------------------------------
+[DUHS_1058] (Biology -> Human Physiology)
+Q: The study of how drugs interact with the body is:
+Options: Pharmacy | Pharmacology | Pathology | Physiology
+Answer: Pharmacology
+Explanation: Pharmacology studies drug actions and effects.
+----------------------------------------
+[DUHS_1059] (Biology -> Human Physiology)
+Q: The time it takes for half of a drug to be eliminated from the body is its:
+Options: Peak level | Half-life | Therapeutic index | Dosage
+Answer: Half-life
+Explanation: Half-life is elimination time for 50% of a drug.
+----------------------------------------
+[DUHS_1060] (Biology -> Human Physiology)
+Q: The study of the causes of diseases is:
+Options: Pathology | Etiology | Histology | Morphology
+Answer: Etiology
+Explanation: Etiology studies disease causes.
+----------------------------------------
+[DUHS_1061] (Biology -> Human Physiology)
+Q: A hospital-acquired infection is called a:
+Options: Iatrogenic disease | Idiopathic disease | Nosocomial infection | Communicable disease
+Answer: Nosocomial infection
+Explanation: Nosocomial infections are acquired in hospitals.
+----------------------------------------
+[DUHS_1062] (Biology -> Human Physiology)
+Q: A localized response to injury or infection characterized by redness, heat, swelling, and pain is:
+Options: Immunity | Inflammation | Ischemia | Infection
+Answer: Inflammation
+Explanation: Inflammation has redness, heat, swelling, and pain.
+----------------------------------------
+[DUHS_1063] (Biology -> Human Physiology)
+Q: The replacement of destroyed tissue with the same kind of tissue is:
+Options: Regeneration | Fibrosis | Inflammation | Necrosis
+Answer: Regeneration
+Explanation: Regeneration replaces tissue with the same type.
+----------------------------------------
+[DUHS_1064] (Biology -> Human Physiology)
+Q: The replacement of destroyed tissue with scar tissue (collagen) is:
+Options: Regeneration | Fibrosis | Granulation | Apoptosis
+Answer: Fibrosis
+Explanation: Fibrosis is scar tissue replacement by collagen.
+----------------------------------------
+[DUHS_1065] (Biology -> Human Physiology)
+Q: The receptors for hearing are located in the:
+Options: Semicircular Canals | Vestibule | Cochlea | Tympanic Membrane
+Answer: Cochlea
+Explanation: Hearing receptors are hair cells in the cochlea.
+----------------------------------------
+[DUHS_1066] (Biology -> Human Physiology)
+Q: The transparent structure that focuses light onto the retina is the:
+Options: Cornea | Lens | Iris | Pupil
+Answer: Lens
+Explanation: The lens fine-focuses light onto the retina.
+----------------------------------------
+[DUHS_1067] (Biology -> Human Physiology)
+Q: The white of the eye is the:
+Options: Cornea | Retina | Sclera | Choroid
+Answer: Sclera
+Explanation: The sclera is the white outer coat of the eye.
+----------------------------------------
+[DUHS_1068] (Biology -> Human Physiology)
+Q: The percentage of blood volume composed of red blood cells is the:
+Options: Hemoglobin | Hematocrit | Plasma volume | Buffy coat
+Answer: Hematocrit
+Explanation: Hematocrit is the RBC percentage of blood volume.
+----------------------------------------
+[DUHS_1069] (Biology -> Human Physiology)
+Q: The process of stopping bleeding is called:
+Options: Hemolysis | Hemostasis | Hematopoiesis | Hematuria
+Answer: Hemostasis
+Explanation: Hemostasis stops bleeding.
+----------------------------------------
+[DUHS_1070] (Biology -> Human Physiology)
+Q: A low red blood cell count or low hemoglobin is called:
+Options: Leukemia | Anemia | Polycythemia | Thrombocytopenia
+Answer: Anemia
+Explanation: Anemia is low RBC count or hemoglobin.
+----------------------------------------
+[DUHS_1071] (Biology -> Human Physiology)
+Q: The lub sound of the heart is caused by the closing of the:
+Options: Semilunar valves | Atrioventricular valves | Aortic valve only | Pulmonary valve only
+Answer: Atrioventricular valves
+Explanation: The first heart sound is AV valve closure.
+----------------------------------------
+[DUHS_1072] (Biology -> Human Physiology)
+Q: The dup sound is caused by the closing of the:
+Options: Atrioventricular valves | Semilunar valves | Aortic valve only | Pulmonary valve only
+Answer: Semilunar valves
+Explanation: The second heart sound is semilunar valve closure.
+----------------------------------------
+[DUHS_1073] (Biology -> Human Physiology)
+Q: The part of the brain responsible for controlling breathing, heart rate, and blood pressure is the:
+Options: Cerebrum | Cerebellum | Medulla Oblongata | Pons
+Answer: Medulla Oblongata
+Explanation: The medulla controls vital autonomic functions.
+----------------------------------------
+[DUHS_1074] (Biology -> Human Physiology)
+Q: The part of the brain that produces hormones which control the pituitary gland is the:
+Options: Thalamus | Hypothalamus | Pineal Gland | Cerebellum
+Answer: Hypothalamus
+Explanation: The hypothalamus regulates pituitary hormone release.
+----------------------------------------
+[DUHS_1075] (Biology -> Human Physiology)
+Q: The liver plays a key role in the metabolism of:
+Options: Carbohydrates | Proteins | Fats | All of the above
+Answer: All of the above
+Explanation: The liver metabolizes carbohydrates, proteins, and fats.
+----------------------------------------
+[DUHS_1076] (Biology -> Human Physiology)
+Q: The liver produces most of the body's:
+Options: Enzymes | Bile | Plasma proteins | Hormones
+Answer: Plasma proteins
+Explanation: The liver synthesizes most plasma proteins, including albumin.
+----------------------------------------
+[DUHS_1077] (Biology -> Human Physiology)
+Q: The functional unit of the kidney is the:
+Options: Neuron | Hepatocyte | Nephron | Alveolus
+Answer: Nephron
+Explanation: The nephron is the kidney functional unit.
+----------------------------------------
+[DUHS_1078] (Biology -> Human Physiology)
+Q: The hormone EPO (erythropoietin), which stimulates RBC production, is produced by the:
+Options: Liver | Spleen | Bone Marrow | Kidneys
+Answer: Kidneys
+Explanation: Kidneys produce erythropoietin in response to hypoxia.
+----------------------------------------
+[DUHS_1079] (Biology -> Human Physiology)
+Q: The bone of the upper arm is the:
+Options: Femur | Humerus | Ulna | Radius
+Answer: Humerus
+Explanation: The humerus is the upper arm bone.
+----------------------------------------
+[DUHS_1080] (Biology -> Human Physiology)
+Q: The bone of the thigh is the:
+Options: Humerus | Tibia | Fibula | Femur
+Answer: Femur
+Explanation: The femur is the thigh bone.
+----------------------------------------
+[DUHS_1081] (Biology -> Human Physiology)
+Q: The muscle that lines the cheeks and is used for blowing and sucking is the:
+Options: Masseter | Temporalis | Buccinator | Orbicularis oris
+Answer: Buccinator
+Explanation: The buccinator compresses the cheek.
+----------------------------------------
+[DUHS_1082] (Biology -> Human Physiology)
+Q: The muscle that separates the thoracic and abdominal cavities is the:
+Options: Pectoralis Major | Intercostal Muscle | Diaphragm | Rectus Abdominis
+Answer: Diaphragm
+Explanation: The diaphragm separates thoracic and abdominal cavities.
+----------------------------------------
+[DUHS_1103] (Biology -> Human Physiology)
+Q: The layer of the epidermis where cells begin to die is the:
+Options: Stratum basale | Stratum spinosum | Stratum granulosum | Stratum corneum
+Answer: Stratum granulosum
+Explanation: Cells begin keratinization and death in stratum granulosum.
+----------------------------------------
+[DUHS_1104] (Biology -> Human Physiology)
+Q: The part of the hair that is below the skin surface is the:
+Options: Shaft | Root | Follicle | Bulb
+Answer: Root
+Explanation: The hair root lies below the skin surface.
+----------------------------------------
+[DUHS_1105] (Biology -> Human Physiology)
+Q: The glands that produce ear wax are called:
+Options: Sebaceous glands | Sudoriferous glands | Ceruminous glands | Mammary glands
+Answer: Ceruminous glands
+Explanation: Ceruminous glands secrete cerumen, ear wax.
+----------------------------------------
+[DUHS_1106] (Biology -> Human Physiology)
+Q: The bone cells that build bone matrix are:
+Options: Osteoblasts | Osteoclasts | Osteocytes | Chondrocytes
+Answer: Osteoblasts
+Explanation: Osteoblasts form new bone matrix.
+----------------------------------------
+[DUHS_1107] (Biology -> Human Physiology)
+Q: The bone cells that break down bone are:
+Options: Osteoblasts | Osteoclasts | Osteocytes | Chondrocytes
+Answer: Osteoclasts
+Explanation: Osteoclasts resorb bone.
+----------------------------------------
+[DUHS_1108] (Biology -> Human Physiology)
+Q: The vertebrae are an example of what bone shape?
+Options: Long bones | Short bones | Flat bones | Irregular bones
+Answer: Irregular bones
+Explanation: Vertebrae have complex shapes and are irregular bones.
+----------------------------------------
+[DUHS_1109] (Biology -> Human Physiology)
+Q: The immovable joints between skull bones are called:
+Options: Synovial joints | Sutures | Symphyses | Syndesmoses
+Answer: Sutures
+Explanation: Sutures are immovable fibrous joints of the skull.
+----------------------------------------
+[DUHS_1110] (Biology -> Human Physiology)
+Q: The connective tissue that surrounds an entire muscle is the:
+Options: Endomysium | Perimysium | Epimysium | Fascia
+Answer: Epimysium
+Explanation: Epimysium surrounds the whole muscle.
+----------------------------------------
+[DUHS_1111] (Biology -> Human Physiology)
+Q: The minimum stimulus needed to cause a muscle fiber to contract is the:
+Options: Maximal stimulus | Threshold stimulus | Subthreshold stimulus | All-or-none response
+Answer: Threshold stimulus
+Explanation: Threshold stimulus is the minimum needed to trigger contraction.
+----------------------------------------
+[DUHS_1112] (Biology -> Human Physiology)
+Q: The molecule that stores oxygen in muscle tissue is:
+Options: Hemoglobin | Myoglobin | Myosin | Melanin
+Answer: Myoglobin
+Explanation: Myoglobin stores oxygen in muscle.
+----------------------------------------
+[DUHS_1113] (Biology -> Human Physiology)
+Q: The resting membrane potential of a neuron is approximately:
+Options: -70 mV | 0 mV | +40 mV | -90 mV
+Answer: -70 mV
+Explanation: Typical resting membrane potential is about -70 mV.
+----------------------------------------
+[DUHS_1114] (Biology -> Human Physiology)
+Q: The period during which a neuron cannot generate another action potential is the:
+Options: Resting period | Refractory period | Polarization period | Synaptic delay
+Answer: Refractory period
+Explanation: Refractory periods prevent immediate re-excitation.
+----------------------------------------
+[DUHS_1115] (Biology -> Human Physiology)
+Q: The part of the brain responsible for producing cerebrospinal fluid is the:
+Options: Choroid plexus | Arachnoid villi | Corpus callosum | Hypothalamus
+Answer: Choroid plexus
+Explanation: Choroid plexuses produce CSF.
+----------------------------------------
+[DUHS_1116] (Biology -> Human Physiology)
+Q: The cranial nerve that controls eye movement is the:
+Options: Olfactory (I) | Optic (II) | Oculomotor (III) | Trigeminal (V)
+Answer: Oculomotor (III)
+Explanation: CN III controls most eye movements.
+----------------------------------------
+[DUHS_1117] (Biology -> Human Physiology)
+Q: The hormone that stimulates the thyroid gland is:
+Options: TSH (Thyroid-Stimulating Hormone) | ACTH | FSH | LH
+Answer: TSH (Thyroid-Stimulating Hormone)
+Explanation: TSH stimulates thyroid hormone synthesis and secretion.
+----------------------------------------
+[DUHS_1118] (Biology -> Human Physiology)
+Q: The hormone that stimulates the adrenal cortex is:
+Options: TSH | ACTH | FSH | LH
+Answer: ACTH
+Explanation: ACTH stimulates the adrenal cortex.
+----------------------------------------
+[DUHS_1119] (Biology -> Human Physiology)
+Q: Diabetes insipidus is caused by a deficiency of:
+Options: Insulin | Glucagon | ADH (Antidiuretic Hormone) | Aldosterone
+Answer: ADH (Antidiuretic Hormone)
+Explanation: ADH deficiency causes diabetes insipidus.
+----------------------------------------
+[DUHS_1120] (Biology -> Human Physiology)
+Q: The hormone that promotes sodium reabsorption in the kidneys is:
+Options: ADH | Aldosterone | Cortisol | Renin
+Answer: Aldosterone
+Explanation: Aldosterone promotes sodium reabsorption.
+----------------------------------------
+[DUHS_1121] (Biology -> Human Physiology)
+Q: The layer of the heart wall that contains cardiac muscle is the:
+Options: Epicardium | Myocardium | Endocardium | Pericardium
+Answer: Myocardium
+Explanation: The myocardium is the cardiac muscle layer.
+----------------------------------------
+[DUHS_1122] (Biology -> Human Physiology)
+Q: The pacemaker of the heart is the:
+Options: AV node | SA node | Bundle of His | Purkinje fibers
+Answer: SA node
+Explanation: The SA node sets normal heart rhythm.
+----------------------------------------
+[DUHS_1123] (Biology -> Human Physiology)
+Q: The volume of blood pumped by one ventricle in one minute is the:
+Options: Stroke volume | Cardiac output | Heart rate | End-diastolic volume
+Answer: Cardiac output
+Explanation: Cardiac output is stroke volume times heart rate.
+----------------------------------------
+[DUHS_1124] (Biology -> Human Physiology)
+Q: The T wave on an ECG represents:
+Options: Atrial depolarization | Ventricular depolarization | Ventricular repolarization | Atrial repolarization
+Answer: Ventricular repolarization
+Explanation: The T wave reflects ventricular repolarization.
+----------------------------------------
+[DUHS_1125] (Biology -> Human Physiology)
+Q: The process by which white blood cells leave capillaries is called:
+Options: Phagocytosis | Diapedesis | Chemotaxis | Opsonization
+Answer: Diapedesis
+Explanation: Diapedesis is WBC emigration from capillaries.
+----------------------------------------
+[DUHS_1129] (Biology -> Human Physiology)
+Q: The amount of air that remains in the lungs after maximal exhalation is the:
+Options: Tidal volume | Vital capacity | Residual volume | Expiratory reserve volume
+Answer: Residual volume
+Explanation: Residual volume remains after maximal exhalation.
+----------------------------------------
+[DUHS_1130] (Biology -> Human Physiology)
+Q: The compound that reduces surface tension in the alveoli is:
+Options: Mucus | Surfactant | Pleural fluid | Bicarbonate
+Answer: Surfactant
+Explanation: Surfactant lowers alveolar surface tension.
+----------------------------------------
+[DUHS_1131] (Biology -> Human Physiology)
+Q: The dorsal respiratory group is located in the:
+Options: Pons | Medulla oblongata | Cerebrum | Spinal cord
+Answer: Medulla oblongata
+Explanation: The dorsal respiratory group is in the medulla.
+----------------------------------------
+[DUHS_1132] (Biology -> Human Physiology)
+Q: The most common cause of lung cancer is:
+Options: Air pollution | Genetics | Smoking | Asbestos
+Answer: Smoking
+Explanation: Smoking is the leading cause of lung cancer.
+----------------------------------------
+[DUHS_1133] (Biology -> Human Physiology)
+Q: The wavelike contractions that move food through the esophagus are:
+Options: Segmentation | Peristalsis | Churning | Haustral contractions
+Answer: Peristalsis
+Explanation: Peristalsis moves food through the esophagus.
+----------------------------------------
+[DUHS_1134] (Biology -> Human Physiology)
+Q: The enzyme that begins protein digestion in the stomach is:
+Options: Amylase | Lipase | Pepsin | Trypsin
+Answer: Pepsin
+Explanation: Pepsin begins protein digestion in the stomach.
+----------------------------------------
+[DUHS_1135] (Biology -> Human Physiology)
+Q: The cells in the stomach that produce hydrochloric acid are:
+Options: Mucous cells | Parietal cells | Chief cells | G cells
+Answer: Parietal cells
+Explanation: Parietal cells secrete HCl.
+----------------------------------------
+[DUHS_1136] (Biology -> Human Physiology)
+Q: The hormone that stimulates gastric juice secretion is:
+Options: Secretin | Cholecystokinin (CCK) | Gastrin | Insulin
+Answer: Gastrin
+Explanation: Gastrin stimulates gastric acid and juice secretion.
+----------------------------------------
+[DUHS_1137] (Biology -> Human Physiology)
+Q: The smooth muscle in the bladder wall is called the:
+Options: Trigone | Detrusor muscle | Sphincter | Ureter
+Answer: Detrusor muscle
+Explanation: The detrusor muscle forms the bladder wall.
+----------------------------------------
+[DUHS_1138] (Biology -> Human Physiology)
+Q: The process of emptying the bladder is called:
+Options: Filtration | Micturition | Reabsorption | Secretion
+Answer: Micturition
+Explanation: Micturition is bladder emptying.
+----------------------------------------
+[DUHS_1139] (Biology -> Human Physiology)
+Q: The normal pH range for urine is:
+Options: 1.5-3.0 | 4.5-8.0 | 7.35-7.45 | 8.0-10.0
+Answer: 4.5-8.0
+Explanation: Urine pH normally ranges about 4.5-8.0.
+----------------------------------------
+[DUHS_1140] (Biology -> Human Physiology)
+Q: Glucose in the urine is called:
+Options: Proteinuria | Hematuria | Glycosuria | Ketonuria
+Answer: Glycosuria
+Explanation: Glycosuria is glucose in urine.
+----------------------------------------
+[DUHS_1141] (Biology -> Human Physiology)
+Q: The male reproductive organ that produces sperm is the:
+Options: Testis | Epididymis | Vas deferens | Seminal vesicle
+Answer: Testis
+Explanation: The testis produces sperm.
+----------------------------------------
+[DUHS_1142] (Biology -> Human Physiology)
+Q: The female reproductive organ that produces eggs is the:
+Options: Uterus | Ovary | Fallopian tube | Vagina
+Answer: Ovary
+Explanation: The ovary produces eggs.
+----------------------------------------
+[DUHS_1143] (Biology -> Human Physiology)
+Q: The hormone that stimulates sperm production is:
+Options: Testosterone | FSH | LH | Estrogen
+Answer: FSH
+Explanation: FSH stimulates spermatogenesis in males.
+----------------------------------------
+[DUHS_1144] (Biology -> Human Physiology)
+Q: The phase of the menstrual cycle when the uterine lining builds up is the:
+Options: Menstrual phase | Proliferative phase | Secretory phase | Luteal phase
+Answer: Proliferative phase
+Explanation: The proliferative phase rebuilds the endometrium.
+----------------------------------------
+[DUHS_1145] (Biology -> Human Physiology)
+Q: The receptors for dynamic equilibrium are located in the:
+Options: Cochlea | Semicircular canals | Utricle | Sacculc
+Answer: Semicircular canals
+Explanation: Semicircular canals detect dynamic equilibrium.
+----------------------------------------
+[DUHS_1146] (Biology -> Human Physiology)
+Q: The taste sensation bitter is detected primarily on the:
+Options: Tip of the tongue | Sides of the tongue | Back of the tongue | Roof of the mouth
+Answer: Back of the tongue
+Explanation: Bitter is most strongly detected at the back of the tongue.
+----------------------------------------
+[DUHS_1147] (Biology -> Human Physiology)
+Q: The structure that equalizes pressure in the middle ear is the:
+Options: Tympanic membrane | Oval window | Round window | Eustachian tube
+Answer: Eustachian tube
+Explanation: The Eustachian tube equalizes middle ear pressure.
+----------------------------------------
+[DUHS_1149] (Biology -> Human Physiology)
+Q: The vitamin deficiency associated with scurvy is:
+Options: Vitamin A | Vitamin B | Vitamin C | Vitamin D
+Answer: Vitamin C
+Explanation: Vitamin C deficiency causes scurvy.
+----------------------------------------
+[DUHS_1150] (Biology -> Human Physiology)
+Q: The mineral essential for thyroid hormone production is:
+Options: Iron | Calcium | Iodine | Sodium
+Answer: Iodine
+Explanation: Iodine is required for thyroid hormone synthesis.
+----------------------------------------
+[DUHS_1151] (Biology -> Human Physiology)
+Q: The hormone that regulates water reabsorption in the kidneys is:
+Options: Aldosterone | ADH | Renin | ANP
+Answer: ADH
+Explanation: ADH increases kidney water reabsorption.
+----------------------------------------
+[DUHS_1152] (Biology -> Human Physiology)
+Q: The condition of low sodium in the blood is:
+Options: Hypernatremia | Hyponatremia | Hyperkalemia | Hypokalemia
+Answer: Hyponatremia
+Explanation: Hyponatremia is low blood sodium.
+----------------------------------------
+[DUHS_1153] (Biology -> Human Physiology)
+Q: The condition where blood pH falls below 7.35 is:
+Options: Acidosis | Alkalosis | Normal range | Neutrality
+Answer: Acidosis
+Explanation: Blood pH below 7.35 is acidosis.
+----------------------------------------
+[DUHS_1154] (Biology -> Human Physiology)
+Q: The kidneys compensate for acidosis by:
+Options: Retaining H+ ions | Excreting H+ ions | Retaining bicarbonate | Hyperventilating
+Answer: Excreting H+ ions
+Explanation: Kidneys excrete H+ and reabsorb bicarbonate in acidosis.
+----------------------------------------
+[DUHS_1158] (Biology -> Human Physiology)
+Q: The study of how the body affects drugs is:
+Options: Pharmacodynamics | Pharmacokinetics | Pharmacology | Pharmacy
+Answer: Pharmacokinetics
+Explanation: Pharmacokinetics studies drug absorption, distribution, metabolism, and excretion.
+----------------------------------------
+[DUHS_1159] (Biology -> Human Physiology)
+Q: The time between drug administration and onset of action is the:
+Options: Duration | Peak time | Onset | Half-life
+Answer: Onset
+Explanation: Onset is the time until drug effect begins.
+----------------------------------------
+[DUHS_1160] (Biology -> Human Physiology)
+Q: A disease with a sudden onset and short duration is:
+Options: Acute | Chronic | Latent | Subacute
+Answer: Acute
+Explanation: Acute diseases have sudden onset and short course.
+----------------------------------------
+[DUHS_1161] (Biology -> Human Physiology)
+Q: The study of how diseases affect body function is:
+Options: Pathology | Pathophysiology | Etiology | Histology
+Answer: Pathophysiology
+Explanation: Pathophysiology studies functional changes in disease.
+----------------------------------------
+[DUHS_1162] (Biology -> Human Physiology)
+Q: A prediction of the course and outcome of a disease is the:
+Options: Diagnosis | Prognosis | Etiology | Symptom
+Answer: Prognosis
+Explanation: Prognosis predicts disease course and outcome.
+----------------------------------------
+[DUHS_1163] (Biology -> Human Physiology)
+Q: The type of tissue that forms glands is:
+Options: Connective tissue | Muscle tissue | Nervous tissue | Epithelial tissue
+Answer: Epithelial tissue
+Explanation: Epithelial tissue forms glands.
+----------------------------------------
+[DUHS_1164] (Biology -> Human Physiology)
+Q: The process of programmed cell death is:
+Options: Necrosis | Apoptosis | Inflammation | Regeneration
+Answer: Apoptosis
+Explanation: Apoptosis is programmed cell death.
+----------------------------------------
+[DUHS_1165] (Biology -> Human Physiology)
+Q: The process of red blood cell production is:
+Options: Hemostasis | Hematopoiesis | Hemolysis | Hematuria
+Answer: Hematopoiesis
+Explanation: Hematopoiesis includes RBC production.
+----------------------------------------
+[DUHS_1166] (Biology -> Human Physiology)
+Q: The condition of too many red blood cells is:
+Options: Anemia | Polycythemia | Leukemia | Thrombocytopenia
+Answer: Polycythemia
+Explanation: Polycythemia is excess red blood cells.
+----------------------------------------
+[DUHS_1167] (Biology -> Human Physiology)
+Q: The vessel that carries oxygenated blood from the lungs to the heart is the:
+Options: Aorta | Pulmonary Artery | Pulmonary Vein | Vena Cava
+Answer: Pulmonary Vein
+Explanation: Pulmonary veins carry oxygenated blood from lungs to left atrium.
+----------------------------------------
+[DUHS_1168] (Biology -> Human Physiology)
+Q: The part of the brain that controls coordination and balance is the:
+Options: Cerebrum | Cerebellum | Medulla | Pons
+Answer: Cerebellum
+Explanation: The cerebellum coordinates balance and movement.
+----------------------------------------
+[DUHS_1169] (Biology -> Human Physiology)
+Q: The liver stores which vitamin?
+Options: Vitamin A | Vitamin C | Vitamin B | Vitamin E
+Answer: Vitamin A
+Explanation: The liver stores vitamin A.
+----------------------------------------
+[DUHS_1170] (Biology -> Human Physiology)
+Q: The substance produced by the liver that is necessary for vitamin D synthesis is:
+Options: Bile | Cholesterol | Albumin | Fibrinogen
+Answer: Cholesterol
+Explanation: Cholesterol is a precursor for vitamin D synthesis.
+----------------------------------------
+[DUHS_1171] (Biology -> Human Physiology)
+Q: The structure that collects urine from multiple nephrons is the:
+Options: Glomerulus | Collecting duct | Renal pelvis | Ureter
+Answer: Collecting duct
+Explanation: Collecting ducts receive urine from many nephrons.
+----------------------------------------
+[DUHS_1172] (Biology -> Human Physiology)
+Q: The enzyme released by the kidneys that helps regulate blood pressure is:
+Options: Renin | Aldosterone | ADH | EPO
+Answer: Renin
+Explanation: Renin initiates the renin-angiotensin-aldosterone system.
+----------------------------------------
+[DUHS_1173] (Biology -> Human Physiology)
+Q: The bone that forms the forehead is the:
+Options: Parietal | Temporal | Frontal | Occipital
+Answer: Frontal
+Explanation: The frontal bone forms the forehead.
+----------------------------------------
+[DUHS_1174] (Biology -> Human Physiology)
+Q: Which of the following bones forms the upper jaw?
+Options: Maxilla | Mandible | Zygomatic | Nasal
+Answer: Maxilla
+Explanation: The maxilla forms the upper jaw.
+----------------------------------------
+[DUHS_1175] (Biology -> Human Physiology)
+Q: The muscle that closes the eye is the:
+Options: Orbicularis oculi | Orbicularis oris | Buccinator | Masseter
+Answer: Orbicularis oculi
+Explanation: Orbicularis oculi closes the eye.
+----------------------------------------
+[DUHS_1176] (Biology -> Human Physiology)
+Q: The muscle that extends the forearm is the:
+Options: Biceps brachii | Triceps brachii | Deltoid | Pectoralis major
+Answer: Triceps brachii
+Explanation: Triceps brachii extends the forearm.
+----------------------------------------
+[DUHS_1179] (Biology -> Human Physiology)
+Q: The study of the aging process is:
+Options: Gerontology | Pediatrics | Obstetrics | Oncology
+Answer: Gerontology
+Explanation: Gerontology studies aging.
+----------------------------------------
+[DUHS_1180] (Biology -> Human Physiology)
+Q: The stage of life from birth to 2 years is:
+Options: Infancy | Childhood | Adolescence | Adulthood
+Answer: Infancy
+Explanation: Infancy is the period from birth to about 2 years.
+----------------------------------------
+[DUHS_1183] (Biology -> Human Physiology)
+Q: The function of red blood cells is to:
+Options: Fight infection | Carry oxygen | Clot blood | Produce antibodies
+Answer: Carry oxygen
+Explanation: Red blood cells contain hemoglobin, which transports oxygen.
+----------------------------------------
+[DUHS_1185] (Biology -> Human Physiology)
+Q: The organ that pumps blood is the:
+Options: Liver | Kidney | Heart | Lung
+Answer: Heart
+Explanation: The heart is the muscular pump that circulates blood.
+----------------------------------------
+[DUHS_1193] (Biology -> Human Physiology)
+Q: The longest bone in the human body is the:
+Options: Tibia | Femur | Humerus | Fibula
+Answer: Femur
+Explanation: The femur, or thigh bone, is the longest bone in the human body.
+----------------------------------------
+[DUHS_1196] (Biology -> Human Physiology)
+Q: The normal pulse rate of an adult is approximately:
+Options: 50 bpm | 72 bpm | 100 bpm | 120 bpm
+Answer: 72 bpm
+Explanation: A typical resting adult pulse rate is about 72 beats per minute.
+----------------------------------------
+[DUHS_1197] (Biology -> Human Physiology)
+Q: The gas released during respiration is:
+Options: Oxygen | Carbon dioxide | Nitrogen | Hydrogen
+Answer: Carbon dioxide
+Explanation: Cellular respiration releases carbon dioxide as a waste product.
+----------------------------------------
+[DUHS_1198] (Biology -> Human Physiology)
+Q: The functional unit of the lung is:
+Options: Nephron | Neuron | Alveolus | Villus
+Answer: Alveolus
+Explanation: Alveoli are the tiny air sacs where gas exchange occurs in the lungs.
+----------------------------------------
+[DUHS_1200] (Biology -> Human Physiology)
+Q: The fluid that surrounds the brain and spinal cord is:
+Options: Synovial fluid | Cerebrospinal fluid | Pericardial fluid | Pleural fluid
+Answer: Cerebrospinal fluid
+Explanation: Cerebrospinal fluid cushions and protects the central nervous system.
+----------------------------------------
+[DUHS_1202] (Biology -> Human Physiology)
+Q: The largest artery in the human body is:
+Options: Pulmonary artery | Aorta | Carotid artery | Coronary artery
+Answer: Aorta
+Explanation: The aorta is the largest artery and carries blood from the heart.
+----------------------------------------
+[DUHS_1203] (Biology -> Human Physiology)
+Q: The process of taking food into the body is called:
+Options: Digestion | Ingestion | Absorption | Egestion
+Answer: Ingestion
+Explanation: Ingestion is the intake of food into the digestive tract.
+----------------------------------------
+[DUHS_1205] (Biology -> Human Physiology)
+Q: The liquid part of blood is called:
+Options: Serum | Plasma | Lymph | Cytosol
+Answer: Plasma
+Explanation: Plasma is the liquid component of blood.
+----------------------------------------
+[DUHS_1206] (Biology -> Human Physiology)
+Q: The hormone that regulates blood sugar is:
+Options: Thyroxine | Glucagon | Insulin | Estrogen
+Answer: Insulin
+Explanation: Insulin lowers blood glucose by promoting cellular uptake and storage.
+----------------------------------------
+[DUHS_1210] (Biology -> Human Physiology)
+Q: The fluid that reduces friction in joints is:
+Options: Synovial fluid | Cerebrospinal fluid | Pericardial fluid | Pleural fluid
+Answer: Synovial fluid
+Explanation: Synovial fluid lubricates joints and reduces friction.
+----------------------------------------
+[DUHS_1214] (Biology -> Human Physiology)
+Q: The disease caused by deficiency of vitamin C is:
+Options: Rickets | Scurvy | Beri-beri | Night blindness
+Answer: Scurvy
+Explanation: Vitamin C deficiency causes scurvy.
+----------------------------------------
+[DUHS_1216] (Biology -> Human Physiology)
+Q: The functional unit of the nervous system is:
+Options: Nephron | Neuron | Alveolus | Sarcomere
+Answer: Neuron
+Explanation: The neuron is the basic functional unit of the nervous system.
+----------------------------------------
+[DUHS_1217] (Biology -> Human Physiology)
+Q: The pH of blood is maintained by the buffer system.
+Options: Phosphate | Bicarbonate | Protein | Ammonia
+Answer: Bicarbonate
+Explanation: The bicarbonate buffer system is the major blood pH buffer.
+----------------------------------------
+[DUHS_1220] (Biology -> Human Physiology)
+Q: Which hormone stimulates the thyroid gland?
+Options: TSH | ACTH | FSH | LH
+Answer: TSH
+Explanation: Thyroid-stimulating hormone (TSH) stimulates the thyroid gland.
+----------------------------------------
+[DUHS_1222] (Biology -> Human Physiology)
+Q: The normal osmotic pressure of blood is regulated by:
+Options: Glucose | Sodium chloride | Albumin | Urea
+Answer: Albumin
+Explanation: Plasma albumin is the main contributor to blood colloid osmotic pressure.
+----------------------------------------
+[DUHS_1225] (Biology -> Human Physiology)
+Q: The number of vertebrae in the human spine is:
+Options: 26 | 33 | 24 | 30
+Answer: 26
+Explanation: The adult vertebral column is often counted as 26 bones after fusion of sacral and coccygeal vertebrae.
+----------------------------------------
+[DUHS_1228] (Biology -> Human Physiology)
+Q: The instrument used to measure blood pressure is:
+Options: Stethoscope | Sphygmomanometer | Thermometer | Spirometer
+Answer: Sphygmomanometer
+Explanation: A sphygmomanometer measures blood pressure.
+----------------------------------------
+[DUHS_1244] (Biology -> Human Physiology)
+Q: The organ that stores bile is:
+Options: Liver | Gallbladder | Pancreas | Stomach
+Answer: Gallbladder
+Explanation: The gallbladder stores and concentrates bile.
+----------------------------------------
+[DUHS_1245] (Biology -> Human Physiology)
+Q: The pigment that gives color to urine is:
+Options: Bilirubin | Urochrome | Hemoglobin | Melanin
+Answer: Urochrome
+Explanation: Urochrome is the main pigment responsible for the yellow color of urine.
+----------------------------------------
+[DUHS_1247] (Biology -> Human Physiology)
+Q: The normal respiratory rate in children is approximately:
+Options: 12-20 breaths/min | 20-30 breaths/min | 30-40 breaths/min | 40-50 breaths/min
+Answer: 20-30 breaths/min
+Explanation: The normal respiratory rate in children is higher than in adults, approximately 20-30 breaths/min.
+----------------------------------------
+[DUHS_1259] (Biology -> Human Physiology)
+Q: The number of chambers in a fish heart is:
+Options: 2 | 3 | 4 | 5
+Answer: 2
+Explanation: A typical fish heart has two chambers: one atrium and one ventricle.
+----------------------------------------
+[DUHS_1260] (Biology -> Human Physiology)
+Q: The process of removal of urea from the body is called:
+Options: Respiration | Excretion | Ventilation | Oxygenation
+Answer: Excretion
+Explanation: Excretion removes metabolic wastes such as urea.
+----------------------------------------
+[DUHS_1261] (Biology -> Human Physiology)
+Q: The hormone that stimulates the release of gastric juice is:
+Options: Gastrin | Secretin | Cholecystokinin | Insulin
+Answer: Gastrin
+Explanation: Gastrin stimulates gastric acid and gastric juice secretion.
+----------------------------------------
+[DUHS_1263] (Biology -> Human Physiology)
+Q: The smallest bone in the ear is:
+Options: Malleus | Incus | Stapes | Cochlea
+Answer: Stapes
+Explanation: The stapes is the smallest bone in the human body and is located in the middle ear.
+----------------------------------------
+[DUHS_1264] (Biology -> Human Physiology)
+Q: The process of removal of CO2 from the blood is called:
+Options: Respiration | Excretion | Ventilation | Oxygenation
+Answer: Respiration
+Explanation: Respiration includes gas exchange and removal of CO2 from blood in the lungs.
+----------------------------------------
+[DUHS_1319] (Biology -> Human Physiology)
+Q: The vitamin which helps to maintain strong and healthy bones is called:
+Options: Vitamin A | Vitamin B | Vitamin C | Vitamin D
+Answer: Vitamin D
+Explanation: Vitamin D regulates calcium and phosphorus absorption, maintaining healthy bones.
+----------------------------------------
+[DUHS_1349] (Biology -> Human Physiology)
+Q: Study of blood is known as:
+Options: Nephrology | Haematology | Histology | Pomology
+Answer: Haematology
+Explanation: Hematology is the branch of medicine and biology focused on the study of blood.
+----------------------------------------
+[DUHS_1350] (Biology -> Human Physiology)
+Q: Red Blood Cells (RBCs) are:
+Options: Red in color | Non-nucleated | Bi-concave | All
+Answer: All
+Explanation: Mature mammalian RBCs are red, non-nucleated, and biconcave disks.
+----------------------------------------
+[DUHS_1351] (Biology -> Human Physiology)
+Q: Life span of RBCs is approximately:
+Options: 120 minutes | 120 hours | 120 days | Not
+Answer: 120 days
+Explanation: The average lifespan of a human red blood cell is 120 days.
+----------------------------------------
+[DUHS_1352] (Biology -> Human Physiology)
+Q: Haemoglobin found in RBCs contains:
+Options: Iron | Chlorine | Hydrogen | Not
+Answer: Iron
+Explanation: Hemoglobin contains iron-containing heme groups that bind oxygen.
+----------------------------------------
+[DUHS_1353] (Biology -> Human Physiology)
+Q: RBCs are also called:
+Options: Erythrocytes | Leucocytes | Thrombocytes | Not
+Answer: Erythrocytes
+Explanation: Erythrocytes is the scientific term for red blood cells.
+----------------------------------------
+[DUHS_1354] (Biology -> Human Physiology)
+Q: Deficiency of Platelets is called:
+Options: Thrombocytopenia | Anemia | Leukemia | All
+Answer: Thrombocytopenia
+Explanation: Thrombocytopenia is a condition characterized by abnormally low levels of platelets.
+----------------------------------------
+[DUHS_1355] (Biology -> Human Physiology)
+Q: Blood is classified as:
+Options: Connective tissue | Circulates in blood vessels | Having pH 7.4 | All
+Answer: All
+Explanation: Blood is a specialized fluid connective tissue with a normal pH of ~7.4 circulating in vessels.
+----------------------------------------
+[DUHS_1356] (Biology -> Human Physiology)
+Q: Platelets help in / function:
+Options: Oxygen supply | Blood clotting | Production of ATP | NOT
+Answer: Blood clotting
+Explanation: Platelets (thrombocytes) play a vital role in hemostasis and blood coagulation.
+----------------------------------------
+[DUHS_1357] (Biology -> Human Physiology)
+Q: The process of making blood cells is called:
+Options: Hematopoiesis | Hemolysis | Gasification | Not
+Answer: Hematopoiesis
+Explanation: Hematopoiesis is the formation of blood cellular components.
+----------------------------------------
+[DUHS_1358] (Biology -> Human Physiology)
+Q: Deficiency of RBCs or hemoglobin is called:
+Options: Anemia | Hemophilia | Leukemia | Not
+Answer: Anemia
+Explanation: Anemia is characterized by a lower-than-normal number of RBCs or hemoglobin.
+----------------------------------------
+[DUHS_1359] (Biology -> Human Physiology)
+Q: Which proteins are found in blood plasma?
+Options: Albumins | Globulins | Fibrinogen | All
+Answer: All
+Explanation: Plasma proteins include albumins, globulins, and fibrinogen.
+----------------------------------------
+[DUHS_1395] (Biology -> Human Physiology)
+Q: Vitamin C is abundantly found in:
+Options: Wheat | Apple | Lemon | Onion
+Answer: Lemon
+Explanation: Citrus fruits like lemons are rich sources of Vitamin C (ascorbic acid).
+----------------------------------------
+[DUHS_1396] (Biology -> Human Physiology)
+Q: Excess or deficiency of nutrition in the body is called:
+Options: Nutrition | Under nutrition | Malnutrition | Digestion
+Answer: Malnutrition
+Explanation: Malnutrition refers to deficiencies, excesses, or imbalances in a person's intake of energy and nutrients.
+----------------------------------------
+[DUHS_1412] (Biology -> Human Physiology)
+Q: Deficiency of Vitamin B1 leads to a disease called:
+Options: Night blindness | Beri-beri | Rickets | Scurvy
+Answer: Beri-beri
+Explanation: Thiamine (Vitamin B1) deficiency results in beriberi affecting the peripheral nervous and cardiovascular systems.
+----------------------------------------
+[DUHS_1413] (Biology -> Human Physiology)
+Q: During digestion, proteins are broken down into:
+Options: Amino-acid | Fat | Glucose | Sugar
+Answer: Amino-acid
+Explanation: Proteins are hydrolyzed into their constituent amino acids during digestion.
+----------------------------------------
+[DUHS_1531] (Biology -> Human Physiology)
+Q: Vitamin K is synthesized in ..... by useful intestinal bacteria:
+Options: Small intestine | Large intestine | Stomach | N.O.T
+Answer: Large intestine
+Explanation: Gut flora in the large intestine synthesize Vitamin K.
+----------------------------------------
+[DUHS_1533] (Biology -> Human Physiology)
+Q: Which of the following is a respiratory disorder?
+Options: Diarrhea | Asthma | Headache | All
+Answer: Asthma
+Explanation: Asthma is a chronic inflammatory respiratory disease affecting airways.
+----------------------------------------
+[DUHS_1636] (Biology -> Human Physiology)
+Q: Which vitamin helps in blood clotting?
+Options: A | B | C | K
+Answer: K
+Explanation: Vitamin K is essential for the synthesis of coagulation proteins required for blood clotting.
+----------------------------------------
+[DUHS_1638] (Biology -> Human Physiology)
+Q: Which blood group is universal donor?
+Options: A | B | AB | O
+Answer: O
+Explanation: Individuals with blood group O negative are considered universal red cell donors because their red cells lack A and B antigens.
+----------------------------------------
+[DUHS_1735] (Biology -> Human Physiology)
+Q: Which tissue transports food in plants?
+Options: Xylem | Phloem | Cambium | Cortex
+Answer: Phloem
+Explanation: Phloem tissue is responsible for transporting organic nutrients (food/sugars) throughout vascular plants.
+----------------------------------------
+[DUHS_1736] (Biology -> Human Physiology)
+Q: The breathing organ in fish is:
+Options: Lungs | Skin | Gills | Trachea
+Answer: Gills
+Explanation: Fish extract dissolved oxygen from water using specialized respiratory organs called gills.
+----------------------------------------
+[DUHS_1737] (Biology -> Human Physiology)
+Q: Which organ produces insulin?
+Options: Liver | Kidney | Pancreas | Stomach
+Answer: Pancreas
+Explanation: Insulin is synthesized and secreted by the beta cells of the islets of Langerhans in the pancreas.
+----------------------------------------
+[DUHS_1738] (Biology -> Human Physiology)
+Q: The smallest bone in human body is:
+Options: Femur | Stapes | Tibia | Radius
+Answer: Stapes
+Explanation: The stapes (stirrup) in the middle ear is the smallest and lightest bone in the human body.
+----------------------------------------
+[DUHS_1835] (Biology -> Human Physiology)
+Q: Which organ stores bile?
+Options: Liver | Pancreas | Gall bladder | Duodenum
+Answer: Gall bladder
+Explanation: The gall bladder concentrates and stores bile produced by the liver until it is released into the small intestine.
+----------------------------------------
+[DUHS_1837] (Biology -> Human Physiology)
+Q: Which blood cells fight infection?
+Options: RBC | Platelets | WBC | Plasma
+Answer: WBC
+Explanation: White blood cells (leukocytes) are key components of the immune system responsible for defending the body against pathogens and infection.
+----------------------------------------
+[DUHS_1838] (Biology -> Human Physiology)
+Q: Human heart has how many chambers?
+Options: 2 | 3 | 4 | 5
+Answer: 4
+Explanation: The mammalian heart consists of four distinct chambers: two atria and two ventricles.
+----------------------------------------
+[DUHS_1926] (Biology -> Human Physiology)
+Q: The functional unit of kidney is:
+Options: Neuron | Nephron | Alveolus | Glomerulus
+Answer: Nephron
+Explanation: The nephron is the functional unit of the kidney.
+----------------------------------------
+[DUHS_1927] (Biology -> Human Physiology)
+Q: Which vitamin is synthesized in skin?
+Options: Vitamin A | Vitamin B | Vitamin C | Vitamin D
+Answer: Vitamin D
+Explanation: Vitamin D is synthesized in the skin upon exposure to sunlight.
+----------------------------------------
+[DUHS_1928] (Biology -> Human Physiology)
+Q: Which blood cells help in clotting?
+Options: RBCs | WBCs | Platelets | Plasma
+Answer: Platelets
+Explanation: Platelets are essential for blood clotting.
+----------------------------------------
+[DUHS_2019] (Biology -> Human Physiology)
+Q: Which blood group is universal donor?
+Options: A | B | AB | O
+Answer: O
+Explanation: Individuals with blood group O negative (or O generally in basic contexts) lack A and B antigens on red blood cells, making them universal donors.
+----------------------------------------
+[DUHS_2375] (Biology -> Human Physiology)
+Q: Pepsinogen is converted to active pepsin by:
+Options: A. Mg ions | B. HCl | C. Polypeptide chain addition | D. Temperature increase
+Answer: B. HCl
+Explanation: Hydrochloric acid (HCl) in the stomach provides the acidic environment and cleaves pepsinogen into active pepsin.
+----------------------------------------
+[DUHS_2416] (Biology -> Human Physiology)
+Q: A patient suffering from hypochlorhydria, a deficiency of HCl in the stomach, consumes a protein-rich meal. Which of the following will most likely occur in the gastric environment?
+Options: A. The binding sites of pepsin will be permanently denatured | B. Pepsinogen will remain in its inactive form due to the presence of its additional polypeptide chain | C. The enzyme-product complex will fail to release amino acids | D. The gastric enzymes will reach their optimum pH of 8.5
+Answer: B
+Explanation: Without sufficient HCl, pepsinogen cannot be effectively converted into active pepsin.
+----------------------------------------
+[DUHS_2417] (Biology -> Human Physiology)
+Q: Salivary amylase is active in the mouth at pH 7-8 but becomes inactive when it reaches the stomach at pH 1.4. What is the most likely reason for this loss of activity?
+Options: A. The concentration of the enzyme decreases | B. The high acidity causes ionization of amino acids in the enzyme's structure | C. The substrate concentration in the stomach is too high | D. Amylase is a ribozyme and only works in the mouth
+Answer: B
+Explanation: Extreme pH changes cause ionization changes and denaturation of the protein structure.
+----------------------------------------
+[DUHS_2421] (Biology -> Human Physiology)
+Q: Which of these enzymes works best in an acidic environment around pH 2?
+Options: A. Trypsin | B. Salivary amylase | C. Pepsin | D. Pancreatic lipase
+Answer: C
+Explanation: Pepsin is the primary gastric protease functioning optimally in acidic pH.
+----------------------------------------
+[DUHS_2895] (Biology -> Human Physiology)
+Q: Which is NOT a function of the oral cavity according to the notes?
+Options: Production of bile | Selection of food | Grinding or mastication | Digestion
+Answer: Production of bile
+Explanation: Bile is produced by the liver, not the oral cavity.
+----------------------------------------
+[DUHS_2896] (Biology -> Human Physiology)
+Q: The tongue plays an important role in selection of food through its:
+Options: Taste buds | Molar teeth | Villi | Goblet cells
+Answer: Taste buds
+Explanation: Taste buds on the tongue help select food.
+----------------------------------------
+[DUHS_2897] (Biology -> Human Physiology)
+Q: Food is ground into smaller pieces by:
+Options: Molar teeth | Taste buds | Goblet cells | Villi
+Answer: Molar teeth
+Explanation: Molar teeth grind food.
+----------------------------------------
+[DUHS_2898] (Biology -> Human Physiology)
+Q: Fresh saliva is alkaline with a pH of nearly:
+Options: 8 | 6 | 2 | 14
+Answer: 8
+Explanation: Fresh saliva is alkaline with pH near 8.
+----------------------------------------
+[DUHS_2899] (Biology -> Human Physiology)
+Q: Ptyalin digests starch and glycogen into:
+Options: Maltose | Glucose | Amino acids | Fatty acids
+Answer: Maltose
+Explanation: Ptyalin digests starch and glycogen to maltose.
+----------------------------------------
+[DUHS_2900] (Biology -> Human Physiology)
+Q: Peristalsis consists of a wave of contraction of circular and longitudinal muscles preceded by a wave of:
+Options: Relaxation | Secretion | Absorption | Digestion
+Answer: Relaxation
+Explanation: Peristalsis is contraction preceded by relaxation.
+----------------------------------------
+[DUHS_2901] (Biology -> Human Physiology)
+Q: The stomach is situated below the diaphragm on which side of the abdominal cavity?
+Options: Left | Right | Center | Posterior
+Answer: Left
+Explanation: Stomach is below diaphragm on the left side.
+----------------------------------------
+[DUHS_2902] (Biology -> Human Physiology)
+Q: The stomach empties into the duodenum through the relaxed:
+Options: Pyloric sphincter | Ileocolic sphincter | Cardiac sphincter | Anal sphincter
+Answer: Pyloric sphincter
+Explanation: Stomach empties via the pyloric sphincter.
+----------------------------------------
+[DUHS_2903] (Biology -> Human Physiology)
+Q: Secretin inhibits:
+Options: Gastric secretion | Bile secretion | Saliva secretion | Pancreatic secretion
+Answer: Gastric secretion
+Explanation: Secretin inhibits gastric secretion.
+----------------------------------------
+[DUHS_2904] (Biology -> Human Physiology)
+Q: The duodenum is approximately how long?
+Options: 20-25 cm | 2.4 m | 3-7 cm | 1 m
+Answer: 20-25 cm
+Explanation: Duodenum is 20-25 cm long.
+----------------------------------------
+[DUHS_2905] (Biology -> Human Physiology)
+Q: Bile is secreted by the liver and temporarily stored in the:
+Options: Gall bladder | Duodenum | Jejunum | Ileum
+Answer: Gall bladder
+Explanation: Bile is stored in the gall bladder.
+----------------------------------------
+[DUHS_2906] (Biology -> Human Physiology)
+Q: The jejunum is about 2.4 m long and comprises about what fraction of the small intestine?
+Options: 2/5 | 3/5 | 1/5 | 4/5
+Answer: 2/5
+Explanation: Jejunum comprises about 2/5 of the small intestine.
+----------------------------------------
+[DUHS_2907] (Biology -> Human Physiology)
+Q: The lower 3/5 of the small intestine is the:
+Options: Ileum | Jejunum | Duodenum | Caecum
+Answer: Ileum
+Explanation: Lower 3/5 of small intestine is ileum.
+----------------------------------------
+[DUHS_2908] (Biology -> Human Physiology)
+Q: Food is completely digested in the:
+Options: Jejunum | Stomach | Duodenum | Ileum
+Answer: Jejunum
+Explanation: Food is completely digested in the jejunum.
+----------------------------------------
+[DUHS_2909] (Biology -> Human Physiology)
+Q: Each villus is richly supplied with blood capillaries and a lymphatic vessel called a:
+Options: Lacteal | Cisterna | Crypt | Sphincter
+Answer: Lacteal
+Explanation: Villi contain a lacteal of the lymphatic system.
+----------------------------------------
+[DUHS_2910] (Biology -> Human Physiology)
+Q: Simple sugars and amino acids are absorbed into blood capillaries through microvilli by:
+Options: Diffusion or active transport | Phagocytosis only | Pinocytosis only | Lysogeny
+Answer: Diffusion or active transport
+Explanation: They are absorbed by diffusion or active transport.
+----------------------------------------
+[DUHS_2911] (Biology -> Human Physiology)
+Q: At the end of the ileum, the sphincter that controls residue entry into the large intestine is the:
+Options: Ileocolic sphincter | Pyloric sphincter | Cardiac sphincter | Anal sphincter
+Answer: Ileocolic sphincter
+Explanation: Ileocolic sphincter is at the end of ileum.
+----------------------------------------
+[DUHS_2912] (Biology -> Human Physiology)
+Q: The caecum is a blind sac that projects from the large intestine between the:
+Options: Ileum and colon | Duodenum and jejunum | Stomach and duodenum | Colon and rectum
+Answer: Ileum and colon
+Explanation: Caecum lies between ileum and colon.
+----------------------------------------
+[DUHS_2913] (Biology -> Human Physiology)
+Q: The anus is surrounded by two sphincters; the internal one is made of:
+Options: Smooth muscle | Striped muscle | Cartilage | Epithelium
+Answer: Smooth muscle
+Explanation: Internal anal sphincter is smooth muscle.
+----------------------------------------
+[DUHS_2914] (Biology -> Human Physiology)
+Q: Goblet cells secrete:
+Options: Mucus | Bile | Ptyalin | Secretin
+Answer: Mucus
+Explanation: Goblet cells secrete mucus.
+----------------------------------------
+[DUHS_2915] (Biology -> Human Physiology)
+Q: Nasal cavities are lined with mucous membrane of:
+Options: Ciliated epithelium | Stratified keratinized epithelium | Cartilage | Smooth muscle
+Answer: Ciliated epithelium
+Explanation: Nasal cavities are lined by ciliated epithelium.
+----------------------------------------
+[DUHS_2916] (Biology -> Human Physiology)
+Q: Each nasal cavity is subdivided into how many passageways?
+Options: Three | Two | Four | Five
+Answer: Three
+Explanation: Each nasal cavity has three passageways.
+----------------------------------------
+[DUHS_2917] (Biology -> Human Physiology)
+Q: The nasal cavity leads into the pharynx by how many internal openings?
+Options: Two | One | Three | Four
+Answer: Two
+Explanation: Nasal cavity leads to pharynx by two internal openings.
+----------------------------------------
+[DUHS_2918] (Biology -> Human Physiology)
+Q: The pharynx is a muscular passage lined with:
+Options: Mucous membrane | Cartilage | Bone | Keratin
+Answer: Mucous membrane
+Explanation: Pharynx is lined with mucous membrane.
+----------------------------------------
+[DUHS_2919] (Biology -> Human Physiology)
+Q: The larynx is also known as the:
+Options: Voice box | Air sac | Pleura | Glottis
+Answer: Voice box
+Explanation: Larynx is the voice box.
+----------------------------------------

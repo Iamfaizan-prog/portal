@@ -1,0 +1,36 @@
+[DUHS_1625] (Miscellaneous -> Mathematics / Arithmetic)
+Q: 25% of 200 is:
+Options: 25 | 40 | 50 | 75
+Answer: 50
+Explanation: 0.25 * 200 = 50.
+----------------------------------------
+[DUHS_1626] (Miscellaneous -> Mathematics / Arithmetic)
+Q: The value of √144 is:
+Options: 10 | 11 | 12 | 14
+Answer: 12
+Explanation: The principal square root of 144 is 12.
+----------------------------------------
+[DUHS_1630] (Miscellaneous -> Mathematics / Arithmetic)
+Q: 3^2 + 4^2 =
+Options: 25 | 14 | 49 | 7
+Answer: 25
+Explanation: 9 + 16 = 25.
+----------------------------------------
+[DUHS_1632] (Miscellaneous -> Mathematics / Arithmetic)
+Q: The product of -2 and 6 is:
+Options: -12 | 12 | -8 | 8
+Answer: -12
+Explanation: (-2) × 6 = -12.
+----------------------------------------
+[DUHS_1634] (Miscellaneous -> Mathematics / Arithmetic)
+Q: The value of 10^0 is:
+Options: 0 | 1 | 10 | -1
+Answer: 1
+Explanation: Any non-zero number raised to the power of 0 equals 1.
+----------------------------------------
+[DUHS_1733] (Miscellaneous -> Mathematics / Arithmetic)
+Q: The reciprocal of -2 is:
+Options: -2 | 2 | -½ | ½
+Answer: -½
+Explanation: The multiplicative reciprocal of a number x is 1/x, hence 1/(-2) = -1/2.
+----------------------------------------

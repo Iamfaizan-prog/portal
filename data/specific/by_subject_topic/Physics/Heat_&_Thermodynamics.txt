@@ -1,0 +1,252 @@
+[DUHS_0010] (Physics -> Heat & Thermodynamics)
+Q: If temperature increases in a gas sample, what happens to the mass of the gas?
+Options: Mass remains unchanged | Mass always increases | Mass becomes zero | Mass decreases to half
+Answer: Mass remains unchanged
+Explanation: Temperature changes volume/pressure; the amount and mass of gas remain unchanged in a closed system.
+----------------------------------------
+[DUHS_0076] (Physics -> Heat & Thermodynamics)
+Q: In which process is work done equal to heat provided?
+Options: Isothermal process | Adiabatic process | Isobaric process | Isochoric process
+Answer: Isothermal process
+Explanation: For an ideal gas at constant temperature, ΔU = 0, so Q = W.
+----------------------------------------
+[DUHS_0078] (Physics -> Heat & Thermodynamics)
+Q: The SI unit of specific heat is:
+Options: J kg-1 °C-1 | J kg °C | N kg-1 | W m-1 K-1
+Answer: J kg-1 °C-1
+Explanation: Specific heat is energy per unit mass per degree temperature change.
+----------------------------------------
+[DUHS_0082] (Physics -> Heat & Thermodynamics)
+Q: Which statement is correct?
+Options: Heat and work are interconvertible | Heat cannot do work | Work cannot produce heat | Heat and work are state functions
+Answer: Heat and work are interconvertible
+Explanation: Energy can be transferred as heat or work and converted between forms.
+----------------------------------------
+[DUHS_0085] (Physics -> Heat & Thermodynamics)
+Q: Which constant specifies n/NA?
+Options: Avogadro constant | Boltzmann constant | Gas constant | Planck constant
+Answer: Avogadro constant
+Explanation: N = nNA, so n/NA relates to Avogadro number.
+----------------------------------------
+[DUHS_0094] (Physics -> Heat & Thermodynamics)
+Q: Which quantity does not change in an isobaric process?
+Options: Pressure | Heat | Internal energy | Volume
+Answer: Pressure
+Explanation: Isobaric means constant pressure.
+----------------------------------------
+[DUHS_0096] (Physics -> Heat & Thermodynamics)
+Q: Graph of P versus 1/V is:
+Options: Straight line | Steep curve | Vertical line | Horizontal line
+Answer: Straight line
+Explanation: Boyle's law: P ∝ 1/V, so P vs 1/V is linear.
+----------------------------------------
+[DUHS_0114] (Physics -> Heat & Thermodynamics)
+Q: Which heat transfer occurs when electrons collide with each other in an atom?
+Options: Conduction | Convection | Radiation | Evaporation
+Answer: Conduction
+Explanation: Conduction in solids involves electron collisions and lattice vibrations.
+----------------------------------------
+[DUHS_0121] (Physics -> Heat & Thermodynamics)
+Q: Which law states that at constant volume, pressure is directly proportional to absolute temperature?
+Options: Gay-Lussac law | Charles law | Dalton law | Raoult law
+Answer: Gay-Lussac law
+Explanation: Gay-Lussac's pressure law: P/T = constant at constant V.
+----------------------------------------
+[DUHS_0182] (Physics -> Heat & Thermodynamics)
+Q: Which law states that at constant volume, pressure is directly proportional to absolute temperature?
+Options: Gay-Lussac law | Charles law | Dalton law | Raoult law
+Answer: Gay-Lussac law
+Explanation: P/T = constant at constant V.
+----------------------------------------
+[DUHS_0269] (Physics -> Heat & Thermodynamics)
+Q: A thermodynamic system undergoes a process in which its internal energy decreases by 300J. It the same time 120 J of work is done on the system. Find the heat transferred to or from the system.
+Options: 120 J | 220 J | -120 J | -420 J
+Answer: -420 J
+Explanation: According to the first law of thermodynamics, ΔU = Q + W (where W is work done on the system). -300 J = Q + 120 J => Q = -420 J (420 J of heat released from the system).
+----------------------------------------
+[DUHS_0281] (Physics -> Heat & Thermodynamics)
+Q: The first law of thermodynamics is based on the conservation of:
+Options: Mass | Momentum | Energy | Charge
+Answer: Energy
+Explanation: The first law of thermodynamics is a restatement of the law of conservation of energy applied to thermodynamic systems.
+----------------------------------------
+[DUHS_0294] (Physics -> Heat & Thermodynamics)
+Q: In the reading above, the balloon rises because the air inside the bag is warmer. This occurs because:
+Options: when air is heated, its density changes | the balloon is constructed of light materials | molecules move more violently in cool air | cool air always moves towards warm air
+Answer: when air is heated, its density changes
+Explanation: Heated air expands and becomes less dense, producing buoyancy that helps the balloon rise.
+----------------------------------------
+[DUHS_0332] (Physics -> Heat & Thermodynamics)
+Q: If temperature of the sun becomes three times then energy emitted from the sun will be:
+Options: Eighty one times | Three times | Nine times | Twenty seven times
+Answer: Eighty one times
+Explanation: By Stefan's law, E ∝ T⁴; (3)⁴ = 81.
+----------------------------------------
+[DUHS_0336] (Physics -> Heat & Thermodynamics)
+Q: In which of the following process all heat given is converted into internal energy?
+Options: Isothermal | Adiabatic | Isochoric | Isobaric
+Answer: Isochoric
+Explanation: At constant volume, work done is zero, so Q = ΔU.
+----------------------------------------
+[DUHS_0414] (Physics -> Heat & Thermodynamics)
+Q: Which of the following remains constant during Boyle's law?
+Options: Temperature | Pressure | Volume | None
+Answer: Temperature
+Explanation: Boyle's law states that pressure and volume are inversely related at constant temperature.
+----------------------------------------
+[DUHS_0415] (Physics -> Heat & Thermodynamics)
+Q: At which temperature is the volume of all gases theoretically zero?
+Options: -273.16°C | 0 kelvin | -460°F | ALL
+Answer: ALL
+Explanation: These are equivalent: -273.16°C = 0 K ≈ -460°F.
+----------------------------------------
+[DUHS_0416] (Physics -> Heat & Thermodynamics)
+Q: In Charles's law, which of the following is plotted against volume?
+Options: Temperature | Pressure | Density | None
+Answer: Temperature
+Explanation: Charles's law relates volume directly with absolute temperature at constant pressure.
+----------------------------------------
+[DUHS_0417] (Physics -> Heat & Thermodynamics)
+Q: The space between gas molecules is known as?
+Options: Mean free path | Mean closed path | Mean open path | All of them
+Answer: Mean free path
+Explanation: Mean free path is the average distance a gas molecule travels between collisions.
+----------------------------------------
+[DUHS_0418] (Physics -> Heat & Thermodynamics)
+Q: Opposite of diffusion is?
+Options: Effusion | Compression | Expansion | All of them
+Answer: Effusion
+Explanation: Effusion is the related gas process often contrasted with diffusion.
+----------------------------------------
+[DUHS_0523] (Physics -> Heat & Thermodynamics)
+Q: Alpha is the coefficient of linear expansion. The unit of alpha is?
+Options: Kelvin | Kelvin inverse | Meter/kelvin | none of them
+Answer: Kelvin inverse
+Explanation: The coefficient of linear expansion has units of K^-1.
+----------------------------------------
+[DUHS_0524] (Physics -> Heat & Thermodynamics)
+Q: Beta is the coefficient of volume expansion. One beta is equal to how many alpha?
+Options: One | Two | Three | Four
+Answer: Three
+Explanation: For isotropic solids, the coefficient of volume expansion is approximately three times the linear coefficient.
+----------------------------------------
+[DUHS_0525] (Physics -> Heat & Thermodynamics)
+Q: Specific heat capacity of water is?
+Options: 4200 J/kg·K | 2100 J/kg·K | 1800 J/kg·K | none of them
+Answer: 4200 J/kg·K
+Explanation: The specific heat capacity of water is about 4200 J/kg·K.
+----------------------------------------
+[DUHS_0526] (Physics -> Heat & Thermodynamics)
+Q: In which of the following systems is the work done taken as zero?
+Options: Isochoric | Isobaric | Isothermal | Adiabatic
+Answer: Isochoric
+Explanation: In an isochoric process, volume is constant, so pressure-volume work is zero.
+----------------------------------------
+[DUHS_0527] (Physics -> Heat & Thermodynamics)
+Q: Which one of the following processes functions as a cyclic process?
+Options: Isothermal | Isochoric | Isobaric | Adiabatic
+Answer: Isothermal
+Explanation: A cyclic process returns to the initial state; isothermal steps are commonly used in cyclic operations such as the Carnot cycle.
+----------------------------------------
+[DUHS_0528] (Physics -> Heat & Thermodynamics)
+Q: What is the unit of entropy?
+Options: Joule | Joule/kelvin | Kelvin | none of them
+Answer: Joule/kelvin
+Explanation: Entropy is measured in joules per kelvin (J/K).
+----------------------------------------
+[DUHS_0610] (Physics -> Heat & Thermodynamics)
+Q: Substances that do not conduct heat are known as:
+Options: Insulator | Conductor | Inductor | Neutral
+Answer: Insulator
+Explanation: Insulators resist the flow of heat.
+----------------------------------------
+[DUHS_1182] (Physics -> Heat & Thermodynamics)
+Q: The normal boiling point of water is:
+Options: 80°C | 100°C | 120°C | 50°C
+Answer: 100°C
+Explanation: At standard atmospheric pressure, water boils at 100°C.
+----------------------------------------
+[DUHS_1194] (Physics -> Heat & Thermodynamics)
+Q: The device used to measure temperature is:
+Options: Barometer | Thermometer | Hygrometer | Speedometer
+Answer: Thermometer
+Explanation: A thermometer measures temperature.
+----------------------------------------
+[DUHS_1207] (Physics -> Heat & Thermodynamics)
+Q: The second law of thermodynamics is about:
+Options: Energy conservation | Entropy | Temperature measurement | Work done
+Answer: Entropy
+Explanation: The second law introduces entropy and the direction of spontaneous processes.
+----------------------------------------
+[DUHS_1278] (Physics -> Heat & Thermodynamics)
+Q: The efficiency of a heat engine is given by:
+Options: η = 1 - Tc/Th | η = 1 - Th/Tc | η = Tc/Th | η = Th - Tc
+Answer: η = 1 - Tc/Th
+Explanation: Carnot efficiency is η = 1 - Tc/Th, where Tc and Th are absolute temperatures.
+----------------------------------------
+[DUHS_1360] (Physics -> Heat & Thermodynamics)
+Q: Work done = 
+Options: Fd | F/d | Fm | Fg
+Answer: Fd
+Explanation: Work is defined as the scalar product of force and displacement (W = F . d).
+----------------------------------------
+[DUHS_1361] (Physics -> Heat & Thermodynamics)
+Q: 1 joule is equal to:
+Options: 10^3 erg | 10^7 erg | 10^9 erg | 10^10 erg
+Answer: 10^7 erg
+Explanation: 1 joule = 10^7 ergs.
+----------------------------------------
+[DUHS_1362] (Physics -> Heat & Thermodynamics)
+Q: The SI unit of energy is:
+Options: Newton | Pascal | Joule | Erg
+Answer: Joule
+Explanation: The SI unit of both energy and work is the joule.
+----------------------------------------
+[DUHS_1363] (Physics -> Heat & Thermodynamics)
+Q: Power = 
+Options: W/t | W/s | Wt | Not
+Answer: W/t
+Explanation: Power is work done per unit time (P = W/t).
+----------------------------------------
+[DUHS_1364] (Physics -> Heat & Thermodynamics)
+Q: Watt is the SI unit of:
+Options: Volume | Pressure | Power | Temperature
+Answer: Power
+Explanation: One watt equals one joule per second, which is the unit of power.
+----------------------------------------
+[DUHS_1365] (Physics -> Heat & Thermodynamics)
+Q: The energy stored in a stretched spring is called:
+Options: Elastic potential energy | Kinetic energy | Both | Not
+Answer: Elastic potential energy
+Explanation: Elastic potential energy is stored as a result of deformation of an elastic object like a spring.
+----------------------------------------
+[DUHS_1366] (Physics -> Heat & Thermodynamics)
+Q: The ability to do work is called:
+Options: Work | Energy | Momentum | Not
+Answer: Energy
+Explanation: Energy is defined as the capacity or ability to do work.
+----------------------------------------
+[DUHS_1367] (Physics -> Heat & Thermodynamics)
+Q: Kinetic Energy (K.E) = 
+Options: 1/2 mv^2 | P.E | mgh | Not
+Answer: 1/2 mv^2
+Explanation: Kinetic energy formula is K = (1/2)mv^2.
+----------------------------------------
+[DUHS_1368] (Physics -> Heat & Thermodynamics)
+Q: Power is a ..... quantity:
+Options: Scalar | Vector | Tensor | Not
+Answer: Scalar
+Explanation: Power is the rate of doing work and is a scalar quantity.
+----------------------------------------
+[DUHS_1369] (Physics -> Heat & Thermodynamics)
+Q: 1 horse power is equal to:
+Options: 373 watts | 376 watts | 476 watts | 746 watts
+Answer: 746 watts
+Explanation: One mechanical horsepower equals approximately 746 watts.
+----------------------------------------
+[DUHS_1371] (Physics -> Heat & Thermodynamics)
+Q: The SI unit of heat is:
+Options: Newton | Pascal | m/s | Joule
+Answer: Joule
+Explanation: Since heat is a form of energy transfer, its SI unit is the joule.
+----------------------------------------

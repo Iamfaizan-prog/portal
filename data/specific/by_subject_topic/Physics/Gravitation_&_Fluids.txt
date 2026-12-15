@@ -1,0 +1,78 @@
+[DUHS_0013] (Physics -> Gravitation & Fluids)
+Q: If the radius from Earth's center increases, what happens to gravitational acceleration?
+Options: Decreases | Increases | Remains same | Becomes zero immediately
+Answer: Decreases
+Explanation: g = GM/r2, so g decreases as radius increases.
+----------------------------------------
+[DUHS_0090] (Physics -> Gravitation & Fluids)
+Q: Which instrument is used to measure altitude?
+Options: Altimeter | Ammeter | Anemometer | Barometer only
+Answer: Altimeter
+Explanation: An altimeter measures altitude/elevation.
+----------------------------------------
+[DUHS_0135] (Physics -> Gravitation & Fluids)
+Q: Viscosity of glycerin at 20°C is approximately:
+Options: 1.4 Pa·s | 0.001 Pa·s | 10 Pa·s | 100 Pa·s
+Answer: 1.4 Pa·s
+Explanation: Glycerin is very viscous; at 20°C it is around 1.4 Pa·s.
+----------------------------------------
+[DUHS_0279] (Physics -> Gravitation & Fluids)
+Q: The value of acceleration due to gravity on the surface of the Earth is approximately:
+Options: 8.9 m/s^2 | 9.8 m/s^2 | 10.8 m/s^2 | 11.8 m/s^2
+Answer: 9.8 m/s^2
+Explanation: The standard average acceleration due to Earth's gravity at sea level is approximately 9.8 m/s^2.
+----------------------------------------
+[DUHS_0293] (Physics -> Gravitation & Fluids)
+Q: The crew basket on a balloon is usually constructed of wicker or aluminum. What might you predict as an outcome if the crew basket were exchanged for one made of iron or steel?
+Options: the balloon would be harder to control | the balloon would rise more easily from the ground | the balloon would be unlikely to rise from ground at all | the balloon would be struck by lightning
+Answer: the balloon would be unlikely to rise from ground at all
+Explanation: Iron or steel would greatly increase the basket's weight, so the balloon may not have enough buoyant force to lift it.
+----------------------------------------
+[DUHS_0331] (Physics -> Gravitation & Fluids)
+Q: According to Archimedes principle, when an object is immersed in a liquid, it experiences upward thrust which is ______ weight of liquid displaced.
+Options: Equal to | More than | Less than | All are possible
+Answer: Equal to
+Explanation: The buoyant force equals the weight of the fluid displaced by the object.
+----------------------------------------
+[DUHS_0340] (Physics -> Gravitation & Fluids)
+Q: According to the Equation of continuity, if we double the diameter of pipe then speed of fluid in that pipe will become ______ of initial speed.
+Options: Four times | One fourth | Half | Double
+Answer: One fourth
+Explanation: Area ∝ diameter²; doubling diameter quadruples area, so speed becomes one fourth by continuity.
+----------------------------------------
+[DUHS_0341] (Physics -> Gravitation & Fluids)
+Q: If we double the radius of droplet falls through air then its terminal velocity will become:
+Options: Half | Double | Four times | Remains same
+Answer: Four times
+Explanation: Terminal velocity is proportional to r², so doubling radius makes it four times.
+----------------------------------------
+[DUHS_0348] (Physics -> Gravitation & Fluids)
+Q: As the speed of moving fluid increases, the pressure in the fluid:
+Options: Increases | Decreases | May increase or decrease depending on viscosity | Remains same
+Answer: Decreases
+Explanation: By Bernoulli's principle, an increase in fluid speed is accompanied by a decrease in pressure.
+----------------------------------------
+[DUHS_0357] (Physics -> Gravitation & Fluids)
+Q: Measure of internal resistance of a liquid is called:
+Options: Surface tension | Evaporation | Boiling point | Viscosity
+Answer: Viscosity
+Explanation: Viscosity is the measure of a fluid's internal resistance to flow.
+----------------------------------------
+[DUHS_0419] (Physics -> Gravitation & Fluids)
+Q: Surface tension is indicated by?
+Options: Alpha | Beta | Gamma | Above statement is wrong
+Answer: Gamma
+Explanation: Surface tension is represented by the symbol γ (gamma).
+----------------------------------------
+[DUHS_1338] (Physics -> Gravitation & Fluids)
+Q: Value of acceleration due to gravity (g):
+Options: 9.8 m/s | 9.8 m/s^2 | 9.8 m/s^3 | Not
+Answer: 9.8 m/s^2
+Explanation: Standard gravity is approximately 9.8 m/s^2.
+----------------------------------------
+[DUHS_1346] (Physics -> Gravitation & Fluids)
+Q: Pressure is a:
+Options: Vector Quantity | Negative vector | Scalar Quantity | Addition of vector
+Answer: Scalar Quantity
+Explanation: Pressure acts equally in all directions at a point and is treated as a scalar quantity.
+----------------------------------------

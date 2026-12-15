@@ -1,0 +1,192 @@
+[DUHS_0001] (Biology -> Cell Cycle & Cell Division)
+Q: What is the chromosome number in Drosophila?
+Options: 4 | 6 | 8 | 10
+Answer: 8
+Explanation: Drosophila melanogaster has 8 chromosomes in its diploid somatic cells.
+----------------------------------------
+[DUHS_0093] (Biology -> Cell Cycle & Cell Division)
+Q: In which phase of the cell cycle are sister chromatids separated?
+Options: Anaphase | Prophase | Metaphase | Telophase
+Answer: Anaphase
+Explanation: Sister chromatids are pulled apart during anaphase.
+----------------------------------------
+[DUHS_0169] (Biology -> Cell Cycle & Cell Division)
+Q: Number of chromosomes in garden pea and grasshopper respectively?
+Options: 14 and 24 | 14 and 23 | 7 and 24 | 28 and 12
+Answer: 14 and 24
+Explanation: Garden pea has 14 chromosomes; grasshopper has 24 in diploid cells (male may differ).
+----------------------------------------
+[DUHS_0371] (Biology -> Cell Cycle & Cell Division)
+Q: Terminalization occurs in which phase of prophase of meiosis I?
+Options: Diplotene | Diakinesis | Pachytene | Leptotene
+Answer: Diakinesis
+Explanation: Terminalization of chiasmata occurs during diakinesis.
+----------------------------------------
+[DUHS_0372] (Biology -> Cell Cycle & Cell Division)
+Q: Crossing over occurs in which phase of prophase of meiosis I?
+Options: Diplotene | Diakinesis | Pachytene | Leptotene
+Answer: Pachytene
+Explanation: Crossing over occurs during the pachytene stage.
+----------------------------------------
+[DUHS_0373] (Biology -> Cell Cycle & Cell Division)
+Q: Bivalent forms in which phase of prophase of meiosis I?
+Options: Diplotene | Diakinesis | Pachytene | Zygotene
+Answer: Zygotene
+Explanation: Homologous chromosomes pair to form bivalents during zygotene.
+----------------------------------------
+[DUHS_0374] (Biology -> Cell Cycle & Cell Division)
+Q: Which type of cell division occurs in germ cells?
+Options: Meiosis | Mitosis | Amitosis | Both a and b
+Answer: Meiosis
+Explanation: Germ cells undergo meiosis to produce haploid gametes.
+----------------------------------------
+[DUHS_0584] (Biology -> Cell Cycle & Cell Division)
+Q: ______ is the first stage of mitosis division.
+Options: Prophase | Metaphase | Telophase | Anaphase
+Answer: Prophase
+Explanation: Prophase is the first stage of mitosis.
+----------------------------------------
+[DUHS_0983] (Biology -> Cell Cycle & Cell Division)
+Q: The phase of the cell cycle where DNA replication occurs is:
+Options: G1 Phase | S Phase | G2 Phase | M Phase
+Answer: S Phase
+Explanation: DNA is replicated during S phase.
+----------------------------------------
+[DUHS_0984] (Biology -> Cell Cycle & Cell Division)
+Q: The process of cell division that results in two identical daughter cells is:
+Options: Meiosis | Mitosis | Cytokinesis | Fission
+Answer: Mitosis
+Explanation: Mitosis produces two genetically identical daughter cells.
+----------------------------------------
+[DUHS_0985] (Biology -> Cell Cycle & Cell Division)
+Q: During which phase of mitosis do chromosomes line up at the equator of the cell?
+Options: Prophase | Metaphase | Anaphase | Telophase
+Answer: Metaphase
+Explanation: Chromosomes align at the metaphase plate in metaphase.
+----------------------------------------
+[DUHS_0986] (Biology -> Cell Cycle & Cell Division)
+Q: The division of the cytoplasm following mitosis is called:
+Options: Karyokinesis | Cytokinesis | Telekinesis | Biokinesis
+Answer: Cytokinesis
+Explanation: Cytokinesis divides the cytoplasm.
+----------------------------------------
+[DUHS_0987] (Biology -> Cell Cycle & Cell Division)
+Q: A cell that has half the number of chromosomes (n) is called:
+Options: Diploid | Haploid | Polyploid | Somploid
+Answer: Haploid
+Explanation: Haploid cells have one chromosome set (n).
+----------------------------------------
+[DUHS_0988] (Biology -> Cell Cycle & Cell Division)
+Q: Meiosis results in the production of:
+Options: Two diploid cells | Four haploid cells | Two haploid cells | Four diploid cells
+Answer: Four haploid cells
+Explanation: Meiosis produces four haploid gametes.
+----------------------------------------
+[DUHS_0989] (Biology -> Cell Cycle & Cell Division)
+Q: Crossing over, which increases genetic diversity, occurs during:
+Options: Mitosis | Meiosis I | Meiosis II | Cytokinesis
+Answer: Meiosis I
+Explanation: Crossing over occurs in prophase I of meiosis.
+----------------------------------------
+[DUHS_1330] (Biology -> Cell Cycle & Cell Division)
+Q: The number of chromosomes in human being is:
+Options: 42 | 44 | 25 | 46
+Answer: 46
+Explanation: Normal human somatic cells contain 46 chromosomes (23 pairs).
+----------------------------------------
+[DUHS_1331] (Biology -> Cell Cycle & Cell Division)
+Q: The number of chromosomes in corn is:
+Options: 18 | 20 | 45 | 30
+Answer: 20
+Explanation: Maize (corn) diploid somatic cells have 20 chromosomes.
+----------------------------------------
+[DUHS_1470] (Biology -> Cell Cycle & Cell Division)
+Q: The number of chromosomes for a particular species is:
+Options: Fixed | Not Fixed | Changeable | Varying
+Answer: Fixed
+Explanation: Members of a given species typically have a fixed, characteristic number of chromosomes.
+----------------------------------------
+[DUHS_1839] (Biology -> Cell Cycle & Cell Division)
+Q: The process of cell division for growth is:
+Options: Meiosis | Mitosis | Fertilization | Mutation
+Answer: Mitosis
+Explanation: Mitosis produces genetically identical diploid somatic cells, enabling growth, tissue repair, and asexual reproduction.
+----------------------------------------
+[DUHS_2778] (Biology -> Cell Cycle & Cell Division)
+Q: The chromosome number in normal body cells is:
+Options: Diploid | Haploid | Triploid | Tetraploid
+Answer: Diploid
+Explanation: Normal body cells are diploid.
+----------------------------------------
+[DUHS_2779] (Biology -> Cell Cycle & Cell Division)
+Q: Haploid chromosome number is present in:
+Options: Germ cells | Somatic cells | Liver cells | Muscle cells
+Answer: Germ cells
+Explanation: Germ cells have haploid chromosome number.
+----------------------------------------
+[DUHS_2780] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in human cells?
+Options: 46 | 26 | 48 | 8
+Answer: 46
+Explanation: Man contains 46 chromosomes.
+----------------------------------------
+[DUHS_2781] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in a frog cell?
+Options: 26 | 46 | 48 | 16
+Answer: 26
+Explanation: Frog cell has 26 chromosomes.
+----------------------------------------
+[DUHS_2782] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in a chimpanzee?
+Options: 48 | 46 | 26 | 14
+Answer: 48
+Explanation: Chimpanzee has 48 chromosomes.
+----------------------------------------
+[DUHS_2783] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in Drosophila melanogaster?
+Options: 8 | 16 | 14 | 48
+Answer: 8
+Explanation: Drosophila melanogaster has 8 chromosomes.
+----------------------------------------
+[DUHS_2784] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in onion?
+Options: 16 | 8 | 14 | 48
+Answer: 16
+Explanation: Onion has 16 chromosomes.
+----------------------------------------
+[DUHS_2785] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in potato?
+Options: 48 | 46 | 26 | 16
+Answer: 48
+Explanation: Potato has 48 chromosomes.
+----------------------------------------
+[DUHS_2786] (Biology -> Cell Cycle & Cell Division)
+Q: How many chromosomes are present in garden pea?
+Options: 14 | 16 | 8 | 48
+Answer: 14
+Explanation: Garden pea has 14 chromosomes.
+----------------------------------------
+[DUHS_2789] (Biology -> Cell Cycle & Cell Division)
+Q: In plants, the mitotic apparatus is composed of:
+Options: Spindles only | Centrioles only | Cristae | Ribosomes
+Answer: Spindles only
+Explanation: Plant mitotic apparatus is composed of spindles only.
+----------------------------------------
+[DUHS_2797] (Biology -> Cell Cycle & Cell Division)
+Q: Prokaryotic cells divide by:
+Options: Binary fission | Mitosis | Meiosis | Lysogeny
+Answer: Binary fission
+Explanation: Prokaryotes lack mitosis and divide by binary fission.
+----------------------------------------
+[DUHS_2867] (Biology -> Cell Cycle & Cell Division)
+Q: Mitosis takes place during which type of reproduction?
+Options: Asexual | Sexual | Lysogenic | Conjugation
+Answer: Asexual
+Explanation: Mitosis takes place asexually.
+----------------------------------------
+[DUHS_2868] (Biology -> Cell Cycle & Cell Division)
+Q: Meiosis takes place during which type of reproduction?
+Options: Sexual | Asexual | Binary fission | Budding
+Answer: Sexual
+Explanation: Meiosis takes place sexually.
+----------------------------------------

@@ -1,0 +1,6 @@
+[DUHS_0215] (Miscellaneous -> Environmental Chemistry)
+Q: The gas atom responsible for depletion of ozone layer is:
+Options: Oxygen | Nitrogen | Carbon dioxide | Chlorine
+Answer: Chlorine
+Explanation: Free chlorine radicals (released by CFCs under UV light) catalytically break down ozone molecules in the stratosphere.
+----------------------------------------

@@ -1,0 +1,372 @@
+[DUHS_0004] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Commercial hydrogen gas is mainly produced by:
+Options: Electrolysis of water | Steam reforming of methane | Reaction of zinc with HCl | Fractional distillation of air
+Answer: Steam reforming of methane
+Explanation: Industrial hydrogen is chiefly produced by steam reforming of natural gas/methane.
+----------------------------------------
+[DUHS_0006] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: How many moles of O2 are needed for complete combustion of 2 moles of butane?
+Options: 6.5 | 13 | 8 | 10
+Answer: 13
+Explanation: C4H10 + 13/2 O2 → 4CO2 + 5H2O; for 2 moles butane, O2 = 13 moles.
+----------------------------------------
+[DUHS_0048] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What is the percentage of oxygen by mass in H2O?
+Options: 88.9% | 50% | 11.1% | 75%
+Answer: 88.9%
+Explanation: O mass = 16, total = 18; percentage = 16/18 × 100 ≈ 88.9%.
+----------------------------------------
+[DUHS_0049] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The maximum amount of product calculated from stoichiometry under ideal conditions is:
+Options: Theoretical yield | Actual yield | Percentage yield | Limiting yield
+Answer: Theoretical yield
+Explanation: Theoretical yield is the ideal stoichiometric maximum.
+----------------------------------------
+[DUHS_0050] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The real measured amount of product obtained from a reaction is:
+Options: Actual yield | Theoretical yield | Molar mass | Equilibrium yield
+Answer: Actual yield
+Explanation: Actual yield is the experimentally obtained product amount.
+----------------------------------------
+[DUHS_0126] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: With the help of atomic masses of elements, we can find:
+Options: Percentage composition | Empirical formula only | Structural formula | Bond angle
+Answer: Percentage composition
+Explanation: Atomic masses allow calculation of percentage composition by mass.
+----------------------------------------
+[DUHS_0595] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: 5 moles of water are equal to:
+Options: 80gm | 90gm | 100gm | 90 a.m.u
+Answer: 90gm
+Explanation: Molar mass of water is 18 g/mol, so 5 moles equal 90 g.
+----------------------------------------
+[DUHS_1262] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The catalyst used in the Contact process is:
+Options: Iron | Platinum | Vanadium pentoxide | Nickel
+Answer: Vanadium pentoxide
+Explanation: Vanadium pentoxide catalyzes the oxidation of sulfur dioxide in the Contact process.
+----------------------------------------
+[DUHS_1344] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The significant figures in 0.002 are:
+Options: One | Two | Three | Four
+Answer: One
+Explanation: Leading zeros are not significant; only the digit 2 is significant (1 sig fig).
+----------------------------------------
+[DUHS_1372] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Avogadro's number (N_A) is equal to:
+Options: 9.11×10^31 /mole | 6.02×10^23 /mole | 5.06×10^11 /mole | Not
+Answer: 6.02×10^23 /mole
+Explanation: Avogadro's number is 6.022 × 10^23 particles per mole.
+----------------------------------------
+[DUHS_1384] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: 257 written in exponential notation as:
+Options: 2.57×10^-2 | 2.57×10^2 | 25.7×10^2 | 25.7×10^-1
+Answer: 2.57×10^2
+Explanation: 257 expressed in scientific notation is 2.57 × 10^2.
+----------------------------------------
+[DUHS_1385] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: 0.00258 written in exponential notation as:
+Options: 2.58×10^-3 | 2.58×10^3 | 2.58×10^2 | 2.58×10^-4
+Answer: 2.58×10^-3
+Explanation: Moving the decimal 3 places to the right gives 2.58 × 10^-3.
+----------------------------------------
+[DUHS_1397] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Chemical formula of limestone is:
+Options: CaO | HNO3 | HCl | CaCO3
+Answer: CaCO3
+Explanation: Limestone is composed primarily of calcium carbonate (CaCO3).
+----------------------------------------
+[DUHS_1437] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: 0.0667 has significant figures:
+Options: 5 | 4 | 3 | 2
+Answer: 3
+Explanation: Leading zeros are not significant; the digits 6, 6, 7 are significant (3 sig figs).
+----------------------------------------
+[DUHS_1438] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: 1 dm^3 is equal to:
+Options: 100 cm^3 | 1000 cm^3 | 10000 cm^3 | 10000 m^3
+Answer: 1000 cm^3
+Explanation: 1 cubic decimeter (dm^3) equals 1 liter or 1000 cm^3.
+----------------------------------------
+[DUHS_1505] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Significant figures in 9000 (when written without decimal) are typically considered:
+Options: 1 | 3 | 2 | None of these
+Answer: 1
+Explanation: Trailing zeros without a decimal point are generally regarded as ambiguous or 1 significant figure.
+----------------------------------------
+[DUHS_1506] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Significant figures in 12.00 are:
+Options: 1 | 2 | 4 | None of these
+Answer: 4
+Explanation: Trailing zeros after a decimal point are significant, giving 4 significant figures.
+----------------------------------------
+[DUHS_2261] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following statements regarding stoichiometry is incorrect?
+Options: It helps in calculating the amount of reactants and products. | It is based on the law of conservation of mass. | It assumes that some reactants may be converted into side products. | It assumes that the reaction must be irreversible.
+Answer: It assumes that some reactants may be converted into side products.
+Explanation: Stoichiometry assumes no side reactions and complete conversion.
+----------------------------------------
+[DUHS_2262] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: For a chemical reaction to follow stoichiometric laws, which assumption must be true?
+Options: Side reactions must occur simultaneously. | Reactants must be 100% pure. | All the reactants must be completely converted into the desired products. | The reaction must reach equilibrium before completion.
+Answer: All the reactants must be completely converted into the desired products.
+Explanation: Stoichiometry assumes complete conversion to products.
+----------------------------------------
+[DUHS_2263] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which statement is correct regarding the limiting reactant?
+Options: It is the reactant present in the greatest amount by mass. | It is the reactant that is left over at the end of the reaction. | It is the reactant that produces the least number of moles of product. | It is the reactant with the highest stoichiometric coefficient in the balanced equation.
+Answer: It is the reactant that produces the least number of moles of product.
+Explanation: Limiting reactant yields the least product.
+----------------------------------------
+[DUHS_2264] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following is an incorrect statement about the actual yield?
+Options: It is usually less than the theoretical yield. | It is calculated from the balanced chemical equation. | It can be affected by the reversible nature of a reaction. | It is obtained experimentally.
+Answer: It is calculated from the balanced chemical equation.
+Explanation: Theoretical yield is calculated; actual yield is experimental.
+----------------------------------------
+[DUHS_2265] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Regarding Avogadro's number (Na), which statement is correct?
+Options: It represents the number of atoms in 1 gram of any element. | It represents the number of molecules in 1 mole of any compound. | It represents the number of ions in 1 gram-ion of a substance. | Both B and C are correct.
+Answer: Both B and C are correct.
+Explanation: Avogadro's number applies to particles in a mole and ions in a gram-ion.
+----------------------------------------
+[DUHS_2266] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Consider the statement: 'One mole of different gases at STP occupies different volumes.' This statement is:
+Options: Correct, because volume depends on the size of the molecules. | Incorrect, because 1 mole of any ideal gas occupies 22.414 dm3 at STP. | Correct, because the molar mass of gases varies. | Incorrect, because volume depends on the number of atoms in the gas molecule.
+Answer: Incorrect, because 1 mole of any ideal gas occupies 22.414 dm3 at STP.
+Explanation: Molar volume at STP is the same for ideal gases.
+----------------------------------------
+[DUHS_2267] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which statement regarding percentage yield is correct?
+Options: A high percentage yield indicates low efficiency of the reaction. | It is the ratio of theoretical yield to actual yield multiplied by 100. | It is the ratio of actual yield to theoretical yield multiplied by 100. | It can never be less than 100%
+Answer: It is the ratio of actual yield to theoretical yield multiplied by 100.
+Explanation: Percentage yield = actual/theoretical × 100.
+----------------------------------------
+[DUHS_2268] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following statements about molar mass is incorrect?
+Options: It is the mass of one mole of a substance. | Its unit is g/mol. | It is always equal to the relative atomic mass in amu. | It can be used to convert grams to moles.
+Answer: It is always equal to the relative atomic mass in amu.
+Explanation: Molar mass equals relative molecular/formula mass, not always atomic mass.
+----------------------------------------
+[DUHS_2269] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following is correct regarding a gram-atom?
+Options: It is another name for one mole of an element. | It represents the mass of one single atom in grams. | It is the atomic mass of an element expressed in amu. | It is the number of atoms in 12 grams of carbon.
+Answer: It is another name for one mole of an element.
+Explanation: A gram-atom is one mole of atoms of an element.
+----------------------------------------
+[DUHS_2270] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which statement about stoichiometry is correct?
+Options: It only applies to gaseous reactions. | It allows for the calculation of the rate of reaction. | It deals with the quantitative relationship between reactants and products. | It ignores the coefficients of a balanced equation.
+Answer: It deals with the quantitative relationship between reactants and products.
+Explanation: Stoichiometry uses balanced equations for quantitative relationships.
+----------------------------------------
+[DUHS_2271] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Why is the actual yield often less than the theoretical yield? Which statement is incorrect?
+Options: Use of a reversible reaction | Occurrence of side reactions | Loss of product during filtration or crystallization | Use of excess reactants
+Answer: Use of excess reactants
+Explanation: Excess reactant does not by itself lower actual yield.
+----------------------------------------
+[DUHS_2272] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following is correct for 1 mole of CO2 and 1 mole of SO2?
+Options: They have equal masses. | They contain an equal number of atoms. | They contain an equal number of molecules. | They occupy different volumes at STP.
+Answer: They contain an equal number of molecules.
+Explanation: One mole of any compound contains Avogadro's number of molecules.
+----------------------------------------
+[DUHS_2273] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Regarding the law of conservation of mass in stoichiometry, which statement is correct?
+Options: The total mass of reactants is equal to the total mass of products. | The total number of moles of reactants is always equal to the total number of moles of products. | The total volume of reactants is always equal to the total volume of products. | The number of molecules remains constant during a reaction.
+Answer: The total mass of reactants is equal to the total mass of products.
+Explanation: Mass is conserved in chemical reactions.
+----------------------------------------
+[DUHS_2274] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which statement is incorrect regarding the molar volume of an ideal gas at STP?
+Options: It is equal to 22.414 dm3 | It contains 6.02×10^23 molecules. | It is the volume occupied by 1 mole of the gas. | It depends on the chemical nature of the gas.
+Answer: It depends on the chemical nature of the gas.
+Explanation: Molar volume at STP is independent of gas identity for ideal gases.
+----------------------------------------
+[DUHS_2275] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following is a correct definition of a mole?
+Options: The amount of substance containing 12 g of carbon-12 | The amount of substance containing Avogadro's number of particles | The atomic mass of an element expressed in milligrams | The volume of a gas at any temperature and pressure
+Answer: The amount of substance containing Avogadro's number of particles
+Explanation: A mole contains Avogadro's number of particles.
+----------------------------------------
+[DUHS_2276] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What volume of O2 is required to produce 100 cm3 of SO2 at STP? (Balanced equation: 2H2S + 3O2 → 2H2O + 2SO2)
+Options: 100 cm3 | 150 cm3 | 48 cm3 | 24 cm3
+Answer: 150 cm3
+Explanation: O2:SO2 volume ratio is 3:2, so O2 = 150 cm3.
+----------------------------------------
+[DUHS_2277] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: How many moles of oxygen (O2) are needed for the complete combustion of two moles of butane (C4H10)? (Balanced equation: 2C4H10 + 13O2 → 8CO2 + 10H2O)
+Options: 2 | 8 | 10 | 13
+Answer: 13
+Explanation: Two moles of butane require 13 moles O2.
+----------------------------------------
+[DUHS_2278] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: In a vessel, 10g N2, 10g H2 and 10g O2 are present. Which one will have the least number of atoms?
+Options: H2 | N2 | O2 | Both H2 and N2
+Answer: O2
+Explanation: 10 g O2 gives the fewest moles of atoms among the choices.
+----------------------------------------
+[DUHS_2279] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Three grams of carbon on combustion gives: (C + O2 → CO2)
+Options: 5.5 g of CO2 | 22 g of CO2 | 6.02×10^23 molecules of CO2 | 1.505×10^23 molecules of CO2
+Answer: 1.505×10^23 molecules of CO2
+Explanation: 3 g C = 0.25 mol, giving 0.25×6.02×10^23 molecules.
+----------------------------------------
+[DUHS_2280] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The ratio of the atomic mass of hydrogen to the atomic mass of carbon is:
+Options: One-sixth | One-twelfth | Half | Double | Equal
+Answer: One-twelfth
+Explanation: H:C atomic mass ratio is about 1:12.
+----------------------------------------
+[DUHS_2281] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Eighty grams of bromine gas have the same number of molecules as:
+Options: 24 dm3 of carbon dioxide | 2 g hydrogen | 0.5 mole of nitrogen dioxide | 28 g of nitrogen
+Answer: 0.5 mole of nitrogen dioxide
+Explanation: 80 g Br2 = 0.5 mol, equal to 0.5 mol NO2.
+----------------------------------------
+[DUHS_2282] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Which of the following substances has the greatest number of atoms?
+Options: 7 g nitrogen | 7 g magnesium | 7 g oxygen | 7 g sulphur dioxide
+Answer: 7 g nitrogen
+Explanation: 7 g N2 gives 0.5 mol N atoms, greater than the others.
+----------------------------------------
+[DUHS_2283] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The efficiency of a chemical reaction can be expressed as:
+Options: Theoretical yield | Actual yield | Percentage yield | Maximum yield
+Answer: Percentage yield
+Explanation: Percentage yield expresses reaction efficiency.
+----------------------------------------
+[DUHS_2284] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What is the volume of 22 grams of CO2 at STP?
+Options: 24×10^3 cm3 | 11×10^3 cm3 | 6×10^3 cm3 | 48×10^3 cm3
+Answer: 11×10^3 cm3
+Explanation: 22 g CO2 = 0.5 mol = 11.2 dm3 ≈ 11×10^3 cm3.
+----------------------------------------
+[DUHS_2285] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What mass of ammonia (NH3) occupies 44.8 dm3 at STP?
+Options: 17 grams | 10 grams | 34 grams | 100 grams
+Answer: 34 grams
+Explanation: 44.8 dm3 = 2 mol NH3 = 34 g.
+----------------------------------------
+[DUHS_2286] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: How many atoms of oxygen are present in 100 grams of CaCO3?
+Options: 12.04×10^23 atoms | Avogadro's number of atoms | 18.06×10^23 atoms | 3.01×10^23 atoms
+Answer: 18.06×10^23 atoms
+Explanation: 1 mol CaCO3 has 3 mol O atoms = 18.06×10^23.
+----------------------------------------
+[DUHS_2287] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The percentage of nitrogen in ammonia (NH3) is given by the expression:
+Options: 14/17×100 | 7/17×100 | 4/17×100 | 1/17×100
+Answer: 14/17×100
+Explanation: Nitrogen mass in NH3 is 14 out of 17.
+----------------------------------------
+[DUHS_2288] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: One gram of hydrogen (H2) contains how many molecules?
+Options: 6.02×10^23 molecules | 3.01×10^23 molecules | 0 molecules | 1.04×10^23 molecules
+Answer: 3.01×10^23 molecules
+Explanation: 1 g H2 = 0.5 mol = 3.01×10^23 molecules.
+----------------------------------------
+[DUHS_2289] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The number of nitrogen atoms represented in the formula NH4NO3 is:
+Options: 1 | 2 | 3 | 4
+Answer: 2
+Explanation: NH4NO3 contains two nitrogen atoms.
+----------------------------------------
+[DUHS_2290] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: One mole of ethanol and one mole of ethane have an equal:
+Options: Mass | Number of atoms | Number of electrons | Number of molecules
+Answer: Number of molecules
+Explanation: One mole of any substance contains the same number of molecules.
+----------------------------------------
+[DUHS_2291] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Eight grams of O2 gas contains:
+Options: 25 mol | 2.5 mol | 0.25 mol | 0.025 mol
+Answer: 0.25 mol
+Explanation: 8 g O2 ÷ 32 g/mol = 0.25 mol.
+----------------------------------------
+[DUHS_2292] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What is the volume in cm3 of 3.01×10^23 molecules of O2 gas at STP?
+Options: 1000 cm3 | 11000 cm3 | 1120 cm3 | 11200 cm3
+Answer: 11200 cm3
+Explanation: 3.01×10^23 molecules = 0.5 mol = 11.2 dm3 = 11200 cm3.
+----------------------------------------
+[DUHS_2293] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Two grams of H2 contain molecules.
+Options: 12.04×10^23 | 6.02×10^23 | 3.01×10^23 | 1.008
+Answer: 6.02×10^23
+Explanation: 2 g H2 = 1 mol = 6.02×10^23 molecules.
+----------------------------------------
+[DUHS_2294] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The number of atoms in 9.2 g of Na will be:
+Options: 6.2×10^23 atoms | 2.408×10^23 atoms | 9.2×10^23 atoms | 23 atoms
+Answer: 2.408×10^23 atoms
+Explanation: 9.2 g Na = 0.4 mol = 2.408×10^23 atoms.
+----------------------------------------
+[DUHS_2295] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: How many grams of MgO will be produced by the complete combustion of 12 grams of magnesium? (Balanced equation: 2Mg + O2 → 2MgO; atomic masses: Mg = 24, O = 16)
+Options: 40g | 20g | 12g | 60g
+Answer: 20g
+Explanation: 12 g Mg = 0.5 mol, giving 0.5 mol MgO = 20 g.
+----------------------------------------
+[DUHS_2296] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What volume of oxygen gas O2 is produced at STP by the thermal decomposition of 12.25g of KClO3? (Balanced equation: 2KClO3 → 2KCl + 3O2; molar mass of KClO3 = 122.5 g/mol)
+Options: 1.12 dm3 | 2.24 dm3 | 3.36 dm3 | 4.48 dm3
+Answer: 3.36 dm3
+Explanation: 0.1 mol KClO3 gives 0.15 mol O2 = 3.36 dm3.
+----------------------------------------
+[DUHS_2297] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: If 4 grams of H2 and 64 grams of O2 react to form water, the amount of water produced will be: (2H2 + O2 → 2H2O; atomic masses: H = 1, O = 16)
+Options: 36g | 72g | 64g | 18g
+Answer: 36g
+Explanation: 2 mol H2 is limiting and produces 2 mol H2O = 36 g.
+----------------------------------------
+[DUHS_2298] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The total number of atoms present in 48 grams of ozone O3 is: (Atomic mass of O = 16)
+Options: 6.02×10^23 | 1.204×10^24 | 1.806×10^24 | 3.01×10^23
+Answer: 1.806×10^24
+Explanation: 48 g O3 = 1 mol O3 = 3 mol O atoms = 1.806×10^24.
+----------------------------------------
+[DUHS_2299] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: In a reaction, the theoretical yield is calculated to be 50 grams, but the actual yield obtained is 45 grams. What is the percentage yield?
+Options: 80% | 90% | 95% | 100%
+Answer: 90%
+Explanation: 45/50 × 100 = 90%.
+----------------------------------------
+[DUHS_2300] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: What volume is occupied by 32 grams of methane (CH4) gas at STP? (Molar mass of CH4 = 16 g/mol)
+Options: 22.414 dm3 | 44.828 dm3 | 11.207 dm3 | 5.60 dm3
+Answer: 44.828 dm3
+Explanation: 32 g CH4 = 2 mol = 44.828 dm3 at STP.
+----------------------------------------
+[DUHS_2301] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The mass of calcium present in 200 grams of pure calcium carbonate CaCO3 is: (Atomic masses: Ca = 40, C = 12, O = 16)
+Options: 40g | 80g | 100g | 20g
+Answer: 80g
+Explanation: 200 g CaCO3 = 2 mol, containing 2 mol Ca = 80 g.
+----------------------------------------
+[DUHS_2302] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: When 10 g of H2 reacts with 32 g of O2 to form water, how many grams of the excess reactant H2 will remain unreacted? (2H2 + O2 → 2H2O)
+Options: 2g | 4g | 6g | 8g
+Answer: 6g
+Explanation: 32 g O2 reacts with 4 g H2, leaving 6 g H2.
+----------------------------------------
+[DUHS_2303] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: Upon complete combustion of 1.6 g of methane (CH4), the mass of CO2 produced is: (CH4 + 2O2 → CO2 + 2H2O; molar masses: CH4 = 16, CO2 = 44)
+Options: 44g | 4.4g | 0.44g | 2.2g
+Answer: 4.4g
+Explanation: 1.6 g CH4 = 0.1 mol, producing 0.1 mol CO2 = 4.4 g.
+----------------------------------------
+[DUHS_2304] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: According to the equation N2 + 3H2 → 2NH3, how many moles of hydrogen are required to produce 10 moles of ammonia?
+Options: 5 moles | 10 moles | 15 moles | 30 moles
+Answer: 15 moles
+Explanation: H2:NH3 ratio is 3:2, so 10 mol NH3 needs 15 mol H2.
+----------------------------------------
+[DUHS_2305] (Chemistry -> Stoichiometry & Chemical Calculations)
+Q: The mass of 11.2 dm3 of hydrogen gas at STP is: (Atomic mass of H = 1)
+Options: 2g | 1g | 0.5g | 4g
+Answer: 1g
+Explanation: 11.2 dm3 H2 at STP = 0.5 mol = 1 g.
+----------------------------------------
